@@ -20,6 +20,8 @@ import kotlin.math.sqrt
 
 interface MobKineticControl {
   fun setNeuralController(stack: ItemStack?)
+  fun startNeuralPath(path: NeuralPath)
+  fun hasNeuralPath(): Boolean
 }
 
 object MobKineticMethods {
@@ -52,7 +54,8 @@ object MobKineticMethods {
     "function():boolean -- Whether the mob is currently following a path."
   ) { unbaked, _ ->
     val mob = unbaked.mob()
-    FutureMethodResult.result(!mob.hasVehicle() && !mob.navigation.isIdle)
+    val following = (mob as MobKineticControl).hasNeuralPath() || !mob.navigation.isIdle
+    FutureMethodResult.result(!mob.hasVehicle() && following)
   }
 
   val WALK = SubtargetedModuleMethod.of(
@@ -82,15 +85,25 @@ object MobKineticMethods {
         return@await FutureMethodResult.failure("Cannot move this mob")
       }
 
-      val navigation = mob.navigation
-      val path = navigation.findPathTo(mob.x + x, mob.y + y, mob.z + z, 0)
+      val target = mob.pos.add(x, y, z)
+      val navigator = NeuralPath.navigator(mob)
+      val path = if (navigator != null) {
+        NeuralPath.findPath(mob, navigator, target)
+      } else {
+        mob.navigation.findPathTo(target.x, target.y, target.z, 0)
+      }
       if (path == null || path.length == 0 || !path.reachesTarget()) {
         return@await FutureMethodResult.failure("No path exists")
       }
       if (!unbaked.costHandler.consume(path.length * PATH_NODE_COST * speed)) {
         return@await FutureMethodResult.failure("Insufficient energy")
       }
-      FutureMethodResult.result(navigation.startMovingAlong(path, speed))
+      if (navigator != null) {
+        (mob as MobKineticControl).startNeuralPath(NeuralPath(mob, path, target, speed))
+        FutureMethodResult.result(true)
+      } else {
+        FutureMethodResult.result(mob.navigation.startMovingAlong(path, speed))
+      }
     }
   }
 

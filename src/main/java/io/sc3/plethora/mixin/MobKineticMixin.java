@@ -2,6 +2,7 @@ package io.sc3.plethora.mixin;
 
 import io.sc3.plethora.gameplay.registry.Registration;
 import io.sc3.plethora.integration.vanilla.method.MobKineticControl;
+import io.sc3.plethora.integration.vanilla.method.NeuralPath;
 import net.minecraft.entity.EquipmentSlot;
 import net.minecraft.entity.ai.control.JumpControl;
 import net.minecraft.entity.ai.control.MoveControl;
@@ -25,22 +26,46 @@ public abstract class MobKineticMixin implements MobKineticControl {
   @Shadow protected JumpControl jumpControl;
 
   @Unique @Nullable private ItemStack plethora$controller;
+  @Unique @Nullable private NeuralPath plethora$path;
+
+  @Override
+  public void startNeuralPath(NeuralPath path) {
+    navigation.stop();
+    plethora$path = path;
+  }
+
+  @Override
+  public boolean hasNeuralPath() {
+    return plethora$path != null;
+  }
 
   @Override
   public void setNeuralController(@Nullable ItemStack stack) {
-    if (plethora$controller == stack) return;
+    if (plethora$controller == stack && (stack != null || plethora$path == null)) return;
+    if (stack != null || plethora$path != null) NeuralPath.stop((MobEntity) (Object) this);
+    plethora$path = null;
     plethora$controller = stack;
     navigation.stop();
   }
 
   @Inject(method = "tickNewAi", at = @At("HEAD"), cancellable = true)
   private void plethora$tickControlledMob(CallbackInfo ci) {
-    if (plethora$controller == null) return;
+    if (plethora$controller == null && plethora$path == null) return;
 
     var mob = (MobEntity) (Object) this;
-    if (mob.getEquippedStack(EquipmentSlot.HEAD) != plethora$controller
-        || !plethora$controller.isOf(Registration.ModItems.NEURAL_INTERFACE)) {
+    var controller = plethora$path == null ? plethora$controller : plethora$path.getController();
+    if (mob.getEquippedStack(EquipmentSlot.HEAD) != controller
+        || !controller.isOf(Registration.ModItems.NEURAL_INTERFACE)) {
       setNeuralController(null);
+      return;
+    }
+
+    if (plethora$path != null) {
+      if (!plethora$path.tick(mob)) {
+        NeuralPath.stop(mob);
+        plethora$path = null;
+      }
+      ci.cancel();
       return;
     }
 
