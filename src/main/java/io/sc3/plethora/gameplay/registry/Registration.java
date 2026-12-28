@@ -29,6 +29,7 @@ import io.sc3.plethora.gameplay.modules.laser.LaserEntity;
 import io.sc3.plethora.gameplay.modules.laser.LaserModuleItem;
 import io.sc3.plethora.gameplay.modules.scanner.ScannerModuleItem;
 import io.sc3.plethora.gameplay.modules.sensor.SensorModuleItem;
+import io.sc3.plethora.gameplay.neural.MobNeuralInterface;
 import io.sc3.plethora.gameplay.neural.NeuralConnectorItem;
 import io.sc3.plethora.gameplay.neural.NeuralInterfaceItem;
 import io.sc3.plethora.gameplay.neural.NeuralInterfaceScreenFactory;
@@ -148,6 +149,7 @@ public final class Registration {
 
     registerServerReceiver(KeyboardKeyPacket.id, KeyboardKeyPacket::fromBytes);
 
+    MobNeuralInterface.registerEvents();
     CanvasHandler.registerServerEvents();
     ServerKeyListener.registerEvents();
     LaserEntity.initLaserTracker();
