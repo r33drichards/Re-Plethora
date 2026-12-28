@@ -2,15 +2,17 @@ package io.sc3.plethora.gameplay.neural
 
 import dan200.computercraft.core.computer.ComputerSide
 import dan200.computercraft.impl.PocketUpgrades
-import dan200.computercraft.shared.computer.core.ComputerFamily.ADVANCED
 import dan200.computercraft.shared.computer.core.ServerComputer
 import io.sc3.plethora.Plethora
 import io.sc3.plethora.core.executor.TaskRunner
-import io.sc3.plethora.gameplay.neural.NeuralComputerHandler.HEIGHT
-import io.sc3.plethora.gameplay.neural.NeuralComputerHandler.WIDTH
 import io.sc3.plethora.gameplay.neural.NeuralHelpers.INV_SIZE
+import io.sc3.plethora.gameplay.registry.Registration.ModItems.KINETIC_MODULE
+import io.sc3.plethora.integration.vanilla.method.MobKineticMethods
 import io.sc3.plethora.util.Helpers
+import java.lang.ref.WeakReference
+import javax.annotation.Nonnull
 import net.minecraft.entity.LivingEntity
+import net.minecraft.entity.mob.MobEntity
 import net.minecraft.inventory.Inventories
 import net.minecraft.item.ItemStack
 import net.minecraft.nbt.NbtCompound
@@ -18,8 +20,6 @@ import net.minecraft.server.world.ServerWorld
 import net.minecraft.util.Identifier
 import net.minecraft.util.collection.DefaultedList
 import net.minecraft.util.math.BlockPos
-import java.lang.ref.WeakReference
-import javax.annotation.Nonnull
 
 class NeuralComputer(
   world: ServerWorld,
@@ -56,7 +56,7 @@ class NeuralComputer(
   }
 
   /**
-   * Update an sync peripherals
+   * Update and sync peripherals
    *
    * @param owner The owner of the current peripherals
    */
@@ -69,13 +69,18 @@ class NeuralComputer(
       entity = if (owner.isAlive) WeakReference(owner) else null
     }
 
-    setPosition(owner.entityWorld as ServerWorld,owner.blockPos)
+    setPosition(owner.entityWorld as ServerWorld, owner.blockPos)
+    if (owner is MobEntity && !isOn) MobKineticMethods.release(owner)
 
     // Sync changed slots
     if (dirty != 0) {
       stacks.clear()
       Inventories.readNbt(neuralStack.orCreateNbt, stacks)
-      moduleHash = Helpers.hashStacks(stacks.subList(NeuralHelpers.PERIPHERAL_SIZE, INV_SIZE))
+      val modules = stacks.subList(NeuralHelpers.PERIPHERAL_SIZE, INV_SIZE)
+      moduleHash = Helpers.hashStacks(modules)
+      if (owner is MobEntity && modules.none { it.isOf(KINETIC_MODULE) }) {
+        MobKineticMethods.release(owner)
+      }
     }
 
     // Update peripherals

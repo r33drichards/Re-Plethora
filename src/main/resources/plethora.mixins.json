@@ -9,6 +9,7 @@
     "EntityMixin",
     "LivingEntityMixin",
     "MeleeAttackGoalMixin",
+    "MobKineticMixin",
     "ServerPlayerInteractionManagerAccessor",
     "ServerPlayerInteractionManagerInvoker",
     "ServerPlayNetworkHandlerAdapter",
@@ -20,6 +21,7 @@
   ],
   "client": [
     "client.GameRendererAccessor",
+    "client.HeadFeatureRendererMixin",
     "client.InGameHudMixin",
     "client.KeyboardMixin",
     "client.PlayerEntityRendererMixin",
