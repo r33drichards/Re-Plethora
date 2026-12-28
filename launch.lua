@@ -1,0 +1,16 @@
+local n=assert(peripheral.wrap("back"))
+local function record(s)
+  local f=fs.open("report","a")
+  f.writeLine(tostring(s))
+  f.close()
+  print(s)
+end
+local ok,msg=pcall(function()
+  n.disableAI()
+  record("ready")
+  n.look(-90,0)
+  sleep(0.85)
+  n.launch(-90,-16,1.4)
+  record("launch")
+end)
+if not ok then record(msg) end

@@ -1,0 +1,17 @@
+local n=assert(peripheral.wrap("back"))
+local function record(s)
+  local f=fs.open("report","a")
+  f.writeLine(tostring(s))
+  f.close()
+  print(s)
+end
+local ok,msg=pcall(function()
+  n.disableAI()
+  record("ready")
+  n.look(-90,0)
+  sleep(0.85)
+  local started,why=n.walk(5,0,0)
+  record(started and "walk" or why)
+  record(n.isWalking() and "navigating" or "idle")
+end)
+if not ok then record(msg) end
