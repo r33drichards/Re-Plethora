@@ -1,0 +1,9 @@
+mob,command,computer_id,interface_equipped,lua_results,before_x,before_y,before_z,after_x,after_y,after_z,dx,dy,dz,error_blocks,subsequent_drift_blocks
+ghast,"n.walk(5, 0, 0)",3222,True,"ready, started, moving, stopped",-2.5,-60.0,4.5,2.5,-60.0,4.5,5.0,0.0,0.0,0.0,0.0
+vex,"n.walk(5, 0, 0)",3265,True,"ready, started, moving, stopped",-2.526,-59.931,4.5,2.474,-59.931,4.5,5.0,0.0,0.0,0.0,0.0
+squid,"n.walk(5, 0, 0)",3258,True,"ready, started, moving, stopped",-2.802,-61.108,4.269,2.198,-61.108,4.269,5.0,0.0,0.0,0.0,0.0
+glow_squid,"n.walk(5, 0, 0)",3224,True,"ready, started, moving, stopped",-2.744,-60.63,5.262,2.256,-60.63,5.262,5.0,0.0,0.0,0.0,0.0
+ghast,"n.walk(4, 2, 0, 1.5)",3322,True,"ready, started, moving, stopped",-2.5,-60.0,4.5,1.5,-58.0,4.5,4.0,2.0,0.0,0.0,0.0
+vex,"n.walk(4, 2, 0, 1.5)",3365,True,"ready, started, moving, stopped",-2.5,-60.0,4.5,1.5,-58.0,4.5,4.0,2.0,0.0,0.0,0.0
+squid,"n.walk(4, -1, 0, 1.5)",3358,True,"ready, started, moving, stopped",-2.472,-61.076,4.899,1.528,-62.076,4.899,4.0,-1.0,0.0,0.0,0.0
+glow_squid,"n.walk(4, -1, 0, 1.5)",3324,True,"ready, started, moving, stopped",-2.006,-61.118,4.159,1.994,-62.118,4.159,4.0,-1.0,0.0,0.0,0.0
