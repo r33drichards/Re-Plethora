@@ -1,0 +1,10 @@
+mob,scenario,command,lua_result,x_before,y_before,z_before,x_end,y_end,z_end,delta_x,delta_y,delta_z,build
+fox,standing at night,"walk(5, 0, 0)",started,-2.5,-60.0,4.5,2.351,-60.0,4.5,4.851,0.0,0.0,bce3e15
+ghast,diagonal,"walk(4, 2, 0, 1.5)",started,-2.305,-59.795,4.704,1.695,-57.795,4.704,4.0,2.0,0.0,bce3e15
+vex,diagonal,"walk(4, 2, 0, 1.5)",started,-2.5,-60.0,4.5,1.5,-58.0,4.5,4.0,2.0,0.0,bce3e15
+phantom,diagonal,"walk(4, 2, 0, 1.5)",started,-2.379,-60.0,4.474,1.621,-58.0,4.474,4.0,2.0,0.0,bce3e15
+squid,diagonal,"walk(4, -1, 0, 1.5)",started,-3.28,-60.95,4.5,0.72,-61.95,4.5,4.0,-1.0,0.0,bce3e15
+glow_squid,diagonal,"walk(4, -1, 0, 1.5)",started,-2.892,-61.086,4.578,1.108,-62.086,4.578,4.0,-1.0,0.0,bce3e15
+phantom,flight retest,"walk(5, 0, 0)",started,-1.83,-59.953,5.202,3.169,-59.951,5.203,4.999,0.002,0.001,bce3e15
+phantom,flight retest,"walk(5, 0, 0)",started,-2.325,-60.0,4.54,2.675,-60.0,4.54,5.0,0.0,0.0,bce3e15
+phantom,flight retest,"walk(5, 0, 0)",started,-2.337,-60.0,4.453,2.663,-60.0,4.453,5.0,0.0,0.0,bce3e15
