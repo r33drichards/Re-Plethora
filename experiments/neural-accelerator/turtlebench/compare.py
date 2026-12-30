@@ -56,12 +56,15 @@ def transport(row):
     return len(row["trace"])
 
 
-def shared_prefix(direct, other):
-    """Compare choices only while both policies received exactly the same frame."""
+def shared_prefix(direct, other, *, model_inputs=False):
+    """Compare up to the first difference in the raw frame or the chosen model features."""
     a, b = direct["trace"], other["trace"]
     for i, (x, y) in enumerate(zip(a, b)):
         if x["obs"] != y["obs"]:
-            return i, "frame"
+            # Random loot counts can differ between worlds. Keep the exact
+            # reading comparison and independently compare the trained inputs.
+            if not model_inputs or x["features"] != y["features"]:
+                return i, "frame"
         if "features" in y and x["features"] != y["features"]:
             raise ValueError(f"V4 and tuned JSON feature mismatch on {direct['id']} at step {i+1}")
         if x["action"] != y["action"]:
@@ -104,6 +107,10 @@ def compare(name, other, trained):
             same, diverged = shared_prefix(row, candidate)
             record[profile+"_shared_decisions"] = same
             record[profile+"_divergence"] = diverged
+            if profile == "sft":
+                length, reason = shared_prefix(row, candidate, model_inputs=True)
+                record["sft_same_input_steps"] = length + int(reason in ("choice", "rejection"))
+                record["sft_input_divergence"] = reason
         pairs.append(record)
 
     def summary(rows):
@@ -140,6 +147,10 @@ def compare(name, other, trained):
             equal_decisions_on_common_prefix=sum(p[model+"_shared_decisions"] for p in pairs),
             same_first_choice=sum(p["v4_first"] == p[model+"_first"] for p in pairs),
             inference=inference(cases.values()))
+    result["sft"]["matched_input_comparison"] = dict(
+        steps=sum(p["sft_same_input_steps"] for p in pairs),
+        first_difference=Counter(p["sft_input_divergence"] for p in pairs),
+        v4_only=Counter(p["sft_input_divergence"] for p in pairs if p["v4"] and not p["sft"]))
     return pairs, result
 
 

@@ -1,0 +1,22 @@
+{
+  "startup.lua": "c27357ad545488e60c9d0dab1cee854d93dfb58f7388840a33f755b4e8ab8e01",
+  "api.jar": "1cb46442dda6d3be9979a2619610eb1c1f6641cd7ed7cb3eec058589ce9eed46",
+  "bench.jar": "33380286f3f8f31d36a02253a096205973d33f5efb2eb69c41cc39149f220641",
+  "cc.jar": "2a8e789b9ea6950d51bbeba88553ddf2de47f9e7c1a783b8d489334975f490f3",
+  "gametest.jar": "8d7efad10a5ed4c5eec43f134f9e441f0d09ca6c442ee67f16ee18b054a5f6b4",
+  "neural.jar": "2916b9b4e3c606bd0137b8cf2f7c48ce4b6997a30fae3fae9bb335b612cb5319",
+  "build-json/case.py": "73e68bc7fc9388ab8ab4c0f62cfdee94b645fc4f8af51d0e5f30e8813c84a2dc",
+  "build-json/grade.py": "626ae60b425a451b9ce733b63c4fb51f93cd3695ae594a4d5273e65ce06607ff",
+  "build-json/primitive.py": "c321fcc273beb6516a2a4e7dc7fab5fcfa5e9d59c0303b10267d4282cca65534",
+  "build-json/targets.json": "203a41a65a6654c817a62759c710de073187fdf7cfe89d813b10ede74ab28b8e",
+  "build-json/test.sh": "bf3f533beddf0e9db369e092e297d2905013f2aedad52919cb1db76ed7a566f7",
+  "build-json/verify.py": "6c72b80bfc284b61a6d21ef78b78513b54fd3d7ee4484c2190aea1eecfb7b046",
+  "build-json/world.py": "6629181d5c8cfd36d1e39137ee3d328b6ac5283d6b6dc9fe65b6fe9116496578",
+  "control-json/case.py": "73e68bc7fc9388ab8ab4c0f62cfdee94b645fc4f8af51d0e5f30e8813c84a2dc",
+  "control-json/grade.py": "626ae60b425a451b9ce733b63c4fb51f93cd3695ae594a4d5273e65ce06607ff",
+  "control-json/primitive.py": "c321fcc273beb6516a2a4e7dc7fab5fcfa5e9d59c0303b10267d4282cca65534",
+  "control-json/targets.json": "216c7b6b326f73122baf82ad79078f6308ae1a09f3ac93bacc1d40c6f71b4cf9",
+  "control-json/test.sh": "bf3f533beddf0e9db369e092e297d2905013f2aedad52919cb1db76ed7a566f7",
+  "control-json/verify.py": "6c72b80bfc284b61a6d21ef78b78513b54fd3d7ee4484c2190aea1eecfb7b046",
+  "control-json/world.py": "6629181d5c8cfd36d1e39137ee3d328b6ac5283d6b6dc9fe65b6fe9116496578"
+}

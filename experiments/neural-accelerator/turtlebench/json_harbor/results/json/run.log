@@ -1,0 +1,636 @@
+Starting net.fabricmc.loader.impl.game.minecraft.BundlerClassPathCapture
+[01:01:20] [main/INFO]: Loading Minecraft 1.21.1 with Fabric Loader 0.18.0
+[01:01:23] [main/INFO]: Loading 53 mods:
+	- computercraft 1.123.0
+	   |-- cc_tweaked_cobalt 0.9.10
+	   |-- com_electronwill_night-config_core 3.9.0
+	   |-- com_electronwill_night-config_toml 3.9.0
+	   |-- com_jcraft_jzlib 1.1.3
+	   |-- io_netty_netty-codec-http 4.1.97
+	   |-- io_netty_netty-codec-socks 4.1.97
+	   \-- io_netty_netty-handler-proxy 4.1.97
+	- fabric-api 0.116.18+1.21.1
+	   |-- fabric-api-base 0.4.42+6573ed8c19
+	   |-- fabric-api-lookup-api-v1 1.6.72+7b3d111d19
+	   |-- fabric-biome-api-v1 13.0.31+d527f9fd19
+	   |-- fabric-block-api-v1 1.1.0+0bc3503219
+	   |-- fabric-block-view-api-v2 1.0.11+ebb2264e19
+	   |-- fabric-blockrenderlayer-v1 1.1.52+0af3f5a719
+	   |-- fabric-client-tags-api-v1 1.2.0+1eb36c0719
+	   |-- fabric-command-api-v1 1.2.49+f71b366f19
+	   |-- fabric-command-api-v2 2.2.28+6ced4dd919
+	   |-- fabric-commands-v0 0.2.66+df3654b319
+	   |-- fabric-content-registries-v0 8.0.19+b559734419
+	   |-- fabric-convention-tags-v1 2.1.7+7f945d5b19
+	   |-- fabric-convention-tags-v2 2.12.0+c3656daa19
+	   |-- fabric-crash-report-info-v1 0.2.29+0af3f5a719
+	   |-- fabric-data-attachment-api-v1 1.4.7+5b36e0f719
+	   |-- fabric-data-generation-api-v1 20.3.1+7439032a19
+	   |-- fabric-dimensions-v1 4.0.1+65213ef819
+	   |-- fabric-entity-events-v1 1.8.0+2b27e0a419
+	   |-- fabric-events-interaction-v0 0.7.14+ba9dae0619
+	   |-- fabric-game-rule-api-v1 1.0.53+6ced4dd919
+	   |-- fabric-item-api-v1 11.3.0+467044f319
+	   |-- fabric-item-group-api-v1 4.1.7+def88e3a19
+	   |-- fabric-key-binding-api-v1 1.0.47+0af3f5a719
+	   |-- fabric-keybindings-v0 0.2.45+df3654b319
+	   |-- fabric-lifecycle-events-v1 2.6.0+0865547519
+	   |-- fabric-loot-api-v2 3.0.15+3f89f5a519
+	   |-- fabric-loot-api-v3 1.0.3+3f89f5a519
+	   |-- fabric-message-api-v1 6.0.14+8aaf3aca19
+	   |-- fabric-model-loading-api-v1 2.1.0+b4d813fc19
+	   |-- fabric-networking-api-v1 4.3.1+d30f6a7919
+	   |-- fabric-object-builder-api-v1 15.2.1+40875a9319
+	   |-- fabric-particles-v1 4.0.2+6573ed8c19
+	   |-- fabric-recipe-api-v1 5.0.16+2475392c19
+	   |-- fabric-registry-sync-v0 5.3.2+e3eddc2119
+	   |-- fabric-renderer-api-v1 3.4.1+b4d813fc19
+	   |-- fabric-renderer-indigo 1.7.1+c705a49c19
+	   |-- fabric-renderer-registries-v1 3.2.71+df3654b319
+	   |-- fabric-rendering-data-attachment-v1 0.3.49+73761d2e19
+	   |-- fabric-rendering-fluids-v1 3.1.6+1daea21519
+	   |-- fabric-rendering-v0 1.1.74+df3654b319
+	   |-- fabric-rendering-v1 5.2.1+f44c2eea19
+	   |-- fabric-resource-conditions-api-v1 4.4.0+7439032a19
+	   |-- fabric-resource-loader-v0 1.3.1+5b5275af19
+	   |-- fabric-screen-api-v1 2.0.26+639b4c0719
+	   |-- fabric-screen-handler-api-v1 1.3.91+b559734419
+	   |-- fabric-sound-api-v1 1.0.23+6573ed8c19
+	   |-- fabric-tag-api-v1 1.3.0+1eb36c0719
+	   |-- fabric-transfer-api-v1 5.4.5+9eaf054019
+	   \-- fabric-transitive-access-wideners-v1 6.2.0+45b9699719
+	- fabric-gametest-api-v1 2.0.5+6fc22b9919
+	- fabricloader 0.18.0
+	   \-- mixinextras 0.5.0
+	- java 21
+	- minecraft 1.21.1
+	- neuralaccelerator 0.1.0
+	- turtlebench 1.0.0
+[01:01:25] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/workspace/neural-accelerator/deps/mc-harbor-json/libraries/net/fabricmc/sponge-mixin/0.16.5+mixin.0.8.7/sponge-mixin-0.16.5+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[01:01:26] [main/INFO]: Compatibility level set to JAVA_21
+[01:01:34] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.0).
+[01:03:03] [main/WARN]: Failed to load eula.txt
+[01:03:03] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[01:03:04] [main/INFO]: Starting test server
+[01:03:10] [Yggdrasil Key Fetcher/ERROR]: Failed to request yggdrasil public key
+com.mojang.authlib.exceptions.MinecraftClientException: Failed to read from https://api.minecraftservices.com/publickeys due to Connection refused (connect failed)
+	at knot/com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:108) ~[authlib-6.0.54.jar:?]
+	at knot/com.mojang.authlib.minecraft.client.MinecraftClient.get(MinecraftClient.java:57) ~[authlib-6.0.54.jar:?]
+	at knot/com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo.fetch(YggdrasilServicesKeyInfo.java:114) ~[authlib-6.0.54.jar:?]
+	at knot/com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo$1.run(YggdrasilServicesKeyInfo.java:89) ~[authlib-6.0.54.jar:?]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572) ~[?:?]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.net.ConnectException: Connection refused (connect failed)
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method) ~[?:?]
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:694) ~[?:?]
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542) ~[?:?]
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592) ~[?:?]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:351) ~[?:?]
+	at java.base/java.net.Socket.connect(Socket.java:751) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304) ~[?:?]
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:539) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:644) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:265) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:378) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:196) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1305) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1146) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1075) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:181) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1707) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1632) ~[?:?]
+	at java.base/java.net.HttpURLConnection.getResponseCode(HttpURLConnection.java:531) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getResponseCode(HttpsURLConnectionImpl.java:307) ~[?:?]
+	at knot/com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:84) ~[authlib-6.0.54.jar:?]
+	... 9 more
+[01:03:26] [main/INFO]: Loaded 1367 recipes
+[01:03:27] [main/INFO]: Loaded 1470 advancements
+[01:03:33] [main/INFO]: Applied 0 biome modifications to 0 of 64 new biomes in 17.08 ms
+[01:03:33] [Server thread/INFO]: Loading config from ./config/computercraft-server.toml
+[01:03:34] [FileWatcher-1-thread-1/INFO]: Loading config from ./config/computercraft-server.toml
+[01:03:45] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[01:03:47] [Worker-Main-3/INFO]: Preparing spawn area: 2%
+[01:03:47] [Worker-Main-3/INFO]: Preparing spawn area: 2%
+[01:03:47] [Worker-Main-3/INFO]: Preparing spawn area: 2%
+[01:03:47] [Worker-Main-3/INFO]: Preparing spawn area: 2%
+[01:03:47] [Worker-Main-2/INFO]: Preparing spawn area: 2%
+[01:03:48] [Worker-Main-2/INFO]: Preparing spawn area: 2%
+[01:03:48] [Worker-Main-2/INFO]: Preparing spawn area: 16%
+[01:03:49] [Worker-Main-3/INFO]: Preparing spawn area: 18%
+[01:03:49] [Worker-Main-2/INFO]: Preparing spawn area: 18%
+[01:03:50] [Worker-Main-2/INFO]: Preparing spawn area: 51%
+[01:03:51] [Worker-Main-3/INFO]: Preparing spawn area: 51%
+[01:03:51] [Worker-Main-3/INFO]: Preparing spawn area: 51%
+[01:03:51] [Worker-Main-2/INFO]: Preparing spawn area: 51%
+[01:03:52] [Worker-Main-2/INFO]: Preparing spawn area: 51%
+[01:03:52] [Worker-Main-3/INFO]: Preparing spawn area: 51%
+[01:03:53] [Worker-Main-2/INFO]: Preparing spawn area: 51%
+[01:03:53] [Worker-Main-3/INFO]: Preparing spawn area: 51%
+[01:03:54] [Server thread/INFO]: Time elapsed: 8571 ms
+[01:03:55] [Server thread/INFO]: Started game test server
+[01:03:57] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2699ms or 53 ticks behind
+[01:03:59] [Server thread/INFO]: 1 tests are now running at position -7550538, -59, 2618179!
+[01:04:18] [Server thread/INFO]: Running test batch 'defaultBatch:0' (1 tests)...
+[01:04:18] [Server thread/INFO]: [ ]
+[01:04:19] [Server thread/INFO]: [ ]
+[01:04:19] [Server thread/INFO]: [ ]
+[01:04:19] [Server thread/INFO]: [ ]
+[01:04:19] [Server thread/INFO]: [ ]
+[01:04:19] [Server thread/INFO]: [ ]
+[01:04:19] [Server thread/INFO]: [ ]
+[01:04:20] [Server thread/INFO]: [ ]
+[01:04:20] [Server thread/INFO]: [ ]
+[01:04:20] [Server thread/INFO]: [ ]
+[01:04:20] [Server thread/INFO]: [ ]
+[01:04:20] [Server thread/INFO]: [ ]
+[01:04:20] [Server thread/INFO]: [ ]
+[01:04:20] [Server thread/INFO]: [ ]
+[01:04:21] [Server thread/INFO]: [ ]
+[01:04:21] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 8529ms or 170 ticks behind
+[01:04:22] [Server thread/INFO]: [ ]
+[01:04:23] [Server thread/INFO]: [ ]
+[01:04:23] [Server thread/INFO]: Gamerule doMobSpawning is now set to: false
+[01:04:23] [Server thread/INFO]: Gamerule doTileDrops is now set to: true
+[01:04:23] [Server thread/INFO]: Gamerule randomTickSpeed is now set to: 0
+[01:04:23] [Server thread/INFO]: Gamerule doDaylightCycle is now set to: false
+[01:04:23] [Server thread/INFO]: Set the time to 6000
+[01:04:23] [Server thread/INFO]: Successfully filled 961 block(s)
+[01:04:23] [Server thread/INFO]: Successfully filled 961 block(s)
+[01:04:24] [Server thread/INFO]: [_]
+[01:04:25] [Server thread/INFO]: [_]
+[01:04:26] [Server thread/INFO]: [_]
+[01:04:27] [Server thread/INFO]: [_]
+[01:04:28] [Server thread/INFO]: [_]
+[01:04:29] [Server thread/INFO]: [_]
+[01:04:30] [Server thread/INFO]: [_]
+[01:04:31] [Server thread/INFO]: [_]
+[01:04:32] [Server thread/INFO]: [_]
+[01:04:34] [Server thread/INFO]: [_]
+[01:04:35] [Server thread/INFO]: [_]
+[01:04:36] [Server thread/INFO]: [_]
+[01:04:37] [Server thread/INFO]: [_]
+[01:04:38] [Server thread/INFO]: [_]
+[01:04:39] [Server thread/INFO]: [_]
+[01:04:40] [Server thread/INFO]: [_]
+[01:04:41] [Server thread/INFO]: [_]
+[01:04:43] [Server thread/INFO]: [_]
+[01:04:44] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2007ms or 40 ticks behind
+[01:04:44] [Server thread/INFO]: [_]
+[01:04:45] [Server thread/INFO]: [_]
+[01:04:46] [Server thread/INFO]: [_]
+[01:04:47] [Server thread/INFO]: [_]
+[01:04:48] [Server thread/INFO]: [_]
+[01:04:49] [Server thread/INFO]: [_]
+[01:04:51] [Server thread/INFO]: [_]
+[01:04:52] [Server thread/INFO]: [_]
+[01:04:53] [Server thread/INFO]: [_]
+[01:04:54] [Server thread/INFO]: [_]
+[01:04:55] [Server thread/INFO]: [_]
+[01:04:56] [Server thread/INFO]: [_]
+[01:04:57] [Server thread/INFO]: [_]
+[01:04:58] [Server thread/INFO]: [_]
+[01:04:59] [Server thread/INFO]: [_]
+[01:05:00] [Server thread/INFO]: [_]
+[01:05:01] [Server thread/INFO]: [_]
+[01:05:02] [Server thread/INFO]: [_]
+[01:05:04] [Server thread/INFO]: [_]
+[01:05:05] [Server thread/INFO]: [_]
+[01:05:06] [Server thread/INFO]: [_]
+[01:05:06] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2011ms or 40 ticks behind
+[01:05:07] [Server thread/INFO]: [_]
+[01:05:08] [Server thread/INFO]: [_]
+[01:05:09] [Server thread/INFO]: [_]
+[01:05:10] [Server thread/INFO]: [_]
+[01:05:11] [Server thread/INFO]: [_]
+[01:05:12] [Server thread/INFO]: [_]
+[01:05:13] [Server thread/INFO]: [_]
+[01:05:14] [Server thread/INFO]: [_]
+[01:05:15] [Server thread/INFO]: [_]
+[01:05:16] [Server thread/INFO]: [_]
+[01:05:17] [Server thread/INFO]: [_]
+[01:05:19] [Server thread/INFO]: [_]
+[01:05:20] [Server thread/INFO]: [_]
+[01:05:21] [Server thread/INFO]: [_]
+[01:05:22] [Server thread/INFO]: [_]
+[01:05:23] [Server thread/INFO]: [_]
+[01:05:25] [Server thread/INFO]: [_]
+[01:05:25] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2019ms or 40 ticks behind
+[01:05:26] [Server thread/INFO]: [_]
+[01:05:27] [Server thread/INFO]: [_]
+[01:05:28] [Server thread/INFO]: [_]
+[01:05:29] [Server thread/INFO]: [_]
+[01:05:30] [Server thread/INFO]: [_]
+[01:05:31] [Server thread/INFO]: [_]
+[01:05:32] [Server thread/INFO]: [_]
+[01:05:33] [Server thread/INFO]: [_]
+[01:05:35] [Server thread/INFO]: [_]
+[01:05:36] [Server thread/INFO]: [_]
+[01:05:37] [Server thread/INFO]: [_]
+[01:05:38] [Server thread/INFO]: [_]
+[01:05:40] [Server thread/INFO]: [_]
+[01:05:41] [Server thread/INFO]: [_]
+[01:05:42] [Server thread/INFO]: [_]
+[01:05:43] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 3114ms or 62 ticks behind
+[01:05:44] [Server thread/INFO]: [_]
+[01:05:45] [Server thread/INFO]: [_]
+[01:05:47] [Server thread/INFO]: [_]
+[01:05:48] [Server thread/INFO]: [_]
+[01:05:49] [Server thread/INFO]: [_]
+[01:05:50] [Server thread/INFO]: [_]
+[01:05:52] [Server thread/INFO]: [_]
+[01:05:53] [Server thread/INFO]: [_]
+[01:05:54] [Server thread/INFO]: [_]
+[01:05:56] [Server thread/INFO]: [_]
+[01:05:57] [Server thread/INFO]: [_]
+[01:05:58] [Server thread/INFO]: [_]
+[01:05:59] [Server thread/INFO]: [_]
+[01:06:00] [Server thread/INFO]: [_]
+[01:06:02] [Server thread/INFO]: [_]
+[01:06:02] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 3980ms or 79 ticks behind
+[01:06:03] [Server thread/INFO]: [_]
+[01:06:04] [Server thread/INFO]: [_]
+[01:06:05] [Server thread/INFO]: [_]
+[01:06:07] [Server thread/INFO]: [_]
+[01:06:08] [Server thread/INFO]: [_]
+[01:06:09] [Server thread/INFO]: [_]
+[01:06:10] [Server thread/INFO]: [_]
+[01:06:12] [Server thread/INFO]: [_]
+[01:06:13] [Server thread/INFO]: [_]
+[01:06:14] [Server thread/INFO]: [_]
+[01:06:16] [Server thread/INFO]: Changed the block at 0, 66, 0
+[01:06:16] [Server thread/INFO]: Replaced a slot at 0, 66, 0 with [Block of Iron]
+[01:06:16] [Server thread/INFO]: Replaced a slot at 0, 66, 0 with [Beacon]
+[01:06:19] [Server thread/INFO]: [_]
+[01:06:20] [Server thread/INFO]: [_]
+[01:06:22] [Server thread/INFO]: [_]
+[01:06:23] [Server thread/INFO]: [_]
+[01:06:24] [Server thread/INFO]: [_]
+[01:06:25] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 7607ms or 152 ticks behind
+[01:06:26] [Server thread/INFO]: [_]
+[01:06:28] [Server thread/INFO]: [_]
+[01:06:29] [Server thread/INFO]: [_]
+[01:06:30] [Server thread/INFO]: [_]
+[01:06:31] [Server thread/INFO]: [_]
+[01:06:33] [Server thread/INFO]: [_]
+[01:06:34] [Server thread/INFO]: [_]
+[01:06:35] [Server thread/INFO]: [_]
+[01:06:36] [Server thread/INFO]: [_]
+[01:06:37] [Server thread/INFO]: [_]
+[01:06:39] [Server thread/INFO]: [_]
+[01:06:40] [Server thread/INFO]: [_]
+[01:06:42] [Server thread/INFO]: [_]
+[01:06:43] [Server thread/INFO]: [_]
+[01:06:44] [Server thread/INFO]: [_]
+[01:06:44] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4763ms or 95 ticks behind
+[01:06:45] [Server thread/INFO]: [_]
+[01:06:46] [Server thread/INFO]: [_]
+[01:06:48] [Server thread/INFO]: [_]
+[01:06:49] [Server thread/INFO]: [_]
+[01:06:50] [Server thread/INFO]: [_]
+[01:06:51] [Server thread/INFO]: [_]
+[01:06:52] [Server thread/INFO]: [_]
+[01:06:54] [Server thread/INFO]: [_]
+[01:06:55] [Server thread/INFO]: [_]
+[01:06:56] [Server thread/INFO]: [_]
+[01:06:57] [Server thread/INFO]: [_]
+[01:06:58] [Server thread/INFO]: [_]
+[01:07:00] [Server thread/INFO]: [_]
+[01:07:01] [Server thread/INFO]: [_]
+[01:07:02] [Server thread/INFO]: [_]
+[01:07:02] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2981ms or 59 ticks behind
+[01:07:03] [Server thread/INFO]: [_]
+[01:07:05] [Server thread/INFO]: [_]
+[01:07:06] [Server thread/INFO]: [_]
+[01:07:07] [Server thread/INFO]: [_]
+[01:07:08] [Server thread/INFO]: [_]
+[01:07:09] [Server thread/INFO]: [_]
+[01:07:11] [Server thread/INFO]: [_]
+[01:07:12] [Server thread/INFO]: [_]
+[01:07:13] [Server thread/INFO]: [_]
+[01:07:15] [Server thread/INFO]: [_]
+[01:07:16] [Server thread/INFO]: [_]
+[01:07:17] [Server thread/INFO]: [_]
+[01:07:18] [Server thread/INFO]: [_]
+[01:07:19] [Server thread/INFO]: [_]
+[01:07:21] [Server thread/INFO]: [_]
+[01:07:21] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 3597ms or 71 ticks behind
+[01:07:22] [Server thread/INFO]: [_]
+[01:07:23] [Server thread/INFO]: [_]
+[01:07:24] [Server thread/INFO]: [_]
+[01:07:25] [Server thread/INFO]: [_]
+[01:07:26] [Server thread/INFO]: [_]
+[01:07:28] [Server thread/INFO]: [_]
+[01:07:29] [Server thread/INFO]: [_]
+[01:07:30] [Server thread/INFO]: [_]
+[01:07:31] [Server thread/INFO]: [_]
+[01:07:32] [Server thread/INFO]: [_]
+[01:07:34] [Server thread/INFO]: [_]
+[01:07:35] [Server thread/INFO]: [_]
+[01:07:36] [Server thread/INFO]: [_]
+[01:07:37] [Server thread/INFO]: [_]
+[01:07:38] [Server thread/INFO]: [_]
+[01:07:38] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2546ms or 50 ticks behind
+[01:07:39] [Server thread/INFO]: [_]
+[01:07:40] [Server thread/INFO]: [_]
+[01:07:41] [Server thread/INFO]: [_]
+[01:07:42] [Server thread/INFO]: [_]
+[01:07:44] [Server thread/INFO]: [_]
+[01:07:45] [Server thread/INFO]: [_]
+[01:07:46] [Server thread/INFO]: [_]
+[01:07:47] [Server thread/INFO]: [_]
+[01:07:48] [Server thread/INFO]: [_]
+[01:07:49] [Server thread/INFO]: [_]
+[01:07:50] [Server thread/INFO]: [_]
+[01:07:51] [Server thread/INFO]: [_]
+[01:07:52] [Server thread/INFO]: [_]
+[01:07:53] [Server thread/INFO]: [_]
+[01:07:54] [Server thread/INFO]: [_]
+[01:07:56] [Server thread/INFO]: [_]
+[01:07:57] [Server thread/INFO]: [_]
+[01:07:58] [Server thread/INFO]: [_]
+[01:07:59] [Server thread/INFO]: [_]
+[01:07:59] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2000ms or 40 ticks behind
+[01:08:00] [Server thread/INFO]: [_]
+[01:08:01] [Server thread/INFO]: [_]
+[01:08:02] [Server thread/INFO]: [_]
+[01:08:03] [Server thread/INFO]: [_]
+[01:08:05] [Server thread/INFO]: [_]
+[01:08:06] [Server thread/INFO]: [_]
+[01:08:07] [Server thread/INFO]: [_]
+[01:08:08] [Server thread/INFO]: [_]
+[01:08:09] [Server thread/INFO]: [_]
+[01:08:10] [Server thread/INFO]: [_]
+[01:08:10] [Yggdrasil Key Fetcher/ERROR]: Failed to request yggdrasil public key
+com.mojang.authlib.exceptions.MinecraftClientException: Failed to read from https://api.minecraftservices.com/publickeys due to Connection refused (connect failed)
+	at knot/com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:108) ~[authlib-6.0.54.jar:?]
+	at knot/com.mojang.authlib.minecraft.client.MinecraftClient.get(MinecraftClient.java:57) ~[authlib-6.0.54.jar:?]
+	at knot/com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo.fetch(YggdrasilServicesKeyInfo.java:114) ~[authlib-6.0.54.jar:?]
+	at knot/com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo$1.run(YggdrasilServicesKeyInfo.java:89) ~[authlib-6.0.54.jar:?]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572) ~[?:?]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.net.ConnectException: Connection refused (connect failed)
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method) ~[?:?]
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:694) ~[?:?]
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:549) ~[?:?]
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592) ~[?:?]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:351) ~[?:?]
+	at java.base/java.net.Socket.connect(Socket.java:751) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304) ~[?:?]
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:539) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:644) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:265) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:378) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:196) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1305) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1146) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1075) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:181) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1707) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1632) ~[?:?]
+	at java.base/java.net.HttpURLConnection.getResponseCode(HttpURLConnection.java:531) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getResponseCode(HttpsURLConnectionImpl.java:307) ~[?:?]
+	at knot/com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:84) ~[authlib-6.0.54.jar:?]
+	... 9 more
+[01:08:11] [Server thread/INFO]: [_]
+[01:08:12] [Server thread/INFO]: [_]
+[01:08:13] [Server thread/INFO]: [_]
+[01:08:14] [Server thread/INFO]: [_]
+[01:08:16] [Server thread/INFO]: [_]
+[01:08:17] [Server thread/INFO]: [_]
+[01:08:18] [Server thread/INFO]: [_]
+[01:08:19] [Server thread/INFO]: [_]
+[01:08:20] [Server thread/INFO]: [_]
+[01:08:20] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2000ms or 40 ticks behind
+[01:08:21] [Server thread/INFO]: [_]
+[01:08:22] [Server thread/INFO]: [_]
+[01:08:23] [Server thread/INFO]: [_]
+[01:08:25] [Server thread/INFO]: [_]
+[01:08:26] [Server thread/INFO]: [_]
+[01:08:27] [Server thread/INFO]: [_]
+[01:08:28] [Server thread/INFO]: [_]
+[01:08:29] [Server thread/INFO]: [_]
+[01:08:30] [Server thread/INFO]: [_]
+[01:08:31] [Server thread/INFO]: [_]
+[01:08:32] [Server thread/INFO]: [_]
+[01:08:33] [Server thread/INFO]: [_]
+[01:08:35] [Server thread/INFO]: [_]
+[01:08:36] [Server thread/INFO]: [_]
+[01:08:37] [Server thread/INFO]: [_]
+[01:08:37] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2013ms or 40 ticks behind
+[01:08:38] [Server thread/INFO]: [_]
+[01:08:39] [Server thread/INFO]: [_]
+[01:08:41] [Server thread/INFO]: [_]
+[01:08:42] [Server thread/INFO]: [_]
+[01:08:43] [Server thread/INFO]: [_]
+[01:08:44] [Server thread/INFO]: [_]
+[01:08:45] [Server thread/INFO]: [_]
+[01:08:46] [Server thread/INFO]: [_]
+[01:08:47] [Server thread/INFO]: [_]
+[01:08:49] [Server thread/INFO]: [_]
+[01:08:50] [Server thread/INFO]: [_]
+[01:08:51] [Server thread/INFO]: [_]
+[01:08:52] [Server thread/INFO]: [_]
+[01:08:53] [Server thread/INFO]: [_]
+[01:08:54] [Server thread/INFO]: [_]
+[01:08:54] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2019ms or 40 ticks behind
+[01:08:55] [Server thread/INFO]: [_]
+[01:08:57] [Server thread/INFO]: [_]
+[01:08:58] [Server thread/INFO]: [_]
+[01:08:59] [Server thread/INFO]: [_]
+[01:09:00] [Server thread/INFO]: [_]
+[01:09:02] [Server thread/INFO]: [_]
+[01:09:03] [Server thread/INFO]: [_]
+[01:09:04] [Server thread/INFO]: [_]
+[01:09:05] [Server thread/INFO]: [_]
+[01:09:07] [Server thread/INFO]: [_]
+[01:09:08] [Server thread/INFO]: [_]
+[01:09:09] [Server thread/INFO]: [_]
+[01:09:10] [Server thread/INFO]: [_]
+[01:09:11] [Server thread/INFO]: [_]
+[01:09:12] [Server thread/INFO]: [_]
+[01:09:13] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 3434ms or 68 ticks behind
+[01:09:14] [Server thread/INFO]: [_]
+[01:09:15] [Server thread/INFO]: [_]
+[01:09:16] [Server thread/INFO]: [_]
+[01:09:17] [Server thread/INFO]: [_]
+[01:09:18] [Server thread/INFO]: [_]
+[01:09:19] [Server thread/INFO]: [_]
+[01:09:20] [Server thread/INFO]: [_]
+[01:09:21] [Server thread/INFO]: [_]
+[01:09:23] [Server thread/INFO]: [_]
+[01:09:24] [Server thread/INFO]: [_]
+[01:09:25] [Server thread/INFO]: [_]
+[01:09:26] [Server thread/INFO]: [_]
+[01:09:27] [Server thread/INFO]: [_]
+[01:09:28] [Server thread/INFO]: [_]
+[01:09:29] [Server thread/INFO]: [_]
+[01:09:30] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2001ms or 40 ticks behind
+[01:09:31] [Server thread/INFO]: [_]
+[01:09:32] [Server thread/INFO]: [_]
+[01:09:33] [Server thread/INFO]: [_]
+[01:09:34] [Server thread/INFO]: [_]
+[01:09:35] [Server thread/INFO]: [_]
+[01:09:36] [Server thread/INFO]: [_]
+[01:09:38] [Server thread/INFO]: [_]
+[01:09:39] [Server thread/INFO]: [_]
+[01:09:40] [Server thread/INFO]: [_]
+[01:09:41] [Server thread/INFO]: [_]
+[01:09:42] [Server thread/INFO]: [_]
+[01:09:43] [Server thread/INFO]: [_]
+[01:09:44] [Server thread/INFO]: [_]
+[01:09:46] [Server thread/INFO]: [_]
+[01:09:47] [Server thread/INFO]: [_]
+[01:09:47] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2321ms or 46 ticks behind
+[01:09:48] [Server thread/INFO]: [_]
+[01:09:49] [Server thread/INFO]: [_]
+[01:09:52] [Server thread/INFO]: Changed the block at 0, 66, 0
+[01:09:52] [Server thread/INFO]: Replaced a slot at 0, 66, 0 with [Block of Iron]
+[01:09:52] [Server thread/INFO]: Replaced a slot at 0, 66, 0 with [Beacon]
+[01:09:52] [Server thread/INFO]: [_]
+[01:09:53] [Server thread/INFO]: [_]
+[01:09:55] [Server thread/INFO]: [_]
+[01:09:57] [Server thread/INFO]: [_]
+[01:09:58] [Server thread/INFO]: [_]
+[01:09:59] [Server thread/INFO]: [_]
+[01:10:01] [Server thread/INFO]: [_]
+[01:10:02] [Server thread/INFO]: [_]
+[01:10:04] [Server thread/INFO]: [_]
+[01:10:05] [Server thread/INFO]: [_]
+[01:10:06] [Server thread/INFO]: [_]
+[01:10:07] [Server thread/INFO]: [_]
+[01:10:09] [Server thread/INFO]: [_]
+[01:10:09] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 6955ms or 139 ticks behind
+[01:10:10] [Server thread/INFO]: [_]
+[01:10:11] [Server thread/INFO]: [_]
+[01:10:12] [Server thread/INFO]: [_]
+[01:10:14] [Server thread/INFO]: [_]
+[01:10:16] [Server thread/INFO]: [_]
+[01:10:17] [Server thread/INFO]: [_]
+[01:10:18] [Server thread/INFO]: [_]
+[01:10:20] [Server thread/INFO]: [_]
+[01:10:21] [Server thread/INFO]: [_]
+[01:10:22] [Server thread/INFO]: [_]
+[01:10:23] [Server thread/INFO]: [_]
+[01:10:24] [Server thread/INFO]: [_]
+[01:10:25] [Server thread/INFO]: [_]
+[01:10:27] [Server thread/INFO]: [_]
+[01:10:28] [Server thread/INFO]: [_]
+[01:10:28] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4005ms or 80 ticks behind
+[01:10:29] [Server thread/INFO]: [_]
+[01:10:30] [Server thread/INFO]: [_]
+[01:10:31] [Server thread/INFO]: [_]
+[01:10:33] [Server thread/INFO]: [_]
+[01:10:34] [Server thread/INFO]: [_]
+[01:10:35] [Server thread/INFO]: [_]
+[01:10:36] [Server thread/INFO]: [_]
+[01:10:37] [Server thread/INFO]: [_]
+[01:10:38] [Server thread/INFO]: [_]
+[01:10:40] [Server thread/INFO]: [_]
+[01:10:41] [Server thread/INFO]: [_]
+[01:10:42] [Server thread/INFO]: [_]
+[01:10:43] [Server thread/INFO]: [_]
+[01:10:45] [Server thread/INFO]: [_]
+[01:10:46] [Server thread/INFO]: [_]
+[01:10:46] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 3302ms or 66 ticks behind
+[01:10:47] [Server thread/INFO]: [_]
+[01:10:48] [Server thread/INFO]: [_]
+[01:10:50] [Server thread/INFO]: [_]
+[01:10:51] [Server thread/INFO]: [_]
+[01:10:53] [Server thread/INFO]: [_]
+[01:10:55] [Server thread/INFO]: [_]
+[01:10:56] [Server thread/INFO]: [_]
+[01:10:57] [Server thread/INFO]: [_]
+[01:10:58] [Server thread/INFO]: [_]
+[01:10:59] [Server thread/INFO]: [_]
+[01:11:01] [Server thread/INFO]: [_]
+[01:11:02] [Server thread/INFO]: [_]
+[01:11:03] [Server thread/INFO]: [_]
+[01:11:04] [Server thread/INFO]: [_]
+[01:11:06] [Server thread/INFO]: [_]
+[01:11:06] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4852ms or 97 ticks behind
+[01:11:07] [Server thread/INFO]: [_]
+[01:11:08] [Server thread/INFO]: [_]
+[01:11:09] [Server thread/INFO]: [_]
+[01:11:11] [Server thread/INFO]: [_]
+[01:11:12] [Server thread/INFO]: [_]
+[01:11:13] [Server thread/INFO]: [_]
+[01:11:14] [Server thread/INFO]: [_]
+[01:11:16] [Server thread/INFO]: [_]
+[01:11:17] [Server thread/INFO]: [_]
+[01:11:18] [Server thread/INFO]: [_]
+[01:11:19] [Server thread/INFO]: [_]
+[01:11:21] [Server thread/INFO]: [_]
+[01:11:22] [Server thread/INFO]: [_]
+[01:11:23] [Server thread/INFO]: [_]
+[01:11:25] [Server thread/INFO]: [_]
+[01:11:26] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4512ms or 90 ticks behind
+[01:11:26] [Server thread/INFO]: [_]
+[01:11:28] [Server thread/INFO]: [_]
+[01:11:29] [Server thread/INFO]: [_]
+[01:11:31] [Server thread/INFO]: [_]
+[01:11:33] [Server thread/INFO]: [_]
+[01:11:35] [Server thread/INFO]: [_]
+[01:11:36] [Server thread/INFO]: [_]
+[01:11:38] [Server thread/INFO]: [_]
+[01:11:40] [Server thread/INFO]: [_]
+[01:11:42] [Server thread/INFO]: [_]
+[01:11:43] [Server thread/INFO]: [_]
+[01:11:45] [Server thread/INFO]: [_]
+[01:11:46] [Server thread/INFO]: [_]
+[01:11:47] [Server thread/INFO]: [_]
+[01:11:49] [Server thread/INFO]: [_]
+[01:11:49] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 8624ms or 172 ticks behind
+[01:11:50] [Server thread/INFO]: [_]
+[01:11:51] [Server thread/INFO]: [_]
+[01:11:53] [Server thread/INFO]: [_]
+[01:11:54] [Server thread/INFO]: [_]
+[01:11:55] [Server thread/INFO]: [_]
+[01:11:56] [Server thread/INFO]: [_]
+[01:11:57] [Server thread/INFO]: [_]
+[01:11:59] [Server thread/INFO]: [_]
+[01:12:01] [Server thread/INFO]: [_]
+[01:12:02] [Server thread/INFO]: [_]
+[01:12:04] [Server thread/INFO]: [_]
+[01:12:05] [Server thread/INFO]: [_]
+[01:12:08] [Server thread/INFO]: [_]
+[01:12:09] [Server thread/INFO]: [_]
+[01:12:11] [Server thread/INFO]: [_]
+[01:12:11] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 7109ms or 142 ticks behind
+[01:12:12] [Server thread/INFO]: [_]
+[01:12:14] [Server thread/INFO]: [_]
+[01:12:15] [Server thread/INFO]: [_]
+[01:12:17] [Server thread/INFO]: [_]
+[01:12:18] [Server thread/INFO]: [_]
+[01:12:20] [Server thread/INFO]: [_]
+[01:12:21] [Server thread/INFO]: [_]
+[01:12:22] [Server thread/INFO]: [_]
+[01:12:24] [Server thread/INFO]: [_]
+[01:12:25] [Server thread/INFO]: [_]
+[01:12:27] [Server thread/INFO]: [_]
+[01:12:28] [Server thread/INFO]: [_]
+[01:12:30] [Server thread/INFO]: [_]
+[01:12:31] [Server thread/INFO]: [+]
+[01:12:35] [Server thread/INFO]: ========= 1 GAME TESTS COMPLETE IN 8.603 min ======================
+[01:12:35] [Server thread/INFO]: All 1 required tests passed :)
+[01:12:35] [Server thread/INFO]: ====================================================
+[01:12:35] [Server thread/INFO]: Stopping server
+[01:12:35] [Server thread/INFO]: Saving players
+[01:12:35] [Server thread/INFO]: Saving worlds
+[01:13:13] [Server thread/INFO]: Saving chunks for level 'ServerLevel[Test Level]'/minecraft:overworld
+[01:13:30] [Server thread/INFO]: Saving chunks for level 'ServerLevel[Test Level]'/minecraft:the_end
+[01:13:30] [Server thread/INFO]: Saving chunks for level 'ServerLevel[Test Level]'/minecraft:the_nether
+[01:13:30] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[01:13:30] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[01:13:30] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[01:13:30] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[01:13:31] [Server thread/INFO]: Game test server shutting down
