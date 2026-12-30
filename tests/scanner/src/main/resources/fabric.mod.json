@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "scannerchecks",
+  "version": "1.0.0",
+  "environment": "server",
+  "entrypoints": {
+    "fabric-gametest": ["io.sc3.plethora.gameplay.modules.scanner.ScannerVolumeGameTest"]
+  },
+  "depends": { "fabric-gametest-api-v1": "*" }
+}

@@ -32,12 +32,14 @@ abstract class LevelableModuleItem(itemName: String, settings: Settings) : Modul
 
   override fun getAdditionalContext(stack: ItemStack, access: IModuleAccess, builder: IContextBuilder) {
     super.getAdditionalContext(stack, access, builder)
-    builder.addContext(module.toString(), RangeInfo.of(
-      getLevel(stack),
-      { it * levelCost },
-      { getEffectiveRange(baseRange, maxRange, it) }
-    ))
+    builder.addContext(module.toString(), rangeInfo(stack))
   }
+
+  fun rangeInfo(stack: ItemStack): RangeInfo = RangeInfo.of(
+    getLevel(stack),
+    { it * levelCost },
+    { getEffectiveRange(baseRange, maxRange, it) }
+  )
 
   companion object {
     @JvmStatic

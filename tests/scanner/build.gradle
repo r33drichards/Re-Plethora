@@ -1,0 +1,31 @@
+// Exercise the production traversal in a real server without optional Plethora integrations.
+plugins {
+    id 'fabric-loom' version '1.20.2'
+}
+
+version = '1.0.0'
+group = 'io.sc3.plethora'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+sourceSets.main.java {
+    srcDir '../../src/main/java'
+    include '**/scanner/ScannerVolume.java', '**/scanner/ScannerVolumeGameTest.java'
+}
+
+dependencies {
+    minecraft 'com.mojang:minecraft:1.21.1'
+    mappings 'net.fabricmc:yarn:1.21.1+build.3:v2'
+    modImplementation 'net.fabricmc:fabric-loader:0.18.0'
+    modImplementation 'net.fabricmc.fabric-api:fabric-api:0.116.18+1.21.1'
+    modImplementation 'net.fabricmc.fabric-api:fabric-gametest-api-v1:2.0.5+6fc22b9919'
+}
+
+loom {
+    runs {
+        gametest {
+            server()
+            vmArg '-Dfabric-api.gametest'
+            vmArg '-Dfabric-api.gametest.report-file=./gametest.xml'
+            runDir 'build/scanner-world'
+        }
+    }
+}

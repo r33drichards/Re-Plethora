@@ -20,6 +20,8 @@ import io.sc3.plethora.gameplay.modules.sensor.SensorHelpers.getBox
 import io.sc3.plethora.gameplay.registry.PlethoraModules.SENSOR_M
 import io.sc3.plethora.integration.vanilla.meta.entity.EntityMeta.getBasicProperties
 import net.minecraft.entity.Entity
+import net.minecraft.util.math.BlockPos
+import net.minecraft.world.World
 import java.util.*
 
 object SensorMethods {
@@ -32,19 +34,18 @@ object SensorMethods {
     val ctx = getContext(unbaked)
     val world = ctx.loc.world
     val pos = ctx.loc.pos
-
     return ctx.context.costHandler.await(ctx.range.bulkCost.toDouble()) {
-      val entities = world.getEntitiesByClass(
-        Entity::class.java,
-        getBox(pos, ctx.range.range.toDouble()),
-        defaultPredicate
-      )
-
-      FutureMethodResult.result(entities.stream()
-        .map { e -> getBasicProperties(e, ctx.loc) }
-        .toList())
+      FutureMethodResult.result(readEntities(ctx.loc, ctx.range.range, world, pos))
     }
   }
+
+  @JvmStatic
+  fun readEntities(location: IWorldLocation, radius: Int, world: World, pos: BlockPos) =
+    world.getEntitiesByClass(
+      Entity::class.java,
+      getBox(pos, radius.toDouble()),
+      defaultPredicate
+    ).map { getBasicProperties(it, location) }
 
   val GET_META_BY_ID = SubtargetedModuleMethod.of(
     "getMetaByID", SENSOR_M, IWorldLocation::class.java,
