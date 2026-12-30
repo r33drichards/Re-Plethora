@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Mangrove harvest · Turtle telemetry</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172c35;--slate:#50636a;--line:#d9dfdb;--teal:#126658;--coral:#c63f19}
+body{background:#f4f5f0;color:var(--ink);font:15px/1.45 system-ui,sans-serif;margin:0}
+main{max-width:1160px;margin:auto;padding:32px 26px 40px}
+h1,h2,p,pre{margin:0}
+h1{font:500 clamp(32px,4.8vw,54px)/1.13 Georgia,serif;letter-spacing:-.035em}
+h2{font-size:17px;letter-spacing:-.02em}
+.kicker,dt,.muted,small{color:var(--slate)}
+.kicker{font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.14em}
+.mono,time,strong,dd,td{font-variant-numeric:tabular-nums}
+.mono,time,pre{font-family:ui-monospace,monospace}
+header,.row,.legend,nav,.controls,.stat{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.row{justify-content:space-between}
+header{margin-bottom:24px}
+#result{padding:5px 11px;border-radius:5px;background:#fae5de;color:#923113;font-weight:650;font-size:13px}
+#result.ok{background:#dbede6;color:#155e48}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 22px}
+.stats>div{border-top:1px solid #a8b8b1;padding:12px 0 0}
+dd{margin:0;font-size:clamp(21px,3vw,30px);letter-spacing:-.03em;font-weight:600}
+dt,small{font-size:13px}
+.panel{background:white;border:1px solid var(--line);border-radius:15px;overflow:hidden}
+.controls{padding:17px 20px 13px;border-bottom:1px solid var(--line)}
+#elapsed{font-size:18px;font-weight:650}
+#phase{font-size:15px;color:var(--teal);font-weight:700}
+#activity{margin-left:auto;color:var(--slate);font-size:14px}
+.scrub{display:flex;align-items:center;width:100%;gap:8px}
+input{flex:1;min-width:64px;cursor:pointer;accent-color:var(--teal);margin:0;height:30px}
+button{color:inherit;background:white;border:1px solid #d4dfda;padding:6px 11px;border-radius:6px;font:600 13px system-ui;cursor:pointer}
+button:hover,button[aria-current=true]{background:#e5f2ee;color:var(--teal);border-color:#a2cbbf}
+button[disabled]{opacity:.4;cursor:default}
+button:focus-visible,input:focus-visible{outline:3px solid #f2bd58}
+nav{gap:6px}
+nav button{padding:5px 9px}
+.context{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line)}
+.context article{padding:16px 20px;min-width:0;background:#f2f8f5}
+.context article+article{border-left:1px solid var(--line);background:#f4f7fa}
+.context .kicker{color:var(--teal)}
+.context p{margin:7px 0;font-size:14px}
+.context small{display:block}
+#prompt{font:17px/1.4 Georgia,serif;overflow-wrap:anywhere}
+#plan{font-size:14px;color:var(--teal);font-weight:650;overflow-wrap:anywhere}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:7px 0}
+.facts dd{font-size:21px}
+.facts small{font:12px/1.4 ui-monospace,monospace}
+#control{margin:0 0 12px;padding:8px 12px;font-size:14px;border-left:3px solid #754eb8;background:#f0edf7}
+.trace p{margin:12px 0 4px}
+.trace pre{margin-top:4px}
+.split{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(320px,1fr)}
+figure{margin:0;padding:18px 20px;background:linear-gradient(160deg,#fff,#f6faf8)}
+#chart{width:100%;height:clamp(330px,40vw,467px);display:block}
+.legend{gap:5px 14px;font-size:13px;color:var(--slate)}
+.legend span{display:flex;align-items:center;gap:6px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--color)}
+.hollow{border:1.8px solid #71847d;background:none}
+.dock{background:#172c35;border-radius:2px}
+.route{width:14px;height:3px;border-radius:2px;background:var(--coral)}
+aside{border-left:1px solid var(--line);padding:18px 20px;display:flex;flex-direction:column;gap:18px}
+section+section{border-top:1px solid var(--line);padding-top:15px}
+table{border-collapse:collapse;width:100%;margin:6px 0 0;font-size:14px}
+td,th{padding:3px 0;text-align:right;font-weight:500;vertical-align:top}
+th{text-align:left;color:var(--slate);font-weight:400}
+td{font-weight:650}
+.data{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0 6px}
+.data dd{font-size:22px}
+summary{font-weight:650;cursor:pointer}
+details{margin-top:14px;padding:15px 20px}
+details p{color:var(--slate);margin:6px 0;font-size:14px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;background:#f5f7f6;padding:12px;margin:8px 0;border-radius:6px}
+footer{font-size:13px;color:var(--slate);margin-top:18px}
+@media(max-width:820px){
+ main{padding:22px 14px}.split{grid-template-columns:1fr}aside{border-left:none;border-top:1px solid var(--line)}
+ .stats{grid-template-columns:repeat(2,1fr)}.controls,figure,aside,details{padding:14px}
+ .context{grid-template-columns:1fr}.context article{padding:14px}
+ .context article+article{border-left:0;border-top:1px solid var(--line)}
+ #activity{width:100%;margin-left:0}.scrub{gap:4px}#elapsed{font-size:16px}
+}
+</style></head>
+<body><main>
+<header><div><p class="kicker">ComputerCraft &nbsp; / &nbsp; Turtle telemetry</p><h1>Mangrove harvest</h1></div><span id="result"></span></header>
+<p id="control" hidden></p>
+<dl class="stats">
+ <div><dt>Start to chest delivery</dt><dd id="delivery"></dd></div>
+ <div><dt>Setup &amp; inference</dt><dd id="setup"></dd></div>
+ <div><dt>Mining through deposit</dt><dd id="work"></dd></div>
+ <div><dt>Items delivered</dt><dd id="delivered"></dd></div>
+</dl>
+<div class="panel">
+ <div class="controls">
+  <time id="elapsed"></time><span id="phase"></span><span id="activity"></span>
+  <div class="scrub">
+   <button id="back" aria-label="Previous logged event" title="Previous logged event">←</button>
+   <input type="range" id="seek" aria-label="Elapsed time in milliseconds" min="0" step="1" value="0">
+   <button id="next" aria-label="Next logged event" title="Next logged event">→</button>
+   <time id="end"></time>
+  </div>
+  <nav id="jumps" aria-label="Jump to event"></nav>
+ </div>
+ <div class="context">
+  <article>
+   <div class="row"><h2>What TACT received</h2><span class="kicker" id="modelCalls"></span></div>
+   <p id="prompt"></p>
+   <p class="mono" id="plan"></p>
+   <small id="modelStatus"></small>
+   <small id="modelNote"></small>
+  </article>
+  <article>
+   <div class="row"><h2>What Lua tracks</h2><span class="kicker">Latest readings</span></div>
+   <dl class="facts">
+    <div><dt>Tree blocks</dt><dd id="seenBlocks"></dd><small id="blockAt"></small></div>
+    <div><dt>Loose items</dt><dd id="seenLoose"></dd><small id="looseAt"></small></div>
+    <div><dt>Inventory</dt><dd id="seenBag"></dd><small id="bagAt"></small></div>
+   </dl>
+   <p class="mono" id="location"></p>
+   <small>Lua uses block and item coordinates to choose the route, inspect targets and collect drops. Each number shows its own observation time.</small>
+  </article>
+ </div>
+ <div class="split">
+  <figure>
+   <div class="row"><h2>Block survey</h2><small id="coords" class="mono"></small></div>
+   <canvas id="chart" role="img" aria-label="Starting block locations and recorded turtle trail"></canvas>
+   <figcaption class="legend" id="key"></figcaption>
+  </figure>
+  <aside>
+   <section>
+    <h2>Turtle actions</h2>
+    <dl class="data"><div><dt>Digs</dt><dd id="digs"></dd></div><div><dt>Moves</dt><dd id="moves"></dd></div><div><dt>Turns</dt><dd id="turns"></dd></div></dl>
+    <small id="pose"></small>
+   </section>
+   <section>
+    <h2>Sensor readings</h2>
+    <table><tbody id="readings"></tbody></table>
+    <small id="ambiguity"></small>
+   </section>
+   <section>
+    <div class="row"><h2 id="cargoTitle">Turtle inventory</h2><small id="cargoTime"></small></div>
+    <table><tbody id="cargo"></tbody></table>
+    <small id="cargoNote"></small>
+   </section>
+  </aside>
+ </div>
+</div>
+<details class="panel trace" open><summary>Exact TACT context and output</summary><div id="predictions"></div></details>
+<details class="panel"><summary>How to read the survey</summary>
+ <p id="origin"></p>
+ <p>The plot starts with the server’s block coordinates. An orange trail connects logged moves. A dig removes the exact target. Other blocks can disappear between scans, including unsupported vines or decaying leaves.</p>
+ <p>Scans give totals by type. A hollow circle marks each possible remaining position of a type if some disappeared without a recorded dig. All marks for that type clear when the scan reaches zero. The count of other losses is the initial total minus logged digs and the latest remaining count, adjusted for digs after that scan. It assumes no new blocks grew.</p>
+ <p>Inventory and loose item numbers are snapshots at the displayed times. Purple points appear only on entity readings with loose items. One point can represent a stack. The arrows step through individual events, including events sharing a timestamp. Time comes from the turtle’s UTC clock. Chest delivery excludes subsequent checks.</p>
+</details>
+<footer>Source files &nbsp; <span class="mono">harvest-before.csv</span> &nbsp;·&nbsp; <span class="mono">harvest.log</span> &nbsp;·&nbsp; <span id="eventCount"></span></footer>
+</main>
+<script id="source" type="application/json">{"dock":[0,66,0],"blocks":[[0,0,5,"minecraft:mangrove_roots"],[0,1,5,"minecraft:moss_carpet"],[3,1,5,"minecraft:vine"],[3,2,5,"minecraft:vine"],[3,3,5,"minecraft:vine"],[3,4,5,"minecraft:vine"],[3,5,5,"minecraft:vine"],[3,6,5,"minecraft:vine"],[3,7,5,"minecraft:vine"],[0,0,6,"minecraft:mangrove_roots"],[0,1,6,"minecraft:moss_carpet"],[6,1,6,"minecraft:vine"],[6,2,6,"minecraft:vine"],[-1,3,6,"minecraft:mangrove_leaves"],[2,3,6,"minecraft:mangrove_leaves"],[3,3,6,"minecraft:mangrove_propagule"],[6,3,6,"minecraft:vine"],[-1,4,6,"minecraft:mangrove_leaves"],[1,4,6,"minecraft:mangrove_leaves"],[2,4,6,"minecraft:mangrove_leaves"],[3,4,6,"minecraft:mangrove_leaves"],[4,4,6,"minecraft:mangrove_leaves"],[6,4,6,"minecraft:vine"],[-2,5,6,"minecraft:mangrove_propagule"],[0,5,6,"minecraft:mangrove_leaves"],[2,5,6,"minecraft:mangrove_leaves"],[3,5,6,"minecraft:mangrove_leaves"],[4,5,6,"minecraft:mangrove_leaves"],[5,5,6,"minecraft:mangrove_leaves"],[6,5,6,"minecraft:vine"],[-2,6,6,"minecraft:mangrove_leaves"],[-1,6,6,"minecraft:mangrove_leaves"],[0,6,6,"minecraft:mangrove_leaves"],[2,6,6,"minecraft:mangrove_leaves"],[3,6,6,"minecraft:mangrove_leaves"],[4,6,6,"minecraft:mangrove_leaves"],[5,6,6,"minecraft:mangrove_leaves"],[0,7,6,"minecraft:mangrove_leaves"],[1,7,6,"minecraft:mangrove_leaves"],[2,7,6,"minecraft:mangrove_leaves"],[3,7,6,"minecraft:mangrove_leaves"],[4,7,6,"minecraft:mangrove_leaves"],[5,7,6,"minecraft:mangrove_leaves"],[-2,8,6,"minecraft:mangrove_leaves"],[-1,8,6,"minecraft:mangrove_leaves"],[1,8,6,"minecraft:mangrove_leaves"],[2,8,6,"minecraft:mangrove_leaves"],[0,0,7,"minecraft:mangrove_roots"],[0,1,7,"minecraft:mangrove_roots"],[0,3,7,"minecraft:mangrove_leaves"],[1,3,7,"minecraft:mangrove_leaves"],[2,3,7,"minecraft:mangrove_leaves"],[6,3,7,"minecraft:vine"],[-1,4,7,"minecraft:mangrove_leaves"],[0,4,7,"minecraft:mangrove_leaves"],[1,4,7,"minecraft:mangrove_leaves"],[2,4,7,"minecraft:mangrove_leaves"],[3,4,7,"minecraft:mangrove_leaves"],[4,4,7,"minecraft:mangrove_leaves"],[5,4,7,"minecraft:mangrove_leaves"],[6,4,7,"minecraft:vine"],[0,5,7,"minecraft:mangrove_leaves"],[1,5,7,"minecraft:mangrove_leaves"],[2,5,7,"minecraft:mangrove_leaves"],[3,5,7,"minecraft:mangrove_leaves"],[4,5,7,"minecraft:mangrove_leaves"],[5,5,7,"minecraft:mangrove_leaves"],[6,5,7,"minecraft:vine"],[0,6,7,"minecraft:mangrove_leaves"],[1,6,7,"minecraft:mangrove_leaves"],[2,6,7,"minecraft:mangrove_leaves"],[3,6,7,"minecraft:mangrove_leaves"],[4,6,7,"minecraft:mangrove_leaves"],[5,6,7,"minecraft:mangrove_leaves"],[6,6,7,"minecraft:vine"],[-2,7,7,"minecraft:mangrove_leaves"],[-1,7,7,"minecraft:mangrove_leaves"],[0,7,7,"minecraft:vine"],[1,7,7,"minecraft:mangrove_leaves"],[2,7,7,"minecraft:mangrove_leaves"],[3,7,7,"minecraft:mangrove_leaves"],[4,7,7,"minecraft:mangrove_leaves"],[5,7,7,"minecraft:mangrove_leaves"],[6,7,7,"minecraft:vine"],[1,8,7,"minecraft:vine"],[2,8,7,"minecraft:mangrove_leaves"],[3,8,7,"minecraft:mangrove_leaves"],[4,8,7,"minecraft:mangrove_leaves"],[5,8,7,"minecraft:mangrove_leaves"],[-3,0,8,"minecraft:mangrove_roots"],[0,0,8,"minecraft:mangrove_roots"],[1,0,8,"minecraft:mangrove_roots"],[2,0,8,"minecraft:vine"],[-3,1,8,"minecraft:mangrove_roots"],[-2,1,8,"minecraft:mangrove_roots"],[-1,1,8,"minecraft:mangrove_roots"],[0,1,8,"minecraft:mangrove_log"],[1,1,8,"minecraft:mangrove_roots"],[2,1,8,"minecraft:vine"],[-3,2,8,"minecraft:moss_carpet"],[-1,2,8,"minecraft:moss_carpet"],[0,2,8,"minecraft:mangrove_log"],[1,2,8,"minecraft:moss_carpet"],[2,2,8,"minecraft:vine"],[0,3,8,"minecraft:mangrove_log"],[1,3,8,"minecraft:mangrove_leaves"],[2,3,8,"minecraft:vine"],[3,3,8,"minecraft:mangrove_leaves"],[-3,4,8,"minecraft:vine"],[-1,4,8,"minecraft:mangrove_leaves"],[0,4,8,"minecraft:mangrove_log"],[1,4,8,"minecraft:mangrove_log"],[2,4,8,"minecraft:mangrove_leaves"],[3,4,8,"minecraft:mangrove_leaves"],[4,4,8,"minecraft:mangrove_leaves"],[-3,5,8,"minecraft:vine"],[-1,5,8,"minecraft:mangrove_leaves"],[0,5,8,"minecraft:mangrove_log"],[1,5,8,"minecraft:mangrove_leaves"],[2,5,8,"minecraft:mangrove_log"],[3,5,8,"minecraft:mangrove_leaves"],[4,5,8,"minecraft:mangrove_leaves"],[5,5,8,"minecraft:mangrove_leaves"],[-3,6,8,"minecraft:vine"],[0,6,8,"minecraft:mangrove_log"],[1,6,8,"minecraft:mangrove_leaves"],[2,6,8,"minecraft:mangrove_leaves"],[3,6,8,"minecraft:mangrove_log"],[4,6,8,"minecraft:mangrove_leaves"],[5,6,8,"minecraft:mangrove_leaves"],[-3,7,8,"minecraft:vine"],[-2,7,8,"minecraft:mangrove_leaves"],[-1,7,8,"minecraft:mangrove_leaves"],[0,7,8,"minecraft:mangrove_leaves"],[1,7,8,"minecraft:mangrove_leaves"],[2,7,8,"minecraft:mangrove_leaves"],[3,7,8,"minecraft:mangrove_leaves"],[4,7,8,"minecraft:mangrove_leaves"],[5,7,8,"minecraft:mangrove_leaves"],[-3,8,8,"minecraft:vine"],[-2,8,8,"minecraft:mangrove_leaves"],[-1,8,8,"minecraft:mangrove_leaves"],[0,8,8,"minecraft:mangrove_leaves"],[1,8,8,"minecraft:mangrove_leaves"],[2,8,8,"minecraft:mangrove_leaves"],[3,8,8,"minecraft:mangrove_leaves"],[5,8,8,"minecraft:mangrove_leaves"],[0,1,9,"minecraft:mangrove_roots"],[-3,3,9,"minecraft:vine"],[-1,3,9,"minecraft:mangrove_leaves"],[0,3,9,"minecraft:mangrove_leaves"],[1,3,9,"minecraft:mangrove_leaves"],[2,3,9,"minecraft:mangrove_leaves"],[5,3,9,"minecraft:mangrove_propagule"],[-3,4,9,"minecraft:vine"],[0,4,9,"minecraft:mangrove_leaves"],[1,4,9,"minecraft:mangrove_leaves"],[2,4,9,"minecraft:mangrove_leaves"],[3,4,9,"minecraft:mangrove_leaves"],[4,4,9,"minecraft:mangrove_leaves"],[5,4,9,"minecraft:mangrove_leaves"],[-3,5,9,"minecraft:vine"],[0,5,9,"minecraft:mangrove_leaves"],[1,5,9,"minecraft:mangrove_leaves"],[2,5,9,"minecraft:mangrove_leaves"],[3,5,9,"minecraft:mangrove_leaves"],[4,5,9,"minecraft:mangrove_leaves"],[5,5,9,"minecraft:mangrove_leaves"],[-3,6,9,"minecraft:vine"],[-2,6,9,"minecraft:mangrove_leaves"],[-1,6,9,"minecraft:mangrove_leaves"],[0,6,9,"minecraft:mangrove_leaves"],[1,6,9,"minecraft:mangrove_leaves"],[2,6,9,"minecraft:mangrove_leaves"],[3,6,9,"minecraft:mangrove_leaves"],[4,6,9,"minecraft:mangrove_leaves"],[5,6,9,"minecraft:mangrove_leaves"],[-3,7,9,"minecraft:vine"],[-2,7,9,"minecraft:mangrove_leaves"],[-1,7,9,"minecraft:mangrove_leaves"],[0,7,9,"minecraft:mangrove_leaves"],[1,7,9,"minecraft:vine"],[2,7,9,"minecraft:mangrove_leaves"],[3,7,9,"minecraft:mangrove_leaves"],[5,7,9,"minecraft:vine"],[-1,8,9,"minecraft:mangrove_leaves"],[0,8,9,"minecraft:mangrove_leaves"],[1,8,9,"minecraft:mangrove_leaves"],[2,8,9,"minecraft:mangrove_leaves"],[3,8,9,"minecraft:mangrove_leaves"],[4,8,9,"minecraft:mangrove_leaves"],[-2,0,10,"minecraft:vine"],[-2,1,10,"minecraft:vine"],[0,1,10,"minecraft:mangrove_roots"],[-2,2,10,"minecraft:vine"],[0,2,10,"minecraft:moss_carpet"],[-2,3,10,"minecraft:vine"],[-1,3,10,"minecraft:mangrove_leaves"],[0,3,10,"minecraft:vine"],[1,3,10,"minecraft:mangrove_leaves"],[-2,4,10,"minecraft:vine"],[-1,4,10,"minecraft:mangrove_leaves"],[0,4,10,"minecraft:mangrove_leaves"],[1,4,10,"minecraft:mangrove_leaves"],[2,4,10,"minecraft:mangrove_leaves"],[3,4,10,"minecraft:mangrove_leaves"],[4,4,10,"minecraft:mangrove_leaves"],[0,5,10,"minecraft:vine"],[1,5,10,"minecraft:mangrove_leaves"],[2,5,10,"minecraft:mangrove_leaves"],[3,5,10,"minecraft:mangrove_leaves"],[4,5,10,"minecraft:mangrove_leaves"],[5,5,10,"minecraft:mangrove_leaves"],[-2,6,10,"minecraft:mangrove_leaves"],[0,6,10,"minecraft:mangrove_leaves"],[2,6,10,"minecraft:mangrove_leaves"],[3,6,10,"minecraft:mangrove_leaves"],[4,6,10,"minecraft:mangrove_leaves"],[5,6,10,"minecraft:mangrove_leaves"],[-2,7,10,"minecraft:mangrove_leaves"],[-1,7,10,"minecraft:mangrove_leaves"],[0,7,10,"minecraft:mangrove_leaves"],[1,7,10,"minecraft:mangrove_leaves"],[2,7,10,"minecraft:mangrove_leaves"],[3,7,10,"minecraft:mangrove_leaves"],[4,7,10,"minecraft:mangrove_leaves"],[5,7,10,"minecraft:mangrove_leaves"],[0,8,10,"minecraft:mangrove_leaves"],[1,8,10,"minecraft:vine"],[4,8,10,"minecraft:vine"],[5,8,10,"minecraft:mangrove_leaves"],[0,1,11,"minecraft:mangrove_roots"],[2,2,11,"minecraft:vine"],[1,3,11,"minecraft:vine"],[2,3,11,"minecraft:vine"],[1,4,11,"minecraft:vine"],[2,4,11,"minecraft:vine"],[1,5,11,"minecraft:vine"],[2,5,11,"minecraft:vine"],[1,6,11,"minecraft:vine"],[2,6,11,"minecraft:vine"],[1,7,11,"minecraft:vine"],[0,0,12,"minecraft:mangrove_roots"],[0,1,12,"minecraft:mangrove_roots"],[0,2,12,"minecraft:moss_carpet"]],"events":[{"ms":1,"fuel":4000,"utc_ms":1798605352271,"dir":0,"capacity":8388608,"event":"start","pos":[0,0,0]},{"inventory":{},"fuel":4000,"chests":1,"dir":0,"event":"scan","ms":415,"remaining":245,"blocks":{"minecraft:vine":54,"minecraft:moss_carpet":7,"minecraft:mangrove_log":9,"minecraft:mangrove_propagule":3,"minecraft:mangrove_roots":16,"minecraft:mangrove_leaves":156},"pos":[0,0,0]},{"items":1,"dir":0,"drops":[{"y":0,"x":5,"item":"minecraft:apple","z":2,"count":1}],"ms":3835,"entities":{"minecraft:item":1},"event":"sense","pos":[0,0,0]},{"ms":4130,"pos":[0,0,0],"event":"loaded","dir":0},{"ms":13071,"event":"bound","bind_ms":8941,"schema_tokens":95,"dir":0,"schema":"\u003ctools>\nmine_tree(tree:enum[mangrove|oak|birch|spruce]!) // Mine a tree.\npickup() // Pick up all dropped items.\ndeposit() // Return all items to the chest.\ninspect() // Inspect the block in front.\nrefuel() // Refuel the turtle.","pos":[0,0,0]},{"raw":"[{\"name\":\"mine_tree\",\"arguments\":{\"tree\":\"mangrove\"}},{\"name\":\"pickup\",\"arguments\":{}},{\"name\":\"deposit\",\"arguments\":{}}]","dir":0,"output_ids":[414,355,329,4031,728,4028,4019,1979,346,384,389,4019,1979,329,4031,830,322,442,767,355,329,4037,951,450,346,384,2988,355,329,270,2159,346,384,2054],"event":"prediction","accepted":true,"ms":21167,"request":"Block sensor: 245 mangrove blocks, 1 chest. Entity sensor: 1 item. Mine the mangrove tree then pickup and deposit.","inference_ms":8088,"input_ids":[4017,4,7,4069,439,328,974,295,4033,425,1114,448,830,322,442,3645,4025,4045,380,3678,265,4036,780,330,544,328,974,295,4033,380,1592,4036,526,728,316,448,830,322,442,288,1979,316,4023,378,951,450,420,3098,4036,7],"pos":[0,0,0]},{"ms":21186,"arguments":{"tree":"mangrove"},"name":"mine_tree","dir":0,"event":"call","pos":[0,0,0]},{"ms":21960,"pos":[0,0,1],"event":"move","dir":0},{"ms":29069,"pos":[0,0,2],"event":"move","dir":0},{"ms":29450,"pos":[0,0,3],"event":"move","dir":0},{"ms":29864,"pos":[0,0,4],"event":"move","dir":0},{"ms":30474,"dir":0,"target":[0,0,5],"block":"minecraft:mangrove_roots","event":"dig","pos":[0,0,4]},{"ms":31442,"pos":[0,0,5],"event":"move","dir":0},{"ms":31951,"dir":0,"target":[0,0,6],"block":"minecraft:mangrove_roots","event":"dig","pos":[0,0,5]},{"ms":32351,"pos":[0,0,6],"event":"move","dir":0},{"ms":32901,"dir":0,"target":[0,0,7],"block":"minecraft:mangrove_roots","event":"dig","pos":[0,0,6]},{"ms":33347,"pos":[0,0,7],"event":"move","dir":0},{"ms":33897,"dir":0,"target":[0,1,7],"block":"minecraft:mangrove_roots","event":"dig","pos":[0,0,7]},{"ms":34430,"dir":0,"target":[0,0,8],"block":"minecraft:mangrove_roots","event":"dig","pos":[0,0,7]},{"ms":34886,"pos":[0,1,7],"event":"move","dir":0},{"ms":35514,"dir":0,"target":[0,1,8],"block":"minecraft:mangrove_log","event":"dig","pos":[0,1,7]},{"ms":36289,"pos":[0,2,7],"event":"move","dir":0},{"ms":36882,"dir":0,"target":[0,3,7],"block":"minecraft:mangrove_leaves","event":"dig","pos":[0,2,7]},{"ms":37391,"dir":0,"target":[0,2,8],"block":"minecraft:mangrove_log","event":"dig","pos":[0,2,7]},{"ms":37912,"pos":[0,3,7],"event":"move","dir":0},{"ms":38454,"dir":0,"target":[0,4,7],"block":"minecraft:mangrove_leaves","event":"dig","pos":[0,3,7]},{"ms":39012,"dir":0,"target":[0,3,8],"block":"minecraft:mangrove_log","event":"dig","pos":[0,3,7]},{"ms":39411,"pos":[0,3,8],"event":"move","dir":0},{"ms":40253,"dir":0,"target":[0,4,8],"block":"minecraft:mangrove_log","event":"dig","pos":[0,3,8]},{"ms":40753,"dir":0,"target":[0,3,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[0,3,8]},{"ms":41214,"pos":[0,4,8],"event":"move","dir":0},{"ms":41722,"dir":0,"target":[0,5,8],"block":"minecraft:mangrove_log","event":"dig","pos":[0,4,8]},{"ms":42184,"dir":0,"target":[0,4,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[0,4,8]},{"ms":42593,"pos":[0,4,9],"event":"move","dir":0},{"ms":43280,"dir":0,"target":[0,5,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[0,4,9]},{"ms":43738,"dir":0,"target":[0,4,10],"block":"minecraft:mangrove_leaves","event":"dig","pos":[0,4,9]},{"ms":44160,"pos":[0,4,9],"event":"turn","dir":3},{"ms":44594,"dir":3,"target":[1,4,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[0,4,9]},{"ms":45019,"pos":[1,4,9],"event":"move","dir":3},{"ms":45746,"dir":3,"target":[1,5,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[1,4,9]},{"ms":46244,"dir":3,"target":[1,3,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[1,4,9]},{"ms":46797,"dir":3,"target":[2,4,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[1,4,9]},{"ms":47616,"pos":[2,4,9],"event":"move","dir":3},{"ms":49061,"dir":3,"target":[2,5,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[2,4,9]},{"ms":49648,"dir":3,"target":[2,3,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[2,4,9]},{"ms":50167,"dir":3,"target":[3,4,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[2,4,9]},{"ms":50570,"pos":[3,4,9],"event":"move","dir":3},{"ms":51023,"dir":3,"target":[3,5,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[3,4,9]},{"ms":51492,"dir":3,"target":[4,4,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[3,4,9]},{"ms":51895,"pos":[4,4,9],"event":"move","dir":3},{"ms":52340,"dir":3,"target":[4,5,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[4,4,9]},{"ms":52803,"dir":3,"target":[5,4,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[4,4,9]},{"ms":53219,"pos":[4,4,9],"event":"turn","dir":0},{"ms":53691,"dir":0,"target":[4,4,10],"block":"minecraft:mangrove_leaves","event":"dig","pos":[4,4,9]},{"ms":54087,"pos":[4,4,10],"event":"move","dir":0},{"ms":54542,"dir":0,"target":[4,5,10],"block":"minecraft:mangrove_leaves","event":"dig","pos":[4,4,10]},{"ms":54967,"pos":[4,4,10],"event":"turn","dir":1},{"inventory":{"minecraft:mangrove_roots":5,"minecraft:moss_carpet":2,"minecraft:mangrove_log":5},"fuel":3982,"chests":1,"dir":1,"event":"scan","ms":55068,"remaining":208,"blocks":{"minecraft:vine":49,"minecraft:mangrove_propagule":2,"minecraft:mangrove_log":4,"minecraft:moss_carpet":5,"minecraft:mangrove_leaves":137,"minecraft:mangrove_roots":11},"pos":[4,4,10]},{"items":1,"dir":1,"drops":[{"y":0,"x":5,"item":"minecraft:apple","z":2,"count":1}],"ms":55687,"entities":{"minecraft:item":1},"event":"sense","pos":[4,4,10]},{"ms":55861,"dir":1,"target":[3,4,10],"block":"minecraft:mangrove_leaves","event":"dig","pos":[4,4,10]},{"ms":56230,"pos":[4,5,10],"event":"move","dir":1},{"ms":56688,"dir":1,"target":[4,6,10],"block":"minecraft:mangrove_leaves","event":"dig","pos":[4,5,10]},{"ms":57204,"dir":1,"target":[3,5,10],"block":"minecraft:mangrove_leaves","event":"dig","pos":[4,5,10]},{"ms":57651,"pos":[4,6,10],"event":"move","dir":1},{"ms":58112,"dir":1,"target":[4,7,10],"block":"minecraft:mangrove_leaves","event":"dig","pos":[4,6,10]},{"ms":58635,"dir":1,"target":[3,6,10],"block":"minecraft:mangrove_leaves","event":"dig","pos":[4,6,10]},{"ms":59119,"pos":[4,7,10],"event":"move","dir":1},{"ms":59782,"dir":1,"target":[4,8,10],"block":"minecraft:vine","event":"dig","pos":[4,7,10]},{"ms":60380,"dir":1,"target":[3,7,10],"block":"minecraft:mangrove_leaves","event":"dig","pos":[4,7,10]},{"ms":60918,"pos":[3,7,10],"event":"move","dir":1},{"ms":61479,"dir":1,"target":[2,7,10],"block":"minecraft:mangrove_leaves","event":"dig","pos":[3,7,10]},{"ms":61952,"pos":[2,7,10],"event":"move","dir":1},{"ms":62541,"dir":1,"target":[2,6,10],"block":"minecraft:mangrove_leaves","event":"dig","pos":[2,7,10]},{"ms":63449,"dir":1,"target":[1,7,10],"block":"minecraft:mangrove_leaves","event":"dig","pos":[2,7,10]},{"ms":64387,"pos":[2,8,10],"event":"move","dir":1},{"ms":65008,"dir":1,"target":[1,8,10],"block":"minecraft:vine","event":"dig","pos":[2,8,10]},{"ms":66025,"pos":[1,8,10],"event":"move","dir":1},{"ms":66847,"dir":1,"target":[0,8,10],"block":"minecraft:mangrove_leaves","event":"dig","pos":[1,8,10]},{"ms":67251,"pos":[0,8,10],"event":"move","dir":1},{"ms":67778,"dir":1,"target":[0,7,10],"block":"minecraft:mangrove_leaves","event":"dig","pos":[0,8,10]},{"ms":68163,"pos":[0,8,10],"event":"turn","dir":2},{"ms":68738,"dir":2,"target":[0,8,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[0,8,10]},{"ms":69331,"pos":[0,8,9],"event":"move","dir":2},{"ms":70207,"dir":2,"target":[0,7,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[0,8,9]},{"ms":70723,"dir":2,"target":[0,8,8],"block":"minecraft:mangrove_leaves","event":"dig","pos":[0,8,9]},{"ms":71127,"pos":[0,8,8],"event":"move","dir":2},{"ms":71624,"dir":2,"target":[0,7,8],"block":"minecraft:mangrove_leaves","event":"dig","pos":[0,8,8]},{"ms":72051,"pos":[0,8,8],"event":"turn","dir":3},{"ms":72837,"dir":3,"target":[1,8,8],"block":"minecraft:mangrove_leaves","event":"dig","pos":[0,8,8]},{"ms":73254,"pos":[1,8,8],"event":"move","dir":3},{"ms":73702,"dir":3,"target":[1,7,8],"block":"minecraft:mangrove_leaves","event":"dig","pos":[1,8,8]},{"ms":74153,"dir":3,"target":[2,8,8],"block":"minecraft:mangrove_leaves","event":"dig","pos":[1,8,8]},{"ms":74907,"pos":[2,8,8],"event":"move","dir":3},{"ms":75312,"dir":3,"target":[2,7,8],"block":"minecraft:mangrove_leaves","event":"dig","pos":[2,8,8]},{"ms":75753,"dir":3,"target":[3,8,8],"block":"minecraft:mangrove_leaves","event":"dig","pos":[2,8,8]},{"ms":76181,"pos":[2,8,8],"event":"turn","dir":2},{"ms":76713,"dir":2,"target":[2,8,7],"block":"minecraft:mangrove_leaves","event":"dig","pos":[2,8,8]},{"ms":77395,"pos":[2,8,7],"event":"move","dir":2},{"ms":77859,"dir":2,"target":[2,7,7],"block":"minecraft:mangrove_leaves","event":"dig","pos":[2,8,7]},{"ms":78428,"dir":2,"target":[2,8,6],"block":"minecraft:mangrove_leaves","event":"dig","pos":[2,8,7]},{"ms":78816,"pos":[2,8,7],"event":"turn","dir":3},{"ms":79619,"dir":3,"target":[3,8,7],"block":"minecraft:mangrove_leaves","event":"dig","pos":[2,8,7]},{"ms":80080,"pos":[3,8,7],"event":"move","dir":3},{"ms":80538,"dir":3,"target":[3,7,7],"block":"minecraft:mangrove_leaves","event":"dig","pos":[3,8,7]},{"ms":80988,"dir":3,"target":[4,8,7],"block":"minecraft:mangrove_leaves","event":"dig","pos":[3,8,7]},{"ms":81400,"pos":[3,7,7],"event":"move","dir":3},{"ms":81849,"dir":3,"target":[3,6,7],"block":"minecraft:mangrove_leaves","event":"dig","pos":[3,7,7]},{"ms":82312,"dir":3,"target":[4,7,7],"block":"minecraft:mangrove_leaves","event":"dig","pos":[3,7,7]},{"ms":82808,"pos":[4,7,7],"event":"move","dir":3},{"inventory":{"minecraft:mangrove_roots":5,"minecraft:stick":2,"minecraft:moss_carpet":2,"minecraft:mangrove_log":5},"fuel":3966,"chests":1,"dir":3,"event":"scan","ms":83113,"remaining":174,"blocks":{"minecraft:vine":43,"minecraft:mangrove_propagule":2,"minecraft:mangrove_log":4,"minecraft:moss_carpet":5,"minecraft:mangrove_leaves":109,"minecraft:mangrove_roots":11},"pos":[4,7,7]},{"items":1,"dir":3,"drops":[{"y":0,"x":5,"item":"minecraft:apple","z":2,"count":1}],"ms":85416,"entities":{"minecraft:item":1},"event":"sense","pos":[4,7,7]},{"ms":85655,"dir":3,"target":[4,6,7],"block":"minecraft:mangrove_leaves","event":"dig","pos":[4,7,7]},{"ms":86502,"dir":3,"target":[5,7,7],"block":"minecraft:mangrove_leaves","event":"dig","pos":[4,7,7]},{"ms":87008,"pos":[4,7,7],"event":"turn","dir":2},{"ms":87525,"dir":2,"target":[4,7,6],"block":"minecraft:mangrove_leaves","event":"dig","pos":[4,7,7]},{"ms":88329,"pos":[4,7,6],"event":"move","dir":2},{"ms":88845,"dir":2,"target":[4,6,6],"block":"minecraft:mangrove_leaves","event":"dig","pos":[4,7,6]},{"ms":89522,"pos":[4,7,6],"event":"turn","dir":3},{"ms":90044,"dir":3,"target":[5,7,6],"block":"minecraft:mangrove_leaves","event":"dig","pos":[4,7,6]},{"ms":90983,"pos":[4,6,6],"event":"move","dir":3},{"ms":92211,"dir":3,"target":[4,5,6],"block":"minecraft:mangrove_leaves","event":"dig","pos":[4,6,6]},{"ms":93044,"dir":3,"target":[5,6,6],"block":"minecraft:mangrove_leaves","event":"dig","pos":[4,6,6]},{"ms":93464,"pos":[4,5,6],"event":"move","dir":3},{"ms":93962,"dir":3,"target":[4,4,6],"block":"minecraft:mangrove_leaves","event":"dig","pos":[4,5,6]},{"ms":94534,"dir":3,"target":[5,5,6],"block":"minecraft:mangrove_leaves","event":"dig","pos":[4,5,6]},{"ms":95280,"pos":[4,5,6],"event":"turn","dir":0},{"ms":95852,"dir":0,"target":[4,5,7],"block":"minecraft:mangrove_leaves","event":"dig","pos":[4,5,6]},{"ms":96360,"pos":[4,4,6],"event":"move","dir":0},{"ms":96819,"dir":0,"target":[4,4,7],"block":"minecraft:mangrove_leaves","event":"dig","pos":[4,4,6]},{"ms":97231,"pos":[4,4,6],"event":"turn","dir":1},{"ms":97713,"dir":1,"target":[3,4,6],"block":"minecraft:mangrove_leaves","event":"dig","pos":[4,4,6]},{"ms":98134,"pos":[3,4,6],"event":"move","dir":1},{"ms":98878,"dir":1,"target":[3,5,6],"block":"minecraft:mangrove_leaves","event":"dig","pos":[3,4,6]},{"ms":99458,"dir":1,"target":[2,4,6],"block":"minecraft:mangrove_leaves","event":"dig","pos":[3,4,6]},{"ms":99899,"pos":[2,4,6],"event":"move","dir":1},{"ms":100405,"dir":1,"target":[2,5,6],"block":"minecraft:mangrove_leaves","event":"dig","pos":[2,4,6]},{"ms":100815,"dir":1,"target":[2,3,6],"block":"minecraft:mangrove_leaves","event":"dig","pos":[2,4,6]},{"ms":101312,"dir":1,"target":[1,4,6],"block":"minecraft:mangrove_leaves","event":"dig","pos":[2,4,6]},{"ms":101895,"pos":[2,4,6],"event":"turn","dir":0},{"ms":102638,"dir":0,"target":[2,4,7],"block":"minecraft:mangrove_leaves","event":"dig","pos":[2,4,6]},{"ms":103144,"pos":[2,4,7],"event":"move","dir":0},{"ms":103616,"dir":0,"target":[2,5,7],"block":"minecraft:mangrove_leaves","event":"dig","pos":[2,4,7]},{"ms":104214,"dir":0,"target":[2,3,7],"block":"minecraft:mangrove_leaves","event":"dig","pos":[2,4,7]},{"ms":104683,"dir":0,"target":[2,4,8],"block":"minecraft:mangrove_leaves","event":"dig","pos":[2,4,7]},{"ms":105083,"pos":[2,4,7],"event":"turn","dir":3},{"ms":105623,"dir":3,"target":[3,4,7],"block":"minecraft:mangrove_leaves","event":"dig","pos":[2,4,7]},{"ms":106187,"pos":[3,4,7],"event":"move","dir":3},{"ms":106797,"dir":3,"target":[3,5,7],"block":"minecraft:mangrove_leaves","event":"dig","pos":[3,4,7]},{"ms":107420,"pos":[3,4,7],"event":"turn","dir":0},{"ms":107999,"dir":0,"target":[3,4,8],"block":"minecraft:mangrove_leaves","event":"dig","pos":[3,4,7]},{"ms":108520,"pos":[3,4,8],"event":"move","dir":0},{"ms":109000,"dir":0,"target":[3,5,8],"block":"minecraft:mangrove_leaves","event":"dig","pos":[3,4,8]},{"ms":109795,"dir":0,"target":[3,3,8],"block":"minecraft:mangrove_leaves","event":"dig","pos":[3,4,8]},{"ms":110516,"pos":[3,4,8],"event":"turn","dir":3},{"ms":111093,"dir":3,"target":[4,4,8],"block":"minecraft:mangrove_leaves","event":"dig","pos":[3,4,8]},{"ms":111508,"pos":[3,5,8],"event":"move","dir":3},{"ms":111950,"dir":3,"target":[3,6,8],"block":"minecraft:mangrove_log","event":"dig","pos":[3,5,8]},{"ms":112433,"dir":3,"target":[4,5,8],"block":"minecraft:mangrove_leaves","event":"dig","pos":[3,5,8]},{"ms":112951,"pos":[4,5,8],"event":"move","dir":3},{"ms":113396,"dir":3,"target":[4,6,8],"block":"minecraft:mangrove_leaves","event":"dig","pos":[4,5,8]},{"ms":113864,"dir":3,"target":[5,5,8],"block":"minecraft:mangrove_leaves","event":"dig","pos":[4,5,8]},{"ms":114281,"pos":[4,6,8],"event":"move","dir":3},{"inventory":{"minecraft:mangrove_roots":5,"minecraft:stick":4,"minecraft:moss_carpet":2,"minecraft:mangrove_log":6},"fuel":3954,"chests":1,"dir":3,"event":"scan","ms":114416,"remaining":136,"blocks":{"minecraft:vine":37,"minecraft:mangrove_propagule":1,"minecraft:mangrove_log":3,"minecraft:moss_carpet":5,"minecraft:mangrove_leaves":79,"minecraft:mangrove_roots":11},"pos":[4,6,8]},{"items":1,"dir":3,"drops":[{"y":0,"x":5,"item":"minecraft:apple","z":2,"count":1}],"ms":114688,"entities":{"minecraft:item":1},"event":"sense","pos":[4,6,8]},{"ms":114853,"dir":3,"target":[4,7,8],"block":"minecraft:mangrove_leaves","event":"dig","pos":[4,6,8]},{"ms":115309,"dir":3,"target":[5,6,8],"block":"minecraft:mangrove_leaves","event":"dig","pos":[4,6,8]},{"ms":115709,"pos":[4,6,8],"event":"turn","dir":0},{"ms":116184,"dir":0,"target":[4,6,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[4,6,8]},{"ms":116565,"pos":[4,6,9],"event":"move","dir":0},{"ms":116997,"pos":[4,6,9],"event":"turn","dir":1},{"ms":117478,"dir":1,"target":[3,6,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[4,6,9]},{"ms":117884,"pos":[3,6,9],"event":"move","dir":1},{"ms":118319,"dir":1,"target":[3,7,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[3,6,9]},{"ms":118779,"dir":1,"target":[2,6,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[3,6,9]},{"ms":119191,"pos":[2,6,9],"event":"move","dir":1},{"ms":119634,"dir":1,"target":[2,7,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[2,6,9]},{"ms":120114,"dir":1,"target":[1,6,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[2,6,9]},{"ms":120521,"pos":[2,7,9],"event":"move","dir":1},{"ms":120962,"dir":1,"target":[2,8,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[2,7,9]},{"ms":121363,"pos":[2,8,9],"event":"move","dir":1},{"ms":121812,"dir":1,"target":[1,8,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[2,8,9]},{"ms":122289,"pos":[1,8,9],"event":"move","dir":1},{"ms":122743,"pos":[0,8,9],"event":"move","dir":1},{"ms":123203,"dir":1,"target":[-1,8,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[0,8,9]},{"ms":123647,"pos":[0,7,9],"event":"move","dir":1},{"ms":124107,"dir":1,"target":[0,6,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[0,7,9]},{"ms":124667,"dir":1,"target":[-1,7,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[0,7,9]},{"ms":125095,"pos":[-1,7,9],"event":"move","dir":1},{"ms":125695,"dir":1,"target":[-1,6,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[-1,7,9]},{"ms":126592,"dir":1,"target":[-2,7,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[-1,7,9]},{"ms":127209,"pos":[-2,7,9],"event":"move","dir":1},{"ms":128149,"dir":1,"target":[-2,6,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[-2,7,9]},{"ms":129178,"pos":[-3,7,9],"event":"move","dir":1},{"ms":130319,"pos":[-3,7,9],"event":"turn","dir":2},{"ms":130996,"dir":2,"target":[-3,7,8],"block":"minecraft:vine","event":"dig","pos":[-3,7,9]},{"ms":131433,"pos":[-3,7,8],"event":"move","dir":2},{"ms":131949,"dir":2,"target":[-3,8,8],"block":"minecraft:vine","event":"dig","pos":[-3,7,8]},{"ms":132505,"pos":[-3,7,7],"event":"move","dir":2},{"ms":133180,"pos":[-3,7,7],"event":"turn","dir":3},{"ms":133739,"dir":3,"target":[-2,7,7],"block":"minecraft:mangrove_leaves","event":"dig","pos":[-3,7,7]},{"ms":134178,"pos":[-2,7,7],"event":"move","dir":3},{"ms":134739,"dir":3,"target":[-1,7,7],"block":"minecraft:mangrove_leaves","event":"dig","pos":[-2,7,7]},{"ms":135142,"pos":[-2,7,7],"event":"turn","dir":0},{"ms":135726,"dir":0,"target":[-2,7,8],"block":"minecraft:mangrove_leaves","event":"dig","pos":[-2,7,7]},{"ms":136202,"pos":[-2,8,7],"event":"move","dir":0},{"inventory":{"minecraft:mangrove_roots":5,"minecraft:stick":6,"minecraft:moss_carpet":2,"minecraft:mangrove_log":6},"fuel":3939,"chests":1,"dir":0,"event":"scan","ms":136378,"remaining":106,"blocks":{"minecraft:vine":26,"minecraft:mangrove_propagule":1,"minecraft:mangrove_log":3,"minecraft:moss_carpet":5,"minecraft:mangrove_leaves":60,"minecraft:mangrove_roots":11},"pos":[-2,8,7]},{"items":1,"dir":0,"drops":[{"y":0,"x":5,"item":"minecraft:apple","z":2,"count":1}],"ms":137292,"entities":{"minecraft:item":1},"event":"sense","pos":[-2,8,7]},{"ms":137443,"dir":0,"target":[-2,8,8],"block":"minecraft:mangrove_leaves","event":"dig","pos":[-2,8,7]},{"ms":137900,"pos":[-2,8,8],"event":"move","dir":0},{"ms":138338,"pos":[-2,8,8],"event":"turn","dir":3},{"ms":138843,"dir":3,"target":[-1,8,8],"block":"minecraft:mangrove_leaves","event":"dig","pos":[-2,8,8]},{"ms":139251,"pos":[-2,7,8],"event":"move","dir":3},{"ms":139756,"dir":3,"target":[-1,7,8],"block":"minecraft:mangrove_leaves","event":"dig","pos":[-2,7,8]},{"ms":140173,"pos":[-2,7,8],"event":"turn","dir":0},{"ms":140622,"pos":[-2,7,9],"event":"move","dir":0},{"ms":141117,"dir":0,"target":[-2,7,10],"block":"minecraft:mangrove_leaves","event":"dig","pos":[-2,7,9]},{"ms":141579,"pos":[-2,7,10],"event":"move","dir":0},{"ms":142150,"dir":0,"target":[-2,6,10],"block":"minecraft:mangrove_leaves","event":"dig","pos":[-2,7,10]},{"ms":142562,"pos":[-2,7,10],"event":"turn","dir":3},{"ms":143066,"dir":3,"target":[-1,7,10],"block":"minecraft:mangrove_leaves","event":"dig","pos":[-2,7,10]},{"ms":143496,"pos":[-2,6,10],"event":"move","dir":3},{"ms":143924,"pos":[-1,6,10],"event":"move","dir":3},{"ms":144365,"dir":3,"target":[0,6,10],"block":"minecraft:mangrove_leaves","event":"dig","pos":[-1,6,10]},{"ms":144817,"pos":[-1,5,10],"event":"move","dir":3},{"ms":145544,"dir":3,"target":[-1,4,10],"block":"minecraft:mangrove_leaves","event":"dig","pos":[-1,5,10]},{"ms":146143,"dir":3,"target":[0,5,10],"block":"minecraft:vine","event":"dig","pos":[-1,5,10]},{"ms":146605,"pos":[0,5,10],"event":"move","dir":3},{"ms":147089,"dir":3,"target":[1,5,10],"block":"minecraft:mangrove_leaves","event":"dig","pos":[0,5,10]},{"ms":147580,"pos":[1,5,10],"event":"move","dir":3},{"ms":148094,"dir":3,"target":[1,4,10],"block":"minecraft:mangrove_leaves","event":"dig","pos":[1,5,10]},{"ms":148564,"dir":3,"target":[2,5,10],"block":"minecraft:mangrove_leaves","event":"dig","pos":[1,5,10]},{"ms":149034,"pos":[2,5,10],"event":"move","dir":3},{"ms":149584,"dir":3,"target":[2,4,10],"block":"minecraft:mangrove_leaves","event":"dig","pos":[2,5,10]},{"ms":149969,"pos":[2,5,10],"event":"turn","dir":0},{"ms":150421,"pos":[2,5,11],"event":"move","dir":0},{"ms":150888,"pos":[2,5,11],"event":"turn","dir":1},{"ms":151348,"pos":[2,4,11],"event":"move","dir":1},{"ms":151940,"pos":[2,3,11],"event":"move","dir":1},{"ms":152444,"dir":1,"target":[1,3,11],"block":"minecraft:vine","event":"dig","pos":[2,3,11]},{"ms":152841,"pos":[1,3,11],"event":"move","dir":1},{"ms":153255,"pos":[1,3,11],"event":"turn","dir":2},{"inventory":{"minecraft:mangrove_roots":5,"minecraft:stick":6,"minecraft:moss_carpet":2,"minecraft:mangrove_log":6},"fuel":3925,"chests":1,"dir":2,"event":"scan","ms":153317,"remaining":85,"blocks":{"minecraft:vine":17,"minecraft:mangrove_propagule":1,"minecraft:mangrove_log":3,"minecraft:moss_carpet":5,"minecraft:mangrove_leaves":48,"minecraft:mangrove_roots":11},"pos":[1,3,11]},{"items":1,"dir":2,"drops":[{"y":0,"x":5,"item":"minecraft:apple","z":2,"count":1}],"ms":153514,"entities":{"minecraft:item":1},"event":"sense","pos":[1,3,11]},{"ms":153787,"dir":2,"target":[1,3,10],"block":"minecraft:mangrove_leaves","event":"dig","pos":[1,3,11]},{"ms":154185,"pos":[1,3,10],"event":"move","dir":2},{"ms":154604,"pos":[1,3,9],"event":"move","dir":2},{"ms":155080,"dir":2,"target":[1,3,8],"block":"minecraft:mangrove_leaves","event":"dig","pos":[1,3,9]},{"ms":155469,"pos":[1,2,9],"event":"move","dir":2},{"ms":155935,"dir":2,"target":[1,2,8],"block":"minecraft:moss_carpet","event":"dig","pos":[1,2,9]},{"ms":156321,"pos":[1,1,9],"event":"move","dir":2},{"ms":156778,"dir":2,"target":[1,1,8],"block":"minecraft:mangrove_roots","event":"dig","pos":[1,1,9]},{"ms":157180,"pos":[1,0,9],"event":"move","dir":2},{"ms":157639,"dir":2,"target":[1,0,8],"block":"minecraft:mangrove_roots","event":"dig","pos":[1,0,9]},{"ms":158128,"pos":[1,1,9],"event":"move","dir":2},{"ms":158550,"pos":[1,1,9],"event":"turn","dir":1},{"ms":159018,"dir":1,"target":[0,1,9],"block":"minecraft:mangrove_roots","event":"dig","pos":[1,1,9]},{"ms":159524,"pos":[0,1,9],"event":"move","dir":1},{"ms":159879,"pos":[-1,1,9],"event":"move","dir":1},{"ms":160342,"pos":[-2,1,9],"event":"move","dir":1},{"ms":160781,"pos":[-2,1,9],"event":"turn","dir":0},{"ms":161279,"dir":0,"target":[-2,1,10],"block":"minecraft:vine","event":"dig","pos":[-2,1,9]},{"ms":161720,"pos":[-2,0,9],"event":"move","dir":0},{"ms":162210,"pos":[-2,1,9],"event":"move","dir":0},{"ms":162608,"pos":[-2,2,9],"event":"move","dir":0},{"ms":163078,"dir":0,"target":[-2,2,10],"block":"minecraft:vine","event":"dig","pos":[-2,2,9]},{"ms":163479,"pos":[-2,3,9],"event":"move","dir":0},{"ms":163939,"dir":0,"target":[-2,3,10],"block":"minecraft:vine","event":"dig","pos":[-2,3,9]},{"ms":164347,"pos":[-2,3,10],"event":"move","dir":0},{"ms":164752,"pos":[-2,3,10],"event":"turn","dir":3},{"ms":165299,"dir":3,"target":[-1,3,10],"block":"minecraft:mangrove_leaves","event":"dig","pos":[-2,3,10]},{"ms":165744,"pos":[-1,3,10],"event":"move","dir":3},{"ms":166205,"pos":[-1,2,10],"event":"move","dir":3},{"ms":166815,"dir":3,"target":[0,2,10],"block":"minecraft:moss_carpet","event":"dig","pos":[-1,2,10]},{"ms":167200,"pos":[-1,1,10],"event":"move","dir":3},{"inventory":{"minecraft:mangrove_roots":8,"minecraft:stick":6,"minecraft:moss_carpet":4,"minecraft:mangrove_log":6},"fuel":3908,"chests":1,"dir":3,"event":"scan","ms":167386,"remaining":73,"blocks":{"minecraft:vine":13,"minecraft:mangrove_propagule":1,"minecraft:mangrove_log":3,"minecraft:moss_carpet":3,"minecraft:mangrove_leaves":45,"minecraft:mangrove_roots":8},"pos":[-1,1,10]},{"items":1,"dir":3,"drops":[{"y":0,"x":5,"item":"minecraft:apple","z":2,"count":1}],"ms":167720,"entities":{"minecraft:item":1},"event":"sense","pos":[-1,1,10]},{"ms":167774,"dir":3,"target":[0,1,10],"block":"minecraft:mangrove_roots","event":"dig","pos":[-1,1,10]},{"ms":168181,"pos":[0,1,10],"event":"move","dir":3},{"ms":168585,"pos":[0,1,10],"event":"turn","dir":0},{"ms":169051,"dir":0,"target":[0,1,11],"block":"minecraft:mangrove_roots","event":"dig","pos":[0,1,10]},{"ms":169440,"pos":[0,1,11],"event":"move","dir":0},{"ms":170038,"dir":0,"target":[0,1,12],"block":"minecraft:mangrove_roots","event":"dig","pos":[0,1,11]},{"ms":170440,"pos":[0,0,11],"event":"move","dir":0},{"ms":170902,"dir":0,"target":[0,0,12],"block":"minecraft:mangrove_roots","event":"dig","pos":[0,0,11]},{"ms":171299,"pos":[0,1,11],"event":"move","dir":0},{"ms":171720,"pos":[0,2,11],"event":"move","dir":0},{"ms":172221,"pos":[0,3,11],"event":"move","dir":0},{"ms":172725,"pos":[0,3,11],"event":"turn","dir":1},{"ms":173120,"pos":[-1,3,11],"event":"move","dir":1},{"ms":173531,"pos":[-1,3,11],"event":"turn","dir":2},{"ms":173942,"pos":[-1,3,10],"event":"move","dir":2},{"ms":174393,"dir":2,"target":[-1,3,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[-1,3,10]},{"ms":174799,"pos":[-1,4,10],"event":"move","dir":2},{"ms":175204,"pos":[-1,4,9],"event":"move","dir":2},{"ms":175656,"dir":2,"target":[-1,4,8],"block":"minecraft:mangrove_leaves","event":"dig","pos":[-1,4,9]},{"ms":176052,"pos":[-1,5,9],"event":"move","dir":2},{"ms":176524,"dir":2,"target":[-1,5,8],"block":"minecraft:mangrove_leaves","event":"dig","pos":[-1,5,9]},{"ms":176929,"pos":[-1,5,8],"event":"move","dir":2},{"ms":177345,"pos":[-1,5,7],"event":"move","dir":2},{"ms":177814,"dir":2,"target":[-1,4,7],"block":"minecraft:mangrove_leaves","event":"dig","pos":[-1,5,7]},{"ms":178213,"pos":[-1,5,6],"event":"move","dir":2},{"ms":178669,"dir":2,"target":[-1,6,6],"block":"minecraft:mangrove_leaves","event":"dig","pos":[-1,5,6]},{"ms":179127,"dir":2,"target":[-1,4,6],"block":"minecraft:mangrove_leaves","event":"dig","pos":[-1,5,6]},{"ms":179532,"pos":[-1,5,6],"event":"turn","dir":1},{"ms":179984,"dir":1,"target":[-2,5,6],"block":"minecraft:mangrove_propagule","event":"dig","pos":[-1,5,6]},{"ms":180379,"pos":[-1,4,6],"event":"move","dir":1},{"ms":180833,"dir":1,"target":[-1,3,6],"block":"minecraft:mangrove_leaves","event":"dig","pos":[-1,4,6]},{"ms":181261,"pos":[-1,5,6],"event":"move","dir":1},{"inventory":{"minecraft:mangrove_roots":12,"minecraft:stick":6,"minecraft:moss_carpet":5,"minecraft:mangrove_log":6},"fuel":3892,"chests":1,"dir":1,"event":"scan","ms":181339,"remaining":60,"blocks":{"minecraft:vine":13,"minecraft:moss_carpet":2,"minecraft:mangrove_log":3,"minecraft:mangrove_leaves":38,"minecraft:mangrove_roots":4},"pos":[-1,5,6]},{"items":1,"dir":1,"drops":[{"y":0,"x":5,"item":"minecraft:apple","z":2,"count":1}],"ms":181800,"entities":{"minecraft:item":1},"event":"sense","pos":[-1,5,6]},{"ms":182097,"pos":[-1,6,6],"event":"move","dir":1},{"ms":182569,"dir":1,"target":[-2,6,6],"block":"minecraft:mangrove_leaves","event":"dig","pos":[-1,6,6]},{"ms":182963,"pos":[-1,7,6],"event":"move","dir":1},{"ms":183412,"dir":1,"target":[-1,8,6],"block":"minecraft:mangrove_leaves","event":"dig","pos":[-1,7,6]},{"ms":183838,"pos":[-1,8,6],"event":"move","dir":1},{"ms":184280,"dir":1,"target":[-2,8,6],"block":"minecraft:mangrove_leaves","event":"dig","pos":[-1,8,6]},{"ms":184713,"pos":[-1,8,6],"event":"turn","dir":2},{"ms":185145,"pos":[-1,8,6],"event":"turn","dir":3},{"ms":185580,"pos":[0,8,6],"event":"move","dir":3},{"ms":186095,"dir":3,"target":[0,7,6],"block":"minecraft:mangrove_leaves","event":"dig","pos":[0,8,6]},{"ms":186579,"dir":3,"target":[1,8,6],"block":"minecraft:mangrove_leaves","event":"dig","pos":[0,8,6]},{"ms":186998,"pos":[1,8,6],"event":"move","dir":3},{"ms":187505,"dir":3,"target":[1,7,6],"block":"minecraft:mangrove_leaves","event":"dig","pos":[1,8,6]},{"ms":187879,"pos":[1,8,6],"event":"turn","dir":0},{"ms":188314,"pos":[1,7,6],"event":"move","dir":0},{"ms":188775,"dir":0,"target":[1,7,7],"block":"minecraft:mangrove_leaves","event":"dig","pos":[1,7,6]},{"ms":189247,"pos":[1,6,6],"event":"move","dir":0},{"ms":189797,"dir":0,"target":[1,6,7],"block":"minecraft:mangrove_leaves","event":"dig","pos":[1,6,6]},{"ms":190301,"pos":[1,6,7],"event":"move","dir":0},{"ms":190798,"dir":0,"target":[1,5,7],"block":"minecraft:mangrove_leaves","event":"dig","pos":[1,6,7]},{"ms":191244,"dir":0,"target":[1,6,8],"block":"minecraft:mangrove_leaves","event":"dig","pos":[1,6,7]},{"ms":191640,"pos":[1,6,8],"event":"move","dir":0},{"ms":192114,"dir":0,"target":[1,5,8],"block":"minecraft:mangrove_leaves","event":"dig","pos":[1,6,8]},{"ms":192509,"pos":[1,6,8],"event":"turn","dir":3},{"ms":192962,"dir":3,"target":[2,6,8],"block":"minecraft:mangrove_leaves","event":"dig","pos":[1,6,8]},{"ms":193356,"pos":[1,5,8],"event":"move","dir":3},{"ms":193812,"dir":3,"target":[1,4,8],"block":"minecraft:mangrove_log","event":"dig","pos":[1,5,8]},{"ms":194281,"dir":3,"target":[2,5,8],"block":"minecraft:mangrove_log","event":"dig","pos":[1,5,8]},{"ms":194675,"pos":[1,6,8],"event":"move","dir":3},{"ms":195094,"pos":[2,6,8],"event":"move","dir":3},{"ms":195498,"pos":[2,7,8],"event":"move","dir":3},{"ms":195944,"dir":3,"target":[3,7,8],"block":"minecraft:mangrove_leaves","event":"dig","pos":[2,7,8]},{"ms":196353,"pos":[2,8,8],"event":"move","dir":3},{"ms":196748,"pos":[3,8,8],"event":"move","dir":3},{"ms":197159,"pos":[4,8,8],"event":"move","dir":3},{"ms":197619,"dir":3,"target":[5,8,8],"block":"minecraft:mangrove_leaves","event":"dig","pos":[4,8,8]},{"ms":198035,"pos":[4,8,8],"event":"turn","dir":0},{"inventory":{"minecraft:mangrove_roots":12,"minecraft:stick":6,"minecraft:moss_carpet":5,"minecraft:mangrove_log":8},"fuel":3876,"chests":1,"dir":0,"event":"scan","ms":198098,"remaining":43,"blocks":{"minecraft:vine":12,"minecraft:moss_carpet":2,"minecraft:mangrove_log":1,"minecraft:mangrove_leaves":24,"minecraft:mangrove_roots":4},"pos":[4,8,8]},{"items":1,"dir":0,"drops":[{"y":0,"x":5,"item":"minecraft:apple","z":2,"count":1}],"ms":198268,"entities":{"minecraft:item":1},"event":"sense","pos":[4,8,8]},{"ms":198477,"dir":0,"target":[4,8,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[4,8,8]},{"ms":198866,"pos":[4,8,9],"event":"move","dir":0},{"ms":199294,"pos":[4,8,10],"event":"move","dir":0},{"ms":199749,"pos":[4,8,10],"event":"turn","dir":3},{"ms":200198,"dir":3,"target":[5,8,10],"block":"minecraft:mangrove_leaves","event":"dig","pos":[4,8,10]},{"ms":200624,"pos":[4,7,10],"event":"move","dir":3},{"ms":201131,"dir":3,"target":[5,7,10],"block":"minecraft:mangrove_leaves","event":"dig","pos":[4,7,10]},{"ms":201880,"pos":[5,7,10],"event":"move","dir":3},{"ms":202552,"dir":3,"target":[5,6,10],"block":"minecraft:mangrove_leaves","event":"dig","pos":[5,7,10]},{"ms":202985,"pos":[5,7,10],"event":"turn","dir":2},{"ms":203424,"dir":2,"target":[5,7,9],"block":"minecraft:vine","event":"dig","pos":[5,7,10]},{"ms":203830,"pos":[5,6,10],"event":"move","dir":2},{"ms":204298,"dir":2,"target":[5,5,10],"block":"minecraft:mangrove_leaves","event":"dig","pos":[5,6,10]},{"ms":204841,"dir":2,"target":[5,6,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[5,6,10]},{"ms":205285,"pos":[5,5,10],"event":"move","dir":2},{"ms":205726,"dir":2,"target":[5,5,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[5,5,10]},{"ms":206183,"pos":[5,5,9],"event":"move","dir":2},{"ms":206588,"pos":[5,5,8],"event":"move","dir":2},{"ms":207072,"dir":2,"target":[5,5,7],"block":"minecraft:mangrove_leaves","event":"dig","pos":[5,5,8]},{"ms":207474,"pos":[5,6,8],"event":"move","dir":2},{"ms":207926,"dir":2,"target":[5,7,8],"block":"minecraft:mangrove_leaves","event":"dig","pos":[5,6,8]},{"ms":208383,"dir":2,"target":[5,6,7],"block":"minecraft:mangrove_leaves","event":"dig","pos":[5,6,8]},{"ms":208785,"pos":[5,6,7],"event":"move","dir":2},{"ms":209195,"pos":[5,6,7],"event":"turn","dir":3},{"ms":209694,"pos":[5,7,7],"event":"move","dir":3},{"ms":210223,"dir":3,"target":[5,8,7],"block":"minecraft:mangrove_leaves","event":"dig","pos":[5,7,7]},{"ms":210656,"pos":[5,6,7],"event":"move","dir":3},{"ms":211057,"pos":[5,5,7],"event":"move","dir":3},{"ms":211523,"dir":3,"target":[5,4,7],"block":"minecraft:mangrove_leaves","event":"dig","pos":[5,5,7]},{"ms":211969,"pos":[5,4,7],"event":"move","dir":3},{"ms":212422,"pos":[5,3,7],"event":"move","dir":3},{"ms":212874,"pos":[5,3,7],"event":"turn","dir":0},{"ms":213287,"pos":[5,3,7],"event":"turn","dir":1},{"ms":213728,"pos":[4,3,7],"event":"move","dir":1},{"inventory":{"minecraft:mangrove_roots":12,"minecraft:stick":7,"minecraft:moss_carpet":5,"minecraft:mangrove_log":8},"fuel":3860,"chests":1,"dir":1,"event":"scan","ms":213796,"remaining":26,"blocks":{"minecraft:vine":7,"minecraft:moss_carpet":2,"minecraft:mangrove_log":1,"minecraft:mangrove_leaves":12,"minecraft:mangrove_roots":4},"pos":[4,3,7]},{"items":1,"dir":1,"drops":[{"y":0,"x":5,"item":"minecraft:apple","z":2,"count":1}],"ms":213982,"entities":{"minecraft:item":1},"event":"sense","pos":[4,3,7]},{"ms":213982,"dir":1,"pos":[4,3,7],"event":"early_pickup","reason":"Protect loose drops from despawn"},{"items":1,"dir":1,"drops":[{"y":0,"x":5,"item":"minecraft:apple","z":2,"count":1}],"ms":214040,"entities":{"minecraft:item":1},"event":"sense","pos":[4,3,7]},{"ms":214131,"pos":[4,3,7],"event":"turn","dir":2},{"ms":214614,"pos":[4,3,7],"event":"turn","dir":3},{"ms":215050,"pos":[5,3,7],"event":"move","dir":3},{"ms":215449,"pos":[5,3,7],"event":"turn","dir":2},{"ms":215875,"pos":[5,3,6],"event":"move","dir":2},{"ms":216261,"pos":[5,3,5],"event":"move","dir":2},{"ms":216680,"pos":[5,3,4],"event":"move","dir":2},{"ms":217080,"pos":[5,3,3],"event":"move","dir":2},{"ms":217474,"pos":[5,3,2],"event":"move","dir":2},{"ms":217876,"pos":[5,2,2],"event":"move","dir":2},{"ms":218282,"pos":[5,1,2],"event":"move","dir":2},{"ok":true,"before":{"minecraft:mangrove_roots":12,"minecraft:stick":7,"minecraft:moss_carpet":5,"minecraft:mangrove_log":8},"ms":218717,"dir":2,"target":{"y":0,"x":5,"item":"minecraft:apple","z":2,"count":1},"inventory":{"minecraft:mangrove_log":8,"minecraft:moss_carpet":5,"minecraft:stick":7,"minecraft:mangrove_roots":12,"minecraft:apple":1},"event":"suck","pos":[5,1,2]},{"items":0,"dir":2,"drops":{},"ms":219089,"entities":{},"event":"sense","pos":[5,1,2]},{"items":0,"dir":2,"drops":{},"ms":219693,"entities":{},"event":"sense","pos":[5,1,2]},{"inventory":{"minecraft:mangrove_log":8,"minecraft:moss_carpet":5,"minecraft:stick":7,"minecraft:mangrove_roots":12,"minecraft:apple":1},"fuel":3852,"chests":1,"dir":2,"event":"scan","ms":219753,"remaining":26,"blocks":{"minecraft:vine":7,"minecraft:moss_carpet":2,"minecraft:mangrove_log":1,"minecraft:mangrove_leaves":12,"minecraft:mangrove_roots":4},"pos":[5,1,2]},{"ms":219889,"pos":[5,1,2],"event":"turn","dir":1},{"ms":220299,"pos":[4,1,2],"event":"move","dir":1},{"ms":220704,"pos":[3,1,2],"event":"move","dir":1},{"ms":221178,"pos":[3,1,2],"event":"turn","dir":0},{"ms":221567,"pos":[3,1,3],"event":"move","dir":0},{"ms":222012,"pos":[3,1,4],"event":"move","dir":0},{"ms":222509,"dir":0,"target":[3,1,5],"block":"minecraft:vine","event":"dig","pos":[3,1,4]},{"ms":222991,"pos":[3,2,4],"event":"move","dir":0},{"ms":223481,"dir":0,"target":[3,2,5],"block":"minecraft:vine","event":"dig","pos":[3,2,4]},{"ms":223880,"pos":[3,3,4],"event":"move","dir":0},{"ms":224332,"dir":0,"target":[3,3,5],"block":"minecraft:vine","event":"dig","pos":[3,3,4]},{"ms":224794,"pos":[3,4,4],"event":"move","dir":0},{"ms":225264,"dir":0,"target":[3,4,5],"block":"minecraft:vine","event":"dig","pos":[3,4,4]},{"ms":225678,"pos":[3,5,4],"event":"move","dir":0},{"ms":226202,"dir":0,"target":[3,5,5],"block":"minecraft:vine","event":"dig","pos":[3,5,4]},{"ms":226593,"pos":[3,6,4],"event":"move","dir":0},{"ms":227052,"dir":0,"target":[3,6,5],"block":"minecraft:vine","event":"dig","pos":[3,6,4]},{"ms":227506,"pos":[3,7,4],"event":"move","dir":0},{"ms":228014,"dir":0,"target":[3,7,5],"block":"minecraft:vine","event":"dig","pos":[3,7,4]},{"ms":228505,"pos":[3,7,5],"event":"move","dir":0},{"ms":229179,"dir":0,"target":[3,7,6],"block":"minecraft:mangrove_leaves","event":"dig","pos":[3,7,5]},{"ms":229650,"pos":[3,7,6],"event":"move","dir":0},{"ms":230244,"dir":0,"target":[3,6,6],"block":"minecraft:mangrove_leaves","event":"dig","pos":[3,7,6]},{"ms":230679,"pos":[3,7,6],"event":"turn","dir":1},{"ms":231495,"dir":1,"target":[2,7,6],"block":"minecraft:mangrove_leaves","event":"dig","pos":[3,7,6]},{"ms":231931,"pos":[3,6,6],"event":"move","dir":1},{"ms":232416,"dir":1,"target":[2,6,6],"block":"minecraft:mangrove_leaves","event":"dig","pos":[3,6,6]},{"ms":232791,"pos":[2,6,6],"event":"move","dir":1},{"ms":233195,"pos":[2,6,6],"event":"turn","dir":0},{"ms":233798,"dir":0,"target":[2,6,7],"block":"minecraft:mangrove_leaves","event":"dig","pos":[2,6,6]},{"ms":234142,"pos":[2,6,6],"event":"turn","dir":1},{"ms":234550,"pos":[1,6,6],"event":"move","dir":1},{"inventory":{"minecraft:mangrove_log":8,"minecraft:moss_carpet":5,"minecraft:stick":7,"minecraft:mangrove_roots":12,"minecraft:apple":1},"fuel":3837,"chests":1,"dir":1,"event":"scan","ms":234612,"remaining":14,"blocks":{"minecraft:mangrove_roots":4,"minecraft:mangrove_log":1,"minecraft:moss_carpet":2,"minecraft:mangrove_leaves":7},"pos":[1,6,6]},{"items":0,"dir":1,"drops":{},"ms":234804,"entities":{},"event":"sense","pos":[1,6,6]},{"ms":235031,"dir":1,"target":[0,6,6],"block":"minecraft:mangrove_leaves","event":"dig","pos":[1,6,6]},{"ms":235506,"pos":[0,6,6],"event":"move","dir":1},{"ms":235935,"dir":1,"target":[0,5,6],"block":"minecraft:mangrove_leaves","event":"dig","pos":[0,6,6]},{"ms":236412,"pos":[0,6,6],"event":"turn","dir":0},{"ms":236851,"dir":0,"target":[0,6,7],"block":"minecraft:mangrove_leaves","event":"dig","pos":[0,6,6]},{"ms":237280,"pos":[0,5,6],"event":"move","dir":0},{"ms":238115,"dir":0,"target":[0,5,7],"block":"minecraft:mangrove_leaves","event":"dig","pos":[0,5,6]},{"ms":238563,"pos":[0,4,6],"event":"move","dir":0},{"ms":238978,"pos":[0,4,7],"event":"move","dir":0},{"ms":239420,"pos":[0,4,7],"event":"turn","dir":3},{"ms":240095,"dir":3,"target":[1,4,7],"block":"minecraft:mangrove_leaves","event":"dig","pos":[0,4,7]},{"ms":240917,"pos":[0,3,7],"event":"move","dir":3},{"ms":241417,"dir":3,"target":[1,3,7],"block":"minecraft:mangrove_leaves","event":"dig","pos":[0,3,7]},{"ms":241821,"pos":[0,2,7],"event":"move","dir":3},{"ms":242320,"pos":[0,2,7],"event":"turn","dir":0},{"ms":243048,"pos":[0,2,7],"event":"turn","dir":1},{"ms":243700,"pos":[-1,2,7],"event":"move","dir":1},{"ms":244430,"pos":[-1,2,7],"event":"turn","dir":0},{"ms":245032,"dir":0,"target":[-1,2,8],"block":"minecraft:moss_carpet","event":"dig","pos":[-1,2,7]},{"ms":245476,"pos":[-1,1,7],"event":"move","dir":0},{"ms":245927,"dir":0,"target":[-1,1,8],"block":"minecraft:mangrove_roots","event":"dig","pos":[-1,1,7]},{"ms":246400,"pos":[-1,1,8],"event":"move","dir":0},{"ms":246854,"pos":[-1,1,8],"event":"turn","dir":1},{"ms":247310,"dir":1,"target":[-2,1,8],"block":"minecraft:mangrove_roots","event":"dig","pos":[-1,1,8]},{"ms":247701,"pos":[-2,1,8],"event":"move","dir":1},{"ms":248178,"dir":1,"target":[-3,1,8],"block":"minecraft:mangrove_roots","event":"dig","pos":[-2,1,8]},{"ms":248573,"pos":[-2,2,8],"event":"move","dir":1},{"ms":249024,"pos":[-2,1,8],"event":"move","dir":1},{"ms":249424,"pos":[-2,0,8],"event":"move","dir":1},{"ms":249873,"dir":1,"target":[-3,0,8],"block":"minecraft:mangrove_roots","event":"dig","pos":[-2,0,8]},{"ms":250283,"pos":[-2,1,8],"event":"move","dir":1},{"ms":250694,"pos":[-2,2,8],"event":"move","dir":1},{"inventory":{"minecraft:mangrove_log":8,"minecraft:moss_carpet":7,"minecraft:stick":7,"minecraft:mangrove_roots":16,"minecraft:apple":1},"fuel":3822,"chests":1,"dir":1,"event":"scan","ms":250807,"remaining":2,"blocks":{"minecraft:mangrove_log":1,"minecraft:mangrove_leaves":1},"pos":[-2,2,8]},{"items":0,"dir":1,"drops":{},"ms":251278,"entities":{},"event":"sense","pos":[-2,2,8]},{"ms":251293,"pos":[-2,3,8],"event":"move","dir":1},{"ms":251713,"pos":[-2,4,8],"event":"move","dir":1},{"ms":252085,"pos":[-2,5,8],"event":"move","dir":1},{"ms":252499,"pos":[-2,6,8],"event":"move","dir":1},{"ms":253080,"pos":[-2,6,8],"event":"turn","dir":2},{"ms":253503,"pos":[-2,6,8],"event":"turn","dir":3},{"ms":254008,"pos":[-1,6,8],"event":"move","dir":3},{"ms":254834,"dir":3,"target":[0,6,8],"block":"minecraft:mangrove_log","event":"dig","pos":[-1,6,8]},{"ms":255320,"pos":[-1,7,8],"event":"move","dir":3},{"ms":255919,"pos":[-1,8,8],"event":"move","dir":3},{"ms":256302,"pos":[0,8,8],"event":"move","dir":3},{"ms":256738,"pos":[1,8,8],"event":"move","dir":3},{"ms":257126,"pos":[2,8,8],"event":"move","dir":3},{"ms":257564,"pos":[3,8,8],"event":"move","dir":3},{"ms":257942,"pos":[3,8,8],"event":"turn","dir":0},{"ms":258398,"dir":0,"target":[3,8,9],"block":"minecraft:mangrove_leaves","event":"dig","pos":[3,8,8]},{"inventory":{"minecraft:mangrove_log":9,"minecraft:moss_carpet":7,"minecraft:stick":7,"minecraft:mangrove_roots":16,"minecraft:apple":1},"fuel":3811,"chests":1,"dir":0,"event":"scan","ms":258489,"remaining":0,"blocks":{},"pos":[3,8,8]},{"items":0,"dir":0,"drops":{},"ms":258914,"entities":{},"event":"sense","pos":[3,8,8]},{"ms":258914,"arguments":{},"name":"pickup","dir":0,"event":"call","pos":[3,8,8]},{"items":0,"dir":0,"drops":{},"ms":258924,"entities":{},"event":"sense","pos":[3,8,8]},{"items":0,"dir":0,"drops":{},"ms":259527,"entities":{},"event":"sense","pos":[3,8,8]},{"ms":259528,"arguments":{},"name":"deposit","dir":0,"event":"call","pos":[3,8,8]},{"ms":259533,"pos":[3,8,8],"event":"turn","dir":1},{"ms":259953,"pos":[2,8,8],"event":"move","dir":1},{"ms":260555,"pos":[1,8,8],"event":"move","dir":1},{"ms":261014,"pos":[0,8,8],"event":"move","dir":1},{"ms":261441,"pos":[0,8,8],"event":"turn","dir":2},{"ms":262138,"pos":[0,8,7],"event":"move","dir":2},{"ms":262736,"pos":[0,8,6],"event":"move","dir":2},{"ms":263147,"pos":[0,8,5],"event":"move","dir":2},{"ms":263562,"pos":[0,8,4],"event":"move","dir":2},{"ms":263975,"pos":[0,8,3],"event":"move","dir":2},{"ms":264400,"pos":[0,8,2],"event":"move","dir":2},{"ms":264795,"pos":[0,8,1],"event":"move","dir":2},{"ms":265223,"pos":[0,7,1],"event":"move","dir":2},{"ms":265628,"pos":[0,6,1],"event":"move","dir":2},{"ms":266028,"pos":[0,5,1],"event":"move","dir":2},{"ms":266447,"pos":[0,4,1],"event":"move","dir":2},{"ms":266975,"pos":[0,3,1],"event":"move","dir":2},{"ms":267331,"pos":[0,2,1],"event":"move","dir":2},{"ms":267726,"pos":[0,1,1],"event":"move","dir":2},{"ms":268149,"pos":[0,0,1],"event":"move","dir":2},{"ms":268568,"pos":[0,0,0],"event":"move","dir":2},{"ms":268967,"pos":[0,0,0],"event":"turn","dir":3},{"ms":269365,"pos":[0,0,0],"event":"turn","dir":0},{"ms":269762,"dir":0,"items":{"minecraft:mangrove_log":9,"minecraft:moss_carpet":7,"minecraft:stick":7,"minecraft:mangrove_roots":16,"minecraft:apple":1},"event":"returned","pos":[0,0,0]},{"items":{"minecraft:mangrove_log":9,"minecraft:moss_carpet":7,"minecraft:stick":7,"minecraft:mangrove_roots":16,"minecraft:apple":1},"utc_ms":1798605623998,"dir":0,"event":"delivered","ms":271727,"delivery_ms":271727,"pos":[0,0,0]},{"inventory":{},"fuel":3792,"chests":1,"dir":0,"event":"scan","ms":272194,"remaining":0,"blocks":{},"pos":[0,0,0]},{"items":0,"dir":0,"drops":{},"ms":272383,"entities":{},"event":"sense","pos":[0,0,0]},{"initial":{"minecraft:vine":54,"minecraft:moss_carpet":7,"minecraft:mangrove_log":9,"minecraft:mangrove_propagule":3,"minecraft:mangrove_roots":16,"minecraft:mangrove_leaves":156},"fuel":3792,"event":"finish","dir":0,"ms":272384,"pos":[0,0,0],"delivery_ms":271727,"loose":0,"items":{"minecraft:mangrove_log":9,"minecraft:moss_carpet":7,"minecraft:stick":7,"minecraft:mangrove_roots":16,"minecraft:apple":1},"remaining":0,"setup_and_inference_ms":21186,"physical_ms":250541,"status":"PASS","turns":64,"dug":{"minecraft:mangrove_roots":16,"minecraft:moss_carpet":3,"minecraft:mangrove_propagule":1,"minecraft:mangrove_log":9,"minecraft:vine":17,"minecraft:mangrove_leaves":156},"moves":208}]}</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const {dock,blocks,events}=JSON.parse($("source").textContent);
+const missing="—";
+const total=obj=>Object.values(obj).reduce((n,x)=>n+x,0);
+const seconds=ms=>ms==null ? missing : (ms/1000).toFixed(3)+" s";
+const clock=ms=>String(Math.floor(ms/60000)).padStart(2,"0")+":"+((ms%60000)/1000).toFixed(3).padStart(6,"0");
+const nice=id=>id.replace(/^minecraft:/,"").replaceAll("_"," ");
+const set=(id,text)=>{$(id).textContent=text};
+const finish=events.find(e=>e.event==="finish");
+const delivery=events.find(e=>e.event==="delivered");
+const last=events.at(-1), end=last.ms;
+set("result", finish?.status==="PASS" ? "Turtle checks passed" : finish?.status==="FAIL" ? "Run failed" : "Partial log");
+if(finish?.status==="PASS") $("result").className="ok";
+set("delivery",seconds(delivery?.delivery_ms));
+set("setup",seconds(finish?.setup_and_inference_ms));
+set("work",seconds(finish?.physical_ms));
+set("delivered",delivery ? total(delivery.items) : missing);
+set("eventCount",events.length+" recorded events");
+set("origin","X, Y and Z are measured in blocks relative to the starting dock at world coordinates "+dock.join(", ")+". Y is height. The chest sits one block below the dock.");
+set("end",clock(end));
+$("seek").max=end;
+
+const colors={
+ mangrove_log:"#844629",mangrove_leaves:"#398559",mangrove_roots:"#ba8738",
+ muddy_mangrove_roots:"#725645",vine:"#5f961f",mangrove_propagule:"#228b92",moss_carpet:"#99a02f"
+};
+const color=id=>colors[id.split(":")[1]]||"#727c84";
+const initial={};
+for(const p of blocks) initial[p[3]]=(initial[p[3]]||0)+1;
+function legend(label,cl,c) {
+ const s=document.createElement("span"),mark=document.createElement("i");
+ mark.className="dot "+cl;
+ if(c) mark.style.setProperty("--color",c);
+ s.append(mark,document.createTextNode(label)); $("key").append(s);
+}
+for(const id of Object.keys(initial).sort()) legend(nice(id).replace(/^mangrove /,""),"",color(id));
+legend("Uncertain position","hollow");legend("Dock","dock");legend("Turtle path","route");
+const firstDrop=events.findIndex(e=>e.event==="sense"&&e.items>0);
+if(firstDrop>=0)legend("Loose items on reading","","#754eb8");
+function line(parent,tag,text){
+ const el=document.createElement(tag); el.textContent=text; parent.append(el);
+}
+const staged=Object.values(events.find(e=>e.event==="sense")?.drops||{}).find(d=>d.item==="minecraft:apple");
+if(staged){
+ $("control").hidden=false;
+ set("control","Pickup test · The first scan found a staged apple in block XYZ "+[staged.x,staged.y,staged.z].join(", ")+
+  (delivery?.items?.[staged.item]?". The delivered total includes that apple. It came from the test setup.":". It came from the test setup."));
+}
+const predictions=events.filter(e=>e.event==="prediction");
+const choice=predictions.find(e=>e.accepted)||predictions.at(-1);
+const bound=events.find(e=>e.event==="bound");
+const trace=$("predictions");
+set("modelCalls",predictions.length===1?"One inference at dock":predictions.length+" requests at dock");
+set("prompt",choice?"“"+choice.request+"”":"No request was logged.");
+const toolCount=bound?.schema?.split("\n").filter(Boolean).length-1;
+set("modelNote",(toolCount>0?"TACT received "+toolCount+" tool definitions and the request above. ":"")+
+  "Coordinates, inventory and subsequent sensor readings stayed with Lua.");
+if(bound){
+ line(trace,"p","Tool definitions · "+bound.schema_tokens+" tokens · Bound at "+clock(bound.ms)+
+  (bound.bind_ms!=null?" in "+seconds(bound.bind_ms):""));
+ line(trace,"pre",bound.schema);
+}
+for(const [i,e] of predictions.entries()){
+ const inputs=e.input_ids?.length,outputs=e.output_ids?.length;
+ line(trace,"p","Request "+(i+1)+" · "+(inputs??missing)+" tokens"+
+  (bound&&inputs?" · "+(inputs+bound.schema_tokens)+" input tokens including tools":""));
+ line(trace,"pre",e.request);
+ line(trace,"p","Raw output · "+(outputs??missing)+" generated tokens · "+(e.accepted?"Accepted":"Rejected")+
+  " at "+clock(e.ms)+" · "+seconds(e.inference_ms)+" for inference and validation");
+ line(trace,"pre",e.raw);
+ if(e.reason)line(trace,"p",e.reason);
+}
+if(predictions.length)line(trace,"p","The runner encodes the tool list and the request separately. Request counts include the <q> marker and newlines. Output counts exclude the end token. The turtle logs each request together with the result after validation. No per-token timestamps were recorded.");
+else line(trace,"p","No prediction was recorded.");
+if(finish?.reason) line($("predictions"),"p","Run stopped — "+finish.reason);
+
+const callNames={mine_tree:"Mining",pickup:"Collecting",deposit:"Returning"};
+const phases=[],stops=[];
+let phase="Preparing";
+events.forEach((e,i)=>{
+ let label;
+ if(e.event==="start") label="Start";
+ if(e.event==="bound"){phase="Tools bound";label="Tools"}
+ if(e.event==="prediction"){phase=e.accepted?"Plan accepted":"Plan rejected";label=e===choice?"Plan":("Attempt "+(predictions.indexOf(e)+1))}
+ if(i===firstDrop) label="First loose items";
+ if(e.event==="call"){ phase=callNames[e.name]||e.name; label=phase }
+ if(e.event==="early_pickup") phase="Early collection";
+ if(phase==="Early collection"&&e.event==="scan") phase="Mining";
+ if(e.event==="returned"){phase="Unloading";label="At chest"}
+ if(e.event==="delivered"){phase="Verifying";label="Delivered"}
+ if(e.event==="finish"){phase=e.status==="PASS"?"Complete":"Stopped";label="End"}
+ phases.push(phase);
+ if(label){
+   const button=document.createElement("button");
+   button.textContent=label;
+   button.onclick=()=>show(i,e.ms);
+   button.title=clock(e.ms);
+   $("jumps").append(button);
+   stops.push({button,i});
+ }
+});
+function state(index) {
+ const s={removed:new Set(),path:[[0,0,0]],digs:0,moves:0,turns:0,left:{...initial}};
+ for(let i=0;i<=index;i++){
+  const e=events[i];
+  if(e.event==="move"){s.path.push(e.pos);s.moves++}
+  if(e.event==="turn")s.turns++;
+  if(e.event==="dig"){
+   s.digs++;s.removed.add(e.target.join(","));
+   s.left[e.block]=Math.max(0,(s.left[e.block]||0)-1);
+  }
+  if(e.event==="scan"){s.left={...e.blocks};s.scan=e}
+  if(e.event==="sense")s.sense=e;
+  if(e.inventory)s.snapshot={ms:e.ms,items:e.inventory};
+  if(e.event==="returned")s.snapshot=e;
+  if(e.event==="delivered")s.transfer=e;
+ }
+ s.blocks=blocks.filter(p=>!s.removed.has(p.slice(0,3).join(",")));
+ s.candidates={};
+ for(const p of s.blocks)s.candidates[p[3]]=(s.candidates[p[3]]||0)+1;
+ s.other=Object.entries(s.candidates).reduce((n,[id,k])=>n+Math.max(0,k-(s.left[id]||0)),0);
+ return s;
+}
+function table(id,rows) {
+ const body=$(id);body.replaceChildren();
+ for(const [key,value] of rows){
+   const tr=document.createElement("tr");line(tr,"th",key);line(tr,"td",value);body.append(tr);
+ }
+}
+const dropPositions=e=>Object.values(e.drops||{}).map(d=>[d.x,d.y,d.z]);
+const all=blocks.concat(events.map(e=>e.pos),events.flatMap(dropPositions),[[0,0,0]]);
+const axis=i=>all.map(p=>p[i]);
+const x0=Math.min(...axis(0))-1,x1=Math.max(...axis(0))+1,z1=Math.max(...axis(2))+1;
+const y0=Math.min(...axis(1)),y1=Math.max(...axis(1))+1;
+const project=([x,y,z])=>[.84*x+.58*z,.34*x-.49*z-y];
+const corners=[];
+for(const x of [x0,x1])for(const z of [0,z1])corners.push(project([x,y0,z]));
+const projected=all.map(project).concat(corners,[project([x0,y1,0])]);
+const u0=Math.min(...projected.map(p=>p[0])),u1=Math.max(...projected.map(p=>p[0]));
+const v0=Math.min(...projected.map(p=>p[1])),v1=Math.max(...projected.map(p=>p[1]));
+
+function draw(s,e){
+ const canvas=$("chart"),w=canvas.clientWidth,h=canvas.clientHeight,ratio=window.devicePixelRatio||1;
+ canvas.width=Math.round(w*ratio);canvas.height=Math.round(h*ratio);
+ const g=canvas.getContext("2d");g.scale(ratio,ratio);
+ const unit=Math.min((w-68)/(u1-u0),(h-48)/(v1-v0));
+ const radius=Math.min(10,Math.max(3,.31*unit));
+ const screen=p=>{
+   const [u,v]=project(p);
+   return [w/2+(u-(u0+u1)/2)*unit,h/2+(v-(v0+v1)/2)*unit];
+ };
+ function stroke(points,c,width){
+  g.beginPath();g.moveTo(...screen(points[0]));
+  for(let i=1;i<points.length;i++)g.lineTo(...screen(points[i]));
+  g.strokeStyle=c;g.lineWidth=width;g.lineJoin="round";g.stroke();
+ }
+ function dot(p,r,bg,fg,width){
+  g.beginPath();g.arc(...screen(p),r,0,2*Math.PI);
+  g.fillStyle=bg;g.fill();g.strokeStyle=fg;g.lineWidth=width;g.stroke();
+ }
+ for(let x=x0;x<=x1;x++)stroke([[x,0,0],[x,0,z1]],"#d9e3e1",1);
+ for(let z=0;z<=z1;z++)stroke([[x0,0,z],[x1,0,z]],"#d9e3e1",1);
+ g.font="bold 12px system-ui";g.fillStyle="#50636a";
+ for(const [letter,p,dx,dy] of [["+X",[x1,0,0],4,15],["+Y",[x0,y1,0],-6,-7],["+Z",[x0,0,z1],4,-6]]){
+   stroke([[x0,0,0],p],"#afbfba",1.4);
+   const [u,v]=screen(p);g.fillText(letter,u+dx,v+dy);
+ }
+ const order=p=>p[0]*.58-p[2]*.84+p[1]*.6;
+ const sorted=s.blocks.filter(p=>s.left[p[3]]>0).sort((a,b)=>order(a)-order(b));
+ for(const p of sorted) {
+  const id=p[3],uncertain=s.left[id]<s.candidates[id];
+  dot(p,radius,uncertain?"#ffffffcc":color(id)+"de",uncertain?color(id):"#ffffff",uncertain?1.6:1);
+ }
+ const [u,v]=screen([0,0,0]);
+ g.fillStyle="#172c35";g.fillRect(u-9,v-9,18,18);
+ stroke(s.path,"#fff9",4.7);stroke(s.path,"#c63f19ce",2.2);
+ for(const p of dropPositions(e))dot(p,5.5,"#754eb8","white",1.7);
+ if(e.event==="dig")dot(e.target,radius+2,"#ffffffaa","#c63f19",1.8);
+ dot(e.pos,6.5,"#c63f19","white",2);
+ canvas.setAttribute("aria-label",s.digs+" digs, "+s.moves+" moves. Turtle at "+e.pos.join(", ")+". "+s.other+" other blocks missing from surveys.");
+}
+let current=0;
+function show(i,t){
+ current=i;const e=events[i],s=state(i);
+ const observed=choice&&i>=events.indexOf(choice);
+ let plan="";
+ if(observed&&choice.accepted){
+  try {plan=JSON.parse(choice.raw).map(call=>call.name).join(" → ")} catch {plan=choice.raw}
+ }
+ set("plan",plan);
+ set("modelStatus",!choice?"No result logged.":observed?
+   (choice.accepted?"Plan accepted at ":"Plan rejected at ")+clock(choice.ms)+".":
+   "Run summary shown above. The result is logged at "+clock(choice.ms)+".");
+ for(const [reading,n,value,at] of [[s.scan,s.scan?.remaining,"seenBlocks","blockAt"],
+  [s.sense,s.sense?.items,"seenLoose","looseAt"],
+  [s.snapshot,s.snapshot&&total(s.snapshot.items),"seenBag","bagAt"]]){
+   set(value,reading?n:missing);set(at,reading?clock(reading.ms):"Pending");
+ }
+ set("location","XYZ "+e.pos.join(", ")+" · "+s.moves+" moves · "+s.digs+" digs");
+ $("seek").value=t;
+ $("seek").setAttribute("aria-valuetext",clock(t));
+ $("back").disabled=i===0;$("next").disabled=i===events.length-1;
+ set("elapsed",clock(t));set("phase",phases[i]);
+ set("activity",e.event==="dig"?"Dug "+nice(e.block)+" at "+e.target.join(", "):
+  e.event==="sense"?e.items+" loose items on entity scan":
+  e.event==="suck"?(e.ok?"Collected from ":"Pickup failed at ")+[e.target.x,e.target.y,e.target.z].join(", "):
+  e.event==="call"?"Called "+e.name:("Event "+(i+1)+" · "+e.event.replaceAll("_"," ")));
+ for(let k=0;k<stops.length;k++){
+   const a=stops[k];a.button.setAttribute("aria-current",a.i<=i&&(!stops[k+1]||stops[k+1].i>i));
+ }
+ set("coords","XYZ  "+e.pos.join(", "));
+ set("pose","Facing "+["south","west","north","east"][e.dir]+(s.scan?" · Fuel at "+clock(s.scan.ms)+"  "+s.scan.fuel:""));
+ for(const k of ["digs","moves","turns"])set(k,s[k]);
+ const measured=(e,n)=>e?n+" · "+clock(e.ms):missing;
+ table("readings",[
+   ["Starting blocks",blocks.length],
+   ["Last block scan",measured(s.scan,s.scan?.remaining)],
+   ["Other losses",s.scan?s.other:missing],
+   ["Loose items",measured(s.sense,s.sense?.items)]
+ ]);
+ set("ambiguity",s.other?"Other losses count blocks absent at a scan without a matching dig.":"Readings update at each sensor check.");
+ const cargo=s.transfer||s.snapshot;
+ set("cargoTitle",s.transfer?"Transferred to chest":"Turtle inventory");
+ set("cargoTime",cargo?clock(cargo.ms):missing);
+ const rows=cargo?Object.entries(cargo.items).sort((a,b)=>b[1]-a[1]).map(([id,n])=>[staged&&id==="minecraft:apple"?"apple (staged)":nice(id),n]):[];
+ if(cargo)rows.push(["Total items",total(cargo.items)]);
+ table("cargo",rows);
+ set("cargoNote",s.transfer?(s.snapshot.ms>=s.transfer.ms?"Final inventory · "+total(s.snapshot.items)+" items":"Transfer logged"):
+  cargo?"Latest inventory snapshot":"Awaiting first inventory reading");
+ draw(s,e);
+}
+$("seek").oninput=()=>{
+ const t=Number($("seek").value);
+ const i=events.findLastIndex(e=>e.ms<=t);
+ show(Math.max(0,i),t);
+};
+$("back").onclick=()=>show(current-1,events[current-1].ms);
+$("next").onclick=()=>show(current+1,events[current+1].ms);
+window.addEventListener("resize",()=>draw(state(current),events[current]));
+show(choice?events.indexOf(choice):0,choice?.ms??0);
+</script></body></html>

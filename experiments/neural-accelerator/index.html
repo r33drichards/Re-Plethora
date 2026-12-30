@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TurtleBench • Review notebook</title>
+<style>
+:root{color-scheme:light;--ink:#182e32;--muted:#456264;--line:#cddad5;--accent:#00634e}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#f6f7f2;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1080px;margin:auto;padding:36px 26px 56px}nav,footer,.label,.num{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:.06em}
+nav,footer{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}nav{padding-bottom:22px;border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:12px}.logo svg{width:32px;height:32px}
+header{display:grid;grid-template-columns:1.42fr 1fr;gap:32px;margin:46px 0 32px;align-items:center}
+h1{font-size:clamp(40px,5vw,64px);line-height:1.04;letter-spacing:-.055em;margin:0 0 18px;font-weight:720}p{color:var(--muted);margin:0;max-width:62ch}
+a{color:var(--accent);text-underline-offset:3px}a:focus-visible{outline:3px solid #cf7200;outline-offset:4px}
+.chart{background:#133839;color:#f1fff8;border-radius:12px;padding:24px 26px}.chart .label{color:#a2d9c6}.bar{margin:16px 0 3px;display:flex;justify-content:space-between;font-size:14px}
+b{font-variant-numeric:tabular-nums}.track{background:#2c5152;height:7px;border-radius:4px;overflow:hidden}.track i{background:#88e3af;display:block;height:100%}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:40px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:10px;padding:22px;gap:11px;text-decoration:none;background:white;color:var(--ink)}
+.card:hover{border-color:#308367;background:#f6fffb}.num{color:var(--accent)}.card strong{font-size:22px;letter-spacing:-.025em}.card p{font-size:15px}.cta{margin-top:auto;padding-top:14px;color:var(--accent);font-weight:650}
+section{margin:36px 0}h2{letter-spacing:-.03em;font-size:25px;margin:0 0 6px}.rows{margin-top:18px}
+.row{display:grid;grid-template-columns:1fr 1.45fr 18px;gap:12px;align-items:center;color:var(--ink);border-top:1px solid var(--line);padding:14px 0;text-decoration:none}
+.row:hover b{text-decoration:underline}.row span{color:var(--muted);font-size:15px}.row b,.row em{color:var(--accent)}footer{border-top:1px solid var(--line);padding-top:20px;color:var(--muted)}
+@media(max-width:760px){main{padding:20px 18px}header,.grid{grid-template-columns:1fr;gap:16px}header{margin-top:32px}.row{grid-template-columns:1fr 18px;gap:4px}.row span{grid-area:2/1}.row em{grid-area:1/2}.card{gap:7px}.cta{padding-top:4px}}
+</style>
+<main>
+<nav><div class="logo"><svg viewBox="0 0 32 32" aria-hidden="true" fill="#146c58"><path d="M6 4h20v5h4v14h-4v5H6v-5H2V9h4z"/><path fill="#f6f7f2" d="M8 9h16v11H8z"/><path d="M11 12h3v5h-3zM18 12h3v5h-3z"/><path fill="#80e3b5" d="M12 23h8v2h-8z"/></svg>TURTLEBENCH &nbsp;/&nbsp; REVIEW NOTEBOOK</div><span>MINECRAFT 1.21.1 · CC:TWEAKED 1.123.0</span></nav>
+<header>
+<div><h1>What did the turtle learn?</h1>
+<p>Follow one command from the model’s sensor readings to the change in the Minecraft world. Start with the fuel detour, inspect the training examples or compare the failures across tasks.</p></div>
+<div class="chart"><div class="label">MINE &amp; REFUEL / LUA START TO STOP</div>
+<div class="bar">Original sensor <b>36.879 s</b></div><div class="track"><i style="width:100%;background:#a3b8b6"></i></div>
+<div class="bar">Batched sensor <b>24.532 s</b></div><div class="track"><i style="width:66.52%"></i></div>
+<div class="bar">Batched in Harbor <b>24.065 s</b></div><div class="track"><i style="width:65.25%"></i></div>
+</div></header>
+<div class="grid">
+<a class="card" href="turtlebench/report/index.html"><span class="num">01 &nbsp; / &nbsp; REAL MINECRAFT</span><strong>Live evaluations</strong><p>Inspect the fuel and beacon trials step by step. Filter all the tasks by outcome and see each action sequence.</p><span class="cta">Open results →</span></a>
+<a class="card" href="turtlebench/training.html"><span class="num">02 &nbsp; / &nbsp; FINE-TUNING</span><strong>Training examples</strong><p>Explore the instructions, starting worlds and teacher commands behind each action model.</p><span class="cta">Browse the corpus →</span></a>
+<a class="card" href="turtlebench/results/view.html"><span class="num">03 &nbsp; / &nbsp; EARLIER RUNS</span><strong>Model comparisons</strong><p>Compare the frozen decoder and trained heads. These historical results include simulated trials and separate live replays.</p><span class="cta">Compare models →</span></a>
+</div>
+<section>
+<h2>The mangrove experiments</h2><p>The Lua planner completed the harvest. The original language model struggled to issue valid primitive calls. These replays show both outcomes.</p>
+<div class="rows">
+<a class="row" href="evidence/telemetry.html"><b>Harvest and delivery</b><span>Follow the planner from the chest to the tree and back.</span><em>→</em></a>
+<a class="row" href="evidence/with-drop/telemetry.html"><b>Loose item pickup</b><span>Check what happens when an item is already on the ground.</span><em>→</em></a>
+<a class="row" href="evidence/traced/telemetry.html"><b>Recorded turtle commands</b><span>Review the repeat with individual calls and world changes.</span><em>→</em></a>
+<a class="row" href="evidence/comparison/index.html"><b>Prompt comparison</b><span>Compare the model’s inputs and outputs across prompt formats.</span><em>→</em></a>
+<a class="row" href="evidence/primitive/index.html"><b>Primitive calls</b><span>Read raw observations and the rejected tool calls.</span><em>→</em></a>
+<a class="row" href="evidence/compact/index.html"><b>Compact commands</b><span>See how shortening the input changed the predictions.</span><em>→</em></a>
+</div></section>
+<footer><span>OFFLINE REVIEW · NO SERVER REQUIRED</span><span>TACT / HARBOR / FABRIC GAMETEST</span></footer>
+</main></html>
