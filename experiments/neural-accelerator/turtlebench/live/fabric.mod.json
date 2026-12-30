@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"turtlebench","version":"1.0.0","name":"TurtleBench GameTest","environment":"server","entrypoints":{"fabric-gametest":["dev.crabcraft.bench.LiveBench"]},"depends":{"neuralaccelerator":"*","fabric-gametest-api-v1":"*"}}

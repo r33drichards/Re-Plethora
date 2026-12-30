@@ -1,0 +1,29 @@
+{
+  "policy": "beacon sensor-only MLP",
+  "demonstration_worlds": 108,
+  "decisions": 3156,
+  "unique_feature_label_pairs": 156,
+  "correct_training_pairs": 156,
+  "seed": 811,
+  "architecture": [
+    72,
+    48,
+    20
+  ],
+  "epochs": 160,
+  "training_headings": [
+    "west",
+    "south",
+    "east"
+  ],
+  "preplaced_counts": [
+    1,
+    2
+  ],
+  "training_materials": [
+    "gold_block",
+    "emerald_block",
+    "diamond_block"
+  ],
+  "sha256": "e48e323ab052bb7efd25c704f6fca87df770be2a3ef5ff26a2d47fd604c00cdb"
+}

@@ -1,0 +1,310 @@
+{
+  "seed": 1256,
+  "architecture": "Frozen 512-wide TACT encoder mean pooled, centered and normalized, typed sensors, 128 and 80 ReLU units, 20 actions",
+  "features": 146,
+  "train_episodes": 612,
+  "teacher_steps": 2806,
+  "examples": 5612,
+  "dev_episodes": 136,
+  "dev_steps": 578,
+  "class_counts": {
+    "dig": 1184,
+    "forward": 1256,
+    "back": 300,
+    "select2": 94,
+    "suckDown": 58,
+    "refuel": 94,
+    "select1": 58,
+    "stop": 1224,
+    "place": 288,
+    "up": 288,
+    "placeDown": 288,
+    "dropDown": 252,
+    "down": 72,
+    "suck": 72,
+    "drop": 36,
+    "turnRight": 24,
+    "turnLeft": 24
+  },
+  "parameters": 96292,
+  "selected_by": "most complete dev episodes, latest epoch breaks ties",
+  "selected": {
+    "epoch": 45,
+    "train_correct": 5612,
+    "dev_correct": 578,
+    "dev_solved": 136
+  },
+  "dev_failures": [],
+  "history": [
+    {
+      "epoch": 1,
+      "train_correct": 4209,
+      "dev_correct": 432,
+      "dev_solved": 42
+    },
+    {
+      "epoch": 2,
+      "train_correct": 5414,
+      "dev_correct": 556,
+      "dev_solved": 114
+    },
+    {
+      "epoch": 3,
+      "train_correct": 5579,
+      "dev_correct": 575,
+      "dev_solved": 133
+    },
+    {
+      "epoch": 4,
+      "train_correct": 5582,
+      "dev_correct": 575,
+      "dev_solved": 133
+    },
+    {
+      "epoch": 5,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 6,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 7,
+      "train_correct": 5576,
+      "dev_correct": 574,
+      "dev_solved": 132
+    },
+    {
+      "epoch": 8,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 9,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 10,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 11,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 12,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 13,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 14,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 15,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 16,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 17,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 18,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 19,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 20,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 21,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 22,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 23,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 24,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 25,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 26,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 27,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 28,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 29,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 30,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 31,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 32,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 33,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 34,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 35,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 36,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 37,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 38,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 39,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 40,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 41,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 42,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 43,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 44,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 45,
+      "train_correct": 5612,
+      "dev_correct": 578,
+      "dev_solved": 136
+    }
+  ]
+}

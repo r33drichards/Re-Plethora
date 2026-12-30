@@ -1,0 +1,337 @@
+{
+  "runtime": "Standalone Cobalt 0.7.3 vs adapter.Policy (PyTorch CPU)",
+  "method": "Same cached TACT instruction means, teacher-forced train observations and eight fuel variations. Checks numerical portability only. No in-game inference or independent task evaluation.",
+  "cached_goal_vectors": 13,
+  "observations_per_variant": 120,
+  "exact_commands": 240,
+  "boundary_fuel": [
+    0,
+    3,
+    4,
+    5,
+    6,
+    12,
+    39,
+    40
+  ],
+  "adapter_sha256": "e0ba9b4416c6aa08c185c0be94062778d61d0a40fa2c26f4bac58aba45b22079",
+  "goal_cache_sha256": "a06d17ea80d7077a74ee8a9d7713c713580d8b7e045c648ae5bee73380d35240",
+  "variants": {
+    "fixed": {
+      "exact_commands": 120,
+      "matching_sensor_values": 17520,
+      "max_probability_error": 1.1138602021842914e-06,
+      "max_logit_error": 1.6718177342056606e-05,
+      "outputs": {
+        "train-fuel-return-00": [
+          "dig",
+          "forward",
+          "back",
+          "back",
+          "back",
+          "select2",
+          "suckDown",
+          "refuel",
+          "select1",
+          "forward",
+          "forward",
+          "forward",
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "stop"
+        ],
+        "train-fuel-return-01": [
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "stop"
+        ],
+        "train-fuel-return-03": [
+          "dig",
+          "forward",
+          "back",
+          "back",
+          "back",
+          "back",
+          "back",
+          "back",
+          "select2",
+          "suckDown",
+          "refuel",
+          "select1",
+          "forward",
+          "forward",
+          "forward",
+          "forward",
+          "forward",
+          "forward",
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "stop"
+        ],
+        "train-beacon-04": [
+          "turnLeft",
+          "forward",
+          "forward",
+          "stop"
+        ],
+        "train-timber-04": [
+          "dig",
+          "up",
+          "dig",
+          "up",
+          "dig",
+          "down",
+          "down",
+          "dropDown",
+          "stop"
+        ],
+        "train-wheat-00": [
+          "dig",
+          "place",
+          "stop"
+        ],
+        "train-carrots-01": [
+          "stop"
+        ],
+        "train-sort-01": [
+          "select2",
+          "dropDown",
+          "stop"
+        ],
+        "train-pickup-03": [
+          "suck",
+          "dropDown",
+          "stop"
+        ],
+        "train-ore-03": [
+          "dig",
+          "stop"
+        ],
+        "train-repair-01": [
+          "dig",
+          "place",
+          "stop"
+        ],
+        "train-bridge-02": [
+          "placeDown",
+          "forward",
+          "placeDown",
+          "stop"
+        ],
+        "train-fuel-00": [
+          "refuel",
+          "stop"
+        ],
+        "train-stairs-02": [
+          "placeDown",
+          "up",
+          "forward",
+          "placeDown",
+          "stop"
+        ],
+        "fuel-boundaries": [
+          "back",
+          "back",
+          "back",
+          "dig",
+          "dig",
+          "dig",
+          "dig",
+          "dig"
+        ]
+      }
+    },
+    "reserve": {
+      "exact_commands": 120,
+      "matching_sensor_values": 17520,
+      "max_probability_error": 9.583242088773147e-08,
+      "max_logit_error": 1.6718177342056606e-05,
+      "outputs": {
+        "train-fuel-return-00": [
+          "dig",
+          "forward",
+          "back",
+          "back",
+          "back",
+          "select2",
+          "suckDown",
+          "refuel",
+          "select1",
+          "forward",
+          "forward",
+          "forward",
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "stop"
+        ],
+        "train-fuel-return-01": [
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "stop"
+        ],
+        "train-fuel-return-03": [
+          "dig",
+          "forward",
+          "back",
+          "back",
+          "back",
+          "back",
+          "back",
+          "back",
+          "select2",
+          "suckDown",
+          "refuel",
+          "select1",
+          "forward",
+          "forward",
+          "forward",
+          "forward",
+          "forward",
+          "forward",
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "dig",
+          "forward",
+          "stop"
+        ],
+        "train-beacon-04": [
+          "turnLeft",
+          "forward",
+          "forward",
+          "stop"
+        ],
+        "train-timber-04": [
+          "dig",
+          "up",
+          "dig",
+          "up",
+          "dig",
+          "down",
+          "down",
+          "dropDown",
+          "stop"
+        ],
+        "train-wheat-00": [
+          "dig",
+          "place",
+          "stop"
+        ],
+        "train-carrots-01": [
+          "stop"
+        ],
+        "train-sort-01": [
+          "select2",
+          "dropDown",
+          "stop"
+        ],
+        "train-pickup-03": [
+          "suck",
+          "dropDown",
+          "stop"
+        ],
+        "train-ore-03": [
+          "dig",
+          "stop"
+        ],
+        "train-repair-01": [
+          "dig",
+          "place",
+          "stop"
+        ],
+        "train-bridge-02": [
+          "placeDown",
+          "forward",
+          "placeDown",
+          "stop"
+        ],
+        "train-fuel-00": [
+          "refuel",
+          "stop"
+        ],
+        "train-stairs-02": [
+          "placeDown",
+          "up",
+          "forward",
+          "placeDown",
+          "stop"
+        ],
+        "fuel-boundaries": [
+          "back",
+          "back",
+          "back",
+          "dig",
+          "dig",
+          "dig",
+          "dig",
+          "dig"
+        ]
+      }
+    }
+  }
+}

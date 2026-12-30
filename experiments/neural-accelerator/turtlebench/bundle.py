@@ -1,0 +1,50 @@
+"""Package committed project files plus the pinned TACT runtime, or just the verified disk."""
+from pathlib import Path
+from hashlib import sha256
+from zipfile import ZipFile, ZIP_DEFLATED
+import json, subprocess, sys
+
+ROOT=Path(__file__).resolve().parents[1]
+TB=ROOT/'turtlebench'
+OUTPUT=Path(sys.argv[1]).resolve() if len(sys.argv)>1 else ROOT.parent
+OUTPUT.mkdir(parents=True,exist_ok=True)
+def write(dest,files):
+    with ZipFile(dest,'w',compression=ZIP_DEFLATED,compresslevel=6) as out:
+        for name,source in sorted(files.items()):
+            if isinstance(source,bytes):out.writestr(name,source)
+            else:out.write(source,name)
+    with ZipFile(dest) as check:
+        assert check.testzip() is None
+        assert len(check.namelist())==len(set(check.namelist()))==len(files)
+    print(dest.name,len(files),dest.stat().st_size,flush=True)
+    return sha256(dest.read_bytes()).hexdigest()+'  '+dest.name+'\n'
+
+def main():
+    files=subprocess.check_output(['git','ls-files','-z'],cwd=ROOT).decode().split('\0')
+    project={f'neural-accelerator/{f}':ROOT/f for f in files if f}
+    assert 'neural-accelerator/turtlebench/onboard/evidence-final/summary.json' in project
+    upstream=ROOT/'upstream/TACT'
+    for f in [upstream/'LICENSE',*sorted((upstream/'tact').glob('*.py')),*sorted((upstream/'docs/model').glob('*'))]:
+        project['neural-accelerator/'+str(f.relative_to(ROOT))]=f
+    for file,expected in json.loads((TB/'engine-check.json').read_text())['sha256'].items():
+        assert sha256((ROOT/file).read_bytes()).hexdigest()==expected,file
+    project['neural-accelerator/START-HERE.md']=b'# TurtleBench\n\nOpen [the review notebook](index.html) or read the [Minecraft report](turtlebench/REAL-MINECRAFT.md) or [explore raw decisions](turtlebench/report/index.html). For historical comparisons, open [the interactive run explorer](turtlebench/results/view.html) or read the [results](turtlebench/REPORT.md). The [setup guide](turtlebench/README.md) covers training, Harbor and real Minecraft. Earlier mangrove experiments are documented separately in the project root.\n'
+    checksums=write(OUTPUT/'TACT-TurtleBench.zip',project)
+    review={f.removeprefix('neural-accelerator/'):v for f,v in project.items() if f.endswith('.html')}
+    assert len(review) == 10 and 'index.html' in review
+    checksums+=write(OUTPUT/'TACT-Review.zip',review)
+    disk={f'model/{p.name}':p for p in (ROOT/'floppy/model').iterdir() if p.is_file()}
+    folder=TB/'portable'
+    disk.update({'tact.lua':ROOT/'floppy/tact.lua','goal.txt':(TB/'onboard/terse-goal.txt').read_bytes().rstrip(b'\r\n'),
+        'adapter.f32':folder/'calibrated.f32','adapter.lua':folder/'adapter.lua'})
+    for r in json.loads((TB/'onboard/evidence-final/payload.json').read_text()):
+        source=disk[r['path']]
+        payload=source if isinstance(source,bytes) else source.read_bytes()
+        assert sha256(payload).hexdigest()==r['sha256'],r['path']
+    disk.update({'adapter.json':folder/'calibrated.json','fuel-return.json':folder/'fuel-return.json','recommend.lua':folder/'recommend.lua',
+        'README.md':(folder/'README.md').read_text().split('## Reproduce the port check')[0].encode()})
+    assert sum(len(x) if isinstance(x,bytes) else x.stat().st_size for x in disk.values())<8388608
+    checksums+=write(OUTPUT/'TACT-turtle-floppy.zip',disk)
+    (OUTPUT/'TACT-TurtleBench-SHA256.txt').write_text(checksums)
+    print(checksums,end='')
+if __name__=='__main__':main()

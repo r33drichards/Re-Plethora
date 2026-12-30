@@ -1,0 +1,52 @@
+{
+  "parent": "robust.npz",
+  "seed": 712,
+  "replay": 936,
+  "new": 80,
+  "examples": 34992,
+  "teacher_steps": 5832,
+  "parameters": 96292,
+  "history": [
+    {
+      "epoch": 1,
+      "correct": 34992
+    },
+    {
+      "epoch": 2,
+      "correct": 34992
+    },
+    {
+      "epoch": 3,
+      "correct": 34992
+    },
+    {
+      "epoch": 4,
+      "correct": 34992
+    },
+    {
+      "epoch": 5,
+      "correct": 34992
+    },
+    {
+      "epoch": 6,
+      "correct": 34992
+    },
+    {
+      "epoch": 7,
+      "correct": 34992
+    },
+    {
+      "epoch": 8,
+      "correct": 34992
+    },
+    {
+      "epoch": 9,
+      "correct": 34992
+    },
+    {
+      "epoch": 10,
+      "correct": 34992
+    }
+  ],
+  "selected_by": "fixed ten epochs"
+}
