@@ -1,6 +1,6 @@
 # TACT on a ComputerCraft turtle
 
-Open [index.html](index.html) in a browser after downloading this folder. It is the starting point for thirteen offline pages, including the [full V4 continuation comparison](turtlebench/generalization/full/index.html), the [held-out validation curves](turtlebench/generalization/index.html), the [training browser](turtlebench/training.html) and [Minecraft results](turtlebench/unified_review/index.html). GitHub shows HTML source in its file viewer. Run the commands below from the directory containing this README.
+Open [index.html](index.html) in a browser after downloading this folder. It is the starting point for fourteen offline pages, including the [480-goal Minecraft challenge](turtlebench/contrast/index.html), the [full V4 continuation comparison](turtlebench/generalization/full/index.html), the [held-out validation curves](turtlebench/generalization/index.html), the [training browser](turtlebench/training.html) and [Minecraft results](turtlebench/unified_review/index.html). GitHub shows HTML source in its file viewer. Run the commands below from the directory containing this README.
 
 [Live Minecraft results](turtlebench/UNIFIED.md) · [Explore raw decisions](turtlebench/unified_review/index.html) · [Run the live suite](turtlebench/README.md#run-all-harbor-tasks-in-minecraft)
 

@@ -1,0 +1,58 @@
+{
+    "schema_version": 1,
+    "id": "ffdf9b0b-fa87-4421-9035-a3f56bc32aee",
+    "started_at": "2026-12-30T12:46:35.253697",
+    "updated_at": "2026-12-30T13:08:31.804985",
+    "finished_at": "2026-12-30T13:08:31.804985",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "turtlebench-contrast__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "both": 0.075,
+                        "reference": 1.0,
+                        "v4": 0.08333333333333333,
+                        "wording": 0.075
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "both": {
+                        "0.075": [
+                            "generalization__QhXKRJ6"
+                        ]
+                    },
+                    "reference": {
+                        "1.0": [
+                            "generalization__QhXKRJ6"
+                        ]
+                    },
+                    "v4": {
+                        "0.08333333333333333": [
+                            "generalization__QhXKRJ6"
+                        ]
+                    },
+                    "wording": {
+                        "0.075": [
+                            "generalization__QhXKRJ6"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}
