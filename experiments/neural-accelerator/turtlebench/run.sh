@@ -47,3 +47,5 @@ bash turtlebench/mc_harbor/unified.sh "$name"
 bash turtlebench/json_harbor/run.sh "$json"
 bash turtlebench/sft_harbor/run.sh "$sft"
 python -B -m turtlebench.compare --decision "$name" --json "$json" --sft "$sft"
+python -B turtlebench/unified_review/build.py --decision "$name" --json "$json" --sft "$sft" \
+    --out "turtlebench/json_harbor/results/$json/review.html"

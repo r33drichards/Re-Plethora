@@ -1,30 +1,30 @@
 # TurtleBench
 
-[Live Minecraft results](REAL-MINECRAFT.md) · [Explore raw decisions](report/index.html) · [Run the live suite](README.md#run-all-harbor-tasks-in-minecraft)
+[V4 general model](UNIFIED.md) · [Minecraft decisions](unified_review/index.html) · [Training examples](training.html) · [Run the suite](#run-all-harbor-tasks-in-minecraft)
 
-[Read the results](REPORT.md) · [Explore the recorded actions](results/view.html) · [Inspect the public source catalog](research/README.md)
+TurtleBench fits one next-action classifier on top of the frozen TACT instruction encoder. The default V4 evaluation uses the same model for all 319 distinct Harbor tasks, including beacon construction, on CC:Tweaked turtles in disposable Minecraft Java 1.21.1 worlds. Two JSON models face the same tasks. The [comparison](UNIFIED.md) covers the frozen TACT decoder and a supervised JSON head that shares V4’s state.
 
-TurtleBench trains a next-action classifier on top of the frozen TACT instruction encoder. It tests the classifier in Harbor and on real CC:Tweaked turtles in disposable Minecraft Java 1.21.1 worlds. The offline HTML includes all the recorded policy runs. Use **Compare models** for the last two rounds, **Autonomous turtle** for onboard inference and **Host-assisted** for the live Python controller.
+## Use the general checkpoint
 
-Review the [training data](training_data/README.md) or [filter examples](training.html). The [live review](report/index.html) includes Minecraft coverage. The earlier model comparison includes the original simulated benchmarks.
+The [Python inference code](unified.py) loads [unified.npz](models/unified.npz). The [Lua adapter](unified_port/adapter.lua) loads the [float32 export](unified_port/adapter.f32) on a CC turtle. Each forward pass takes a 512-value instruction vector and 197 observation features and scores 20 primitive labels. There is no task ID, reference route or specialist selection in that interface.
 
-## Quick start with the final policy
+The V4 floppy contains the exact files from the autonomous mining run. It has no automatic startup script. Its recorded goal is a mining instruction. The [onboard controller](unified_port/startup.lua) includes a mining-specific safety guard. The [full general evaluation](mc_harbor/v4_agent.py) runs inference on the host and executes the primitive decisions in Minecraft, including the beacon placements.
 
-The recommended model for this experiment is V3 with the reserve comparison enabled. Its [PyTorch weights](models/calibrated.npz) and [Lua weights](portable/calibrated.f32) have the same parameters. The deployment ZIP already names the preferred weights `adapter.f32`. The source tree preserves V1 as `portable/adapter.f32` so historical results are reproducible. Copy `portable/calibrated.f32` as `adapter.f32` when preparing your own V3 disk. See the [Lua API](portable/README.md).
-
-The floppy ZIP has no startup script. A read-only check on a turtle with the accelerator attached is
-
-```text
-/disk/recommend.lua /disk/fuel-return.json --reserve
-```
-
-It should print `back` and a score for a saved observation. For the complete autonomous experiment use the onboard launcher below. It provides the sensors, disk, controller and test plot. The mining controller blocks unapproved actions. Use the test launchers only with disposable worlds. They place blocks and use fixed computer and disk IDs.
+Keep the test launchers in disposable worlds. They place blocks and use fixed computer and disk IDs. The earlier [V3 record](REAL-MINECRAFT.md), [model comparisons](REPORT.md), [V3 replay](report/index.html) and [source catalog](research/README.md) document the preceding experiments.
 
 ## Offline audit
 
 From the project root use Python 3.12. No model, network, Minecraft or Docker is required to audit archived scores. Use a separate working copy for reruns because regenerated results replace files in that copy.
 
 ```sh
+python3 -B -m unittest turtlebench.test_primitive
+python3 -B -m turtlebench.unified_port.audit tb-onboard-v4
+python3 -B -m turtlebench.unified_port.audit tb-onboard-v4-native
+python3 -B -m turtlebench.mc_harbor.v4 v4 --check
+python3 -B -m turtlebench.json_harbor.collect json --check --match turtlebench/mc_harbor/results/v4/combined.json
+python3 -B -m turtlebench.sft_harbor.collect sft --check
+python3 -B -m turtlebench.compare --check
+python3 -B turtlebench/unified_review/build.py
 python3 -B -m turtlebench.mc_harbor.coverage --check
 python3 -B turtlebench/harbor_onboard/audit.py
 python3 -B turtlebench/report/build.py
@@ -38,6 +38,16 @@ done
 ```
 
 The collector checks trial and verifier rewards, replays actions and matches each recorded observation. The onboard verifier compares Lua choices with scanner frames, independently captured turtle state changes and the resulting world. Logs, submissions and Docker verdicts are in [results/harbor](results/harbor). An individual trial often contains multiple cases or heads. Use [followup.csv](results/followup.csv) for counts. Harbor's job mean weights trials equally and can treat a missing model key in a trial as zero.
+
+### Run a checkpoint replay
+
+The CPU environment below also supports numerical replays. The frozen JSON replay repeats full autoregressive generation and takes longer. For token verification without sampling every step, replace `--replay` in the final command with `--tokens`.
+
+```sh
+python -B -m turtlebench.mc_harbor.v4 v4 --check --replay
+python -B -m turtlebench.sft_harbor.collect sft --check --replay
+python -B -m turtlebench.json_harbor.collect json --check --replay
+```
 
 ## Regenerate models and tasks
 
@@ -60,6 +70,11 @@ python -m turtlebench.adapter
 python -m turtlebench.adapter --augment
 python -m turtlebench.portable.export
 python -m turtlebench.calibrate
+python -m turtlebench.train_unified
+python -m turtlebench.json_sft
+python -m turtlebench.training_data.examples
+python -m turtlebench.unified_port.export
+python turtlebench/training_view.py
 python -m turtlebench.build_tasks
 python -m turtlebench.range_check
 python -m turtlebench.followup
@@ -67,11 +82,11 @@ python -m turtlebench.final_eval
 python -m turtlebench.fuel_sweep
 ```
 
-To run just the evaluations, skip the training and generation commands. The tasks and all model files are included. The [optional Cobalt checks](portable/README.md) use JDK 21 and the pinned wasmcraft repository. V3 is exported by the calibration command.
+To run just the evaluations, skip the training and generation commands. The tasks and all model files are included. The [optional Cobalt checks](portable/README.md) use JDK 21 and the pinned wasmcraft repository. The [training data guide](training_data/README.md) explains the V4 replay and matched language controls. Re-training changes the checkpoint hashes, so audit the published runs on an unchanged checkout.
 
 ## Run all Harbor tasks in Minecraft
 
-Use Java 21, Docker with Compose and the Python environment above. Each run needs a new ID. The default launcher runs the fully onboard return-for-coal task and the [host-assisted Minecraft suites](mc_harbor/README.md), including [beacon construction](beacon/README.md). It checks each distinct task in a disposable Minecraft server with a real CC:Tweaked turtle. Repeated cases across historical splits share evidence only when the task, wording, fixture and scoring agree.
+Use Java 21, Docker with Compose and the Python environment above. Each run needs a new ID. The default launcher runs the fully onboard return-for-coal task and the [host-assisted Minecraft suites](mc_harbor/README.md), including [beacon construction](UNIFIED.md). It launches V4, frozen TACT JSON and tuned JSON in sequence. Each gets a fresh CC:Tweaked turtle per case. The final comparison pairs each of their 319 distinct cases with the archived V3 evaluation and writes `paired.csv`, `paired.json` and the offline `review.html` in the new frozen JSON results directory. The turn-only control is separate.
 
 ```sh
 docker pull python:3.12-slim
@@ -79,7 +94,19 @@ bash test/world/fetch.sh
 bash turtlebench/run.sh myrun
 ```
 
-See the [Minecraft report](REAL-MINECRAFT.md), [action viewer](report/index.html), [onboard checks](harbor_onboard/README.md) and [scanner benchmark](speed/README.md). Use the normal-speed onboard trials for timing. The additional coverage servers run with shorter tick intervals.
+To run a single controller and its separate instruction control, choose one of the following commands. Use distinct IDs for each.
+
+```sh
+bash turtlebench/mc_harbor/unified.sh v4-repeat
+bash turtlebench/json_harbor/run.sh json-repeat
+bash turtlebench/sft_harbor/run.sh sft-repeat
+python -m turtlebench.compare --decision v4-repeat --json json-repeat --sft sft-repeat
+python turtlebench/unified_review/build.py --decision v4-repeat --json json-repeat --sft sft-repeat --out review-repeat.html
+```
+
+Every suite runs the beacon and the control at normal speed. The 318 other cases use two faster-ticking servers to measure correctness. See the [V4 report](UNIFIED.md), [action viewer](unified_review/index.html) and [onboard checks](unified_port/README.md).
+
+For the historical V3 protocol, including the original comparison with a separate beacon specialist, use `bash turtlebench/run_v3.sh legacy`. Its [scanner benchmark](speed/README.md) measures normal-speed trials only.
 
 ## Reproduce the historical simulated Harbor results
 

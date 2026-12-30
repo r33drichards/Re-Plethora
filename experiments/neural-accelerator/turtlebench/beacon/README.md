@@ -1,5 +1,7 @@
 # Build and activate a beacon
 
+This page documents an earlier comparison. The [V4 evaluation](../UNIFIED.md) includes beacon construction in the general model’s score.
+
 Build a solid 3 × 3 iron platform and put a beacon on its center tile. Leave the column above it open to the sky. Park one block south and one above the beacon, facing south, then stop.
 
 This is a construction task. The existing TurtleBench family named `beacon` tests navigation to a gold marker.

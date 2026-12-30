@@ -1,5 +1,7 @@
 # TurtleBench results
 
+This page documents an earlier comparison. The [V4 evaluation](UNIFIED.md) includes beacon construction in the general model’s score.
+
 [Live Minecraft results](REAL-MINECRAFT.md) · [Explore raw decisions](report/index.html) · [Run the live suite](README.md#run-all-harbor-tasks-in-minecraft)
 
 **A CC:Tweaked turtle running V3 onboard mined 12 iron ore blocks in 67.129 seconds.** It started with 11 fuel, reached a chest eight blocks behind its start with one fuel left, retrieved one coal, refueled and finished the tunnel. The final inventory held 12 raw iron. The chest was empty, the bedrock and nearby barrel were intact, and no items were loose.

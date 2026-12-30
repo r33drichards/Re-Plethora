@@ -1,14 +1,14 @@
 # TACT on a ComputerCraft turtle
 
-Open [index.html](index.html) in a browser after downloading this folder. It is the starting point for ten offline pages, including the [training browser](turtlebench/training.html) and [Minecraft results](turtlebench/report/index.html). GitHub shows HTML source in its file viewer. Run the commands below from the directory containing this README.
+Open [index.html](index.html) in a browser after downloading this folder. It is the starting point for eleven offline pages, including the [training browser](turtlebench/training.html) and [Minecraft results](turtlebench/unified_review/index.html). GitHub shows HTML source in its file viewer. Run the commands below from the directory containing this README.
 
-[Live Minecraft results](turtlebench/REAL-MINECRAFT.md) · [Explore raw decisions](turtlebench/report/index.html) · [Run the live suite](turtlebench/README.md#run-all-harbor-tasks-in-minecraft)
+[Live Minecraft results](turtlebench/UNIFIED.md) · [Explore raw decisions](turtlebench/unified_review/index.html) · [Run the live suite](turtlebench/README.md#run-all-harbor-tasks-in-minecraft)
 
 A local reimplementation for an isolated Minecraft Java 1.21.1 test world. See [the run report](REPORT.md) and [the offline route viewer](evidence/telemetry.html). All controller code, weights and tokenizer files are on the floppy. The Java block exposes nine numeric operations. A separate turtle upgrade reads world blocks and entities. Neither peripheral issues turtle commands.
 
 ## TurtleBench
 
-For the trained action policy, Harbor evaluations and autonomous fuel-chest trial see the [results](turtlebench/REPORT.md), [interactive replay](turtlebench/results/view.html) and [reproduction guide](turtlebench/README.md). The harvest experiments below used the earlier controller.
+The [V4 general policy](turtlebench/UNIFIED.md) chooses one primitive at a time for every task, including building and activating a beacon. Compare it with two JSON emitters on the same 319 tasks in the [interactive replay](turtlebench/unified_review/index.html), or read the [reproduction guide](turtlebench/README.md). The harvest experiments below used the earlier controller.
 
 ## Repeat the harvest
 

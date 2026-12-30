@@ -2,7 +2,11 @@
 
 These jobs drive a disposable Minecraft Java 1.21.1 GameTest and CC:Tweaked 1.123.0. A Harbor host agent issues one primitive at a time to an advanced turtle running [Lua](../live/startup.lua). A Minecraft server and a Docker verifier run separately. The server records its own snapshots and command receipts. The verifier reads this ledger from a read-only mount and matches it to the agent submission.
 
-## Recorded results
+## Current suite
+
+[V4 and both JSON models](../UNIFIED.md) use new worlds for all 319 tasks and one additional turn-only control per model. See [the default launcher](../run.sh), [the decision runner](unified.sh), [the plain JSON runner](../json_harbor/run.sh) and [the supervised JSON runner](../sft_harbor/run.sh).
+
+## Historical V3 results
 
 The V3 policy passed **98 of 102** regular-speed Minecraft cases. The first [22 cases](results/fresh/selected/test-stdout.txt) covered all 17 families and passed. In the [remaining 80](results/fresh/remaining/test-stdout.txt), the policy climbed while building two bridges and tried to deposit logs after two harvest-only tasks. Each failure occurred on a held-out phrasing. The [session table](results/fresh/sessions.csv) lists each case, elapsed time and errors.
 

@@ -1,5 +1,7 @@
 # TurtleBench in Minecraft
 
+This page documents an earlier comparison. The [V4 evaluation](UNIFIED.md) includes beacon construction in the general model’s score.
+
 [Review notebook](../index.html) · [Inspect decisions and scores](report/index.html) · [Browse training examples](training.html) · [Full task results](mc_harbor/results/coverage/coverage.md) · [Reproduce](README.md#run-all-harbor-tasks-in-minecraft)
 
 **The onboard turtle finished the mine-and-refuel task in 24.065 seconds in Harbor.** The general V3 policy passed **308 of 318 distinct host-assisted tasks** in Minecraft Java 1.21.1 with CC:Tweaked 1.123.0. Beacon construction was an additional test. V3 chose stop immediately. A separate sensor-only model built and activated the beacon.

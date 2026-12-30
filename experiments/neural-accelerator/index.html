@@ -12,8 +12,9 @@ nav,footer{display:flex;align-items:center;justify-content:space-between;gap:10p
 header{display:grid;grid-template-columns:1.42fr 1fr;gap:32px;margin:46px 0 32px;align-items:center}
 h1{font-size:clamp(40px,5vw,64px);line-height:1.04;letter-spacing:-.055em;margin:0 0 18px;font-weight:720}p{color:var(--muted);margin:0;max-width:62ch}
 a{color:var(--accent);text-underline-offset:3px}a:focus-visible{outline:3px solid #cf7200;outline-offset:4px}
-.chart{background:#133839;color:#f1fff8;border-radius:12px;padding:24px 26px}.chart .label{color:#a2d9c6}.bar{margin:16px 0 3px;display:flex;justify-content:space-between;font-size:14px}
-b{font-variant-numeric:tabular-nums}.track{background:#2c5152;height:7px;border-radius:4px;overflow:hidden}.track i{background:#88e3af;display:block;height:100%}
+.chart{display:block;background:#133839;color:#f1fff8;border-radius:14px;overflow:hidden;text-decoration:none}.chart .label{padding:15px 20px 0;color:#a2d9c6}.chart svg{width:100%;display:block;max-height:210px}.bar{border-top:1px solid #426363;padding:12px 20px;display:flex;justify-content:space-between;gap:5px;font-size:14px;flex-wrap:wrap}
+b{font-variant-numeric:tabular-nums}.feature{display:inline-block;text-decoration:none;color:white;background:#00634e;font-size:16px;font-weight:650;padding:12px 18px;border-radius:8px;margin-top:20px}.feature:hover{background:#174340}.chart:hover{box-shadow:0 0 0 3px #80dfb7}
+.lead{color:var(--accent);margin-bottom:9px}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:40px}
 .card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:10px;padding:22px;gap:11px;text-decoration:none;background:white;color:var(--ink)}
 .card:hover{border-color:#308367;background:#f6fffb}.num{color:var(--accent)}.card strong{font-size:22px;letter-spacing:-.025em}.card p{font-size:15px}.cta{margin-top:auto;padding-top:14px;color:var(--accent);font-weight:650}
@@ -25,15 +26,28 @@ section{margin:36px 0}h2{letter-spacing:-.03em;font-size:25px;margin:0 0 6px}.ro
 <main>
 <nav><div class="logo"><svg viewBox="0 0 32 32" aria-hidden="true" fill="#146c58"><path d="M6 4h20v5h4v14h-4v5H6v-5H2V9h4z"/><path fill="#f6f7f2" d="M8 9h16v11H8z"/><path d="M11 12h3v5h-3zM18 12h3v5h-3z"/><path fill="#80e3b5" d="M12 23h8v2h-8z"/></svg>TURTLEBENCH &nbsp;/&nbsp; REVIEW NOTEBOOK</div><span>MINECRAFT 1.21.1 · CC:TWEAKED 1.123.0</span></nav>
 <header>
-<div><h1>What did the turtle learn?</h1>
-<p>Follow one command from the model’s sensor readings to the change in the Minecraft world. Start with the fuel detour, inspect the training examples or compare the failures across tasks.</p></div>
-<div class="chart"><div class="label">MINE &amp; REFUEL / LUA START TO STOP</div>
-<div class="bar">Original sensor <b>36.879 s</b></div><div class="track"><i style="width:100%;background:#a3b8b6"></i></div>
-<div class="bar">Batched sensor <b>24.532 s</b></div><div class="track"><i style="width:66.52%"></i></div>
-<div class="bar">Batched in Harbor <b>24.065 s</b></div><div class="track"><i style="width:65.25%"></i></div>
-</div></header>
+<div><div class="label lead">TACT V4 &nbsp; / &nbsp; ONE MODEL · 305 OF 319 CASES PASSED</div>
+<h1>How did the turtle build a beacon?</h1>
+<p>The same model that mined ore and managed fuel built a working beacon. Compare its decisions with two JSON models, then inspect each sensor reading and ComputerCraft call.</p>
+<a class="feature" href="turtlebench/unified_review/index.html">Compare all three models →</a></div>
+<a class="chart" href="turtlebench/unified_review/index.html#episode"><div class="label">LIVE BEACON &nbsp; / &nbsp; LEVEL 1 VERIFIED</div>
+<svg viewBox="0 0 390 218" role="img" aria-label="Isometric diagram of the completed iron base and a lit beacon">
+ <defs><g id="iron" stroke="#143838" stroke-linejoin="round"><path fill="#b5cacc" d="M-46 0L0 22V57L-46 35Z"/><path fill="#849fa4" d="M46 0L0 22V57L46 35Z"/><path fill="#e7f1ef" d="M-46 0L0-22L46 0L0 22Z"/><path stroke="#fff" fill="#d3e4e1" d="M-36 0L0-17L36 0L0 17Z"/></g>
+ <linearGradient id="beam" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#6bffe9" stop-opacity="0"/><stop offset="1" stop-color="#adfff7"/></linearGradient></defs>
+ <g transform="translate(195 108)">
+ <use href="#iron" x="0" y="-44"/><use href="#iron" x="-46" y="-22"/><use href="#iron" x="46" y="-22"/>
+ <use href="#iron" x="-92"/><use href="#iron"/><use href="#iron" x="92"/>
+ <use href="#iron" x="-46" y="22"/><use href="#iron" x="46" y="22"/><use href="#iron" y="44"/>
+ <path fill="#274153" d="M-44 0L0-21L44 0V8L0 28L-44 8Z"/><path fill="#172f42" d="M-44 0L0 20L44 0V8L0 28L-44 8Z"/>
+ <path fill="#54d9d4" d="M-27-31L0-18V13L-27 0Z"/><path fill="#22aaad" d="M27-31L0-18V13L27 0Z"/><path fill="#c6fffa" d="M-27-31L0-44L27-31L0-18Z"/>
+ <path stroke="#b5f6f4" stroke-width="2" fill="#c4fffa" fill-opacity=".18" d="M-40-36L0-55L40-36V0L0 19L-40 0ZM-40-36L0-17L40-36M0-17V19"/>
+ <rect x="-23" y="-108" width="46" height="74" fill="url(#beam)" opacity=".25"/><rect x="-13" y="-108" width="26" height="74" fill="url(#beam)"/><rect x="-5" y="-108" width="10" height="74" fill="url(#beam)"/>
+ </g>
+</svg>
+<div class="bar"><b>30 turtle calls + stop</b><span>Replay the build →</span></div>
+</a></header>
 <div class="grid">
-<a class="card" href="turtlebench/report/index.html"><span class="num">01 &nbsp; / &nbsp; REAL MINECRAFT</span><strong>Live evaluations</strong><p>Inspect the fuel and beacon trials step by step. Filter all the tasks by outcome and see each action sequence.</p><span class="cta">Open results →</span></a>
+<a class="card" href="turtlebench/report/index.html"><span class="num">01 &nbsp; / &nbsp; V3 IN MINECRAFT</span><strong>Earlier live trials</strong><p>Inspect the onboard fuel detour and see how V3 handled the original beacon challenge.</p><span class="cta">Open V3 results →</span></a>
 <a class="card" href="turtlebench/training.html"><span class="num">02 &nbsp; / &nbsp; FINE-TUNING</span><strong>Training examples</strong><p>Explore the instructions, starting worlds and teacher commands behind each action model.</p><span class="cta">Browse the corpus →</span></a>
 <a class="card" href="turtlebench/results/view.html"><span class="num">03 &nbsp; / &nbsp; EARLIER RUNS</span><strong>Model comparisons</strong><p>Compare the frozen decoder and trained heads. These historical results include simulated trials and separate live replays.</p><span class="cta">Compare models →</span></a>
 </div>
