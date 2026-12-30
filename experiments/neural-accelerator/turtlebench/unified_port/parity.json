@@ -1,0 +1,269 @@
+{
+  "checkpoint_sha256": "903f1c4c7b04f4d1744123893134f4f947e10241aa79ebf826d498f7087ded98",
+  "head_sha256": "9f2c0619d5ff9d8c03806c32e141da0cf8a1670f0adc54e8e38c4f32cff9d477",
+  "exact_decisions": 209,
+  "exact_sensor_bits": 41173,
+  "episodes": 24,
+  "goals": 24,
+  "max_logit_error": 3.2208589843207847e-05,
+  "max_probability_error": 1.1920928955078125e-07,
+  "actions": {
+    "onboard-fuel": [
+      "dig",
+      "forward",
+      "back",
+      "back",
+      "back",
+      "back",
+      "back",
+      "back",
+      "back",
+      "back",
+      "back",
+      "select2",
+      "suckDown",
+      "refuel",
+      "select1",
+      "forward",
+      "forward",
+      "forward",
+      "forward",
+      "forward",
+      "forward",
+      "forward",
+      "forward",
+      "forward",
+      "dig",
+      "forward",
+      "dig",
+      "forward",
+      "dig",
+      "forward",
+      "dig",
+      "forward",
+      "dig",
+      "forward",
+      "dig",
+      "forward",
+      "dig",
+      "forward",
+      "dig",
+      "forward",
+      "dig",
+      "forward",
+      "dig",
+      "forward",
+      "dig",
+      "forward",
+      "stop"
+    ],
+    "beacon-build-00": [
+      "up",
+      "placeDown",
+      "forward",
+      "placeDown",
+      "forward",
+      "placeDown",
+      "turnRight",
+      "forward",
+      "turnRight",
+      "placeDown",
+      "forward",
+      "placeDown",
+      "forward",
+      "placeDown",
+      "turnLeft",
+      "forward",
+      "turnLeft",
+      "placeDown",
+      "forward",
+      "placeDown",
+      "forward",
+      "placeDown",
+      "turnLeft",
+      "forward",
+      "turnLeft",
+      "forward",
+      "up",
+      "select2",
+      "placeDown",
+      "forward",
+      "stop"
+    ],
+    "test-fuel-return-00": [
+      "dig",
+      "forward",
+      "back",
+      "back",
+      "back",
+      "back",
+      "back",
+      "back",
+      "back",
+      "back",
+      "back",
+      "select2",
+      "suckDown",
+      "refuel",
+      "select1",
+      "forward",
+      "forward",
+      "forward",
+      "forward",
+      "forward",
+      "forward",
+      "forward",
+      "forward",
+      "forward",
+      "dig",
+      "forward",
+      "dig",
+      "forward",
+      "dig",
+      "forward",
+      "dig",
+      "forward",
+      "dig",
+      "forward",
+      "dig",
+      "forward",
+      "dig",
+      "forward",
+      "dig",
+      "forward",
+      "dig",
+      "forward",
+      "dig",
+      "forward",
+      "dig",
+      "forward",
+      "stop"
+    ],
+    "test-tunnel-00": [
+      "dig",
+      "forward",
+      "dig",
+      "forward",
+      "stop"
+    ],
+    "test-ore-00": [
+      "dig",
+      "stop"
+    ],
+    "test-repair-00": [
+      "dig",
+      "place",
+      "stop"
+    ],
+    "test-column-00": [
+      "place",
+      "up",
+      "place",
+      "stop"
+    ],
+    "test-bridge-00": [
+      "placeDown",
+      "forward",
+      "placeDown",
+      "stop"
+    ],
+    "test-stairs-00": [
+      "placeDown",
+      "up",
+      "forward",
+      "placeDown",
+      "stop"
+    ],
+    "test-tree-00": [
+      "dig",
+      "up",
+      "dig",
+      "stop"
+    ],
+    "test-timber-00": [
+      "dig",
+      "up",
+      "dig",
+      "down",
+      "dropDown",
+      "stop"
+    ],
+    "test-wheat-00": [
+      "dig",
+      "place",
+      "stop"
+    ],
+    "test-carrots-00": [
+      "dig",
+      "place",
+      "stop"
+    ],
+    "test-pickup-00": [
+      "suck",
+      "dropDown",
+      "stop"
+    ],
+    "test-delivery-00": [
+      "dropDown",
+      "stop"
+    ],
+    "test-fuel-00": [
+      "refuel",
+      "stop"
+    ],
+    "test-beacon-00": [
+      "forward",
+      "stop"
+    ],
+    "test-sort-00": [
+      "dropDown",
+      "stop"
+    ],
+    "test-blocked-00": [
+      "forward",
+      "stop"
+    ],
+    "test-fuel-return-01": [
+      "dig",
+      "forward",
+      "dig",
+      "forward",
+      "dig",
+      "forward",
+      "dig",
+      "forward",
+      "dig",
+      "forward",
+      "dig",
+      "forward",
+      "dig",
+      "forward",
+      "dig",
+      "forward",
+      "dig",
+      "forward",
+      "dig",
+      "forward",
+      "dig",
+      "forward",
+      "dig",
+      "forward",
+      "stop"
+    ],
+    "test-ore-01": [
+      "stop"
+    ],
+    "test-wheat-01": [
+      "stop"
+    ],
+    "test-beacon-01": [
+      "turnRight",
+      "forward",
+      "forward",
+      "stop"
+    ],
+    "test-blocked-01": [
+      "stop"
+    ]
+  }
+}

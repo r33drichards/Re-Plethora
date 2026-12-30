@@ -1,0 +1,153 @@
+{
+  "parent": "calibrated.npz",
+  "seed": 1603,
+  "device": "cpu",
+  "torch": "2.8.0+cpu",
+  "epochs": 22,
+  "selected_by": "fixed epoch count",
+  "trajectories": 1238,
+  "families": {
+    "fuel-return": 116,
+    "tunnel": 72,
+    "ore": 72,
+    "repair": 36,
+    "column": 36,
+    "bridge": 36,
+    "stairs": 72,
+    "tree": 72,
+    "timber": 36,
+    "wheat": 36,
+    "carrots": 36,
+    "pickup": 36,
+    "delivery": 36,
+    "fuel": 216,
+    "beacon": 36,
+    "sort": 36,
+    "blocked": 36,
+    "beacon-build": 111,
+    "turn-only": 111
+  },
+  "teacher_steps": 9303,
+  "examples": 55818,
+  "original": 34992,
+  "added": 20826,
+  "history": [
+    {
+      "epoch": 1,
+      "original": 34992,
+      "added": 18985
+    },
+    {
+      "epoch": 2,
+      "original": 34992,
+      "added": 20641
+    },
+    {
+      "epoch": 3,
+      "original": 34992,
+      "added": 20791
+    },
+    {
+      "epoch": 4,
+      "original": 34992,
+      "added": 20812
+    },
+    {
+      "epoch": 5,
+      "original": 34992,
+      "added": 20826
+    },
+    {
+      "epoch": 6,
+      "original": 34992,
+      "added": 20826
+    },
+    {
+      "epoch": 7,
+      "original": 34992,
+      "added": 20826
+    },
+    {
+      "epoch": 8,
+      "original": 34992,
+      "added": 20825
+    },
+    {
+      "epoch": 9,
+      "original": 34992,
+      "added": 20826
+    },
+    {
+      "epoch": 10,
+      "original": 34992,
+      "added": 20826
+    },
+    {
+      "epoch": 11,
+      "original": 34992,
+      "added": 20826
+    },
+    {
+      "epoch": 12,
+      "original": 34992,
+      "added": 20826
+    },
+    {
+      "epoch": 13,
+      "original": 34992,
+      "added": 20826
+    },
+    {
+      "epoch": 14,
+      "original": 34992,
+      "added": 20826
+    },
+    {
+      "epoch": 15,
+      "original": 34992,
+      "added": 20826
+    },
+    {
+      "epoch": 16,
+      "original": 34992,
+      "added": 20826
+    },
+    {
+      "epoch": 17,
+      "original": 34992,
+      "added": 20826
+    },
+    {
+      "epoch": 18,
+      "original": 34992,
+      "added": 20826
+    },
+    {
+      "epoch": 19,
+      "original": 34992,
+      "added": 20826
+    },
+    {
+      "epoch": 20,
+      "original": 34992,
+      "added": 20826
+    },
+    {
+      "epoch": 21,
+      "original": 34992,
+      "added": 20826
+    },
+    {
+      "epoch": 22,
+      "original": 34992,
+      "added": 20826
+    }
+  ],
+  "features": 197,
+  "parameters": 102820,
+  "sha256": {
+    "calibrated.npz": "2660c55d5aa2fa676eb7757fdc1fbb10f93d814d649eb2ba440db8920ba07907",
+    "v4.jsonl": "3b5af758487fd55a14efba73d28c93a8bdd12edb6e8430eda0112da1d8e2e478",
+    "unified.npz": "903f1c4c7b04f4d1744123893134f4f947e10241aa79ebf826d498f7087ded98"
+  }
+}

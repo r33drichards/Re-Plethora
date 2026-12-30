@@ -1,0 +1,2 @@
+v4 same-hardware-turn False ['pos', 'fuel', 'loose items', 'inventory iron_block']
+{'v4': 0.0}

@@ -1,9 +1,9 @@
-"""Build the offline corpus explorer. Run after exporting the four training sets."""
+"""Build the offline corpus explorer. Run after exporting the training sets."""
 from pathlib import Path
 import json
 
 HERE = Path(__file__).parent
-EXPECTED = {"v3": (1016, 5832, 6), "v2": (936, 3922, 6), "v1": (612, 2806, 2),
+EXPECTED = {"v4": (1238, 9303, 6), "v3": (1016, 5832, 6), "v2": (936, 3922, 6), "v1": (612, 2806, 2),
             "beacon": (108, 3156, 0)}
 
 

@@ -30,8 +30,13 @@ def groups(extended=True):
 
 def main():
     root = Path(os.environ["TB_MC_ROOT"]).resolve()
-    extended = len(sys.argv) == 1 or any(name.startswith("extra") for name in sys.argv[1:])
-    for name, (rows, profiles) in groups(extended=extended).items():
+    if any(name in ("build-v4", "general-1", "general-2", "control-v4") for name in sys.argv[1:]):
+        from .v4 import suites
+        batches = suites()
+    else:
+        extended = len(sys.argv) == 1 or any(name.startswith("extra") for name in sys.argv[1:])
+        batches = groups(extended=extended)
+    for name, (rows, profiles) in batches.items():
         if len(sys.argv) > 1 and name not in sys.argv[1:]:
             continue
         # One trial per group. Keep command lists out of the model's prompt.

@@ -2,7 +2,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/../.."
 if [[ $# -ne 2 || ! "$1" =~ ^[a-zA-Z0-9_-]{1,48}$ ]]; then
-  echo "Usage: bash turtlebench/mc_harbor/run.sh RUN_ID start|construction|selected|remaining|extra1|extra2|stop|collect" >&2
+  echo "Usage: bash turtlebench/mc_harbor/run.sh RUN_ID start|construction|selected|remaining|extra1|extra2|build-v4|general-1|general-2|control-v4|stop|collect" >&2
   exit 2
 fi
 export TB_MC_ROOT="$PWD/deps/mc-harbor-$1"
@@ -29,7 +29,11 @@ if not (client.BASE/"ready").exists():
 print(client.stop())
 PY
     ;;
-  construction|selected|remaining|extra1|extra2)
+  construction|selected|remaining|extra1|extra2|build-v4|general-1|general-2|control-v4)
+    agent=turtlebench.mc_harbor.agent:MinecraftAgent
+    case "$2" in
+      build-v4|general-1|general-2|control-v4) agent=turtlebench.mc_harbor.v4_agent:UnifiedAgent ;;
+    esac
     python -m turtlebench.mc_harbor.build "$2"
     if [[ -f "$TB_MC_ROOT/tick_ms" ]]; then
       # Overlap Docker startup with the accelerated server's boot. The first
@@ -43,7 +47,7 @@ PY
       [[ -f "$TB_MC_ROOT/ready" ]] || { echo "GameTest did not start. Inspect $TB_MC_ROOT/run.log" >&2; exit 1; }
     fi
     if [[ -d "$TB_MC_ROOT/jobs/$2" ]]; then echo "Job exists. Use a new run ID." >&2; exit 1; fi
-    exec harbor run -p "$TB_MC_ROOT/tasks/$2" -a turtlebench.mc_harbor.agent:MinecraftAgent \
+    exec harbor run -p "$TB_MC_ROOT/tasks/$2" -a "$agent" \
       -n 1 -o "$TB_MC_ROOT/jobs" --job-name "$2"
     ;;
   collect)

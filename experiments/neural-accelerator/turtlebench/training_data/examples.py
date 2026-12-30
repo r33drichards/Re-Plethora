@@ -12,7 +12,12 @@ HERE = Path(__file__).resolve().parent
 def examples(profile):
     """Generate the unshuffled inputs for one epoch, before noise and goal dropout."""
     manifest = json.loads((HERE / "manifest.json").read_text())
-    spec = manifest["profiles"][profile]
+    if profile == "v4":
+        from ..beacon.train import Practice
+        report = json.loads((HERE.parent / "models/unified.json").read_text())
+        spec = {"file": "v4.jsonl", "sha256": report["sha256"]["v4.jsonl"]}
+    else:
+        spec = manifest["profiles"][profile]
     raw = (HERE / spec["file"]).read_bytes()
     if sha256(raw).hexdigest() != spec["sha256"] or manifest["actions"] != ACTIONS:
         raise ValueError(f"Corpus or action vocabulary mismatch for {profile}")
@@ -24,7 +29,8 @@ def examples(profile):
         factory = World
     for line in raw.splitlines():
         row = json.loads(line)
-        world = factory(row["fixture"])
+        build = profile == "v4" and row["family"] == "beacon-build"
+        world = (Practice if build else factory)(row["fixture"])
         for action in row["plan"]:
             obs = world.observe()
             if profile == "beacon":
@@ -51,6 +57,11 @@ def main():
         if sum(counts.values()) != spec["fit_rows"] or counts != Counter(spec["fit_labels"]):
             raise ValueError(f"Unexpected label distribution for {name}")
         print(name, sum(counts.values()), "examples verified")
+    report = json.loads((HERE.parent / "models/unified.json").read_text())
+    counts = Counter(action for _, _, action in examples("v4"))
+    if sum(counts.values()) != report["examples"] or not set(counts) <= set(ACTIONS):
+        raise ValueError("Unexpected V4 labels or corpus size")
+    print("v4", sum(counts.values()), "examples verified")
 
 
 if __name__ == "__main__":

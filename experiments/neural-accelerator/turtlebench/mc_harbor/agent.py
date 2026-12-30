@@ -47,10 +47,12 @@ def run_episode(row, profile, decide):
             break  # A deterministic policy loop is graded as incomplete.
         seen.add(key)
         t = monotonic()
-        action, confidence = decide(fixture["goal"], obs)
+        action, confidence, *details = decide(fixture["goal"], obs)
         event = dict(request=fixture["goal"], obs=obs, action=action, confidence=confidence,
                      inference_ms=round((monotonic()-t)*1000, 3),
                      elapsed_ms=round((monotonic()-start)*1000), ok=True)
+        if details:
+            event.update(details[0])
         history.append(event)
         if action == "stop":
             break

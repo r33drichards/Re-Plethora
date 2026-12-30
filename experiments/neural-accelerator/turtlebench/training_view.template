@@ -24,7 +24,7 @@ small{display:block;margin-top:22px;color:#47625e}#position{min-width:76px;text-
 <h1>Inside the demonstrations</h1>
 <p id="intro"></p>
 <div class="filters">
-<label>Training stage<select id="stage"><option value="v3">V3 · Fuel calibration</option><option value="v2">V2 · More goals</option><option value="v1">V1 · First action head</option><option value="beacon">Beacon specialist</option></select></label>
+<label>Training stage<select id="stage"><option value="v4">V4 · General model with beacon</option><option value="v3">V3 · Fuel calibration</option><option value="v2">V2 · More goals</option><option value="v1">V1 · First action head</option><option value="beacon">Historical specialist</option></select></label>
 <label>Family<select id="family"></select></label>
 <label>Search examples<input id="query" type="search" placeholder="Try coal, chest, stairs or digUp"></label>
 </div>
@@ -47,7 +47,8 @@ function option(value,label){return new Option(label,value)}
 function stageChanged(){
   const stage=el('stage').value,rows=data[stage];
   el('family').replaceChildren(option('','All families'),...[...new Set(rows.map(r=>r.family))].sort().map(f=>option(f,f)));
-  el('intro').textContent=stage==='beacon'?'A separate network learned a fixed construction routine from local sensor features. All 31 feature vectors from the iron test appear in training. The trainer reduced 3,156 decisions to 156 unique feature and action pairs. This is a narrow imitation test.':
+  el('intro').textContent=stage==='v4'?'One action model learns every task, including beacon construction. It combines the frozen instruction encoder with 197 observation features. Compare beacon-build and turn-only for different goals on identical starting worlds.':
+  stage==='beacon'?'A separate network learned a fixed construction routine from local sensor features. All 31 feature vectors from the iron test appear in training. The trainer reduced 3,156 decisions to 156 unique feature and action pairs. This is a narrow imitation test.':
   'The frozen TACT encoder maps each instruction to 512 numbers. The trainable head combines them with 146 sensor features to choose one of 20 actions. These are synthetic training examples. Stages share data.';
   el('query').value='';filter();
 }
