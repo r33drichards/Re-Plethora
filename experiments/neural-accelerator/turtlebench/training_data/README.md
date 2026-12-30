@@ -16,6 +16,10 @@ The JSON Lines files contain the synthetic demonstrations used to fit the action
 
 The [V4 manifest](../models/unified.json) records the corpus digest, checkpoint, parent, class sizes, fixed seed and 22 training epochs. Run `python -m turtlebench.train_unified` in the training environment to regenerate the corpus and model, followed by `python -m turtlebench.unified_port.export` for the Lua adapter. The [training browser](../training.html) opens V4 first.
 
+## JSON output training
+
+The [supervised JSON trainer](../json_sft.py) freezes V4’s goal and sensor representation. For each of the same 55,818 examples it replaces the target action label with the BPE tokens of its one-call JSON array and EOS. The model predicts each position independently over a shared 39-token vocabulary. Positions after EOS are ignored by the training loss. See [training counts, token IDs and model hashes](../models/json_sft.json). Run `python -m turtlebench.json_sft` after training V4.
+
 ## Earlier data
 
 The versions overlap. V1 uses the [17 base families](../scenes.py) with the first two training phrasings. V2 adds [alternative instructions and scenarios](../augment.py), including the same starting blocks paired with different goals. V3 continues from V2, replays those 936 trajectories in order and adds [80 fuel demonstrations](../calibrate.py). The beacon builder practices on partially built gold, emerald and diamond platforms. Its [trainer](../beacon/train.py) collapses repeated sensor-feature and action pairs before fitting. The base family named `beacon` only approaches a gold marker. The separate construction family is `beacon-build`.
