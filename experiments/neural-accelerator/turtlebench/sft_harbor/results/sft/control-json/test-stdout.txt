@@ -1,0 +1,2 @@
+same-hardware-turn False rejected ['invalid JSON tool call', 'incomplete', 'invalid action list or missing stop']
+{'json': 0.0} Counter({'rejected': 1})

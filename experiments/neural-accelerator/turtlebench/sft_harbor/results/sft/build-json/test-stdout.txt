@@ -1,0 +1,2 @@
+beacon-build-00 False rejected ['invalid JSON tool call', 'incomplete', 'invalid action list or missing stop', 'missing or misplaced stop', 'expected exactly ten placements', 'pos', 'facing', 'inventory', 'wrong base, beacon or surrounding terrain', 'missing center beacon']
+{'json': 0.0} Counter({'rejected': 1})
