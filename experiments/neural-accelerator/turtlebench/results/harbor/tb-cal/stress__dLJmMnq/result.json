@@ -1,0 +1,130 @@
+{
+    "schema_version": 1,
+    "id": "de810a34-04ce-4028-978b-7b3e99984ee4",
+    "task_name": "stress",
+    "trial_name": "stress__dLJmMnq",
+    "trial_uri": "file:///workspace/neural-accelerator/deps/harbor-jobs/tb-cal-clean/stress__dLJmMnq",
+    "task_id": {
+        "path": "turtlebench/cal_tasks/stress"
+    },
+    "source": "cal_tasks",
+    "task_checksum": "ee70b60bf836e56342babf20d4c46d5fa880efb98bc444e24d7fddc98713ba84",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "turtlebench/cal_tasks/stress",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "cal_tasks"
+        },
+        "trial_name": "stress__dLJmMnq",
+        "trials_dir": "deps/harbor-jobs/tb-cal-clean",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "turtlebench.final_eval:FinalAgent",
+            "import_path": null,
+            "model_name": null,
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "c6754d88-5d6a-4918-bc6b-ef5d536f22d9",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "tact-calibrated",
+        "version": "3.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "blank": 0.5,
+            "calibrated": 1.0,
+            "original": 0.75,
+            "robust": 0.75
+        }
+    },
+    "verifier_environment_mode": "shared",
+    "exception_info": null,
+    "started_at": "2026-12-30T05:14:39.508604Z",
+    "finished_at": "2026-12-30T05:15:55.211641Z",
+    "environment_setup": {
+        "started_at": "2026-12-30T05:14:40.089610Z",
+        "finished_at": "2026-12-30T05:15:17.314858Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-30T05:15:17.314927Z",
+        "finished_at": "2026-12-30T05:15:17.315058Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-30T05:15:17.315209Z",
+        "finished_at": "2026-12-30T05:15:35.024570Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-30T05:15:37.639677Z",
+        "finished_at": "2026-12-30T05:15:43.368510Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

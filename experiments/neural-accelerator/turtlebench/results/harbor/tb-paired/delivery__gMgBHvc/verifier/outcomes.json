@@ -1,0 +1,1536 @@
+{
+  "adapter": [
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1000,
+        "slot": 1,
+        "items": [
+          [
+            2,
+            "apple",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            0,
+            {
+              "polished_andesite": 2
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1017,
+        "slot": 1,
+        "items": [
+          [
+            2,
+            "apple",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            0,
+            -1,
+            "chest"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            0,
+            -1,
+            {
+              "glass": 3
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1034,
+        "slot": 1,
+        "items": [
+          [
+            2,
+            "apple",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "chest"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            0,
+            -1,
+            {
+              "spruce_planks": 4
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1051,
+        "slot": 1,
+        "items": [
+          [
+            2,
+            "apple",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            0,
+            {
+              "polished_andesite": 2
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1068,
+        "slot": 1,
+        "items": [
+          [
+            2,
+            "apple",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            0,
+            {
+              "glass": 3
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1085,
+        "slot": 1,
+        "items": [
+          [
+            2,
+            "apple",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            0,
+            -1,
+            "chest"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "bricks"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            0,
+            -1,
+            {
+              "spruce_planks": 4
+            }
+          ]
+        ]
+      }
+    }
+  ],
+  "base": [
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "chests",
+        "items"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1000,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "polished_andesite",
+            2
+          ],
+          [
+            2,
+            "apple",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "chests",
+        "items"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1017,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "glass",
+            3
+          ],
+          [
+            2,
+            "apple",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            0,
+            -1,
+            "chest"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "chests",
+        "items"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1034,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "spruce_planks",
+            4
+          ],
+          [
+            2,
+            "apple",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "chest"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "chests",
+        "items"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1051,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "polished_andesite",
+            2
+          ],
+          [
+            2,
+            "apple",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "chests",
+        "items"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1068,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "glass",
+            3
+          ],
+          [
+            2,
+            "apple",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "chests",
+        "items"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1085,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "spruce_planks",
+            4
+          ],
+          [
+            2,
+            "apple",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            0,
+            -1,
+            "chest"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "bricks"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    }
+  ],
+  "decoder": [
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1000,
+        "slot": 1,
+        "items": [
+          [
+            2,
+            "apple",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            0,
+            {
+              "polished_andesite": 2
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1017,
+        "slot": 1,
+        "items": [
+          [
+            2,
+            "apple",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            0,
+            -1,
+            "chest"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            0,
+            -1,
+            {
+              "glass": 3
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [
+        "chests",
+        "items"
+      ],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1034,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "spruce_planks",
+            4
+          ],
+          [
+            2,
+            "apple",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "chest"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1051,
+        "slot": 1,
+        "items": [
+          [
+            2,
+            "apple",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            0,
+            {
+              "polished_andesite": 2
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "missing chest or stack"
+      ],
+      "stopped": false,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1068,
+        "slot": 1,
+        "items": [
+          [
+            2,
+            "apple",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            0,
+            {
+              "glass": 3
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "missing chest or stack"
+      ],
+      "stopped": false,
+      "diff": [
+        "chests",
+        "items"
+      ],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1085,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "spruce_planks",
+            4
+          ],
+          [
+            2,
+            "apple",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            0,
+            -1,
+            "chest"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "bricks"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    }
+  ],
+  "gain": [
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "chests",
+        "items"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1000,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "polished_andesite",
+            2
+          ],
+          [
+            2,
+            "apple",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "chests",
+        "items"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1017,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "glass",
+            3
+          ],
+          [
+            2,
+            "apple",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            0,
+            -1,
+            "chest"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "chests",
+        "items"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1034,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "spruce_planks",
+            4
+          ],
+          [
+            2,
+            "apple",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "chest"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "chests",
+        "items"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1051,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "polished_andesite",
+            2
+          ],
+          [
+            2,
+            "apple",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "missing or protected block"
+      ],
+      "stopped": false,
+      "diff": [
+        "chests",
+        "items"
+      ],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1068,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "glass",
+            3
+          ],
+          [
+            2,
+            "apple",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "missing or protected block"
+      ],
+      "stopped": false,
+      "diff": [
+        "chests",
+        "items"
+      ],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1085,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "spruce_planks",
+            4
+          ],
+          [
+            2,
+            "apple",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            0,
+            -1,
+            "chest"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "bricks"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    }
+  ],
+  "no_goal": [
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1000,
+        "slot": 1,
+        "items": [
+          [
+            2,
+            "apple",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            0,
+            {
+              "polished_andesite": 2
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1017,
+        "slot": 1,
+        "items": [
+          [
+            2,
+            "apple",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            0,
+            -1,
+            "chest"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            0,
+            -1,
+            {
+              "glass": 3
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1034,
+        "slot": 1,
+        "items": [
+          [
+            2,
+            "apple",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "chest"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            0,
+            -1,
+            {
+              "spruce_planks": 4
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1051,
+        "slot": 1,
+        "items": [
+          [
+            2,
+            "apple",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            0,
+            {
+              "polished_andesite": 2
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1068,
+        "slot": 1,
+        "items": [
+          [
+            2,
+            "apple",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            0,
+            {
+              "glass": 3
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1085,
+        "slot": 1,
+        "items": [
+          [
+            2,
+            "apple",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            0,
+            -1,
+            "chest"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "bricks"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            0,
+            -1,
+            {
+              "spruce_planks": 4
+            }
+          ]
+        ]
+      }
+    }
+  ]
+}

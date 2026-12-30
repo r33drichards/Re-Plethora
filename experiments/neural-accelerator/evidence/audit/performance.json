@@ -1,0 +1,33 @@
+{
+  "start": 1798604369517,
+  "end": 1798604571209,
+  "wall_seconds": 201.692,
+  "observed_ticks": 3961,
+  "tps": 19.638855284294866,
+  "tick_spacing_ms": {
+    "median": 50.224598,
+    "p95": 52.605692,
+    "max": 313.798032
+  },
+  "tick_work_before_pacing_ms": {
+    "median": 6.267556,
+    "p95": 19.14535,
+    "max": 313.797738
+  },
+  "samples": 201,
+  "rss_MiB": {
+    "median": 1295.41796875,
+    "p95": 1312.75,
+    "max": 1312.83984375
+  },
+  "java_cpu_percent": {
+    "median": 17.99,
+    "p95": 126.93,
+    "max": 199.35
+  },
+  "machine_steal_percent": {
+    "median": 3.92,
+    "p95": 22.52,
+    "max": 55.49
+  }
+}

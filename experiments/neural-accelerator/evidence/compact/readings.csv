@@ -1,0 +1,7 @@
+run,step,line,utc_ms,elapsed_ms,type,direction,origin_x,origin_y,origin_z,rows
+compact,1,1,1798605561715,8413,scan,south,0,66,0,248
+compact,1,2,1798605566446,13144,sense,south,0,66,0,1
+compact,2,3,1798605578473,25171,scan,south,0,66,0,248
+compact,2,4,1798605579587,26285,sense,south,0,66,0,1
+compact,3,5,1798605587121,33819,scan,south,0,66,0,248
+compact,3,6,1798605588218,34916,sense,south,0,66,0,1

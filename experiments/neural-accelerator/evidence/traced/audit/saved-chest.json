@@ -1,0 +1,76 @@
+{
+  "chunk": [
+    0,
+    0
+  ],
+  "DataVersion": 3955,
+  "contents": {
+    "minecraft:moss_carpet": 7,
+    "minecraft:mangrove_roots": 16,
+    "minecraft:mangrove_log": 9,
+    "minecraft:stick": 7,
+    "minecraft:apple": 1
+  },
+  "block_entities": {
+    "computercraft:turtle_advanced": {
+      "keepPacked": 0,
+      "Fuel": 3792,
+      "RightUpgrade": {
+        "item": {
+          "count": 1,
+          "id": "minecraft:spyglass"
+        },
+        "id": "neuralaccelerator:tree_sensor"
+      },
+      "x": 0,
+      "LeftUpgrade": {
+        "item": {
+          "count": 1,
+          "id": "minecraft:diamond_pickaxe"
+        },
+        "id": "minecraft:diamond_pickaxe"
+      },
+      "Slot": 0,
+      "y": 66,
+      "Items": [],
+      "z": 0,
+      "id": "computercraft:turtle_advanced",
+      "ComputerId": 42,
+      "On": 1
+    },
+    "minecraft:chest": {
+      "keepPacked": 0,
+      "x": 0,
+      "y": 65,
+      "Items": [
+        {
+          "count": 7,
+          "Slot": 0,
+          "id": "minecraft:moss_carpet"
+        },
+        {
+          "count": 16,
+          "Slot": 1,
+          "id": "minecraft:mangrove_roots"
+        },
+        {
+          "count": 9,
+          "Slot": 2,
+          "id": "minecraft:mangrove_log"
+        },
+        {
+          "count": 7,
+          "Slot": 3,
+          "id": "minecraft:stick"
+        },
+        {
+          "count": 1,
+          "Slot": 4,
+          "id": "minecraft:apple"
+        }
+      ],
+      "z": 0,
+      "id": "minecraft:chest"
+    }
+  }
+}

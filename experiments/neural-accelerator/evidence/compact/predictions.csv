@@ -1,0 +1,94 @@
+run,step,line,utc_ms,elapsed_ms,sensor_lines,position,direction,schema,schema_ids,request,decoded_input,input_ids,raw,output_ids,inference_ms,accepted,reason,action_line,action,arguments,ok,deferred,detail,end_position,end_direction,fuel,inventory
+compact,1,3,1798605578372,25070,"[1,2]","[0,0,0]",0,"<tools>
+forward()
+back()
+up()
+down()
+turnLeft()
+turnRight()
+dig()
+digUp()
+digDown()
+suck()
+suckUp()
+suckDown()
+select(slot:integer!)
+dropDown()","[5,7,598,4048,508,675,7,558,675,7,450,675,7,650,675,7,338,2142,675,7,338,2687,675,7,4030,285,675,7,4030,285,595,675,7,4030,285,4062,430,675,7,2649,301,675,7,2649,301,595,675,7,2649,301,4062,430,675,7,310,321,368,4040,4025,361,4019,4033,837,281,7,4030,322,4037,4062,430,675]","Go to the mangrove, mine it and bring the drops to the chest. Take one step.
+Facing south +z slot 1
+Inventory: []
+Previous: []
+Relative xyz. Entities: [minecraft:item 5,0,2 minecraft:apple 1]
+Blocks:
+minecraft:mangrove_roots 0,0,5
+minecraft:chest 0,-1,0","<q>
+Go to the mangrove, mine it and bring the drops to the chest. Take one step.
+Facing south +z slot 1
+Inventory: []
+Previous: []
+Relative xyz. Entities: [minecraft:item 5,0,2 minecraft:apple 1]
+Blocks:
+minecraft:mangrove_roots 0,0,5
+minecraft:chest 0,-1,0
+","[4017,4,7,4081,4024,421,316,448,830,322,442,4045,448,728,1544,420,1729,268,316,427,322,1403,421,316,3678,265,4036,438,1416,1329,633,1818,4036,7,4067,1353,268,328,345,492,4017,51,4084,328,361,4019,380,7,1438,588,763,4033,580,7,4072,315,703,4033,580,7,2424,1029,584,2483,4042,4084,4036,780,330,1642,4033,371,4031,728,3110,4033,616,2499,581,4053,448,728,3110,4033,2417,380,4065,7,4069,439,4025,4033,7,4031,728,3110,4033,4031,830,322,442,4028,322,1083,4025,2785,581,4060,7,4031,728,3110,4033,367,265,2785,4080,690,4052,7]","[{""name"":""select"",""arguments"":{""slot"":1}},{""name"":""select"",""arguments"":{""slot"":1}},{""name"":""select"",""arguments"":{""slot"":1}},{""name"":""select"",""arguments"":{""slot"":1}},{""name"":""select"",""arguments"":{""slot"":1}},{""name"":""select"",""arguments"":{""slot"":1}},{""name"":""select"",""arguments"":{""slot"":1}},{""name"":""sele","[414,355,329,310,321,368,346,384,389,4025,361,4019,758,627,355,329,310,321,368,346,384,389,4025,361,4019,758,627,355,329,310,321,368,346,384,389,4025,361,4019,758,627,355,329,310,321,368,346,384,389,4025,361,4019,758,627,355,329,310,321,368,346,384,389,4025,361,4019,758,627,355,329,310,321,368,346,384,389,4025,361,4019,758,627,355,329,310,321,368,346,384,389,4025,361,4019,758,627,355,329,310,321]",11723,false,/disk/validate.lua:7: Invalid call list,,,,,,,,,,
+compact,2,4,1798605587026,33724,"[3,4]","[0,0,0]",0,"<tools>
+forward()
+back()
+up()
+down()
+turnLeft()
+turnRight()
+dig()
+digUp()
+digDown()
+suck()
+suckUp()
+suckDown()
+select(slot:integer!)
+dropDown()","[5,7,598,4048,508,675,7,558,675,7,450,675,7,650,675,7,338,2142,675,7,338,2687,675,7,4030,285,675,7,4030,285,595,675,7,4030,285,4062,430,675,7,2649,301,675,7,2649,301,595,675,7,2649,301,4062,430,675,7,310,321,368,4040,4025,361,4019,4033,837,281,7,4030,322,4037,4062,430,675]","Go to the mangrove, mine it and bring the drops to the chest. Take one step.
+Facing south +z slot 1
+Inventory: []
+Previous: [Rejected: /disk/validate.lua:7: Invalid call list]
+Relative xyz. Entities: [minecraft:item 5,0,2 minecraft:apple 1]
+Blocks:
+minecraft:mangrove_roots 0,0,5
+minecraft:chest 0,-1,0","<q>
+Go to the mangrove, mine it and bring the drops to the chest. Take one step.
+Facing south +z slot 1
+Inventory: []
+Previous: [Rejected: /disk/validate.lua:7: Invalid call list]
+Relative xyz. Entities: [minecraft:item 5,0,2 minecraft:apple 1]
+Blocks:
+minecraft:mangrove_roots 0,0,5
+minecraft:chest 0,-1,0
+","[4017,4,7,4081,4024,421,316,448,830,322,442,4045,448,728,1544,420,1729,268,316,427,322,1403,421,316,3678,265,4036,438,1416,1329,633,1818,4036,7,4067,1353,268,328,345,492,4017,51,4084,328,361,4019,380,7,1438,588,763,4033,580,7,4072,315,703,4033,371,2424,611,333,4033,2442,289,1176,4050,1460,306,4036,1343,4021,4033,4070,4033,1179,1460,291,497,599,4065,7,2424,1029,584,2483,4042,4084,4036,780,330,1642,4033,371,4031,728,3110,4033,616,2499,581,4053,448,728,3110,4033,2417,380,4065,7,4069,439,4025,4033,7,4031,728,3110,4033,4031,830,322,442,4028,322,1083,4025,2785,581,4060,7,4031,728,3110,4033,367,265,2785,4080,690,4052,7]","[{""name"":""select"",""arguments"":{""slot"":1}},{""name"":""minecraft:roots0,0,5""}}]","[414,355,329,310,321,368,346,384,389,4025,361,4019,758,627,355,329,4031,728,3110,4033,322,1083,4025,581,581,4060,468]",7345,false,/disk/validate.lua:7: Invalid call list,,,,,,,,,,
+compact,3,5,1798605601856,48554,"[5,6]","[0,0,0]",0,"<tools>
+forward()
+back()
+up()
+down()
+turnLeft()
+turnRight()
+dig()
+digUp()
+digDown()
+suck()
+suckUp()
+suckDown()
+select(slot:integer!)
+dropDown()","[5,7,598,4048,508,675,7,558,675,7,450,675,7,650,675,7,338,2142,675,7,338,2687,675,7,4030,285,675,7,4030,285,595,675,7,4030,285,4062,430,675,7,2649,301,675,7,2649,301,595,675,7,2649,301,4062,430,675,7,310,321,368,4040,4025,361,4019,4033,837,281,7,4030,322,4037,4062,430,675]","Go to the mangrove, mine it and bring the drops to the chest. Take one step.
+Facing south +z slot 1
+Inventory: []
+Previous: [Rejected: /disk/validate.lua:7: Invalid call list]
+Relative xyz. Entities: [minecraft:item 5,0,2 minecraft:apple 1]
+Blocks:
+minecraft:mangrove_roots 0,0,5
+minecraft:chest 0,-1,0","<q>
+Go to the mangrove, mine it and bring the drops to the chest. Take one step.
+Facing south +z slot 1
+Inventory: []
+Previous: [Rejected: /disk/validate.lua:7: Invalid call list]
+Relative xyz. Entities: [minecraft:item 5,0,2 minecraft:apple 1]
+Blocks:
+minecraft:mangrove_roots 0,0,5
+minecraft:chest 0,-1,0
+","[4017,4,7,4081,4024,421,316,448,830,322,442,4045,448,728,1544,420,1729,268,316,427,322,1403,421,316,3678,265,4036,438,1416,1329,633,1818,4036,7,4067,1353,268,328,345,492,4017,51,4084,328,361,4019,380,7,1438,588,763,4033,580,7,4072,315,703,4033,371,2424,611,333,4033,2442,289,1176,4050,1460,306,4036,1343,4021,4033,4070,4033,1179,1460,291,497,599,4065,7,2424,1029,584,2483,4042,4084,4036,780,330,1642,4033,371,4031,728,3110,4033,616,2499,581,4053,448,728,3110,4033,2417,380,4065,7,4069,439,4025,4033,7,4031,728,3110,4033,4031,830,322,442,4028,322,1083,4025,2785,581,4060,7,4031,728,3110,4033,367,265,2785,4080,690,4052,7]","[{""name"":""select"",""arguments"":{""slot"":1}},{""name"":""minecraft:roots0,0,5""}}]","[414,355,329,310,321,368,346,384,389,4025,361,4019,758,627,355,329,4031,728,3110,4033,322,1083,4025,581,581,4060,468]",13534,false,/disk/validate.lua:7: Invalid call list,,,,,,,,,,

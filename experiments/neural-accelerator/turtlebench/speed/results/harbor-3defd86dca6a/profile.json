@@ -1,0 +1,138 @@
+{
+  "blocks": {
+    "total": 574,
+    "mean": 12.212765957446809,
+    "median": 15,
+    "p95": 15,
+    "minimum": 4,
+    "maximum": 16
+  },
+  "blocks_ms": {
+    "total": 23.499463,
+    "mean": 0.4999885744680851,
+    "median": 0.26968,
+    "p95": 2.715925,
+    "minimum": 0.213553,
+    "maximum": 3.041521
+  },
+  "chunks": {
+    "total": 752,
+    "mean": 16.0,
+    "median": 16,
+    "p95": 16,
+    "minimum": 16,
+    "maximum": 16
+  },
+  "command_ms": {
+    "total": 15276,
+    "mean": 332.0869565217391,
+    "median": 348.0,
+    "p95": 406,
+    "minimum": 41,
+    "maximum": 450
+  },
+  "entities": {
+    "total": 0,
+    "mean": 0.0,
+    "median": 0,
+    "p95": 0,
+    "minimum": 0,
+    "maximum": 0
+  },
+  "entities_ms": {
+    "total": 3.558612,
+    "mean": 0.07571514893617022,
+    "median": 0.039371,
+    "p95": 0.143857,
+    "minimum": 0.01669,
+    "maximum": 1.258148
+  },
+  "floor_ms": {
+    "total": 0.692369,
+    "mean": 0.014731255319148937,
+    "median": 0.012705,
+    "p95": 0.024841,
+    "minimum": 0.009143,
+    "maximum": 0.039099
+  },
+  "inference_ms": {
+    "total": 225,
+    "mean": 4.787234042553192,
+    "median": 4,
+    "p95": 8,
+    "minimum": 3,
+    "maximum": 9
+  },
+  "java_total_ms": {
+    "total": 45.859719,
+    "mean": 0.9757387021276596,
+    "median": 0.555382,
+    "p95": 3.232296,
+    "minimum": 0.399612,
+    "maximum": 6.330172
+  },
+  "non_java_roundtrip_ms": {
+    "total": 6328.140281,
+    "mean": 134.64128257446808,
+    "median": 48.426743,
+    "p95": 136.071321,
+    "minimum": 41.373148,
+    "maximum": 3177.583739
+  },
+  "other_observation_ms": {
+    "total": 10,
+    "mean": 0.2127659574468085,
+    "median": 0,
+    "p95": 1,
+    "minimum": 0,
+    "maximum": 1
+  },
+  "roundtrip_ms": {
+    "total": 6374,
+    "mean": 135.61702127659575,
+    "median": 49,
+    "p95": 140,
+    "minimum": 42,
+    "maximum": 3179
+  },
+  "scan_to_sense_ms": {
+    "total": 13,
+    "mean": 0.2765957446808511,
+    "median": 0,
+    "p95": 1,
+    "minimum": 0,
+    "maximum": 4
+  },
+  "sections": {
+    "total": 188,
+    "mean": 4.0,
+    "median": 4,
+    "p95": 4,
+    "minimum": 4,
+    "maximum": 4
+  },
+  "sensing_ms": {
+    "total": 6384,
+    "mean": 135.82978723404256,
+    "median": 49,
+    "p95": 140,
+    "minimum": 42,
+    "maximum": 3179
+  },
+  "trace_ms": {
+    "total": 18.109275,
+    "mean": 0.38530372340425534,
+    "median": 0.210516,
+    "p95": 0.815164,
+    "minimum": 0.143892,
+    "maximum": 3.510246
+  },
+  "visited": {
+    "total": 765440,
+    "mean": 16285.95744680851,
+    "median": 16384,
+    "p95": 16384,
+    "minimum": 14848,
+    "maximum": 16384
+  }
+}

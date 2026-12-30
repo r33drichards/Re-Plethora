@@ -1,0 +1,44 @@
+{
+  "chunk": [
+    0,
+    0
+  ],
+  "DataVersion": 3955,
+  "contents": {},
+  "block_entities": {
+    "computercraft:turtle_advanced": {
+      "keepPacked": 0,
+      "Fuel": 4000,
+      "RightUpgrade": {
+        "item": {
+          "count": 1,
+          "id": "minecraft:spyglass"
+        },
+        "id": "neuralaccelerator:tree_sensor"
+      },
+      "x": 0,
+      "LeftUpgrade": {
+        "item": {
+          "count": 1,
+          "id": "minecraft:diamond_pickaxe"
+        },
+        "id": "minecraft:diamond_pickaxe"
+      },
+      "Slot": 0,
+      "y": 66,
+      "Items": [],
+      "z": 0,
+      "id": "computercraft:turtle_advanced",
+      "ComputerId": 42,
+      "On": 1
+    },
+    "minecraft:chest": {
+      "keepPacked": 0,
+      "x": 0,
+      "y": 65,
+      "Items": [],
+      "z": 0,
+      "id": "minecraft:chest"
+    }
+  }
+}

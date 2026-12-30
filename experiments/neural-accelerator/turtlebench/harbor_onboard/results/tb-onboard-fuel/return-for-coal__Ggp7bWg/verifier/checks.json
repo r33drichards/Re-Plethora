@@ -1,0 +1,21 @@
+{
+  "run": "harbor-3defd86dca6a",
+  "checks": {
+    "fixture": true,
+    "payload": true,
+    "prompt": true,
+    "sensors": true,
+    "policy": true,
+    "world": true,
+    "real_gametest": true,
+    "config": true,
+    "actions": true,
+    "server_transitions": true,
+    "coal": true,
+    "finish": true
+  },
+  "passed": true,
+  "elapsed_ms": 24065,
+  "sensing_ms": 6384,
+  "actions": 46
+}

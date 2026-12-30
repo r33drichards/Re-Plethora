@@ -1,0 +1,56 @@
+{
+    "schema_version": 1,
+    "id": "1ca2d6f3-e078-4e7f-ae8d-e7ad84bd8fe0",
+    "started_at": "2026-12-29T23:51:56.638547",
+    "updated_at": "2026-12-29T23:57:46.164091",
+    "finished_at": "2026-12-29T23:57:46.164091",
+    "n_total_trials": 17,
+    "stats": {
+        "n_completed_trials": 17,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "oracle__tasks": {
+                "n_trials": 17,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 1.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "oracle": {
+                        "1.0": [
+                            "beacon__o4YQ5sw",
+                            "blocked__Fp9La5P",
+                            "bridge__DRkYaui",
+                            "carrots__P99nKAD",
+                            "column__M672QRh",
+                            "delivery__R7ir6KG",
+                            "fuel__kFVyZ5t",
+                            "fuel-return__wHCyazz",
+                            "ore__LSoeJQW",
+                            "pickup__kyrVH8z",
+                            "repair__iFeBktC",
+                            "sort__st6izyR",
+                            "stairs__HbhoVRR",
+                            "timber__MvXxWAR",
+                            "tree__tS3kFVX",
+                            "tunnel__ZH6cnpn",
+                            "wheat__pVnCqJN"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

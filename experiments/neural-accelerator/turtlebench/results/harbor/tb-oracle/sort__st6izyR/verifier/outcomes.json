@@ -1,0 +1,310 @@
+{
+  "oracle": [
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1000,
+        "slot": 1,
+        "items": [
+          [
+            2,
+            "cobblestone",
+            4
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "barrel"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            0,
+            {
+              "mangrove_log": 2
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 3,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1017,
+        "slot": 2,
+        "items": [
+          [
+            1,
+            "cobblestone",
+            5
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            0,
+            {
+              "jungle_log": 3
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 3,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1034,
+        "slot": 2,
+        "items": [
+          [
+            1,
+            "cobblestone",
+            6
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "barrel"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            0,
+            {
+              "acacia_log": 4
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1051,
+        "slot": 1,
+        "items": [
+          [
+            2,
+            "cobblestone",
+            4
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            0,
+            {
+              "mangrove_log": 2
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1068,
+        "slot": 1,
+        "items": [
+          [
+            2,
+            "cobblestone",
+            5
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            0,
+            {
+              "jungle_log": 3
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 3,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1085,
+        "slot": 2,
+        "items": [
+          [
+            1,
+            "cobblestone",
+            6
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            0,
+            {
+              "acacia_log": 4
+            }
+          ]
+        ]
+      }
+    }
+  ]
+}

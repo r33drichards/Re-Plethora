@@ -1,0 +1,47 @@
+[
+  {
+    "path": "adapter.f32",
+    "bytes": 387224,
+    "sha256": "a1c88279ce3c36b63671e3ab4dcd3cbe725fbc5f89d6192c73f00c8a426c421e"
+  },
+  {
+    "path": "adapter.lua",
+    "bytes": 6495,
+    "sha256": "19b90949457d747b52a14dd4561c5960dcbdda15808b12fae0d4a0cee7f0f75d"
+  },
+  {
+    "path": "goal.txt",
+    "bytes": 199,
+    "sha256": "aefe57eec7c9acf0a24f8b52b00e4aae37a3f4a98c7a8e8bcc5dd8e989239b88"
+  },
+  {
+    "path": "model/LICENSE",
+    "bytes": 1073,
+    "sha256": "52d6c5a2ca05753e4d1b8b457d48eefcc1558bb74a5fd7268aa01b851e46f589"
+  },
+  {
+    "path": "model/gains.f32",
+    "bytes": 65536,
+    "sha256": "765ca621a8ae3b777688d6ffd73149fa81c7c1b12902f1ea2e86db01d008f9a2"
+  },
+  {
+    "path": "model/manifest.lua",
+    "bytes": 3459,
+    "sha256": "9a501d1c3735613029acb0a1f7a76ec36fe97d06d580314822924dcd9434d5dd"
+  },
+  {
+    "path": "model/tact.safetensors",
+    "bytes": 2397580,
+    "sha256": "7c8503f2db49b1ef489e256bb0e50823e1a540a6ac0f1b8a9160b758ccb70897"
+  },
+  {
+    "path": "model/tokenizer.bin",
+    "bytes": 26844,
+    "sha256": "a2ab9289c5da76e2cac10bdacb9414180e56803dbc5c8434afb846abeb4ebed3"
+  },
+  {
+    "path": "tact.lua",
+    "bytes": 7443,
+    "sha256": "0269b0a8e4d5fcf393055f615281e071baf7ed21d297ad8257d9ba5ac49f2a98"
+  }
+]

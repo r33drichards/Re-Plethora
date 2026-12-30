@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "id": "9fdb6518-0c2b-4423-a3a2-b35e0130db5d",
+    "started_at": "2026-12-30T00:39:31.474364",
+    "updated_at": "2026-12-30T00:44:57.816439",
+    "finished_at": "2026-12-30T00:44:57.816439",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "minecraft-tact__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.9444444444444444
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "v3": {
+                        "0.9444444444444444": [
+                            "extra2__uD7Lon3"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

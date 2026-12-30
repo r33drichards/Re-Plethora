@@ -1,0 +1,24 @@
+Peripheral top neural_accelerator add,argmax,attend,embedding,linear,norm,project,relu,rotate
+Disk back capacity 8388608 free 5791408 weights 2397580
+512/512 int32 exact (2048 bytes) every trial
+project n=80 ms min=0.000000 median=4.000000 p95=23.000000 max=32.000000
+project per call in batches of 20 n=10 ms min=1.500000 median=2.325000 p95=6.000000 max=6.000000
+Rejected weight length mismatch
+Rejected vector length mismatch
+Rejected dimension outside 1..4096
+Load ms 318
+Bind ms 6047 tokens 112
+1 turn left 1367 ms [{"name":"turn","arguments":{"direction":"left"}}] true
+2 move forward one block 1600 ms [{"name":"move","arguments":{"direction":"forward","blocks":1}}] true
+3 turn left then move forward two blocks 7441 ms [{"name":"turn","arguments":{"direction":"left"}},{"name":"move","arguments":{"direction":"forward","blocks":2}}] true
+4 inspect forward 2258 ms [{"name":"inspect","arguments":{"direction":"forward"}}] true
+5 dig forward 1648 ms [{"name":"dig","arguments":{"direction":"forward"}}] true
+6 place forward 2532 ms [{"name":"place","arguments":{"direction":"forward"}}] true
+7 refuel one item 2719 ms [{"name":"refuel","arguments":{"count":1}}] true
+8 select slot 12 1365 ms [{"name":"select","arguments":{"slot":12}}] true
+9 turn right 1225 ms [{"name":"turn","arguments":{"direction":"right"}}] true
+10 move up three blocks 1367 ms [{"name":"move","arguments":{"direction":"up","blocks":3}}] true
+11 dig down 1153 ms [{"name":"dig","arguments":{"direction":"down"}}] true
+12 Advance five blocks 1507 ms [{"name":"select","arguments":{"slot":5}}] false
+request n=12 ms min=1153.000000 median=1553.500000 p95=7441.000000 max=7441.000000
+JS-exact 12 of 12 semantically correct 11 of 12 scored

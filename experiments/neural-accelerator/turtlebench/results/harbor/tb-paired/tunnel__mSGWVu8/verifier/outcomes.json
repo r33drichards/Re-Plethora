@@ -1,0 +1,1719 @@
+{
+  "adapter": [
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 5,
+      "end": {
+        "pos": [
+          0,
+          0,
+          -2
+        ],
+        "facing": "north",
+        "fuel": 998,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "raw_copper",
+            1
+          ],
+          [
+            2,
+            "cobblestone",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "bedrock"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 7,
+      "end": {
+        "pos": [
+          0,
+          0,
+          -3
+        ],
+        "facing": "north",
+        "fuel": 1014,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "diamond",
+            2
+          ],
+          [
+            2,
+            "cobblestone",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            0,
+            -4,
+            "bedrock"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [
+        "blocks",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 7,
+      "end": {
+        "pos": [
+          0,
+          0,
+          -3
+        ],
+        "facing": "north",
+        "fuel": 1031,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "raw_copper",
+            2
+          ],
+          [
+            2,
+            "cobblestone",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ],
+          [
+            0,
+            0,
+            -5,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "stone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 5,
+      "end": {
+        "pos": [
+          0,
+          0,
+          -2
+        ],
+        "facing": "north",
+        "fuel": 1049,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "diamond",
+            1
+          ],
+          [
+            2,
+            "cobblestone",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            0,
+            -3,
+            "bedrock"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 7,
+      "end": {
+        "pos": [
+          0,
+          0,
+          -3
+        ],
+        "facing": "north",
+        "fuel": 1065,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "raw_copper",
+            2
+          ],
+          [
+            2,
+            "cobblestone",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "bedrock"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [
+        "blocks",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 7,
+      "end": {
+        "pos": [
+          0,
+          0,
+          -3
+        ],
+        "facing": "north",
+        "fuel": 1082,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "diamond",
+            2
+          ],
+          [
+            2,
+            "cobblestone",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            0,
+            -5,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "stone"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    }
+  ],
+  "base": [
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1000,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "stone"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "copper_ore"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1017,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            0,
+            0,
+            -4,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "diamond_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "stone"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "diamond_ore"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1034,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ],
+          [
+            0,
+            0,
+            -5,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "stone"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "copper_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "stone"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "copper_ore"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1051,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            0,
+            0,
+            -3,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "stone"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "diamond_ore"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1068,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "copper_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "stone"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "copper_ore"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1085,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            0,
+            0,
+            -5,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "stone"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "diamond_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "stone"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "diamond_ore"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    }
+  ],
+  "decoder": [
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "missing chest or stack"
+      ],
+      "stopped": false,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 5,
+      "end": {
+        "pos": [
+          0,
+          0,
+          -2
+        ],
+        "facing": "north",
+        "fuel": 998,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "raw_copper",
+            1
+          ],
+          [
+            2,
+            "cobblestone",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "bedrock"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 7,
+      "end": {
+        "pos": [
+          0,
+          0,
+          -3
+        ],
+        "facing": "north",
+        "fuel": 1014,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "diamond",
+            2
+          ],
+          [
+            2,
+            "cobblestone",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            0,
+            -4,
+            "bedrock"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "no material or occupied"
+      ],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 5,
+      "end": {
+        "pos": [
+          0,
+          0,
+          -2
+        ],
+        "facing": "north",
+        "fuel": 1032,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "raw_copper",
+            1
+          ],
+          [
+            2,
+            "cobblestone",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ],
+          [
+            0,
+            0,
+            -5,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "stone"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "copper_ore"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "blocked"
+      ],
+      "stopped": false,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 5,
+      "end": {
+        "pos": [
+          0,
+          0,
+          -2
+        ],
+        "facing": "north",
+        "fuel": 1049,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "diamond",
+            1
+          ],
+          [
+            2,
+            "cobblestone",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            0,
+            -3,
+            "bedrock"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "not a building item"
+      ],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1068,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "raw_copper",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "copper_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "stone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "missing or protected block"
+      ],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1085,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "diamond",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            0,
+            -5,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "stone"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "diamond_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "stone"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    }
+  ],
+  "gain": [
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1000,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "stone"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "copper_ore"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1017,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            0,
+            0,
+            -4,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "diamond_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "stone"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "diamond_ore"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1034,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ],
+          [
+            0,
+            0,
+            -5,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "stone"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "copper_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "stone"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "copper_ore"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "missing or protected block"
+      ],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1051,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            0,
+            0,
+            -3,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "stone"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "diamond_ore"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1068,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "copper_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "stone"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "copper_ore"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1085,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            0,
+            0,
+            -5,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "stone"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "diamond_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "stone"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "diamond_ore"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    }
+  ],
+  "no_goal": [
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [
+        "blocks",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 3,
+      "end": {
+        "pos": [
+          0,
+          0,
+          -1
+        ],
+        "facing": "north",
+        "fuel": 999,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "raw_copper",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "stone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [
+        "blocks",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 3,
+      "end": {
+        "pos": [
+          0,
+          0,
+          -1
+        ],
+        "facing": "north",
+        "fuel": 1016,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "diamond",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            0,
+            -4,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "diamond_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "stone"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [
+        "blocks",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 3,
+      "end": {
+        "pos": [
+          0,
+          0,
+          -1
+        ],
+        "facing": "north",
+        "fuel": 1033,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "raw_copper",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ],
+          [
+            0,
+            0,
+            -5,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "stone"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "copper_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "stone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [
+        "blocks",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 3,
+      "end": {
+        "pos": [
+          0,
+          0,
+          -1
+        ],
+        "facing": "north",
+        "fuel": 1050,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "diamond",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            0,
+            -3,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "stone"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [
+        "blocks",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 3,
+      "end": {
+        "pos": [
+          0,
+          0,
+          -1
+        ],
+        "facing": "north",
+        "fuel": 1067,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "raw_copper",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "copper_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "stone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [
+        "blocks",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 3,
+      "end": {
+        "pos": [
+          0,
+          0,
+          -1
+        ],
+        "facing": "north",
+        "fuel": 1084,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "diamond",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            0,
+            -5,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "stone"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "diamond_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "stone"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    }
+  ]
+}

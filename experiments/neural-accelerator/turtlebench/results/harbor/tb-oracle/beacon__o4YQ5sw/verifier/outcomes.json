@@ -1,0 +1,220 @@
+{
+  "oracle": [
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          -1
+        ],
+        "facing": "north",
+        "fuel": 999,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "gold_block"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 4,
+      "end": {
+        "pos": [
+          2,
+          0,
+          0
+        ],
+        "facing": "east",
+        "fuel": 1015,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            2,
+            0,
+            -2,
+            "sandstone"
+          ],
+          [
+            3,
+            0,
+            0,
+            "gold_block"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 5,
+      "end": {
+        "pos": [
+          -3,
+          0,
+          0
+        ],
+        "facing": "west",
+        "fuel": 1031,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            -4,
+            0,
+            0,
+            "gold_block"
+          ],
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 3,
+      "end": {
+        "pos": [
+          1,
+          0,
+          0
+        ],
+        "facing": "east",
+        "fuel": 1050,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            2,
+            0,
+            -2,
+            "sandstone"
+          ],
+          [
+            2,
+            0,
+            0,
+            "gold_block"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 4,
+      "end": {
+        "pos": [
+          -2,
+          0,
+          0
+        ],
+        "facing": "west",
+        "fuel": 1066,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            -3,
+            0,
+            0,
+            "gold_block"
+          ],
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 4,
+      "end": {
+        "pos": [
+          0,
+          0,
+          -3
+        ],
+        "facing": "north",
+        "fuel": 1082,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            0,
+            0,
+            -4,
+            "gold_block"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    }
+  ]
+}

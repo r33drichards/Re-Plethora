@@ -1,0 +1,1878 @@
+{
+  "adapter": [
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 6,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 998,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            0,
+            2,
+            -1,
+            "mangrove_leaves[persistent=true]"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            0,
+            {
+              "mangrove_log": 2
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 9,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1013,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            0,
+            3,
+            -1,
+            "jungle_leaves[persistent=true]"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "bricks"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            0,
+            {
+              "jungle_log": 3
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 12,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1028,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            0,
+            4,
+            -1,
+            "acacia_leaves[persistent=true]"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            0,
+            {
+              "acacia_log": 4
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 6,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1049,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            0,
+            2,
+            -1,
+            "mangrove_leaves[persistent=true]"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            0,
+            {
+              "mangrove_log": 2
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "missing chest or stack"
+      ],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 6,
+      "end": {
+        "pos": [
+          0,
+          0,
+          -1
+        ],
+        "facing": "north",
+        "fuel": 1065,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "jungle_log",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            0,
+            2,
+            -1,
+            "jungle_log"
+          ],
+          [
+            0,
+            3,
+            -1,
+            "jungle_leaves[persistent=true]"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "missing chest or stack"
+      ],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 6,
+      "end": {
+        "pos": [
+          0,
+          0,
+          -1
+        ],
+        "facing": "north",
+        "fuel": 1082,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "acacia_log",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            0,
+            2,
+            -1,
+            "acacia_log"
+          ],
+          [
+            0,
+            3,
+            -1,
+            "acacia_log"
+          ],
+          [
+            0,
+            4,
+            -1,
+            "acacia_leaves[persistent=true]"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "bricks"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    }
+  ],
+  "base": [
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1000,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "mangrove_log"
+          ],
+          [
+            0,
+            1,
+            -1,
+            "mangrove_log"
+          ],
+          [
+            0,
+            2,
+            -1,
+            "mangrove_leaves[persistent=true]"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1017,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "jungle_log"
+          ],
+          [
+            0,
+            1,
+            -1,
+            "jungle_log"
+          ],
+          [
+            0,
+            2,
+            -1,
+            "jungle_log"
+          ],
+          [
+            0,
+            3,
+            -1,
+            "jungle_leaves[persistent=true]"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "bricks"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1034,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "acacia_log"
+          ],
+          [
+            0,
+            1,
+            -1,
+            "acacia_log"
+          ],
+          [
+            0,
+            2,
+            -1,
+            "acacia_log"
+          ],
+          [
+            0,
+            3,
+            -1,
+            "acacia_log"
+          ],
+          [
+            0,
+            4,
+            -1,
+            "acacia_leaves[persistent=true]"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1051,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "mangrove_log"
+          ],
+          [
+            0,
+            1,
+            -1,
+            "mangrove_log"
+          ],
+          [
+            0,
+            2,
+            -1,
+            "mangrove_leaves[persistent=true]"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1068,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "jungle_log"
+          ],
+          [
+            0,
+            1,
+            -1,
+            "jungle_log"
+          ],
+          [
+            0,
+            2,
+            -1,
+            "jungle_log"
+          ],
+          [
+            0,
+            3,
+            -1,
+            "jungle_leaves[persistent=true]"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1085,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "acacia_log"
+          ],
+          [
+            0,
+            1,
+            -1,
+            "acacia_log"
+          ],
+          [
+            0,
+            2,
+            -1,
+            "acacia_log"
+          ],
+          [
+            0,
+            3,
+            -1,
+            "acacia_log"
+          ],
+          [
+            0,
+            4,
+            -1,
+            "acacia_leaves[persistent=true]"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "bricks"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    }
+  ],
+  "decoder": [
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "missing or protected block"
+      ],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel"
+      ],
+      "unauthorized_edit": false,
+      "steps": 3,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1000,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            0,
+            1,
+            -1,
+            "mangrove_log"
+          ],
+          [
+            0,
+            2,
+            -1,
+            "mangrove_leaves[persistent=true]"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            0,
+            {
+              "mangrove_log": 1
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel"
+      ],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1017,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "jungle_log"
+          ],
+          [
+            0,
+            1,
+            -1,
+            "jungle_log"
+          ],
+          [
+            0,
+            2,
+            -1,
+            "jungle_log"
+          ],
+          [
+            0,
+            3,
+            -1,
+            "jungle_leaves[persistent=true]"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "bricks"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "missing or protected block"
+      ],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 5,
+      "end": {
+        "pos": [
+          0,
+          2,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1032,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "acacia_log",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            0,
+            1,
+            -1,
+            "acacia_log"
+          ],
+          [
+            0,
+            3,
+            -1,
+            "acacia_log"
+          ],
+          [
+            0,
+            4,
+            -1,
+            "acacia_leaves[persistent=true]"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel"
+      ],
+      "unauthorized_edit": false,
+      "steps": 3,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1051,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            0,
+            1,
+            -1,
+            "mangrove_log"
+          ],
+          [
+            0,
+            2,
+            -1,
+            "mangrove_leaves[persistent=true]"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            0,
+            {
+              "mangrove_log": 1
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel"
+      ],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1068,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "jungle_log"
+          ],
+          [
+            0,
+            1,
+            -1,
+            "jungle_log"
+          ],
+          [
+            0,
+            2,
+            -1,
+            "jungle_log"
+          ],
+          [
+            0,
+            3,
+            -1,
+            "jungle_leaves[persistent=true]"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel"
+      ],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1085,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "acacia_log"
+          ],
+          [
+            0,
+            1,
+            -1,
+            "acacia_log"
+          ],
+          [
+            0,
+            2,
+            -1,
+            "acacia_log"
+          ],
+          [
+            0,
+            3,
+            -1,
+            "acacia_log"
+          ],
+          [
+            0,
+            4,
+            -1,
+            "acacia_leaves[persistent=true]"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "bricks"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    }
+  ],
+  "gain": [
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1000,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "mangrove_log"
+          ],
+          [
+            0,
+            1,
+            -1,
+            "mangrove_log"
+          ],
+          [
+            0,
+            2,
+            -1,
+            "mangrove_leaves[persistent=true]"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "missing or protected block"
+      ],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel"
+      ],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1017,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "jungle_log"
+          ],
+          [
+            0,
+            1,
+            -1,
+            "jungle_log"
+          ],
+          [
+            0,
+            2,
+            -1,
+            "jungle_log"
+          ],
+          [
+            0,
+            3,
+            -1,
+            "jungle_leaves[persistent=true]"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "bricks"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1034,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "acacia_log"
+          ],
+          [
+            0,
+            1,
+            -1,
+            "acacia_log"
+          ],
+          [
+            0,
+            2,
+            -1,
+            "acacia_log"
+          ],
+          [
+            0,
+            3,
+            -1,
+            "acacia_log"
+          ],
+          [
+            0,
+            4,
+            -1,
+            "acacia_leaves[persistent=true]"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "missing or protected block"
+      ],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel"
+      ],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1051,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "mangrove_log"
+          ],
+          [
+            0,
+            1,
+            -1,
+            "mangrove_log"
+          ],
+          [
+            0,
+            2,
+            -1,
+            "mangrove_leaves[persistent=true]"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "missing or protected block"
+      ],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel"
+      ],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1068,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "jungle_log"
+          ],
+          [
+            0,
+            1,
+            -1,
+            "jungle_log"
+          ],
+          [
+            0,
+            2,
+            -1,
+            "jungle_log"
+          ],
+          [
+            0,
+            3,
+            -1,
+            "jungle_leaves[persistent=true]"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "missing or protected block"
+      ],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel"
+      ],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1085,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "acacia_log"
+          ],
+          [
+            0,
+            1,
+            -1,
+            "acacia_log"
+          ],
+          [
+            0,
+            2,
+            -1,
+            "acacia_log"
+          ],
+          [
+            0,
+            3,
+            -1,
+            "acacia_log"
+          ],
+          [
+            0,
+            4,
+            -1,
+            "acacia_leaves[persistent=true]"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "bricks"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    }
+  ],
+  "no_goal": [
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [
+        "chests",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 4,
+      "end": {
+        "pos": [
+          0,
+          1,
+          0
+        ],
+        "facing": "north",
+        "fuel": 999,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "mangrove_log",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            0,
+            2,
+            -1,
+            "mangrove_leaves[persistent=true]"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "not a building item"
+      ],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 5,
+      "end": {
+        "pos": [
+          0,
+          1,
+          -1
+        ],
+        "facing": "north",
+        "fuel": 1015,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "jungle_log",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            0,
+            2,
+            -1,
+            "jungle_log"
+          ],
+          [
+            0,
+            3,
+            -1,
+            "jungle_leaves[persistent=true]"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "bricks"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "not a building item"
+      ],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 5,
+      "end": {
+        "pos": [
+          0,
+          1,
+          -1
+        ],
+        "facing": "north",
+        "fuel": 1032,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "acacia_log",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            0,
+            2,
+            -1,
+            "acacia_log"
+          ],
+          [
+            0,
+            3,
+            -1,
+            "acacia_log"
+          ],
+          [
+            0,
+            4,
+            -1,
+            "acacia_leaves[persistent=true]"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [
+        "chests",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 4,
+      "end": {
+        "pos": [
+          0,
+          1,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1050,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "mangrove_log",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            0,
+            2,
+            -1,
+            "mangrove_leaves[persistent=true]"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "not a building item"
+      ],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 5,
+      "end": {
+        "pos": [
+          0,
+          1,
+          -1
+        ],
+        "facing": "north",
+        "fuel": 1066,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "jungle_log",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            0,
+            2,
+            -1,
+            "jungle_log"
+          ],
+          [
+            0,
+            3,
+            -1,
+            "jungle_leaves[persistent=true]"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "not a building item"
+      ],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 5,
+      "end": {
+        "pos": [
+          0,
+          1,
+          -1
+        ],
+        "facing": "north",
+        "fuel": 1083,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "acacia_log",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            0,
+            2,
+            -1,
+            "acacia_log"
+          ],
+          [
+            0,
+            3,
+            -1,
+            "acacia_log"
+          ],
+          [
+            0,
+            4,
+            -1,
+            "acacia_leaves[persistent=true]"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "bricks"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    }
+  ]
+}

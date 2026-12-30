@@ -1,0 +1,50 @@
+{
+  "blocks": {
+    "total": 574,
+    "mean": 12.212765957446809,
+    "median": 15,
+    "p95": 15,
+    "minimum": 4,
+    "maximum": 16
+  },
+  "command_ms": {
+    "total": 3410,
+    "mean": 74.1304347826087,
+    "median": 46.0,
+    "p95": 113,
+    "minimum": 31,
+    "maximum": 492
+  },
+  "entities": {
+    "total": 0,
+    "mean": 0.0,
+    "median": 0,
+    "p95": 0,
+    "minimum": 0,
+    "maximum": 0
+  },
+  "inference_ms": {
+    "total": 238,
+    "mean": 5.0638297872340425,
+    "median": 4,
+    "p95": 10,
+    "minimum": 2,
+    "maximum": 13
+  },
+  "scan_to_sense_ms": {
+    "total": 16216,
+    "mean": 345.02127659574467,
+    "median": 277,
+    "p95": 701,
+    "minimum": 183,
+    "maximum": 2229
+  },
+  "sensing_ms": {
+    "total": 28593,
+    "mean": 608.3617021276596,
+    "median": 404,
+    "p95": 1835,
+    "minimum": 352,
+    "maximum": 4249
+  }
+}

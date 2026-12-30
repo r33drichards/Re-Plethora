@@ -1,0 +1,7 @@
+run,step,line,utc_ms,elapsed_ms,type,direction,origin_x,origin_y,origin_z,rows
+primitive,1,1,1798605299083,19178,scan,south,0,66,0,248
+primitive,1,2,1798605303519,23614,sense,south,0,66,0,1
+primitive,2,3,1798605327777,47872,scan,south,0,66,0,248
+primitive,2,4,1798605329021,49116,sense,south,0,66,0,1
+primitive,3,5,1798605356256,76351,scan,south,0,66,0,248
+primitive,3,6,1798605356824,76919,sense,south,0,66,0,1

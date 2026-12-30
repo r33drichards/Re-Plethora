@@ -1,0 +1,48 @@
+{"ms":2,"http_global_absent":false,"utc_ms":1798604775550,"dir":0,"capacity":8388608,"fuel":4000,"event":"start","pos":[0,0,0]}
+{"inventory":{},"fuel":4000,"chests":1,"dir":0,"event":"scan","ms":159,"remaining":0,"blocks":{},"pos":[0,0,0]}
+{"items":7,"dir":0,"drops":[{"y":0,"x":-2,"item":"minecraft:mangrove_log","z":3,"count":3},{"y":0,"x":2,"item":"minecraft:mangrove_roots","z":5,"count":4}],"ms":924,"entities":{"minecraft:item":2},"event":"sense","pos":[0,0,0]}
+{"ms":5275,"dir":0,"schema_tokens":58,"event":"bound","schema":"<tools>\npickup() // Pick up all dropped items.\ndeposit() // Return all items to the chest.\ninspect() // Inspect the block in front.\nrefuel() // Refuel the turtle.","pos":[0,0,0]}
+{"raw":"[{\"name\":\"inspect\",\"arguments\":{}},{\"name\":\"inspect\",\"arguments\":{}}]","dir":0,"output_ids":[414,355,329,264,506,368,346,384,2988,355,329,264,506,368,346,384,2054],"event":"prediction","accepted":false,"ms":8538,"inference_ms":3262,"request":"Block sensor: 1 chest. Entity sensor: 7 items. Pickup all items then deposit.","input_ids":[4017,4,7,4069,439,328,974,295,4033,380,3678,265,4036,780,330,544,328,974,295,4033,804,3163,4036,491,951,450,1309,3163,316,4023,3098,4036,7],"pos":[0,0,0]}
+{"raw":"[{\"name\":\"inspect\",\"arguments\":{}},{\"name\":\"inspect\",\"arguments\":{}}]","dir":0,"output_ids":[414,355,329,264,506,368,346,384,2988,355,329,264,506,368,346,384,2054],"event":"prediction","accepted":false,"ms":10392,"inference_ms":1849,"request":"Block sensor: 1 chest. Entity sensor: 7 items. Pick up the items and deposit them in the chest.","input_ids":[4017,4,7,4069,439,328,974,295,4033,380,3678,265,4036,780,330,544,328,974,295,4033,804,3163,4036,491,951,1523,316,3163,420,3098,3800,436,316,3678,265,4036,7],"pos":[0,0,0]}
+{"raw":"[{\"name\":\"pickup\",\"arguments\":{}},{\"name\":\"inspect\",\"arguments\":{}}]","dir":0,"output_ids":[414,355,329,4037,951,450,346,384,2988,355,329,264,506,368,346,384,2054],"event":"prediction","accepted":false,"ms":12151,"inference_ms":1758,"request":"Pickup then deposit. Block sensor: 1 chest. Entity sensor: 7 items.","input_ids":[4017,4,7,4072,951,450,316,4023,3098,4036,467,439,328,974,295,4033,380,3678,265,4036,780,330,544,328,974,295,4033,804,3163,4036,7],"pos":[0,0,0]}
+{"raw":"[{\"name\":\"pickup\",\"arguments\":{}},{\"name\":\"pickup\",\"arguments\":{}},{\"name\":\"deposit\",\"arguments\":{}}]","dir":0,"output_ids":[414,355,329,4037,951,450,346,384,2988,355,329,4037,951,450,346,384,2988,355,329,270,2159,346,384,2054],"event":"prediction","accepted":false,"ms":13452,"inference_ms":1295,"request":"Pick up 7 items then deposit them in 1 chest.","input_ids":[4017,4,7,4072,951,1523,804,3163,316,4023,3098,3800,436,380,3678,265,4036,7],"pos":[0,0,0]}
+{"ms":13453,"dir":0,"pos":[0,0,0],"event":"refused","reason":"No validated plan. Starting separate sensor diagnostic."}
+{"ms":13976,"pos":[0,0,1],"event":"move","dir":0}
+{"items":7,"dir":0,"drops":[{"y":0,"x":-2,"item":"minecraft:mangrove_log","z":3,"count":3},{"y":0,"x":2,"item":"minecraft:mangrove_roots","z":5,"count":4}],"ms":18524,"entities":{"minecraft:item":2},"event":"sense","pos":[0,0,1]}
+{"ms":18575,"pos":[0,1,1],"event":"move","dir":0}
+{"ms":18975,"pos":[0,1,1],"event":"turn","dir":1}
+{"ms":19376,"pos":[-1,1,1],"event":"move","dir":1}
+{"ms":19776,"pos":[-2,1,1],"event":"move","dir":1}
+{"ms":20179,"pos":[-2,1,1],"event":"turn","dir":0}
+{"ms":20576,"pos":[-2,1,2],"event":"move","dir":0}
+{"ms":20974,"pos":[-2,1,3],"event":"move","dir":0}
+{"ok":true,"before":{},"ms":21406,"dir":0,"target":{"y":0,"x":-2,"item":"minecraft:mangrove_log","z":3,"count":3},"inventory":{"minecraft:mangrove_log":3},"event":"suck","pos":[-2,1,3]}
+{"items":4,"dir":0,"drops":[{"y":0,"x":2,"item":"minecraft:mangrove_roots","z":5,"count":4}],"ms":21674,"entities":{"minecraft:item":1},"event":"sense","pos":[-2,1,3]}
+{"ms":21774,"pos":[-2,1,3],"event":"turn","dir":3}
+{"ms":22174,"pos":[-1,1,3],"event":"move","dir":3}
+{"ms":22574,"pos":[0,1,3],"event":"move","dir":3}
+{"ms":22976,"pos":[1,1,3],"event":"move","dir":3}
+{"ms":23376,"pos":[2,1,3],"event":"move","dir":3}
+{"ms":23776,"pos":[2,1,3],"event":"turn","dir":0}
+{"ms":24175,"pos":[2,1,4],"event":"move","dir":0}
+{"ms":24575,"pos":[2,1,5],"event":"move","dir":0}
+{"ok":true,"before":{"minecraft:mangrove_log":3},"ms":24977,"dir":0,"target":{"y":0,"x":2,"item":"minecraft:mangrove_roots","z":5,"count":4},"inventory":{"minecraft:mangrove_log":3,"minecraft:mangrove_roots":4},"event":"suck","pos":[2,1,5]}
+{"items":0,"dir":0,"drops":{},"ms":25023,"entities":{},"event":"sense","pos":[2,1,5]}
+{"items":0,"dir":0,"drops":{},"ms":25673,"entities":{},"event":"sense","pos":[2,1,5]}
+{"ms":25724,"pos":[2,1,5],"event":"turn","dir":1}
+{"ms":26124,"pos":[1,1,5],"event":"move","dir":1}
+{"ms":26530,"pos":[0,1,5],"event":"move","dir":1}
+{"ms":26924,"pos":[0,1,5],"event":"turn","dir":2}
+{"ms":27324,"pos":[0,1,4],"event":"move","dir":2}
+{"ms":27724,"pos":[0,1,3],"event":"move","dir":2}
+{"ms":28124,"pos":[0,1,2],"event":"move","dir":2}
+{"ms":28525,"pos":[0,1,1],"event":"move","dir":2}
+{"ms":28929,"pos":[0,0,1],"event":"move","dir":2}
+{"ms":29328,"pos":[0,0,0],"event":"move","dir":2}
+{"ms":29725,"pos":[0,0,0],"event":"turn","dir":3}
+{"ms":30140,"pos":[0,0,0],"event":"turn","dir":0}
+{"ms":30533,"dir":0,"items":{"minecraft:mangrove_log":3,"minecraft:mangrove_roots":4},"event":"returned","pos":[0,0,0]}
+{"items":{"minecraft:mangrove_log":3,"minecraft:mangrove_roots":4},"utc_ms":1798604806675,"dir":0,"event":"delivered","ms":31125,"delivery_ms":31125,"pos":[0,0,0]}
+{"items":0,"dir":0,"drops":{},"ms":31573,"entities":{},"event":"sense","pos":[0,0,0]}
+{"ms":31574,"loose":0,"cargo":{"minecraft:mangrove_log":3,"minecraft:mangrove_roots":4},"dir":0,"ms_used":18121,"event":"diagnostic","pos":[0,0,0]}
+{"ms":31574,"dir":0,"status":"FAIL","pos":[0,0,0],"event":"finish","reason":"/disk/pickup.lua:327: All pickup predictions rejected"}

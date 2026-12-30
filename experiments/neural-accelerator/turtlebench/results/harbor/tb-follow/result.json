@@ -1,0 +1,77 @@
+{
+    "schema_version": 1,
+    "id": "5cc34929-21ff-4c42-b234-5c2218d3c637",
+    "started_at": "2026-12-30T00:06:42.700560",
+    "updated_at": "2026-12-30T00:09:02.153132",
+    "finished_at": "2026-12-30T00:09:02.153132",
+    "n_total_trials": 4,
+    "stats": {
+        "n_completed_trials": 4,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "tact-followup__follow_tasks": {
+                "n_trials": 4,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "blank": 0.6331699346405228,
+                        "original": 0.6425653594771242,
+                        "robust": 0.8088235294117647
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "blank": {
+                        "0.7941176470588235": [
+                            "blind__YsfUF5Q",
+                            "repeat__fhY2ZEx"
+                        ],
+                        "0.3333333333333333": [
+                            "intent__xRJ6Lg9"
+                        ],
+                        "0.6111111111111112": [
+                            "reserve__kj58x6b"
+                        ]
+                    },
+                    "original": {
+                        "0.5196078431372549": [
+                            "blind__YsfUF5Q"
+                        ],
+                        "0.3055555555555556": [
+                            "intent__xRJ6Lg9"
+                        ],
+                        "0.7450980392156863": [
+                            "repeat__fhY2ZEx"
+                        ],
+                        "1.0": [
+                            "reserve__kj58x6b"
+                        ]
+                    },
+                    "robust": {
+                        "0.9411764705882353": [
+                            "blind__YsfUF5Q"
+                        ],
+                        "0.8333333333333334": [
+                            "intent__xRJ6Lg9"
+                        ],
+                        "0.9607843137254902": [
+                            "repeat__fhY2ZEx"
+                        ],
+                        "0.5": [
+                            "reserve__kj58x6b"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

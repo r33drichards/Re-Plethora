@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "original_audits_pass": true,
+  "same_goal": true,
+  "same_ids": true,
+  "same_fixture": true,
+  "same_seed": true,
+  "same_payload": true,
+  "same_initial": true,
+  "same_decisions": true,
+  "same_observations": true,
+  "same_features": true,
+  "same_logits": true,
+  "same_confidences": true,
+  "same_sensor_rows": true,
+  "same_final": true,
+  "decisions": 47,
+  "speedup": 1.5033018098809718,
+  "sensing_speedup": 4.220992028343667,
+  "active_speedup": 1.446573389181,
+  "baseline": {
+    "encoder_bind_ms": 3122,
+    "startup_through_bind_ms": 4414,
+    "active_through_stop_ms": 32464,
+    "total_through_stop_ms": 36879,
+    "last_command_ms_from_start": 36467,
+    "world_observation_interval_ms": 38106,
+    "sensing_ms": 28593,
+    "prediction_ms": 238,
+    "direct_command_ms": 3410
+  },
+  "fast": {
+    "encoder_bind_ms": 1850,
+    "startup_through_bind_ms": 2090,
+    "active_through_stop_ms": 22442,
+    "total_through_stop_ms": 24532,
+    "last_command_ms_from_start": 24475,
+    "world_observation_interval_ms": 25448,
+    "sensing_ms": 6774,
+    "prediction_ms": 225,
+    "direct_command_ms": 15236
+  }
+}

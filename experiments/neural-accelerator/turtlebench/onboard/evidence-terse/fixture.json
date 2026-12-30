@@ -1,0 +1,107 @@
+{
+  "goal": "Mine the ore straight ahead to bedrock. Stop in the last cleared block. There is a fuel chest behind you.",
+  "facing": "north",
+  "blocks": [
+    [
+      0,
+      -1,
+      8,
+      "chest"
+    ],
+    [
+      0,
+      0,
+      -1,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -2,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -3,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -4,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -5,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -6,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -7,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -8,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -9,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -10,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -11,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -12,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -13,
+      "bedrock"
+    ],
+    [
+      -2,
+      0,
+      -2,
+      "barrel"
+    ]
+  ],
+  "items": [],
+  "drops": [],
+  "fuel": 11,
+  "budget": 64,
+  "fuelChest": [
+    0,
+    -1,
+    8,
+    "coal",
+    1
+  ]
+}
