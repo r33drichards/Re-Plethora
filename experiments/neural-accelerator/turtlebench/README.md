@@ -1,6 +1,6 @@
 # TurtleBench
 
-[Held-out experiment](generalization/README.md) · [Validation curves](generalization/index.html) · [V4 general model](UNIFIED.md) · [Minecraft decisions](unified_review/index.html) · [Training examples](training.html) · [Run the suite](#run-all-harbor-tasks-in-minecraft)
+[Full Minecraft comparison](generalization/full/README.md) · [Held-out experiment](generalization/README.md) · [Validation curves](generalization/index.html) · [V4 general model](UNIFIED.md) · [Minecraft decisions](unified_review/index.html) · [Training examples](training.html) · [Run the suite](#run-all-harbor-tasks-in-minecraft)
 
 TurtleBench fits one next-action classifier on top of the frozen TACT instruction encoder. The default V4 evaluation uses the same model for all 319 distinct Harbor tasks, including beacon construction, on CC:Tweaked turtles in disposable Minecraft Java 1.21.1 worlds. Two JSON models face the same tasks. The [comparison](UNIFIED.md) covers the frozen TACT decoder and a supervised JSON head that shares V4’s state.
 

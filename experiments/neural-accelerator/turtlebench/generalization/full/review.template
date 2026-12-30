@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TurtleBench · 319 Minecraft tasks</title>
+<style>
+:root{color-scheme:light;--paper:#f5f5ef;--ink:#123636;--dim:#536867;--line:#d3dfd8;--surf:#fff;--mint:#a4eec1;--pale:#ecf4ef;--dark:#093936;--gain:#087657;--loss:#a53b21;--fail:#e7a84f;--keep:#d5e2da;--mono:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}html{scroll-padding-top:18px}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,-apple-system,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1180px;padding:20px 32px 40px;margin:auto}
+h1,h2,h3,h4,p,blockquote{margin:0;text-wrap:pretty}h1{font-size:clamp(32px,4vw,48px);line-height:1.05;letter-spacing:-.05em;max-width:15ch}
+h2{font-size:26px;letter-spacing:-.035em;line-height:1.25}h3{font-size:18px;letter-spacing:-.02em}h4{font-size:14px}
+a{color:var(--gain)}nav a{color:var(--ink);text-decoration:none;font-weight:550}
+nav a:hover{text-decoration:underline}strong{font-weight:680}
+button,input,select{font:inherit;color:inherit;background:var(--surf);border:1px solid #b4c5be;border-radius:8px;padding:8px 12px;min-width:0;max-width:100%;line-height:1.4}
+button,select,summary,input[type=range]{cursor:pointer}button{font-weight:600}button:hover:not(:disabled){background:var(--pale);border-color:var(--gain)}
+button[aria-pressed=true],button[aria-pressed=true]:hover:not(:disabled),.solid{background:var(--ink);color:#fff;border-color:var(--ink)}
+button:disabled{opacity:.55;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #e08e12;outline-offset:3px}
+small,.minor{font-size:13px;color:var(--dim)}code,kbd,.code,.kicker{font-family:var(--mono);font-size:13px}
+.code,code,pre{overflow-wrap:anywhere}.kicker{text-transform:uppercase;letter-spacing:.09em;font-size:11.5px;font-weight:bold;line-height:1.3;color:var(--gain)}
+.flex,.line,nav{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.line,nav{justify-content:space-between}
+nav{padding:0 0 20px;gap:16px;font-size:14px}nav>.flex{gap:20px}nav>.brand{gap:10px;letter-spacing:-.02em;font-size:17px;font-weight:750}
+header{background:var(--dark);color:white;border-radius:17px;padding:30px 32px;display:grid;grid-template-columns:1fr 1.2fr;gap:36px;align-items:center}
+header .kicker{color:var(--mint);margin-bottom:12px}header p{color:#d0ebdf;max-width:48ch;margin-top:15px}
+#totals{display:grid;gap:16px}.mark{border:0;background:transparent;font:inherit;font-weight:700}.rate{display:flex;align-items:baseline;gap:8px;line-height:1.15}.rate strong{font-size:22px;letter-spacing:-.03em}.rate small{color:#c7dfd4}.rate .delta{font:13px var(--mono);color:var(--mint);min-width:77px;text-align:right}.rate .drop{color:#ffbf9d}
+.rule{height:7px;border-radius:10px;background:#566e66;overflow:hidden;margin-top:7px}.rule div{height:100%;background:#a6bec1}.score:nth-child(2) .rule div{background:#b3e59e}.score:nth-child(3) .rule div{background:#6addc2}
+section,footer{margin:34px 0 0}.subtitle{margin-top:6px;max-width:84ch;color:var(--dim)}
+.box{border:1px solid var(--line);border-radius:14px;background:var(--surf);padding:22px;min-width:0}
+#outcomes .pair{display:grid;grid-template-columns:1.02fr 1fr;gap:32px;margin-top:17px;align-items:center}
+.pair>*{min-width:0}#map{display:grid;grid-template-columns:repeat(29,1fr);gap:3px;margin-top:7px}
+#map button{aspect-ratio:1;min-width:0;border:0;padding:0;border-radius:20%;position:relative}
+#map button:hover,#map button:focus-visible,#map button.chosen{transform:scale(1.22);z-index:2;outline:2px solid var(--ink);outline-offset:1px}
+#map button:hover{background:var(--shade)}
+.win{--shade:var(--gain)}.loss{--shade:#df6943}.neither{--shade:var(--fail)}.keep{--shade:var(--keep)}
+#map button,.key{background:var(--shade)}.key{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:9px;vertical-align:baseline}
+#hint{min-height:2.8em;font-size:12px;padding-top:10px;color:var(--dim)}
+#headline{font-size:20px;font-weight:670;line-height:1.32;letter-spacing:-.02em;margin-bottom:14px}
+#legend{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+#legend button{text-align:left;border-color:var(--line);font-size:13px;font-weight:500;line-height:1.15;padding:11px}
+#legend b{display:block;font-size:25px;letter-spacing:-.04em;margin-bottom:4px}
+#legend button:hover{border-color:var(--shade)}
+#context{line-height:1.45}
+.tabs{gap:5px}.tabs button{font-size:14px;padding:7px 11px}
+#byTask{padding:18px 0 0;display:grid;grid-template-columns:1fr 1fr;column-gap:18px}
+.breakdown{border:1px solid var(--line);background:var(--surf);border-radius:12px;overflow:hidden}
+.gridrow{display:grid;grid-template-columns:minmax(115px,1.55fr) repeat(3,minmax(46px,1fr));align-items:center;text-align:right;padding:10px 16px;gap:6px;border:0;border-top:1px solid var(--line);border-radius:0;width:100%;font-size:14px;font-weight:500}
+.gridrow:first-child{background:#e7ede7;border-top:0;font-size:12px;color:var(--dim);font-weight:650}
+.gridrow>:first-child{text-align:left}.gridrow span:first-child{font-weight:630}
+.gridrow button{margin:0}.gridrow .higher{color:var(--gain);font-weight:700}.gridrow .lower{color:var(--loss);font-weight:700}
+.gridrow:focus-visible{outline-offset:-3px}.breakdown .gridrow:hover{border-color:var(--line)}
+.tools{display:grid;grid-template-columns:1.35fr 1fr 1fr 1fr 1.28fr;gap:11px;margin:16px 0 12px}
+.tools label{display:grid;gap:4px;color:var(--dim);font-size:12px;font-weight:600}.tools label>*{color:var(--ink);font-size:14px;font-weight:450}
+#cases .box{margin-top:13px;padding:18px}.list{max-height:272px;overflow:auto;scrollbar-color:#9eb7ac transparent}
+.trial{display:grid;grid-template-columns:1.25fr 1fr .72fr repeat(3,.62fr) 1fr;align-items:center;gap:6px;width:100%;text-align:left;padding:10px 13px;border:0;border-radius:0;border-bottom:1px solid var(--line);font-size:14px;font-weight:500}
+#cases .rowHead{position:sticky;top:0;z-index:1;background:#edf3ed;font-weight:600;font-size:12px}
+#trials .trial:hover{border-color:var(--line)}.trial.active{background:#e0f2e6;box-shadow:inset 4px 0 var(--gain)}.trial:focus-visible{outline-offset:-3px}
+.pass{color:var(--gain)}.miss{color:var(--loss)}.pass,.miss{font-weight:660}
+.pass:before{content:'✓ '}.miss:before{content:'× '}
+#control{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:13px;margin-top:15px;font-size:13px}
+#control button{font-size:13px}.empty{padding:24px;text-align:center;color:var(--dim)}
+#inspect{margin-top:24px;padding:22px}.caseid{display:flex;gap:10px;align-items:center;flex-wrap:wrap;word-break:break-word}
+.caseid code{padding:4px 8px;border-radius:6px;background:#f0f4f1}
+blockquote{font-size:clamp(18px,2.1vw,22px);letter-spacing:-.02em;line-height:1.36;color:#183c38;max-width:80ch;font-weight:550;margin:18px 0}
+#verdicts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 17px}
+.verdict{padding:11px 14px;background:var(--pale);border-radius:10px;min-width:0}.verdict.lost{background:#f9ebe4}.verdict p{font-size:13px;color:var(--dim);margin-top:4px;overflow-wrap:anywhere}
+#different{background:#f5f3ea;padding:9px 12px;border-radius:8px;font-size:14px}
+#different .flex{gap:6px}#different button{padding:4px 9px;font-size:13px}
+.inspectBody{display:grid;grid-template-columns:minmax(345px,1fr) 1.4fr;gap:24px;margin-top:18px}
+.inspectBody>*{min-width:0}.trajectory{margin-top:10px;max-height:440px;overflow:auto;border-radius:10px;border:1px solid var(--line)}
+.step{display:grid;grid-template-columns:26px repeat(3,minmax(0,1fr));gap:3px;width:100%;border:0;border-radius:0;border-bottom:1px solid var(--line);align-items:center;padding:0 7px;text-align:left}
+.step>span{font-size:12px;color:var(--dim)}.step>button{font:12px var(--mono);border:0;text-align:left;padding:10px 3px;background:transparent;border-radius:5px}
+.step>button:hover:not(:disabled){background:#deebdf}.step>button.selected,.step>button.selected:hover:not(:disabled){background:var(--ink);color:white}
+.step.chosen{background:#e5f1ea}.step.break{box-shadow:inset 4px 0 var(--fail);font-weight:700}
+.step.head{position:sticky;top:0;z-index:1;background:#e7ede7;color:var(--dim);padding-top:8px;padding-bottom:8px;font-size:12px}
+#snapshot .tabs button{font-size:13px}.readHead{margin:12px 0;display:flex;align-items:center;justify-content:space-between;gap:7px}
+#action{font:700 17px var(--mono)}.snap{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:15px 0}
+.snap>div{background:#edf2ef;padding:8px 10px;border-radius:8px;min-width:0;overflow-wrap:anywhere}.snap b{display:block;font-size:15px;font-weight:650;line-height:1.3}
+.rank{display:flex;align-items:baseline;justify-content:space-between;gap:7px;padding:5px 0}.rank i{height:7px;flex:1;border-radius:4px;background:#e5eeea}
+.rank code{width:94px;flex-shrink:0}.rank span{text-align:right;width:64px}
+details{border-top:1px solid var(--line);padding:11px 0}summary{font-weight:600;font-size:14px}details p{margin:10px 0}pre{white-space:pre-wrap;background:#0e3737;color:#d7f1e3;padding:13px;font:12px/1.55 var(--mono);border-radius:8px;overflow:auto;max-height:360px;margin-bottom:0}
+#snapshot details{font-size:14px}.mini{padding:4px 9px;font-size:13px}
+#method{max-width:86ch;color:var(--dim)}#method strong{color:var(--ink)}footer{border-top:1px solid var(--line);padding-top:15px;color:var(--dim);font-size:12px}
+[hidden]{display:none!important}
+@media(max-width:950px){
+ #byTask{grid-template-columns:1fr;gap:12px}.inspectBody{grid-template-columns:1fr 1.1fr;gap:14px}
+ header{padding:24px;gap:22px}.rate strong{font-size:19px}.rate .delta{min-width:68px}.rate{gap:4px}
+ .trial{grid-template-columns:1.1fr .8fr repeat(3,.6fr) .7fr}.trial>:nth-child(3){display:none}
+ .tools{grid-template-columns:1fr 1fr 1fr}.tools label:last-child{grid-column:span 2}
+ .inspectBody{grid-template-columns:1fr}.trajectory{max-height:280px}
+}
+@media(max-width:780px){
+ main{padding:16px 18px 28px}header,#outcomes .pair{grid-template-columns:1fr;gap:18px}
+ header{padding:22px}h1{max-width:none}header p{max-width:58ch}
+ .tools{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.tools label:first-child{grid-column:1/-1}.tools label:last-child{grid-column:auto}.trial{grid-template-columns:1fr repeat(3,.55fr)}
+ .trial>:nth-child(2),.trial>:last-child{display:none}#verdicts{grid-template-columns:1fr}
+ #map{gap:2px}#hint{min-height:2em}.caseid{gap:7px}.box{padding:16px}
+ nav>.flex{gap:12px}nav{padding-bottom:14px}#inspect{padding:15px}
+}
+@media(max-width:480px){
+ main{padding:14px 11px 25px}nav{gap:10px}nav>.flex{gap:12px;font-size:13px}
+ section{margin-top:28px}h2{font-size:22px}.tabs button{padding:6px 9px;font-size:13px}
+ header{padding:19px}header .kicker{font-size:10px;letter-spacing:.035em;text-wrap:balance}header .line{gap:6px}.rate .delta{font-size:12px;min-width:62px}
+ .rate strong{font-size:18px}#totals{gap:13px}.gridrow{grid-template-columns:minmax(85px,1.4fr) repeat(3,1fr);gap:4px;padding:9px 8px;font-size:12px}
+ .gridrow:first-child{font-size:11px}.gridrow span:first-child{overflow-wrap:anywhere}
+ #cases .box{padding:11px}.trial{font-size:12px;padding:9px 6px;grid-template-columns:1.55fr repeat(3,1fr);gap:3px}
+ .trial .code{font-size:11px}#cases .rowHead{font-size:11px}.tools{gap:7px}.tools label>*{font-size:13px;padding:8px}
+ .snap>div{padding:7px}.snap b{font-size:13px}.snap{gap:7px}.snap small{font-size:12px}
+ .step{grid-template-columns:20px repeat(3,minmax(0,1fr));gap:2px;padding:0 3px}.step>button{font-size:11px;padding:9px 2px}
+ .step.head{font-size:11px}.step>span{font-size:11px}#different .line{gap:8px}
+ #inspect{padding:12px}.readHead{flex-wrap:wrap}#action{font-size:15px}.code,.minor,small{font-size:12px}
+ #legend button{padding:10px 8px;font-size:12px}
+}
+</style>
+<main>
+<nav>
+ <div class="brand flex"><svg viewBox="0 0 34 34" width="31" height="31" role="img" aria-label="TurtleBench"><rect width="34" height="34" rx="8" fill="#093936"/><path fill="#9ce5bf" d="M6 13H9V9H14V12H20V9H25V13H22V21H25V25H20V22H14V25H9V21H12V18H6ZM22 14H29V20H22Z"/><path fill="#093936" d="M14 14H20V20H14Z"/></svg>TurtleBench</div>
+ <div class="flex"><a href="#outcomes">Outcomes</a><a href="#tasks">Tasks</a><a href="#cases">Cases</a><a href="#inspect">Replay</a><a href="#method">Method</a></div>
+</nav>
+<header>
+ <div><div class="kicker">Minecraft 1.21.1 · CC:Tweaked&nbsp;1.123.0</div>
+ <h1>What changed after V4?</h1>
+ <p>All three policies ran the same 319 tasks in Minecraft. Wording adds 36 training prompts to V4. Combined also changes the training layouts.</p></div>
+ <div id="totals"></div>
+</header>
+<noscript>Enable JavaScript to view the archived results. This file works offline.</noscript>
+<section id="outcomes">
+ <div class="line"><h2>Head-to-head results</h2><select id="pair" aria-label="Compare policies">
+   <option value="wording,v4">Wording vs V4</option><option value="both,v4">Combined vs V4</option><option value="both,wording">Combined vs Wording</option>
+ </select></div>
+ <div class="box pair">
+  <div><div class="kicker">One square per task</div><div id="map" role="group" aria-label="Matched cases"></div><p id="hint"></p></div>
+  <div><p id="headline"></p><div id="legend"></div><p class="minor" id="context"></p></div>
+ </div>
+</section>
+<section id="tasks">
+ <div class="line"><h2>Passes by task</h2><div class="tabs flex" id="dimension"><button data-key="family" aria-pressed="true">Task family</button><button data-key="group" aria-pressed="false">Test group</button><button data-key="exposure" aria-pressed="false">Instruction</button></div></div>
+ <p class="subtitle">Select a row to open its cases. Green shows a gain over V4. Rust shows a loss.</p>
+ <div id="byTask"></div>
+</section>
+<section id="cases">
+ <div class="line"><h2>Find a case</h2><button id="csv">Export 319 results ↓</button></div>
+ <div class="tools">
+   <label>Search<input id="query" type="search" placeholder="ID, instruction, block or item"></label>
+   <label>Task family<select id="family"></select></label>
+   <label>Test group<select id="group"></select></label>
+   <label>Instruction<select id="exposure"></select></label>
+   <label>Outcome<select id="filter"></select></label>
+ </div>
+ <div class="line"><div class="minor" aria-live="polite" id="shown"></div><button id="reset" class="mini">Clear filters</button></div>
+ <div class="box">
+  <div class="list" id="scrollList">
+   <div class="trial rowHead"><span>Case</span><span>Family</span><span>Group</span><span>V4</span><span>Wording</span><span>Combined</span><span>First split</span></div>
+   <div id="trials"></div>
+  </div>
+  <div id="control"></div>
+ </div>
+</section>
+<section id="inspect" class="box">
+ <div class="line"><div class="caseid"><span class="kicker" id="where"></span><code id="caseID"></code></div><button class="mini" id="export" disabled>Case JSON ↓</button></div>
+ <blockquote id="goal"></blockquote>
+ <div id="verdicts"></div>
+ <div id="different" class="line"></div>
+ <p id="loading" class="minor" aria-live="polite"></p>
+ <div id="detail" class="inspectBody" hidden>
+  <div><h3>Action sequences</h3><p class="minor">Choose a command to inspect its input and receipt. Rows align by decision number. Actions after a split can come from different world states.</p>
+   <div id="path" class="trajectory"></div>
+   <p id="trajectoryHint" class="minor"></p>
+  </div>
+  <div id="snapshot">
+   <div class="line"><h3 id="stepTitle"></h3><div class="tabs flex" id="choose"></div></div>
+   <div class="readHead"><span id="action"></span><div class="flex"><button class="mini" id="prev" aria-label="Previous decision">← Back</button><button class="mini" id="next">Next →</button></div></div>
+   <p id="verdict" class="minor"></p>
+   <div class="snap" id="readings"></div>
+   <h4>Top action probabilities</h4>
+   <div id="ranks"></div>
+   <p class="minor" id="source"></p>
+   <div id="raw"></div>
+  </div>
+ </div>
+</section>
+<section id="method">
+ <h2>How to read this comparison</h2>
+ <p class="subtitle">Each scored case has three separate Minecraft sessions with the same starting fixture and instruction. Harbor orchestrated the runs and an independent Docker verifier checked the server receipts and final world. The additional turn-only instruction uses the beacon hardware and stays outside the 319.</p>
+ <p><strong>Familiar wording.</strong> The instruction filter compares each complete prompt to the exact goal strings in the original V4 training set. The same wording can occur on multiple sites. No new instruction used to train these two continuations appears verbatim among the 319 cases.</p>
+ <p><strong>Training.</strong> V4 is the original general decision policy. Wording and Combined each started from V4, used seed 1901 and received the same training budget. These results describe one checkpoint per policy on a known benchmark. They measure how the changes carry over to the original tasks.</p>
+ <p><strong>Execution.</strong> Host CPU inference combined a frozen 512-value TACT instruction vector and 197 observation features. The turtle returned block and entity sensor readings, inventory and fuel. The observer supplied pose and terrain details. Each decision chose one primitive or stop. Stop ends the run without sending another turtle command.</p>
+ <p><strong>Timing.</strong> The beacon build and the separate turn control ran at normal tick speed. The other 318 tasks used accelerated servers. This comparison scores correctness. Command timestamps in the raw traces reflect the individual run.</p>
+ <details><summary>Checkpoint fingerprints</summary><pre id="checksums"></pre></details>
+</section>
+<footer class="line"><span>TACT · TurtleBench · Harbor</span><span>Offline review · No server required</span></footer>
+</main>
+<script id="records" type="application/json">/*DATA*/</script>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const D = JSON.parse($('records').textContent);
+$('records').remove();
+const labels = {v4:'V4',wording:'Wording',both:'Combined'};
+const models = Object.keys(labels);
+const all = D.cases, every = [...all,D.control];
+const fmt = s => String(s).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const pretty = v=>v==='seen'?'Seen in V4 training':v==='new'?'New to V4':v==='beacon'?'Approach marker':v==='beacon-build'?'Build beacon':v.replaceAll('-',' ').replace(/^./,s=>s.toUpperCase());
+const sign = n=>n>0?'+'+n:n<0?'−'+Math.abs(n):'±0';
+const pass = m=>m.passed?'<span class="pass">Pass</span>':'<span class="miss">Fail</span>';
+const sum = (rows,m)=>rows.reduce((t,c)=>t+Number(c.models[m].passed),0);
+const names = (s)=>[...new Set(all.map(c=>c[s]))].sort();
+const changed = c=>models.some(m=>c.models[m].passed!==c.models.v4.passed);
+const split = (c,m1='v4',m2='wording',...others)=>{
+ const paths=[m1,m2,...others].map(m=>c.models[m].path);
+ for(let i=0;i<Math.max(...paths.map(p=>p.length));i++) if(paths.some(p=>p[i]!==paths[0][i])) return i;
+ return -1;
+};
+const firstSplit=c=>split(c,...models);
+function download(which,content,mime){
+ const link=document.createElement('a'),url=URL.createObjectURL(new Blob([content],{type:mime}));
+ link.href=url;link.download=which;link.click();setTimeout(()=>URL.revokeObjectURL(url),5000);
+}
+function summary(){
+ const base=sum(all,'v4'),n=all.length;
+ $('totals').innerHTML=models.map(m=>{
+  const p=sum(all,m),rate=p/n*100,delta=p-base;
+  return `<div class="score"><div class="line"><strong>${labels[m]}</strong><div class="rate"><strong>${p}<small> / ${n}</small></strong><small>${rate.toFixed(1)}%</small><span class="delta ${delta<0?'drop':''}">${m==='v4'?'reference':sign(delta)+' vs V4'}</span></div></div><div class="rule"><div style="width:${rate}%"></div></div></div>`;
+ }).join('');
+ $('control').innerHTML=`<div><strong>Turn-only control</strong> · Outside the score</div><div class="flex">${models.map(m=>`<span>${labels[m]} ${pass(D.control.models[m])}</span>`).join('')}</div><button id="openControl">Inspect control →</button>`;
+ $('openControl').onclick=()=>choose(D.control);
+ $('checksums').textContent='Run '+D.run+'\n\nSHA-256\n'+models.map(m=>labels[m]+'\n'+D.models[m]).join('\n\n');
+ $('csv').onclick=()=>{
+   const rows=[['id','group','family','instruction','v4_exposure',...models.flatMap(m=>[m+'_passed',m+'_calls']), 'wording_vs_v4_first_split','both_vs_v4_first_split','both_vs_wording_first_split']];
+   for(const c of all)rows.push([c.id,c.group,c.family,c.goal,c.exposure,...models.flatMap(m=>[Number(c.models[m].passed),c.models[m].calls]),...[[0,1],[0,2],[1,2]].map(([a,b])=>1+split(c,models[a],models[b])||'')]);
+   download('turtlebench-319.csv',rows.map(row=>row.map(x=>'"'+String(x).replaceAll('"','""')+'"').join(',')).join('\r\n')+'\r\n','text/csv');
+ };
+}
+let selected=null, records=null, cursor=0, policy='v4', loading=0, dimension='family';
+const pair=()=>$('pair').value.split(',');
+const outcome=(c,[m,n]=pair())=>c.models[m].passed?(c.models[n].passed?'keep':'win'):(c.models[n].passed?'loss':'neither');
+const pairText=()=>{const [m,n]=pair();return {win:'Only '+labels[m]+' passed',loss:'Only '+labels[n]+' passed',keep:'Both passed',neither:'Both failed'}};
+const mapRows=[...all].sort((a,b)=>a.family.localeCompare(b.family)||a.id.localeCompare(b.id));
+function showMap(){
+ const [m,n]=pair(),a=labels[m],b=labels[n],captions=pairText(),totals={win:0,loss:0,keep:0,neither:0};
+ const hints=mapRows.map(c=>c.id+' · '+pretty(c.family)+' · '+captions[outcome(c)]);
+ $('map').innerHTML=mapRows.map((c,i)=>{
+  const value=outcome(c);
+  totals[value]++;
+  return `<button class="${value}${selected===c?' chosen':''}" tabindex="${i===Math.max(mapRows.indexOf(selected),0)?0:-1}" title="${fmt(hints[i])}" aria-label="${fmt(hints[i])}"></button>`;
+ }).join('');
+ const help='Cases are grouped by family. Select a square to replay its decisions.';
+ $('hint').textContent=help;
+ [...$('map').children].forEach((item,i)=>{
+  item.onmouseenter=item.onfocus=()=>$('hint').textContent=hints[i];
+  item.onmouseleave=item.onblur=()=>$('hint').textContent=help;
+  item.onclick=()=>choose(mapRows[i]);
+  item.onkeydown=e=>{
+   const move={ArrowLeft:-1,ArrowRight:1,ArrowDown:29,ArrowUp:-29}[e.key];
+   if(move){e.preventDefault();const next=$('map').children[i+move];if(next){item.tabIndex=-1;next.tabIndex=0;next.focus()}}
+  };
+ });
+ const diff=totals.win-totals.loss;
+ $('headline').textContent=diff===0?`${a} and ${b} passed the same number of tasks.`:`${a} passed ${Math.abs(diff)} ${diff>0?'more':'fewer'} ${Math.abs(diff)===1?'task':'tasks'} than ${b}.`;
+ $('legend').innerHTML=Object.entries(totals).map(([key,count])=>`<button data-key="${key}" ${count?'':'disabled'}><b><i class="key ${key}"></i>${count}</b>${captions[key]}</button>`).join('');
+ for(const button of $('legend').children)button.onclick=()=>filterBy('filter',button.dataset.key);
+ const pathChanges=all.filter(c=>split(c,m,n)>=0).length;
+ $('context').textContent=`The action sequences differed on ${pathChanges} of ${all.length} tasks. ${totals.win+totals.loss} switched between pass and fail. Select a count to see the matching cases.`;
+ const old=$('filter').value;
+ $('filter').innerHTML=Object.entries({all:'All outcomes',changed:'Any verdict changed',different:'Any action changed',failed:'Any model failed',...captions}).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');
+ $('filter').value=old||'all';
+}
+function table(){
+ for(const b of $('dimension').children)b.setAttribute('aria-pressed',b.dataset.key===dimension);
+ const groups=names(dimension).map(name=>({name,rows:all.filter(c=>c[dimension]===name)}));
+ groups.sort((a,b)=>b.rows.filter(changed).length-a.rows.filter(changed).length || a.name.localeCompare(b.name));
+ const middle=Math.ceil(groups.length/2);
+ $('byTask').innerHTML=[groups.slice(0,middle),groups.slice(middle)].map(g=>`<div class="breakdown"><div class="gridrow"><span>${dimension==='family'?'Family':dimension==='group'?'Group':'Instruction'}</span><span>V4</span><span>Wording</span><span>Combined</span></div>${g.map(({name,rows})=>{
+  const base=sum(rows,'v4');
+  return `<button class="gridrow" data-key="${fmt(name)}"><span>${fmt(pretty(name))}</span>${models.map(m=>{
+   const count=sum(rows,m),color=count>base?'higher':count<base?'lower':'';
+   return `<span class="${color}">${count}/${rows.length}</span>`;
+  }).join('')}</button>`;
+ }).join('')}</div>`).join('');
+ for(const b of $('byTask').querySelectorAll('button'))b.onclick=()=>filterBy(dimension,b.dataset.key);
+}
+function listed(){
+ const q=$('query').value.trim().toLowerCase(),family=$('family').value,group=$('group').value,exposure=$('exposure').value,which=$('filter').value;
+ const set=all.filter(c=>{
+  if(family&&c.family!==family||group&&c.group!==group||exposure&&c.exposure!==exposure)return false;
+  if(q&&![c.goal,c.id,c.family,pretty(c.family),c.group,...c.materials,...c.materials.map(s=>s.replaceAll('_',' '))].join(' ').toLowerCase().includes(q))return false;
+  if(which==='all')return true;
+  if(which==='changed')return changed(c);
+  if(which==='different')return firstSplit(c)!==-1;
+  if(which==='failed')return models.some(m=>!c.models[m].passed);
+  return which===outcome(c);
+ });
+ return set.sort((a,b)=>Number(changed(b))-Number(changed(a))||Number(firstSplit(b)!==-1)-Number(firstSplit(a)!==-1)||a.id.localeCompare(b.id));
+}
+function list(){
+ const rows=listed();
+ $('shown').textContent=`${rows.length} of ${all.length} cases · Verdict changes first`;
+ $('trials').innerHTML=rows.map(c=>{
+  const delta=firstSplit(c);
+  return `<button data-id="${fmt(c.id)}" class="trial ${selected===c?'active':''}"><span class="code">${fmt(c.id)}</span><span>${fmt(pretty(c.family))}</span><span>${fmt(pretty(c.group))}</span>${models.map(m=>pass(c.models[m])).join('')}<span>${delta===-1?'Same path':'Step '+(delta+1)}</span></button>`;
+ }).join('')||'<p class="empty">No cases match these filters.</p>';
+ [...$('trials').querySelectorAll('button')].forEach((button,i)=>button.onclick=()=>choose(rows[i]));
+ $('scrollList').scrollTop=0;
+}
+function filterBy(field='',value=''){
+ $('family').value=$('group').value=$('exposure').value=$('query').value='';
+ $('filter').value='all';
+ if(field)$(field).value=value;
+ list();
+ if(field)$('cases').scrollIntoView();
+}
+function setup(){
+ for(const key of ['family','group','exposure']){
+  $(key).innerHTML=`<option value="">All ${key==='family'?'families':key==='group'?'groups':'instructions'}</option>`+names(key).map(n=>`<option value="${fmt(n)}">${fmt(pretty(n))}</option>`).join('');
+  $(key).onchange=list;
+ }
+ for(const b of $('dimension').children)b.onclick=()=>{dimension=b.dataset.key;table()};
+ $('filter').onchange=list;$('query').oninput=list;
+ $('pair').onchange=()=>{showMap();list()};
+ $('reset').onclick=()=>filterBy();
+ summary();showMap();table();list();
+}
+function callLabel(action){
+ if(action==='refuel')return 'refuel(1)';
+ if(action.startsWith('select'))return 'select('+action.slice(6)+')';
+ if(action==='stop')return 'stop';
+ return action+'()';
+}
+function pathIndex(c){
+ return Math.max(firstSplit(c),0);
+}
+function jump(m,i){
+ if(!records)return;
+ const final=records[m].trace.length-1;
+ cursor=Math.min(final,Math.max(0,i));policy=m;
+ redraw();
+}
+function deltaLine(c){
+ const d=firstSplit(c);
+ const note=d===-1?'All three action sequences match.':`First different action at decision ${d+1}.`;
+ $('different').innerHTML=`<strong>${note}</strong><div class="flex">${[1,2].map(i=>{
+  const m=models[i],k=split(c,'v4',m);
+  if(k===-1)return `<span class="minor">${labels[m]} matched V4</span>`;
+  const chosen=c.models[m].path.length>k?m:'v4';
+  return `<button data-step="${k}" data-name="${chosen}">${labels[m]} vs V4 · ${k+1} →</button>`;
+ }).join('')}</div>`;
+ for(const b of $('different').querySelectorAll('button'))b.onclick=()=>jump(b.dataset.name,Number(b.dataset.step));
+}
+async function unpack(encoded){
+ if(!window.DecompressionStream)throw new Error('Open this page in a current version of Chrome, Firefox or Safari to decompress individual cases.');
+ const bytes=Uint8Array.from(atob(encoded),x=>x.charCodeAt(0));
+ return new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).json();
+}
+async function choose(c,scroll=true){
+ const now=++loading;
+ records=null;selected=c;
+ $('loading').textContent='Reading archived decisions…';
+ $('detail').hidden=true;$('export').disabled=true;
+ $('where').textContent=pretty(c.group)+' / '+pretty(c.family)+' · '+pretty(c.exposure);
+ $('caseID').textContent=c.id;$('goal').textContent=c.goal;
+ $('verdicts').innerHTML='';deltaLine(c);
+ [...$('map').children].forEach((b,i)=>{
+  b.classList.toggle('chosen',mapRows[i]===c);b.tabIndex=i===Math.max(mapRows.indexOf(c),0)?0:-1;
+ });
+ for(const b of $('trials').querySelectorAll('button'))b.classList.toggle('active',b.dataset.id===c.id);
+ if(scroll){
+  try{history.replaceState(null,'','#case='+encodeURIComponent(c.id))}catch{}
+  $('inspect').scrollIntoView();
+ }
+ try{
+  const value=await unpack(c.data);
+  if(now!==loading)return;
+  records=value;
+  $('verdicts').innerHTML=models.map(m=>{
+   const x=records[m];
+   return `<div class="verdict ${x.success?'':'lost'}"><div class="line"><strong>${labels[m]}</strong>${pass(c.models[m])}</div><p>${x.calls} CC ${x.calls===1?'call':'calls'} · ${x.decisions} decisions</p>${x.errors.length?`<p>${fmt(x.errors.join(' · '))}</p>`:''}</div>`;
+  }).join('');
+  $('loading').textContent='';$('detail').hidden=false;$('export').disabled=false;
+  $('export').onclick=()=>download(c.id+'.json',JSON.stringify({actions:D.actions,checkpoints:D.models,runs:records},null,2),'application/json');
+  timeline();
+  const d=pathIndex(c),pref=pair()[0];
+  const differs=m=>c.models[m].path.length>d&&c.models[m].path[d]!==c.models.v4.path[d];
+  jump([pref,...models].find(differs)||models.find(m=>c.models[m].path.length>d),d);
+  if(scroll)$('inspect').scrollIntoView();
+ }catch(e){$('loading').textContent=e.message;console.error(e)}
+}
+function timeline(){
+ const n=Math.max(...models.map(m=>records[m].trace.length)),d=firstSplit(selected);
+ const rows=Array.from({length:n},(_,i)=>{
+  const choices=models.map(m=>{
+   const event=records[m].trace[i];
+   if(!event)return '<span>—</span>';
+   return `<button data-step="${i}" data-name="${m}" title="${labels[m]}, decision ${i+1}" aria-label="${labels[m]} decision ${i+1} ${fmt(event.action)}">${fmt(event.action)}</button>`;
+  });
+  return `<div class="step ${i===d?'break':''}"><span>${i+1}</span>${choices.join('')}</div>`;
+ });
+ $('path').innerHTML='<div class="step head"><span>#</span><b>V4</b><b>Wording</b><b>Combined</b></div>'+rows.join('');
+ for(const b of $('path').querySelectorAll('button'))b.onclick=()=>jump(b.dataset.name,Number(b.dataset.step));
+ $('trajectoryHint').textContent=d===-1?'The sequence includes the policy’s final stop when present.':'The amber marker shows the first different action.';
+ $('choose').innerHTML=models.map(m=>`<button data-name="${m}">${labels[m]}</button>`).join('');
+ for(const b of $('choose').children)b.onclick=()=>jump(b.dataset.name,cursor);
+ $('prev').onclick=()=>jump(policy,cursor-1);$('next').onclick=()=>jump(policy,cursor+1);
+}
+function redraw(){
+ const t=records[policy],event=t.trace[cursor],obs=event.obs,reading=t.cc[cursor],after=event.action==='stop'?null:t.cc[cursor+1];
+ $('stepTitle').textContent=`Decision ${cursor+1} of ${t.trace.length}`;
+ for(const b of $('choose').children){
+  b.setAttribute('aria-pressed',b.dataset.name===policy);
+  b.disabled=cursor>=records[b.dataset.name].trace.length;
+ }
+ $('prev').disabled=cursor===0;$('next').disabled=cursor===t.trace.length-1;
+ const current=$('path').children[cursor+1];
+ for(const row of $('path').children)row.classList.toggle('chosen',row===current);
+ for(const b of $('path').querySelectorAll('button'))b.classList.toggle('selected',b.dataset.name===policy&&Number(b.dataset.step)===cursor);
+ const list=$('path'),offset=current.getBoundingClientRect().top-list.getBoundingClientRect().top;
+ if(offset<list.firstElementChild.clientHeight||offset+current.offsetHeight>list.clientHeight)list.scrollTop+=offset-list.clientHeight/2;
+ $('action').textContent=after?'turtle.'+callLabel(event.action):'stop';
+ const older=records.v4.trace[cursor],same=older&&older.features.every((x,i)=>x===event.features[i]);
+ const input=policy==='v4'?'':!older?' V4 had ended.':same?' Same input bits as V4.':' Different input bits from V4.';
+ $('verdict').textContent=(after?(after.ok?'CC returned success.':'CC returned a failure.'):'Policy ended the run. No CC call.')+input;
+ $('readings').innerHTML=[['Position',obs.pos.join(', ')],['Heading',obs.facing],['Fuel',obs.fuel],['Slot',obs.slot],['Block readings',reading.blocks.length],['Entity readings',reading.entities.length]].map(([k,v])=>`<div><small>${k}</small><b>${fmt(v)}</b></div>`).join('');
+ const scores=event.scores,peak=Math.max(...scores),weights=scores.map(s=>Math.exp(s-peak)),total=weights.reduce((a,b)=>a+b,0);
+ $('ranks').innerHTML=D.actions.map((name,i)=>[name,100*weights[i]/total]).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([name,p])=>{
+  const text=p<.01?'&lt;0.01':p>99.99?'&gt;99.99':p.toFixed(2);
+  return `<div class="rank"><code>${fmt(name)}</code><i style="background:linear-gradient(to right,#0b805d ${p}%,#e5eeea ${p}%)"></i><span>${text}%</span></div>`;
+ }).join('');
+ $('source').textContent=`Softmax over 20 actions. ${labels[policy]} · ${t.archive} · session ${t.session}`;
+ const open=new Set([...$('raw').querySelectorAll('details[open]')].map(n=>n.dataset.code));
+ const fields=[
+ ['blocks','Raw block sensor',reading.blocks],
+ ['entities','Raw entity sensor',reading.entities],
+ ['reading','Complete CC reading before action',reading],
+ ['obs','Observation used for features',obs],
+ ['scores','197 features and action scores',{features:event.features,scores:Object.fromEntries(D.actions.map((a,i)=>[a,event.scores[i]]))}],
+ ['receipt','CC response after action',after||'Stop produced no turtle command.'],
+ ['after','Final server state',t.after]
+ ];
+ $('raw').innerHTML=fields.map(([code,title,payload])=>`<details data-code="${code}" ${open.has(code)?'open':''}><summary>${title}</summary><pre tabindex="0">${fmt(JSON.stringify(payload,null,2))}</pre></details>`).join('');
+}
+setup();
+const requested=every.find(c=>location.hash==='#case='+encodeURIComponent(c.id));
+choose(requested||listed()[0],Boolean(requested));
+</script>
+</html>

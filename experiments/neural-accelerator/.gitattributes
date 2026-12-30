@@ -13,3 +13,5 @@ turtlebench/training_data/*.jsonl linguist-generated
 turtlebench/report/index.html linguist-generated
 turtlebench/training.html linguist-generated
 turtlebench/unified_review/index.html linguist-generated
+turtlebench/generalization/index.html linguist-generated
+turtlebench/generalization/full/index.html linguist-generated

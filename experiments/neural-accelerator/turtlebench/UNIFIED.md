@@ -81,7 +81,7 @@ assert parse_call(raw) == "placeDown"
 
 ### Training and scope
 
-A [separate generalization study](generalization/README.md) recovered all 22 epochs, measured held-out success and compared new layouts with new instructions under a fixed training budget. The [interactive report](generalization/index.html) separates offline curves from the two real Minecraft checks. The released V4 checkpoint remains unchanged.
+A [separate generalization study](generalization/README.md) recovered all 22 epochs, measured held-out success and compared new layouts with new instructions under a fixed training budget. The [interactive report](generalization/index.html) separates offline curves from the two real Minecraft checks. The [full-suite comparison](generalization/full/README.md) evaluates both continuations against a fresh V4 run on all 319 cases. The released V4 checkpoint remains unchanged.
 
 The [training browser](training.html) exposes all 1,238 trajectories and their exact goals. The [V4 trainer](train_unified.py) continues V3 with 1,016 replayed episodes plus 111 construction scenes, each paired with a second instruction to turn and stop. There are 9,303 labeled decisions and six phrasings per decision, for 55,818 training pairs. The [checkpoint log](models/unified.json) records the 22 fixed epochs, seed 1603, hashes and counts. The loss combines action cross-entropy with a 0.025 penalty on logit drift over earlier tasks. [Tuned JSON](models/json_sft.json) uses these same examples with token cross-entropy for 24 epochs, seed 1703. It only updates its 47,385 readout parameters.
 

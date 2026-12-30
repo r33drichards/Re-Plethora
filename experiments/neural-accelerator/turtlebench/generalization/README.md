@@ -1,6 +1,6 @@
 # Which training examples help V4 generalize?
 
-[Interactive curves and Minecraft results](index.html) · [Paired test episodes](results/test.csv) · [Scores by instruction](results/by_prompt.csv) · [Live evidence](live/README.md)
+[Full 319-case Minecraft follow-up](full/README.md) · [Interactive curves and Minecraft results](index.html) · [Paired test episodes](results/test.csv) · [Scores by instruction](results/by_prompt.csv) · [Live evidence](live/README.md)
 
 **Prioritize new instructions on paired tasks for the next small data collection.** When both the site and the instruction were new, adding wording beat adding layouts by **15.6 percentage points on test** and **3.8 points on validation**. The effect varied substantially with the prompts. The original V4 already solved all 432 new-layout tests with familiar wording. These particular layouts leave little room to measure a spatial improvement.
 
@@ -40,7 +40,7 @@ The [published head](../models/unified.json) has 102,820 trainable parameters. I
 
 We replayed V4 training from its published parent and recovered all 22 epoch states. Per-epoch training counts and final parameter arrays matched exactly. The validation set was created after V4 was published, so this is a retrospective curve. Epoch 5 first matched every training action. On validation with both factors new it got 3,463/3,600 teacher actions right and passed 344/432 whole tasks. At epoch 22 it got 3,462/3,600 and passed 346/432. Validation peaked at 354/432 at epoch 8. No test checkpoint was chosen from that curve. [All validation epochs and final test scores](results/curve.csv)
 
-All 12 continuations still classified every original training row correctly. Replaying the observations from the 305 previous successful Minecraft traces revealed changes to 3, 6 and 3 paths for the wording-only models, in the column and blocked families. A changed action flags a potential regression. A new live run would be needed to grade what follows. [First changed decisions by checkpoint](results/retention.json)
+All 12 continuations still classified every original training row correctly. Replaying the observations from the 305 previous successful Minecraft traces revealed changes to 3, 6 and 3 paths for the wording-only models, in the column and blocked families. A changed action flags a potential regression. A [subsequent Minecraft run](full/results/full319/summary.md) grades the resulting trajectories for seed 1901. [First changed decisions by checkpoint](results/retention.json)
 
 ## Experimental design and limits
 
