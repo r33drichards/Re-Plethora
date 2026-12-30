@@ -2,6 +2,9 @@ package io.sc3.plethora.gameplay.modules.scanner;
 
 import dan200.computercraft.api.lua.IArguments;
 import dan200.computercraft.api.lua.LuaException;
+import dan200.computercraft.api.turtle.ITurtleAccess;
+import dan200.computercraft.api.turtle.TurtleSide;
+import io.sc3.plethora.Plethora;
 import io.sc3.plethora.api.IWorldLocation;
 import io.sc3.plethora.api.WorldLocation;
 import io.sc3.plethora.api.method.FutureMethodResult;
@@ -10,7 +13,10 @@ import io.sc3.plethora.api.method.IUnbakedContext;
 import io.sc3.plethora.api.module.IModuleContainer;
 import io.sc3.plethora.api.module.SubtargetedModuleMethod;
 import io.sc3.plethora.api.reference.BlockReference;
+import io.sc3.plethora.core.TurtleUpgradeModule;
 import io.sc3.plethora.gameplay.modules.RangeInfo;
+import io.sc3.plethora.gameplay.modules.sensor.SensorMethods;
+import io.sc3.plethora.gameplay.modules.sensor.SensorModuleItem;
 import io.sc3.plethora.integration.vanilla.meta.block.BlockStateMeta;
 import net.minecraft.block.BlockState;
 import net.minecraft.registry.Registries;
@@ -20,13 +26,16 @@ import net.minecraft.util.math.Vec3d;
 import net.minecraft.world.World;
 
 import javax.annotation.Nonnull;
+import javax.annotation.Nullable;
 import java.util.*;
+import java.util.concurrent.Callable;
 
 import static io.sc3.plethora.api.method.ArgumentExt.assertIntBetween;
 import static io.sc3.plethora.api.method.ContextKeys.ORIGIN;
 import static io.sc3.plethora.core.ContextHelpers.fromContext;
 import static io.sc3.plethora.gameplay.registry.PlethoraModules.SCANNER_M;
 import static io.sc3.plethora.gameplay.registry.PlethoraModules.SCANNER_S;
+import static io.sc3.plethora.gameplay.registry.PlethoraModules.SENSOR_M;
 
 public class ScannerMethods {
     public static final SubtargetedModuleMethod<IWorldLocation> SCAN = SubtargetedModuleMethod.of(
@@ -39,36 +48,95 @@ public class ScannerMethods {
         ScannerMethodContext ctx = getContext(unbaked);
         World world = ctx.loc.getWorld();
         BlockPos pos = ctx.loc.getPos();
-        final int x = pos.getX(), y = pos.getY(), z = pos.getZ();
-
         return ctx.context.getCostHandler().await(ctx.range.getBulkCost(), () ->
-            FutureMethodResult.result(scan(world, x, y, z, ctx.range.getRange())));
+            FutureMethodResult.result(scan(world, pos, ctx.range.getRange(), false)));
     }
 
-    private static List<Map<String, ?>> scan(World world, int x, int y, int z, int radius) {
+    private static List<Map<String, ?>> scan(World world, BlockPos origin, int radius, boolean sparse) {
         List<Map<String, ?>> result = new ArrayList<>();
-        for (int oX = x - radius; oX <= x + radius; oX++) {
-            for (int oY = y - radius; oY <= y + radius; oY++) {
-                for (int oZ = z - radius; oZ <= z + radius; oZ++) {
-                    BlockPos subPos = BlockPos.ofFloored(oX, oY, oZ);
-                    BlockState block = world.getBlockState(subPos);
+        Map<BlockState, String> names = new IdentityHashMap<>();
+        ScannerVolume.visit(world, origin, radius, sparse, (dx, dy, dz, state) -> {
+            Map<String, Object> row = new HashMap<>(8);
+            row.put("x", dx);
+            row.put("y", dy);
+            row.put("z", dz);
+            row.put("name", names.computeIfAbsent(state, s -> Registries.BLOCK.getId(s.getBlock()).toString()));
+            // Keep each row and its state metadata independent, including repeated blocks.
+            BlockStateMeta.fillBasicMeta(row, state);
+            result.add(row);
+        });
+        return result;
+    }
 
-                    HashMap<String, Object> data = new HashMap<>(6);
-                    data.put("x", oX - x);
-                    data.put("y", oY - y);
-                    data.put("z", oZ - z);
+    public static final SubtargetedModuleMethod<IWorldLocation> OBSERVE = SubtargetedModuleMethod.of(
+        "observe", SCANNER_M, IWorldLocation.class,
+        "function([radius:integer]):table -- Loaded non-air blocks and the block below, plus entities if a sensor is fitted",
+        ScannerMethods::observe
+    );
 
-                    Identifier name = Registries.BLOCK.getId(block.getBlock());
-                    data.put("name", name.toString());
+    @Nullable
+    private static RangeInfo sensorRange(IContext<IModuleContainer> context) {
+        if (context.getTarget().hasModule(SENSOR_M)) return fromContext(context, RangeInfo.class, SENSOR_M);
 
-                    BlockStateMeta.fillBasicMeta(data, block);
-
-                    result.add(data);
+        // CC exposes the turtle's upgrades as two independent module containers.
+        // Check the live peripheral as well as the item, so a disabled module cannot grant access.
+        ITurtleAccess turtle = fromContext(context, ITurtleAccess.class, ORIGIN);
+        if (turtle != null) {
+            for (TurtleSide side : TurtleSide.values()) {
+                if (turtle.getUpgrade(side) instanceof TurtleUpgradeModule upgrade
+                    && upgrade.getHandler() instanceof SensorModuleItem sensor && turtle.getPeripheral(side) != null) {
+                    return sensor.rangeInfo(upgrade.getCraftingItem());
                 }
             }
         }
+        return null;
+    }
 
-        return result;
+    private record Limits(int radius, boolean entities, double scannerCost, double sensorCost) {
+        static Limits of(ScannerMethodContext ctx) {
+            RangeInfo sensor = sensorRange(ctx.context);
+            int radius = ctx.range.getRange();
+            // Preserve the two existing configurable base prices, including the legacy scan registry key.
+            var prices = Plethora.config.costSystem.getBaseCosts();
+            double scan = ctx.range.getBulkCost() + (double) Math.max(0, prices.getOrDefault("plethora:scanner:sense", 0));
+            if (sensor == null) return new Limits(radius, false, scan, 0);
+            double sense = sensor.getBulkCost() + (double) Math.max(0, prices.getOrDefault("plethora:sensor:sense", 0));
+            return new Limits(Math.min(radius, sensor.getRange()), true, scan, sense);
+        }
+    }
+
+    private static FutureMethodResult observe(@Nonnull IUnbakedContext<IModuleContainer> unbaked,
+                                               @Nonnull IArguments args) throws LuaException {
+        ScannerMethodContext ctx = getContext(unbaked);
+        Limits limits = Limits.of(ctx);
+        int radius = assertIntBetween(args.optInt(0, limits.radius), 1, limits.radius, "Radius out of bounds (%s)");
+        Callable<FutureMethodResult> read = () -> {
+            // The turtle may have moved or swapped an upgrade while regenerating energy.
+            ScannerMethodContext current = getContext(unbaked);
+            if (!limits.equals(Limits.of(current))) throw new LuaException("Modules changed during observation");
+            World world = current.loc.getWorld();
+            BlockPos origin = current.loc.getPos();
+            Map<String, Object> frame = new HashMap<>();
+            frame.put("radius", radius);
+            frame.put("blocks", scan(world, origin, radius, true));
+            var home = world.getChunkManager().getWorldChunk(origin.getX() >> 4, origin.getZ() >> 4);
+            if (home != null) {
+                BlockState below = home.getBlockState(origin.down());
+                frame.put("below", Registries.BLOCK.getId(below.getBlock()).toString());
+            }
+            if (limits.entities) frame.put("entities", SensorMethods.readEntities(current.loc, radius, world, origin));
+            return FutureMethodResult.result(frame);
+        };
+
+        var cost = ctx.context.getCostHandler();
+        var cfg = Plethora.config.costSystem;
+        double total = limits.scannerCost + limits.sensorCost;
+        if (cfg.awaitRegen && !cfg.allowNegative && total > cfg.limit && limits.entities
+            && limits.scannerCost <= cfg.limit && limits.sensorCost <= cfg.limit) {
+            // High-level modules may need more than one full charge.
+            return cost.await(limits.scannerCost, () -> cost.await(limits.sensorCost, read));
+        }
+        return cost.await(total, read);
     }
 
     public static final SubtargetedModuleMethod<IWorldLocation> GET_BLOCK_META = SubtargetedModuleMethod.of(
