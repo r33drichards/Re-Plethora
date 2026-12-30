@@ -1,0 +1,23 @@
+Standalone Cobalt reflection adapter
+512/512 int32 exact (2048 bytes) every trial
+project n=80 ms min=0.312923 median=2.135808 p95=23.091935 max=32.847610
+project per call in batches of 20 n=10 ms min=2.220012 median=3.525519 p95=6.878595 max=6.878595
+Rejected floppy/bench.lua:77: weight length mismatch
+Rejected floppy/bench.lua:77: vector length mismatch
+Rejected floppy/bench.lua:77: dimension outside 1..4096
+Load ms 670.85892099998
+Bind ms 21868.454652 tokens 112
+1 turn left 3624.554007 ms [{"name":"turn","arguments":{"direction":"left"}}] true
+2 move forward one block 5510.91482 ms [{"name":"move","arguments":{"direction":"forward","blocks":1}}] true
+3 turn left then move forward two blocks 9740.992922 ms [{"name":"turn","arguments":{"direction":"left"}},{"name":"move","arguments":{"direction":"forward","blocks":2}}] true
+4 inspect forward 4521.134621 ms [{"name":"inspect","arguments":{"direction":"forward"}}] true
+5 dig forward 4292.909693 ms [{"name":"dig","arguments":{"direction":"forward"}}] true
+6 place forward 3257.430963 ms [{"name":"place","arguments":{"direction":"forward"}}] true
+7 refuel one item 2846.238272 ms [{"name":"refuel","arguments":{"count":1}}] true
+8 select slot 12 3384.441267 ms [{"name":"select","arguments":{"slot":12}}] true
+9 turn right 3546.874089 ms [{"name":"turn","arguments":{"direction":"right"}}] true
+10 move up three blocks 6264.319804 ms [{"name":"move","arguments":{"direction":"up","blocks":3}}] true
+11 dig down 3491.107324 ms [{"name":"dig","arguments":{"direction":"down"}}] true
+12 Advance five blocks 5381.570062 ms [{"name":"select","arguments":{"slot":5}}] false
+request n=12 ms min=2846.238272 median=3958.731850 p95=9740.992922 max=9740.992922
+JS-exact 12 of 12 semantically correct 11 of 12 scored

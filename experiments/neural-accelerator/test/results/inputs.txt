@@ -1,0 +1,5 @@
+7c8503f2db49b1ef489e256bb0e50823e1a540a6ac0f1b8a9160b758ccb70897 2397580 tact.safetensors
+enc.block.self_attn.q.weight {'dtype': 'U8', 'shape': [65536], 'data_offsets': [2261060, 2326596]}
+042fd4d78485eccb8ab52c74fb90895367057902a6114b52738be0c4d987fe92 65536 kernel.weights
+5918406d00ca79bca732fd9e1adec08d27d1ceae2a2410801a5be1806a92086b 512 kernel.input
+1d773fd07f6ef7896ef78ab6a1a501ca7a8b66b5031af3aef6daecaa115f92b7 2048 kernel.expected

@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1, "id": "neuralaccelerator", "version": "0.1.0",
+  "name": "Neural Accelerator", "environment": "*",
+  "entrypoints": {"main": ["dev.crabcraft.accelerator.AcceleratorMod"]},
+  "depends": {"java": ">=21", "minecraft":"1.21.1", "fabricloader":">=0.18.0",
+    "fabric-api":">=0.116.18", "computercraft":">=1.123.0"}
+}

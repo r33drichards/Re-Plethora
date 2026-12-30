@@ -1,0 +1,1 @@
+return "<tools>\nmove(direction:enum[forward|back|up|down]!,blocks:integer!)\nturn(direction:enum[left|right]!)\ninspect(direction:enum[forward|up|down]!)\ndig(direction:enum[forward|up|down]!)\nplace(direction:enum[forward|up|down]!)\nselect(slot:integer!)\nrefuel(count:integer!)"
