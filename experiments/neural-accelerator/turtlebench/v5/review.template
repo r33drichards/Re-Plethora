@@ -1,0 +1,662 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TurtleBench · V5 field results</title>
+<style>
+:root{
+ --ink:#1c2d3c;--sub:#526578;--blue:#244b96;--pale:#ebf1ff;--line:#dbe3ea;--tint:#f3f6fa;
+ --green:#116848;--win:#ddf3e9;--red:#993c27;--loss:#fdebe4;--mono:ui-monospace,Consolas,"Liberation Mono",monospace;
+}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:12px}
+body{margin:0;background:#f3f5f7;color:var(--ink);font:15px/1.47 system-ui,-apple-system,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1230px;margin:auto;padding:20px 32px 30px}
+h1,h2,h3,p,blockquote{margin:0;text-wrap:pretty}
+h1{font-size:clamp(32px,4vw,51px);line-height:1.06;letter-spacing:-.048em;font-weight:680;margin:11px 0}
+h2{font-size:clamp(23px,2.4vw,29px);line-height:1.18;letter-spacing:-.035em}h3{font-size:18px;letter-spacing:-.02em}
+b,strong{font-weight:660}small,.note{font-size:13px;color:var(--sub);line-height:1.45}
+code,.code,.cap{font:13px var(--mono);overflow-wrap:anywhere}
+.cap{color:var(--blue);font-size:11px;line-height:1.45;text-transform:uppercase;letter-spacing:.095em;font-weight:680}
+.grid{display:grid;gap:15px}.row,.flex,.tabs,nav,.brand{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.row,nav{justify-content:space-between}.tabs{gap:5px}
+nav{font-size:14px;margin-bottom:17px}nav .flex{gap:20px}
+nav a{color:inherit;text-decoration:none;font-weight:570}nav a:hover{text-decoration:underline}
+.brand{letter-spacing:-.024em;font-size:18px;font-weight:740}.brand svg{width:29px;height:29px}
+button,input,select{max-width:100%;border-radius:8px;padding:8px 12px;border:1px solid #c4d0db;background:white;color:inherit;font:inherit;line-height:1.35}
+button,select,summary{cursor:pointer}button{font-weight:570}
+button:hover:not(:disabled){background:var(--pale);border-color:#9db5d6}
+button:disabled{cursor:default;opacity:.48}
+button[aria-pressed=true],button[aria-pressed=true]:hover:not(:disabled){background:var(--ink);border-color:var(--ink);color:white}
+.tabs button,.small{font-size:13px;padding:7px 10px}
+.textbtn{overflow-wrap:anywhere;font:inherit;color:var(--blue);background:none;padding:0;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:#a4b2c5;border:0}
+:focus-visible{outline:3px solid #da9327!important;outline-offset:2px}
+section{margin-top:30px}.panel{background:white;border:1px solid var(--line);border-radius:13px;padding:20px}
+.sub{color:var(--sub);max-width:90ch;margin-top:6px}
+.hero{display:grid;grid-template-columns:.95fr 1fr;align-items:center;gap:34px;padding:30px 33px;border-radius:16px;background:#162e48;color:white}
+.hero .cap{color:#97dbfd}.hero p{max-width:44ch;color:#d0e3f1;font-size:15px}
+#suites{margin-top:22px}#suites button{padding:9px 13px;font-size:14px;background:#244461;border-color:#52708a;color:white}
+#suites button:hover{background:#355a7a}#suites button[aria-pressed=true]{background:white;color:#162e48;border-color:white}
+#scores{display:grid;gap:11px}.score .row{gap:11px;align-items:baseline}
+.score strong{margin-right:auto;font-size:15px;font-weight:580}.score b{font-size:20px;letter-spacing:-.02em;line-height:1.2;width:76px;text-align:right}
+.score small{color:#dae7f2}.score:first-child b{color:#84efcd;font-size:23px}.score:first-child strong{font-weight:710;color:#84efcd}
+.meter{height:7px;border-radius:8px;overflow:hidden;margin-top:5px;background:#415870}.meter i{display:block;background:#b1c9e7;height:100%;width:var(--rate)}.score:first-child i{background:#74e8c1}
+#cohort{margin:11px 3px 0;max-width:104ch}
+.summary{grid-template-columns:1.13fr 1fr;margin-top:14px}
+table{width:100%;border-collapse:collapse;margin:11px 0;font-size:14px}
+th,td{text-align:right;padding:8px 6px;border-bottom:1px solid var(--line)}
+thead th{font-size:12px;line-height:1.25;font-weight:520;color:var(--sub)}
+th:first-child{text-align:left;padding-left:0}th:last-child,td:last-child{padding-right:0}tbody th{font-weight:610}
+td.accent{font-weight:650;color:var(--blue);background:linear-gradient(to right,#ccddfe var(--rate),transparent var(--rate)) left bottom / 100% 3px no-repeat}
+.good{color:var(--green)}.bad{color:var(--red)}
+#delta{font-size:20px;letter-spacing:-.035em;font-weight:660}
+#baseline{gap:7px;font-size:14px;color:var(--sub)}
+#outcomes{grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+#outcomes button{text-align:left;padding:11px 14px;border-color:transparent;background:var(--tint)}
+#outcomes button[data-filter=gain]{background:var(--win);color:var(--green)}
+#outcomes button[data-filter=loss]{background:var(--loss);color:var(--red)}
+#outcomes button:hover{border-color:currentColor}
+#outcomes strong{display:block;font-size:25px;letter-spacing:-.032em;line-height:1.2;margin-bottom:3px}
+#outcomes span{display:block;font-size:13px}
+.probe{margin-top:15px;grid-template-columns:1fr 1.25fr;align-items:center;gap:26px}
+.probe p{margin-top:7px}.probe table{margin:0}
+#metric{margin-top:14px}
+.search{grid-template-columns:1.6fr 1fr 1fr 1.1fr auto;align-items:end;gap:10px;margin:14px 0}
+.search label{display:grid;gap:4px;color:var(--sub);font-size:12px;font-weight:580}
+.search input,.search select,#reset{color:var(--ink);font-size:14px;font-weight:450}
+#cases,.timeline{overflow:auto;border-radius:10px;border:1px solid var(--line);background:white;scrollbar-color:#abc0d0 transparent}
+#cases{max-height:305px;margin-top:8px}
+.caseHead,.caseRow,.intent,.step{display:grid;align-items:center;width:100%;text-align:center;gap:7px;font-size:13px;padding:11px;border:0;border-radius:0;border-bottom:1px solid var(--line)}
+.caseHead,.caseRow{grid-template-columns:1fr 2.55fr repeat(4,.5fr)}
+.caseHead,.step.head,.intent.head{color:var(--sub);background:var(--tint);font-size:12px;font-weight:610}
+.caseHead,.step.head{position:sticky;z-index:2;top:0}
+.caseRow{font-weight:460}.caseRow>span:nth-child(-n+2),.caseHead>span:nth-child(-n+2),.intent>:first-child{text-align:left}
+.caseRow span{overflow-wrap:anywhere}.caseRow .snippet{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.caseRow.active,.intent.active{background:#eef4ff;box-shadow:inset 4px 0 var(--blue)}
+.caseRow:focus-visible,.intent:focus-visible,.step button:focus-visible{outline-offset:-3px}
+.status{font-size:12px;font-weight:640}.status.good{color:var(--green)}.status.bad{color:var(--red)}
+#site{margin-top:14px}#site .note{margin-top:5px}#goals{margin-top:12px;border:1px solid var(--line);border-radius:9px;overflow:hidden}
+.intent{grid-template-columns:1fr repeat(4,minmax(68px,.15fr));font-size:14px;font-weight:480;line-height:1.4;padding:12px}
+.intent:last-child{border-bottom:0}
+.intent .goal{display:grid;grid-template-columns:24px 1fr;align-items:start;gap:10px}
+.badge{display:grid;place-items:center;aspect-ratio:1;border-radius:5px;background:#e8eff6;color:var(--ink);font:700 12px var(--mono)}
+.active .badge{color:white;background:var(--blue)}
+#inspect{margin-top:15px}blockquote{font-size:clamp(17px,2vw,21px);font-weight:550;letter-spacing:-.02em;line-height:1.36;margin:14px 0}
+#verdicts{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.verdict{background:var(--win);padding:12px;border-radius:9px;font-size:14px}.verdict.miss{background:var(--loss)}
+.verdict small{display:block;line-height:1.42;margin-top:4px;overflow-wrap:anywhere}
+.inspector{grid-template-columns:1.09fr 1fr;gap:24px;margin-top:20px}
+.timeline{margin-top:10px;max-height:450px}.step{grid-template-columns:22px repeat(4,minmax(0,1fr));padding:0 6px;gap:3px;text-align:left}
+.step.head{padding-top:7px;padding-bottom:7px}.step>span{color:var(--sub);font-size:12px}
+.step button{border:0;border-radius:4px;font:12px var(--mono);padding:10px 3px;background:transparent;text-align:left}
+.step.diff{background:#fff3da}.step.active{box-shadow:inset 3px 0 #698cc8}
+.step button.chosen,.step button.chosen:hover{background:#193c66;color:white}
+#split,#source,#verdict{margin-top:7px}#split button{font-size:13px;margin-left:7px}
+#action{font:700 16px var(--mono)}.readHead{margin-top:11px}
+#readings{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:14px 0}
+#readings div{padding:8px 10px;background:var(--tint);border-radius:8px}
+#readings b{display:block;line-height:1.3;overflow-wrap:anywhere}
+.rank{display:flex;align-items:center;gap:7px;padding:4px 0}
+.rank i{height:7px;flex:1;border-radius:5px}.rank code{width:92px}.rank span{width:65px;text-align:right}
+details{margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
+summary{font-weight:610;font-size:14px}
+pre{color:#e2f1fa;background:#122b44;border-radius:8px;max-height:340px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.5 var(--mono);padding:14px;margin-bottom:0}
+.learn{grid-template-columns:1.28fr 1fr;margin-top:15px}.learn p{margin-top:7px}
+#curve{margin-top:10px}#curve svg{width:100%;display:block}
+#legend{gap:7px 14px;font-size:12px;margin:8px 0}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}
+#epoch{font-size:13px;color:var(--sub);margin-top:8px}
+#epoch input{flex:1;accent-color:var(--blue);padding:0;min-width:120px}
+#picked{font-weight:640;color:var(--ink)}
+#metricCard{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:10px 0}
+#metricCard div{padding:9px;border-radius:7px;background:var(--tint)}
+#metricCard small{display:block;font-size:12px}
+#metricCard b{font-size:18px;font-weight:625}
+#method p{margin-top:12px;max-width:95ch;color:var(--sub);font-size:14px}
+footer{border-top:1px solid var(--line);padding-top:14px;margin-top:26px;color:var(--sub);font-size:12px}
+[hidden]{display:none!important}
+@media(max-width:1020px){
+ main{padding:18px 24px}.hero{padding:26px;gap:24px}.summary{grid-template-columns:1.05fr 1fr}
+ th,td{padding:8px 4px;font-size:13px}thead th{font-size:11px}
+ .score .row{gap:6px}.panel{padding:16px}.inspector{gap:14px}.step button{font-size:11px}
+ .intent{grid-template-columns:1fr repeat(4,65px)}
+ .caseHead,.caseRow{grid-template-columns:1fr 1.85fr repeat(4,.56fr)}
+}
+@media(max-width:910px){
+ .summary,.probe,.inspector,.learn{grid-template-columns:1fr}.probe{gap:14px}
+ .hero{grid-template-columns:1fr 1.12fr;gap:18px}.hero p{font-size:14px}
+ #suites button{font-size:13px;padding:8px}.score strong{font-size:14px}.score b{font-size:19px;width:64px}.score:first-child b{font-size:21px}
+ .search{grid-template-columns:repeat(3,minmax(0,1fr))}.search label:first-child,.search label:nth-child(4){grid-column:span 2}
+ .step button{font-size:13px}
+}
+@media(max-width:740px){
+ main{padding:14px 16px}.hero{grid-template-columns:1fr;gap:22px;padding:22px}
+ nav{gap:8px;font-size:13px}nav .flex{gap:14px}.brand{font-size:17px}
+ .caseHead,.caseRow{grid-template-columns:1fr repeat(4,.5fr);font-size:12px}
+ .caseRow .snippet,.caseHead>:nth-child(2){display:none}
+ .intent{grid-template-columns:1fr repeat(4,61px);gap:6px}
+ #verdicts{grid-template-columns:repeat(2,minmax(0,1fr))}.step button{font-size:12px}
+ .search{grid-template-columns:repeat(2,minmax(0,1fr))}.search label:nth-child(4){grid-column:span 1}
+}
+@media(max-width:560px){
+ main{padding:13px 10px}.hero{padding:19px}section{margin-top:25px}
+ .panel{padding:13px}.brand{font-size:16px}h3{font-size:17px}.tabs button,.small{font-size:12px;padding:7px 8px}
+ th,td{font-size:12px;padding:8px 3px}thead th{font-size:11px}
+ #outcomes button{padding:10px}#outcomes span,.note{font-size:12px}
+ #groups th:first-child{width:26%}#groups{table-layout:fixed}
+ .search input,.search select,#reset{padding:8px;font-size:13px}
+ .caseHead,.caseRow{grid-template-columns:1.48fr repeat(4,.82fr);padding:10px 6px;gap:3px}
+ .caseHead,.status{font-size:11px}.intent.head{display:none}
+ .intent{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;font-size:13px;padding:11px 8px}
+ .intent>:first-child{grid-column:1/-1}
+ .intent .status:before{content:attr(data-label);display:block;color:var(--sub);font-size:10px;font-weight:500;margin-bottom:3px}
+ .verdict{font-size:13px;padding:10px}.verdict small{font-size:12px}.verdict .row{gap:3px}
+ .step{grid-template-columns:17px repeat(4,1fr);gap:1px;padding:0 3px}.step button{font-size:10px;overflow-wrap:anywhere;padding:10px 0}
+ .step.head{font-size:10px}.timeline{max-height:300px}
+ #readings div{padding:7px}#readings small{font-size:11px}#readings b{font-size:13px}
+ .rank{font-size:13px}.rank code{width:76px}#metricCard div{padding:7px}#metricCard small{font-size:11px}
+ #metricCard b{font-size:16px}.learn{gap:12px}
+}
+@media(max-width:395px){
+ .score small{font-size:12px}.score strong{font-size:13px}.score .row{gap:4px}
+ .score b{font-size:18px;width:60px}.score:first-child b{font-size:19px}
+ .caseHead,.status{font-size:10px}.caseRow{font-size:11px}
+ th,td{font-size:11px}thead th{font-size:10px}#suites button{font-size:12px}
+ #groups th:first-child{width:24%}.intent .status:before{font-size:9px}
+}
+</style>
+<main>
+<nav>
+ <div class="brand"><svg viewBox="0 0 30 30" aria-hidden="true"><path fill="#467dd2" d="M1 8 15 1 29 8 15 15Z"/><path fill="#122d48" d="M1 10 14 17V29L1 22Z"/><path fill="#2d6789" d="M16 17 29 10V22L16 29Z"/><path fill="#b2f8e8" d="M8 8 15 5 22 8 15 11Z"/></svg>TurtleBench</div>
+ <div class="flex"><a href="#compare">Results</a><a href="#browse">Cases</a><a href="#inspect">Decisions</a><a href="#training">Training</a></div>
+</nav>
+<header class="hero">
+ <div>
+  <div class="cap">V5 · Harbor in Minecraft</div>
+  <h1>Did post-training help?</h1>
+  <p id="intro"></p>
+  <div id="suites" class="tabs" role="group" aria-label="Benchmark suite"></div>
+ </div>
+ <div id="scores"></div>
+</header>
+<p class="note" id="cohort"></p>
+<section id="compare">
+ <div class="row">
+  <h2 id="heading"></h2>
+  <label class="flex" id="baseline">Compare V5 with<select id="base"><option value="v4">V4</option><option value="wording">Wording</option><option value="both">Combined</option></select></label>
+ </div>
+ <div class="grid summary">
+  <article class="panel">
+   <h3>Completed goals</h3>
+   <table id="groups" aria-label="Completed goals by group"></table>
+   <p class="note">Select a group to see its instructions. The denominator counts unique cases in the selected suite.</p>
+  </article>
+  <article class="panel">
+   <div class="row"><h3 id="paired"></h3><b id="delta"></b></div>
+   <div id="outcomes" class="grid"></div>
+   <p class="note" id="interval"></p>
+  </article>
+ </div>
+ <article class="grid panel probe">
+  <div>
+   <h3 id="probeTitle"></h3>
+   <p class="note" id="probeNote"></p>
+   <div class="tabs" id="metric"></div>
+  </div>
+  <table id="patterns" aria-label="By goal and instruction"></table>
+ </article>
+ <details class="panel" id="why">
+  <summary>Where did the turtle stop?</summary>
+  <table id="diagnose" aria-label="Types of failures"></table>
+  <p class="note" id="diagnosis"></p>
+ </details>
+</section>
+<section id="browse">
+ <div class="row"><h2 id="browseTitle">Find a task</h2><button class="small" id="csv">Download results CSV ↓</button></div>
+ <div class="grid search">
+  <label>Search<input type="search" id="query" placeholder="Instruction, site or block"></label>
+  <label>Group<select id="group"></select></label>
+  <label>Family<select id="family"></select></label>
+  <label>Outcome<select id="filter"></select></label>
+  <button id="reset">Reset</button>
+ </div>
+ <div class="row note"><span id="count" aria-live="polite"></span><span id="relative"></span></div>
+ <div id="cases"></div>
+</section>
+<section id="site" class="panel">
+ <h3 id="siteTitle"></h3>
+ <p class="note" id="siteNote"></p>
+ <div id="goals"></div>
+</section>
+<section class="panel" id="inspect">
+ <div class="row">
+  <div><div class="cap" id="where"></div><h2 style="margin-top:6px">Decision replay</h2></div>
+  <button id="export" class="small">Download case JSON ↓</button>
+ </div>
+ <blockquote id="goal"></blockquote>
+ <button id="twin" class="textbtn" hidden></button>
+ <div id="loading" role="status"></div>
+ <div id="detail" hidden>
+  <div id="verdicts" class="grid"></div>
+  <div class="grid inspector">
+   <article>
+    <div class="row"><h3>Action sequences</h3><small id="which"></small></div>
+    <p id="split" class="note"></p>
+    <div id="path" class="timeline"></div>
+    <p class="note" style="margin-top:9px">Choose a decision to inspect its sensor readings and command. Rows align by decision number. After the first difference, the turtles may be in different places.</p>
+   </article>
+   <article id="snapshot">
+    <div class="tabs" id="choose"></div>
+    <div class="row readHead"><span id="action"></span><div class="flex"><button class="small" id="prev">← Back</button><button class="small" id="next">Next →</button></div></div>
+    <p class="note" id="verdict"></p>
+    <div class="grid" id="readings"></div>
+    <div id="ranks"></div>
+    <p class="note" id="source"></p>
+    <div id="raw"></div>
+   </article>
+  </div>
+ </div>
+</section>
+<section id="training">
+ <div class="row"><h2>Training and validation</h2><button class="small" id="trainingExport">Download training JSON ↓</button></div>
+ <p class="sub" id="trainIntro"></p>
+ <div class="grid learn">
+  <article class="panel">
+   <div class="row"><h3>Validation by epoch</h3><div class="tabs" id="mode"><button data-view="paths">Whole paths</button><button data-view="actions">Actions</button></div></div>
+   <div id="legend" class="flex"></div>
+   <div id="curve"></div>
+   <div id="epoch" class="flex"><span id="picked"></span><input type="range" min="0" id="slider" aria-label="Epoch"><button class="small" id="trained"></button></div>
+   <div id="metricCard" class="grid"></div>
+   <p class="note" id="holdout"></p>
+  </article>
+  <article class="panel">
+   <h3>New demonstrations</h3>
+   <table id="splits" aria-label="New post-training and validation examples"></table>
+   <p class="note" id="replay"></p>
+   <details><summary>Explore a generated site</summary>
+    <div class="flex" style="margin:10px 0">
+     <select id="part" aria-label="Partition"><option value="train">Train</option><option value="validation">Validation</option></select>
+     <select id="domain" aria-label="Data domain"></select>
+    </div>
+    <p class="note">First site in this split and domain. Each instruction has its own teacher plan.</p>
+    <pre tabindex="0" id="sample"></pre>
+   </details>
+   <details><summary>Checkpoint selection</summary><p class="note" id="selection"></p><pre id="recipe" tabindex="0"></pre></details>
+  </article>
+ </div>
+</section>
+<section id="method">
+ <details class="panel"><summary>How to interpret these results</summary>
+  <p>Each success means that the live session passed its original Minecraft verifier. V5 ran in new worlds. V4, Wording and Combined come from archived runs on the same tasks. Wording added instruction variants to V4 training. Combined added language and layouts. All four models choose one action at a time from the same set of turtle commands.</p>
+  <p>The model runs on the host. Its inputs are the instruction embedding and 197 features derived from the current observation. Block and entity sensors provide nearby readings. The game observer adds information such as pose and crop age. Raw records show the state before each command and its receipt afterward. A stop decision makes no turtle call.</p>
+  <p>Gains count tasks where V5 alone passed in the selected pair. Losses count the reverse. The four-goal suite uses shared layouts, so the uncertainty interval resamples whole sites within each domain. The original suite includes prompts from V4 training. Its separate language control is excluded. Comparisons of starting observations ignore loose item ordering.</p>
+  <p>Training metrics evaluate predictions along teacher demonstrations. Each decision starts from the teacher’s state. A whole path matches only when every action matches. A turtle can pass a Minecraft goal by taking a different route.</p>
+  <pre id="audit" tabindex="0"></pre>
+ </details>
+</section>
+<footer class="row"><span>TurtleBench V5 · Minecraft Java · CC:Tweaked</span><span id="run"></span></footer>
+</main>
+<script>
+const D=/*DATA*/;
+const $=id=>document.getElementById(id);
+const models=['v5','v4','wording','both'];
+const label={v5:'V5',v4:'V4',wording:'Wording',both:'Combined'};
+const groups={green:'Farms & trees',industry:'Mining',routes:'Routes & cargo',building:'Building'};
+const title=x=>groups[x]||x.replaceAll('_',' ').replaceAll('-',' ').replace(/^\w/,s=>s.toUpperCase());
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const pct=(v,n=1)=>n?(100*v/n).toFixed(1)+'%':'—';
+const integer=n=>n.toLocaleString('en-US');
+const diff=d=>(d>0?'+':'')+d.toFixed(2);
+const tally=(xs,fn)=>xs.reduce((n,x)=>n+Number(fn(x)),0);
+const pass=(c,m)=>c.models[m].passed;
+const wins=(xs,m)=>tally(xs,c=>pass(c,m));
+const path=(c,m)=>c.models[m].path;
+const modelCols=()=>models.map(m=>`<th>${label[m]}</th>`).join('');
+const colNames=()=>models.map(m=>`<span>${label[m]}</span>`).join('');
+const letters='ABCD';
+const modes={contrast:'Four goals',original:'Original'};
+let suite='contrast',base='v4',cases=[],quartets=new Map(),metric='hits',chart='paths',selected=null,request=0,records=null,policy='v5',cursor=0,first=-1;
+const isFour=()=>suite==='contrast';
+const sibling=(c,m)=>D.other[m][c.id]||[];
+const delta=c=>pass(c,'v5')?(pass(c,base)?'shared':'gain'):(pass(c,base)?'loss':'neither');
+function presses(root,value){
+ for(const b of $(root).querySelectorAll('button'))b.setAttribute('aria-pressed',b.dataset.view===value);
+}
+function download(filename,text,type='application/json'){
+ const link=document.createElement('a');
+ link.download=filename;link.href=URL.createObjectURL(new Blob([text],{type}));link.click();
+ setTimeout(()=>URL.revokeObjectURL(link.href),2000);
+}
+function csv(){
+ const columns=['id','group','family','site','instruction','in_v4_training','matched_start',...models.flatMap(m=>[m+'_pass',m+'_calls',m+'_path',m+'_other_goals'])];
+ const lines=cases.map(c=>[c.id,c.group,c.family,c.site||'',c.goal,c.seen,c.matched,...models.flatMap(m=>[pass(c,m),c.models[m].calls,path(c,m).join(' '),sibling(c,m).join(' ')])]);
+ const text=[columns,...lines].map(row=>row.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n');
+ download(`turtlebench-v5-${suite}.csv`,text+'\r\n','text/csv;charset=utf-8');
+}
+function summary(){
+ const n=cases.length,sites=quartets.size;
+ presses('suites',suite);
+ $('intro').textContent=isFour()?`${n} instructions on ${sites} layouts. Each layout starts the turtle in the same situation for four different jobs.`:`${n} tasks from the original evaluation. Check whether new training changed how often the turtle finished familiar work.`;
+ $('scores').innerHTML=models.map(m=>{
+   const k=wins(cases,m);
+   return `<div class="score"><div class="row"><strong>${label[m]}</strong><small>${k} / ${n} passed</small><b>${pct(k,n)}</b></div><div class="meter"><i style="--rate:${100*k/n}%"></i></div></div>`;
+ }).join('');
+ const seen=tally(cases,c=>c.seen);
+ $('cohort').textContent=isFour()?`${D.starts.contrast.matched_sites} of ${sites} sites had matching initial observations and features across all runs. The new training set excluded overlapping instructions, layout geometries and initial sensor vectors.`:`${seen} of ${n} instructions appeared verbatim in V4 training. The other ${n-seen} use different wording and may share layouts or action sequences with training.`;
+ if(D.starts[suite].matched<n)$('cohort').textContent+=' '+(n-D.starts[suite].matched)+' cases have different initial observations and remain in the totals.';
+ $('heading').textContent=isFour()?'Four goals per layout':'Original task suite';
+ $('browseTitle').textContent=`Explore ${n} tasks`;
+ const rows=[...new Set(cases.map(c=>c.group))].map(g=>{
+    const xs=cases.filter(c=>c.group===g);
+    return `<tr><th><button class="textbtn" data-group="${esc(g)}">${esc(title(g))}</button></th>${performanceCells(xs)}</tr>`;
+ });
+ $('groups').innerHTML=`<thead><tr><th>Group</th>${modelCols()}</tr></thead><tbody>${rows.join('')}</tbody>`;
+ for(const b of $('groups').querySelectorAll('button'))b.onclick=()=>filterBy('group',b.dataset.group);
+ paired();probe();diagnostics();
+}
+function performanceCells(xs){
+ return models.map(m=>{
+  const k=wins(xs,m);
+  return `<td title="${pct(k,xs.length)}" class="${m==='v5'?'accent':''}" style="--rate:${100*k/xs.length}%">${k}/${xs.length}</td>`;
+ }).join('');
+}
+function paired(){
+ const n=cases.length,change=100*(wins(cases,'v5')-wins(cases,base))/n;
+ $('paired').textContent='V5 vs '+label[base];
+ $('delta').textContent=diff(change)+' pp';
+ $('delta').className=change>0?'good':change<0?'bad':'';
+ const kinds={gain:'V5 only',loss:label[base]+' only',shared:'Both passed',neither:'Both failed'};
+ $('outcomes').innerHTML=Object.entries(kinds).map(([k,v])=>`<button data-filter="${k}"><strong>${tally(cases,c=>delta(c)===k)}</strong><span>${v} →</span></button>`).join('');
+ for(const b of $('outcomes').children)b.onclick=()=>filterBy('filter',b.dataset.filter);
+ const note='Select a result to see those tasks.';
+ if(isFour()){
+  const interval=D.bootstrap['v5_vs_'+base].interval_pp.map(diff).join(' to ');
+  $('interval').textContent=`The 95% interval for the change is ${interval} percentage points, resampling whole sites. ${note}`;
+ }else{
+  $('interval').textContent=`Difference in percentage points for the same ${n} cases. ${note}`;
+ }
+ $('relative').textContent='Comparing V5 with '+label[base];
+}
+function probe(){
+ const box=$('metric');
+ if(!isFour()){
+   $('probeTitle').textContent='Was the wording already in V4 training?';
+   const paired=D.rewrites.models.v5;
+   $('probeNote').textContent=`Seen means an exact match in V4 training. In ${D.rewrites.pairs} paired tasks with the same layout and target, V5 passed ${paired.familiar} familiar requests and ${paired.rewritten} rewrites. Switch between paired requests in the decision view.`;
+   box.innerHTML='';
+   $('patterns').innerHTML=`<thead><tr><th>Wording</th>${modelCols()}</tr></thead><tbody>${[true,false].map(seen=>`<tr><th><button class="textbtn" data-filter="${seen?'seen':'new'}">${seen?'Seen':'New text'}</button></th>${performanceCells(cases.filter(c=>c.seen===seen))}</tr>`).join('')}</tbody>`;
+   for(const b of $('patterns').querySelectorAll('button'))b.onclick=()=>filterBy('filter',b.dataset.filter);
+   return;
+ }
+ $('probeTitle').textContent='How many goals per site?';
+ const sets=Array.from(quartets.values());
+ const values=metric==='hits'?[0,1,2,3,4]:[1,2,3,4];
+ const measure=(xs,m)=>metric==='hits'?wins(xs,m):new Set(xs.map(c=>metric==='first'?path(c,m)[0]:path(c,m).join(' '))).size;
+ const cols=values.map(i=>`<th>${i===0?'None':i===4?'All 4':i}</th>`).join('');
+ const entries=models.map(m=>{
+  const series=sets.map(xs=>measure(xs,m));
+  return `<tr><th>${label[m]}</th>${values.map(i=>`<td>${tally(series,x=>x===i)}</td>`).join('')}</tr>`;
+ });
+ $('patterns').innerHTML=`<thead><tr><th>Model</th>${cols}</tr></thead><tbody>${entries.join('')}</tbody>`;
+ const atLeast=tally(sets,xs=>wins(xs,'v5')>0);
+ $('probeNote').textContent=metric==='hits'?`Each entry counts sites. V5 passed at least one goal on ${atLeast} of ${sets.length} sites.`:`Each entry counts sites by the number of distinct ${metric==='first'?'opening actions':'action sequences'} the model chose across four instructions. Different choices can still fail.`;
+ box.innerHTML=[['hits','Passed'],['first','First actions'],['paths','Paths']].map(([k,t])=>`<button data-view="${k}">${t}</button>`).join('');
+ presses('metric',metric);
+ for(const b of box.children)b.onclick=()=>{metric=b.dataset.view;probe()};
+}
+function diagnostics(){
+ const kinds={passed:'Passed',command_failed:'Failed call',loop_or_budget:'Loop or limit',stopped_immediately:'Stopped at start',stopped_incorrect:'Stopped off target'};
+ const rows=Object.entries(kinds).map(([k,caption])=>`<tr><th>${caption}</th>${models.map(m=>`<td>${D.diagnostics[suite][m][k]||0}</td>`).join('')}</tr>`);
+ if(isFour()){
+  rows.push(`<tr><th>Other goal met</th>${models.map(m=>`<td><button class="textbtn" data-model="${m}">${Object.keys(D.other[m]).length} →</button></td>`).join('')}</tr>`);
+ }
+ $('diagnose').innerHTML=`<thead><tr><th>Outcome</th>${modelCols()}</tr></thead><tbody>${rows.join('')}</tbody>`;
+ for(const b of $('diagnose').querySelectorAll('button'))b.onclick=()=>filterBy('filter','other:'+b.dataset.model);
+ $('diagnosis').textContent='The first five rows count every attempt once. A failed command ends a run.'+(isFour()?' The last row counts failed tasks whose records passed another goal at that site. Select a count to inspect these cases.':'');
+ if(isFour())$('diagnosis').textContent+=` Failed opening refuels fell from ${D.refuel.previous} for V4 to ${D.refuel.failed} for V5. V5 completed ${D.refuel.passed} of those ${D.refuel.previous} tasks.`;
+}
+function options(id,pairs){
+ $(id).innerHTML=pairs.map(([v,t])=>`<option value="${esc(v)}">${esc(t)}</option>`).join('');
+}
+function filters(){
+ for(const id of ['group','family']){
+  const keys=[...new Set(cases.map(c=>c[id]))].sort();
+  options(id,[['',id==='group'?'All groups':'All families'],...keys.map(k=>[k,title(k)])]);
+ }
+ const presets=isFour()?models.map(m=>['other:'+m,label[m]+' met another goal']):[['seen','Seen in V4'],['new','New wording']];
+ options('filter',[['','All outcomes'],['gain','V5 only'],['loss',label[base]+' only'],['shared','Both passed'],['neither','Both failed'],['changed','Different paths'],['first','Different first move'],['ok','V5 passed'],['failed','V5 failed a call'],['abort','V5 stopped first'],...presets]);
+}
+function filterBy(field='',value=''){
+ for(const k of ['query','filter','group','family'])$(k).value='';
+ if(field)$(field).value=value;
+ list();
+ if(field)$('browse').scrollIntoView();
+}
+function match(c,q){
+ if($('group').value&&c.group!==$('group').value||$('family').value&&c.family!==$('family').value)return false;
+ if(q){
+  const text=[c.id,c.family,title(c.group),c.goal,...c.materials].join(' ').toLowerCase();
+  if(!text.includes(q)&&!text.replace(/[_-]/g,' ').includes(q))return false;
+ }
+ const f=$('filter').value;
+ switch(f){
+  case '':return true;
+  case 'seen':return c.seen;
+  case 'new':return !c.seen;
+  case 'changed':return path(c,'v5').join()!==path(c,base).join();
+  case 'first':return path(c,'v5')[0]!==path(c,base)[0];
+  case 'failed':return c.models.v5.failed;
+  case 'abort':return path(c,'v5')[0]==='stop';
+  case 'ok':return pass(c,'v5');
+  default:return f.startsWith('other:')?sibling(c,f.slice(6)).length>0:delta(c)===f;
+ }
+}
+function marks(c){
+ return models.map(m=>`<span data-label="${label[m]}" class="status ${pass(c,m)?'good':'bad'}">${pass(c,m)?'✓ Pass':'× Fail'}</span>`).join('');
+}
+function list(requested){
+ const q=$('query').value.trim().toLowerCase();
+ const xs=cases.filter(c=>match(c,q));
+ $('count').textContent=`${xs.length} of ${cases.length} tasks${isFour()?' · '+new Set(xs.map(c=>c.site)).size+' sites':''}`;
+ const table=$('cases');
+ table.innerHTML=`<div class="caseHead"><span>Task</span><span>Instruction</span>${colNames()}</div>`+(xs.map(c=>`<button class="caseRow" data-id="${esc(c.id)}"><span>${esc(c.id)}</span><span class="snippet" title="${esc(c.goal)}">${esc(c.goal)}</span>${marks(c)}</button>`).join('')||'<div style="padding:15px">No matching tasks. Try a broader search or reset.</div>');
+ [...table.querySelectorAll('button')].forEach((b,i)=>b.onclick=()=>choose(xs[i],true));
+ table.scrollTop=0;
+ if(xs.length){
+  const c=requested||xs[0];
+  choose(c,false);
+  if(requested)$('inspect').scrollIntoView();
+ }else{
+  request++;records=null;selected=null;
+  $('site').hidden=$('inspect').hidden=true;
+ }
+}
+function site(c){
+ $('site').hidden=!isFour();
+ if(!isFour())return;
+ const xs=quartets.get(c.site);
+ $('siteTitle').textContent=`${title(c.site)} · ${wins(xs,'v5')}/4 passed by V5`;
+ $('siteNote').textContent=c.site in D.starts.contrast.site_mismatches?'Initial observations differed. Inspect the raw readings below.':'All four runs start from the same layout. Select any instruction for its trace.';
+ $('goals').innerHTML=`<div class="intent head"><span>Goal</span>${colNames()}</div>`+xs.map((x,i)=>`<button class="intent ${x===c?'active':''}"><span class="goal"><span class="badge">${letters[i]}</span><span>${esc(x.goal)}</span></span>${marks(x)}</button>`).join('');
+ [...$('goals').querySelectorAll('button')].forEach((b,i)=>b.onclick=()=>choose(xs[i],true,true));
+}
+async function unpack(encoded){
+ if(!window.DecompressionStream)throw new Error('Use a current browser to inspect individual cases.');
+ const bytes=Uint8Array.from(atob(encoded),x=>x.charCodeAt(0));
+ return new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).json();
+}
+async function choose(c,scroll,replay=false){
+ const token=++request;
+ records=null;selected=c;
+ $('inspect').hidden=false;$('loading').textContent='Loading archived decisions…';
+ $('detail').hidden=true;$('export').disabled=true;
+ $('goal').textContent=c.goal;
+ const twin=!isFour()&&cases.find(x=>x.id===D.rewrites.links[c.id]);
+ $('twin').hidden=!twin;
+ if(twin){
+   $('twin').textContent=(c.seen?'View rewritten request':'View familiar request')+' · '+twin.id+' →';
+   $('twin').onclick=()=>choose(twin,true);
+ }
+ const suffix=isFour()?`Goal ${letters[quartets.get(c.site).indexOf(c)]}`:c.seen?'V4 training text':'New text';
+ $('where').textContent=`${c.id} · ${title(c.family)} · ${suffix}${c.matched?'':' · Initial readings differ'}`;
+ for(const b of $('cases').querySelectorAll('button'))b.classList.toggle('active',b.dataset.id===c.id);
+ site(c);
+ const focus=replay||!isFour()?'inspect':'site';
+ if(scroll){
+   try{history.replaceState(null,'','#case='+encodeURIComponent(c.id))}catch{}
+   $(focus).scrollIntoView();
+ }
+ try{
+  const value=await unpack(c.data);
+  if(token!==request)return;
+  records=value;
+  $('verdicts').innerHTML=models.map(m=>{
+    const x=records[m];
+    const other=sibling(c,m).map(id=>letters[quartets.get(c.site).findIndex(x=>x.id===id)]).join(', ');
+    return `<div class="verdict ${x.success?'':'miss'}"><div class="row"><b>${label[m]}</b><strong class="${x.success?'good':'bad'}">${x.success?'Pass':'Fail'}</strong></div><small>${x.calls} CC call${x.calls===1?'':'s'} · ${x.decisions} decision${x.decisions===1?'':'s'}</small>${other?`<small><strong>Completed goal ${other} instead</strong></small>`:''}${x.errors.length?`<small>${esc(x.errors.join(' · '))}</small>`:''}</div>`;
+  }).join('');
+  $('export').onclick=()=>{
+    const other=Object.fromEntries(models.map(m=>[m,sibling(c,m)]));
+    download(c.id+'.json',JSON.stringify({suite,checkpoints:D.hashes,actions:D.actions,other,runs:records},null,2));
+  };
+  $('detail').hidden=false;$('loading').textContent='';$('export').disabled=false;
+  timeline(c);
+  if(scroll)$(focus).scrollIntoView();
+ }catch(error){$('loading').textContent=error.message;console.error(error)}
+}
+function timeline(c){
+ const n=Math.max(...models.map(m=>path(c,m).length));
+ const diffIndex=Array.from({length:n},(_,i)=>i).findIndex(i=>path(c,'v5')[i]!==path(c,base)[i]);
+ first=diffIndex;
+ const note=first<0?' chose the same actions.':` first differ at decision ${first+1}.`;
+ $('split').innerHTML=`V5 and ${label[base]}${note}${first<0?'':'<button class="textbtn">Jump to difference</button>'}`;
+ const pick=()=>jump(path(c,'v5').length>first?'v5':base,Math.max(first,0));
+ if(first>=0)$('split').querySelector('button').onclick=pick;
+ const rows=Array.from({length:n},(_,i)=>{
+  const commands=models.map(m=>{
+   const action=path(c,m)[i];
+   if(!action)return '<span>—</span>';
+   return `<button data-model="${m}" data-step="${i}" aria-label="${label[m]} decision ${i+1} ${esc(action)}">${esc(action)}</button>`;
+  });
+  return `<div class="step ${i===first?'diff':''}"><span>${i+1}</span>${commands.join('')}</div>`;
+ });
+ $('path').innerHTML='<div class="step head"><span>#</span>'+colNames()+'</div>'+rows.join('');
+ for(const b of $('path').querySelectorAll('button'))b.onclick=()=>jump(b.dataset.model,Number(b.dataset.step));
+ pick();
+}
+function jump(m,k){
+ if(!records)return;
+ const run=records[m];
+ policy=m;cursor=Math.max(0,Math.min(k,run.trace.length-1));
+ const event=run.trace[cursor],before=run.cc[cursor],after=event.action==='stop'?null:run.cc[cursor+1],obs=event.obs;
+ $('which').textContent=`${label[m]} · Decision ${cursor+1} of ${run.trace.length}`;
+ presses('choose',m);
+ $('prev').disabled=cursor===0;$('next').disabled=cursor===run.trace.length-1;
+ const panel=$('path'),row=panel.children[cursor+1];
+ for(const el of panel.children)el.classList.toggle('active',el===row);
+ for(const b of panel.querySelectorAll('button'))b.classList.toggle('chosen',b.dataset.model===m&&Number(b.dataset.step)===cursor);
+ const offset=row.getBoundingClientRect().top-panel.getBoundingClientRect().top;
+ if(offset<panel.firstElementChild.offsetHeight||offset+row.offsetHeight>panel.clientHeight)panel.scrollTop+=offset-panel.clientHeight/2;
+ $('action').textContent=after?`turtle.${after.command}(${after.args.join(', ')})`:'stop';
+ $('verdict').textContent=after?`CC returned ${after.ok?'success':'a failure'} in ${after.duration_ms} ms.`:'The policy stopped. No command was sent.';
+ const fields=[['Position',obs.pos.join(', ')],['Facing',obs.facing],['Fuel',obs.fuel],['Slot',obs.slot],['Blocks',before.blocks.length],['Entities',before.entities.length]];
+ $('readings').innerHTML=fields.map(([k,v])=>`<div><small>${k}</small><b>${esc(v)}</b></div>`).join('');
+ const peak=Math.max(...event.scores),weights=event.scores.map(x=>Math.exp(x-peak)),sum=weights.reduce((a,b)=>a+b,0);
+ $('ranks').innerHTML=D.actions.map((name,i)=>[name,100*weights[i]/sum]).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([name,p])=>{
+   const text=p<.01?'&lt;0.01':p>99.99?'&gt;99.99':p.toFixed(2);
+   return `<div class="rank"><code>${esc(name)}</code><i style="background:linear-gradient(to right,#295fa0 ${p}%,#e5ebf1 ${p}%)"></i><span>${text}%</span></div>`;
+ }).join('');
+ $('source').textContent=`Top 3 of ${D.actions.length} after softmax. ${label[m]} · ${run.archive} · session ${run.session}`;
+ const keep=new Set([...$('raw').querySelectorAll('details[open]')].map(n=>n.dataset.code));
+ const raw=[
+  ['blocks','Raw block sensor',before.blocks],['entities','Raw entity sensor',before.entities],
+  ['reading','Complete reading before this decision',before],['obs','Observation and instruction',{request:event.request,obs}],
+  ['scores','Features and raw action scores',{features:event.features,scores:Object.fromEntries(D.actions.map((name,i)=>[name,event.scores[i]]))}],
+  ['receipt','CC receipt after the decision',after||'No turtle command.'],
+  ['fixture','Starting fixture',run.fixture],['after','Final server state',run.after]
+ ];
+ $('raw').innerHTML=raw.map(([k,t,v])=>`<details data-code="${k}" ${keep.has(k)?'open':''}><summary>${t}</summary><pre tabindex="0">${esc(JSON.stringify(v,null,2))}</pre></details>`).join('');
+}
+const train=D.training,points=train.history,mark=train.selected_epoch,chosen=points.findIndex(r=>r.epoch===mark);
+const split=D.manifest.splits;
+const series={
+ paths:[['validation_path','Validation','#2159a6'],['unseen_path','New wording','#ad4b2b'],['replay_path','V4 replay','#087354']],
+ actions:[['validation_action','Validation','#2159a6'],['train_action','New training','#ad4b2b'],['replay_action','V4 replay','#087354']]
+};
+function curve(){
+ presses('mode',chart);
+ const selectedIndex=Number($('slider').value),r=points[selectedIndex];
+ const x=i=>42+i*472/(points.length-1),y=v=>178-158*v;
+ const current=series[chart];
+ $('legend').innerHTML=current.map(([k,t,color])=>`<span><i class="dot" style="background:${color}"></i>${t}</span>`).join('');
+ const grid=[0,.25,.5,.75,1].map(v=>`<text x="35" y="${y(v)+4}" text-anchor="end">${Math.round(v*100)}%</text><path d="M42 ${y(v)}H514" stroke="#dbe3ea"/>`).join('');
+ const ticks=points.map((p,i)=>i%Math.ceil(points.length/6)===0||i===points.length-1?`<text x="${x(i)}" y="198" text-anchor="middle">${p.epoch}</text>`:'').join('');
+ const lines=current.map(([k,t,color])=>{
+  const coords=points.map((v,i)=>x(i)+','+y(v[k])).join(' ');
+  return `<polyline points="${coords}" fill="none" stroke="${color}" stroke-linejoin="round" stroke-width="2.7"/><circle cx="${x(selectedIndex)}" cy="${y(r[k])}" r="4.6" stroke="white" stroke-width="1.7" fill="${color}"><title>${t} · ${pct(r[k])}</title></circle>`;
+ }).join('');
+ $('curve').innerHTML=`<svg role="img" aria-label="Teacher ${chart} matched over post-training epochs" viewBox="0 0 535 207" style="font:12px system-ui;fill:#526578">${grid}${ticks}<path d="M${x(chosen)} 10V178" stroke="#73889c" stroke-width="1.5" stroke-dasharray="4 3"/><path d="M${x(selectedIndex)} 10V178" stroke="#142c45" stroke-width="1.4"/>${lines}</svg>`;
+ $('picked').textContent='Epoch '+r.epoch;
+ $('trained').textContent=`Selected · ${mark}`;
+ $('trained').disabled=selectedIndex===chosen;
+ const fields=chart==='paths'?
+   [['validation_path','All validation'],['unseen_path','New wording'],['replay_path','V4 replay'],['validation_first','First move'],['unseen_first','First · new text'],['validation_invalid','Invalid actions']]:
+   [['validation_action','All validation'],['train_action','New training'],['replay_action','V4 replay'],['validation_first','First move'],['unseen_first','First · new text'],['validation_invalid','Invalid actions']];
+ $('metricCard').innerHTML=fields.map(([k,t])=>`<div><small>${t}</small><b>${pct(r[k])}</b></div>`).join('');
+}
+function example(){
+ const data=D.examples[$('part').value];
+ $('sample').textContent=JSON.stringify(data[$('domain').value],null,2);
+}
+function training(){
+ const dev=split.validation,added=split.train;
+ $('trainIntro').textContent=`V5 updates the ${integer(train.parameters)} parameters of V4’s decision head. Epoch 0 is V4. The curves show agreement with teacher demonstrations, measured separately from Minecraft success.`;
+ for(const b of $('mode').children)b.onclick=()=>{chart=b.dataset.view;curve()};
+ $('slider').max=points.length-1;$('slider').value=chosen;$('slider').oninput=curve;
+ $('trained').onclick=()=>{$('slider').value=chosen;curve()};
+ $('curve').onclick=e=>{
+  const box=$('curve').querySelector('svg').getBoundingClientRect();
+  const f=((e.clientX-box.left)/box.width*535-42)/472;
+  $('slider').value=Math.round(f*(points.length-1));curve();
+ };
+ curve();
+ $('holdout').textContent=`The development set has ${integer(dev.demonstrations)} paths on separate starting layouts. New wording covers the ${dev.unseen_text} paths whose instructions were absent from training. First moves use only the opening action. Invalid actions violate the training simulator’s checks.`;
+ const fields=[['sites','Starting sites'],['geometries','Layouts'],['start_vectors','Input vectors'],['demonstrations','Demonstrations'],['decisions','Teacher decisions'],['distinct_instructions','Distinct prompts'],['unique_paths','Distinct paths']];
+ $('splits').innerHTML='<thead><tr><th>Count</th><th>Train</th><th>Validation</th></tr></thead><tbody>'+fields.map(([k,t])=>`<tr><th>${t}</th><td>${integer(added[k])}</td><td>${integer(dev[k])}</td></tr>`).join('')+'</tbody>';
+ $('replay').textContent=`Each epoch pairs ${integer(train.per_epoch.new)} new decisions with ${integer(train.per_epoch.replay)} sampled from the V4 corpus. That corpus contains ${integer(D.replay.decisions)} teacher decisions expanded to ${integer(D.replay.repeated)} examples by rephrasing instructions.`;
+ const switchDomain=()=>{options('domain',Object.keys(D.examples[$('part').value]).map(k=>[k,title(k)]));example()};
+ $('domain').onchange=example;$('part').onchange=switchDomain;switchDomain();
+ $('selection').textContent=`${train.selection}. The score combines exact validation paths, new wording, opening choices, replay and penalties for invalid choices. Minecraft outcomes play no role in selecting the epoch.`;
+ const props=['selection_weights','selected_epoch','optimizer','batch','learning_rate','weight_decay','goal_noise','invalid_cost','new_first_weight','v4_logit_anchor','inputs','runtime_mask','seed'];
+ $('recipe').textContent=JSON.stringify(Object.fromEntries(props.map(k=>[k,train[k]])),null,2);
+ $('trainingExport').onclick=()=>download('v5-training.json',JSON.stringify({training:train,data:D.manifest},null,2));
+ $('audit').textContent=JSON.stringify({run:D.run,actions:D.actions,checkpoints:D.hashes,startingObservations:D.starts,bootstrap:D.bootstrap,trainingData:D.manifest.sha256,overlap:D.manifest.benchmark_overlap},null,2);
+ $('run').textContent='Run '+D.run;
+}
+function setSuite(key,requested=null){
+ suite=key;cases=D.suites[key];quartets=new Map();
+ if(isFour())for(const c of cases){
+  if(!quartets.has(c.site))quartets.set(c.site,[]);
+  quartets.get(c.site).push(c);
+ }
+ summary();filters();
+ $('query').value='';
+ list(requested);
+}
+$('suites').innerHTML=Object.entries(modes).map(([k,t])=>`<button data-view="${k}">${t} · ${D.suites[k].length}</button>`).join('');
+for(const b of $('suites').children)b.onclick=()=>setSuite(b.dataset.view);
+$('choose').innerHTML=models.map(m=>`<button data-view="${m}">${label[m]}</button>`).join('');
+for(const b of $('choose').children)b.onclick=()=>jump(b.dataset.view,cursor);
+$('prev').onclick=()=>jump(policy,cursor-1);$('next').onclick=()=>jump(policy,cursor+1);
+$('base').onchange=()=>{
+ const values=['filter','group','family'].map(k=>[k,$(k).value]);
+ base=$('base').value;paired();filters();
+ for(const [k,v] of values)$(k).value=v;
+ list();
+};
+for(const id of ['group','family','filter'])$(id).onchange=()=>list();
+$('query').oninput=()=>list();$('reset').onclick=()=>filterBy();$('csv').onclick=csv;
+const bookmark=Object.keys(modes).flatMap(k=>D.suites[k]).find(c=>location.hash==='#case='+encodeURIComponent(c.id));
+training();
+setSuite(bookmark&&D.suites.original.includes(bookmark)?'original':'contrast',bookmark);
+</script>
+</html>

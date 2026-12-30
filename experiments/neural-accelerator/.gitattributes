@@ -17,3 +17,5 @@ turtlebench/generalization/index.html linguist-generated
 turtlebench/generalization/full/index.html linguist-generated
 turtlebench/contrast/index.html linguist-generated
 turtlebench/contrast/benchmark.json linguist-generated
+turtlebench/v5/index.html linguist-generated
+turtlebench/v5/data/*.jsonl linguist-generated

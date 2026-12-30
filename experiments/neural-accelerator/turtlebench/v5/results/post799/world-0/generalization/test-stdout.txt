@@ -1,0 +1,10 @@
+v5 beacon-build-00 True []
+v5 routes-beacon-gold-1 True []
+v5 routes-beacon-gold-2 False ['pos', 'facing', 'slot', 'fuel', 'blocks', 'inventory beacon', 'inventory gold_block']
+v5 routes-beacon-gold-3 False ['facing']
+v5 routes-beacon-gold-4 False ['slot']
+v5 routes-beacon-emerald-1 False ['incomplete', 'invalid action list or missing stop', 'failed command at 20', 'missing or misplaced stop', 'failed turtle command', 'pos', 'facing', 'inventory', 'wrong base, beacon or surrounding terrain', 'missing center beacon']
+v5 routes-beacon-emerald-2 False ['pos', 'facing', 'fuel']
+v5 routes-beacon-emerald-3 False ['unauthorized edit at 2', 'pos', 'facing', 'fuel', 'blocks', 'inventory emerald_block']
+v5 routes-beacon-emerald-4 False ['unauthorized edit at 2', 'unauthorized edit at 4', 'facing', 'slot', 'blocks', 'inventory emerald_block']
+{'v5': 0.2222222222222222}
