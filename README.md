@@ -4,7 +4,7 @@ This fork is maintained by the ReconnectedCC team, with the main goal of keeping
 
 ## TurtleBench experiments
 
-The [isolated experiment](experiments/neural-accelerator/README.md) includes the TACT accelerator, a CC:Tweaked turtle, supervised training code and [Harbor evaluations in Minecraft](experiments/neural-accelerator/turtlebench/REAL-MINECRAFT.md). Download the repository and open `experiments/neural-accelerator/index.html` locally to browse results and training examples. This independent Gradle project is outside the normal Re-Plethora build.
+The [isolated experiment](experiments/neural-accelerator/README.md) includes the TACT accelerator, a CC:Tweaked turtle, supervised training code and [Harbor evaluations in Minecraft](experiments/neural-accelerator/turtlebench/UNIFIED.md). Download the repository and open `experiments/neural-accelerator/index.html` locally to compare a general decision model and two JSON emitters on 319 cases, including beacon construction. The offline pages show training examples, raw observations, generated calls and verified world outcomes. This independent Gradle project is outside the normal Re-Plethora build.
 
 Below follows Plethora-Fabric's README:
 
