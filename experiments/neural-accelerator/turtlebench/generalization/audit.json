@@ -1,0 +1,327 @@
+{
+  "definitions": {
+    "all_features": "All visited frames including errors and early stops. Overlap is descriptive and does not measure task success.",
+    "features": "197 pre-action bits including previous action. Exact goal string is a proxy for its frozen embedding. No stochastic training noise.",
+    "geometry": "Rotated block and drop coordinates, distinguishing explicit air from occupied cells. Ignore names, quantities, fuel and inventory.",
+    "physical": "Exact relative coordinates, heading, block states, drops, inventory, fuel and chest contents. No IDs, instruction or budget.",
+    "rotated": "Physical, using right/up/forward coordinates instead of heading."
+  },
+  "evaluation": {
+    "cases": 319,
+    "cases_overlapping_training": {
+      "all_features": 248,
+      "all_goal_features": 91,
+      "geometry": 91,
+      "goal": 104,
+      "initial_features": 319,
+      "initial_goal_features": 104,
+      "physical": 0,
+      "rotated": 2
+    },
+    "distinct_goals": 88,
+    "failures": [
+      {
+        "all_features": true,
+        "all_goal_features": false,
+        "geometry": false,
+        "goal": false,
+        "id": "test-bridge-04",
+        "initial_features": true,
+        "initial_goal_features": false,
+        "physical": false,
+        "rotated": false
+      },
+      {
+        "all_features": false,
+        "all_goal_features": false,
+        "geometry": false,
+        "goal": false,
+        "id": "test-tree-04",
+        "initial_features": true,
+        "initial_goal_features": false,
+        "physical": false,
+        "rotated": false
+      },
+      {
+        "all_features": false,
+        "all_goal_features": false,
+        "geometry": false,
+        "goal": false,
+        "id": "test-bridge-05",
+        "initial_features": true,
+        "initial_goal_features": false,
+        "physical": false,
+        "rotated": false
+      },
+      {
+        "all_features": false,
+        "all_goal_features": false,
+        "geometry": false,
+        "goal": false,
+        "id": "test-tree-05",
+        "initial_features": true,
+        "initial_goal_features": false,
+        "physical": false,
+        "rotated": false
+      },
+      {
+        "all_features": false,
+        "all_goal_features": false,
+        "geometry": true,
+        "goal": false,
+        "id": "blind-column-03-column",
+        "initial_features": true,
+        "initial_goal_features": false,
+        "physical": false,
+        "rotated": false
+      },
+      {
+        "all_features": false,
+        "all_goal_features": false,
+        "geometry": true,
+        "goal": false,
+        "id": "blind-bridge-01-bridge",
+        "initial_features": true,
+        "initial_goal_features": false,
+        "physical": false,
+        "rotated": false
+      },
+      {
+        "all_features": false,
+        "all_goal_features": false,
+        "geometry": true,
+        "goal": false,
+        "id": "blind-bridge-03-bridge",
+        "initial_features": true,
+        "initial_goal_features": false,
+        "physical": false,
+        "rotated": false
+      },
+      {
+        "all_features": false,
+        "all_goal_features": false,
+        "geometry": false,
+        "goal": false,
+        "id": "blind-bridge-05-bridge",
+        "initial_features": true,
+        "initial_goal_features": false,
+        "physical": false,
+        "rotated": false
+      },
+      {
+        "all_features": false,
+        "all_goal_features": false,
+        "geometry": true,
+        "goal": false,
+        "id": "blind-stairs-01-stairs",
+        "initial_features": true,
+        "initial_goal_features": false,
+        "physical": false,
+        "rotated": false
+      },
+      {
+        "all_features": false,
+        "all_goal_features": false,
+        "geometry": true,
+        "goal": false,
+        "id": "blind-stairs-03-stairs",
+        "initial_features": true,
+        "initial_goal_features": false,
+        "physical": false,
+        "rotated": false
+      },
+      {
+        "all_features": false,
+        "all_goal_features": false,
+        "geometry": true,
+        "goal": false,
+        "id": "blind-stairs-05-stairs",
+        "initial_features": true,
+        "initial_goal_features": false,
+        "physical": false,
+        "rotated": false
+      },
+      {
+        "all_features": true,
+        "all_goal_features": false,
+        "geometry": true,
+        "goal": false,
+        "id": "intent-bridge-01-stairs",
+        "initial_features": true,
+        "initial_goal_features": false,
+        "physical": false,
+        "rotated": false
+      },
+      {
+        "all_features": true,
+        "all_goal_features": false,
+        "geometry": true,
+        "goal": false,
+        "id": "intent-bridge-03-stairs",
+        "initial_features": true,
+        "initial_goal_features": false,
+        "physical": false,
+        "rotated": false
+      },
+      {
+        "all_features": false,
+        "all_goal_features": false,
+        "geometry": false,
+        "goal": false,
+        "id": "intent-bridge-05-stairs",
+        "initial_features": true,
+        "initial_goal_features": false,
+        "physical": false,
+        "rotated": false
+      }
+    ],
+    "regular_blind": {
+      "changed": [
+        {
+          "blind": "blind-bridge-04-bridge",
+          "regular": "test-bridge-04",
+          "result": "blind_only"
+        },
+        {
+          "blind": "blind-tree-04-tree",
+          "regular": "test-tree-04",
+          "result": "blind_only"
+        },
+        {
+          "blind": "blind-column-03-column",
+          "regular": "test-column-03",
+          "result": "regular_only"
+        },
+        {
+          "blind": "blind-bridge-01-bridge",
+          "regular": "test-bridge-01",
+          "result": "regular_only"
+        },
+        {
+          "blind": "blind-bridge-03-bridge",
+          "regular": "test-bridge-03",
+          "result": "regular_only"
+        },
+        {
+          "blind": "blind-stairs-01-stairs",
+          "regular": "test-stairs-01",
+          "result": "regular_only"
+        },
+        {
+          "blind": "blind-stairs-03-stairs",
+          "regular": "test-stairs-03",
+          "result": "regular_only"
+        },
+        {
+          "blind": "blind-stairs-05-stairs",
+          "regular": "test-stairs-05",
+          "result": "regular_only"
+        },
+        {
+          "blind": "blind-tree-05-tree",
+          "regular": "test-tree-05",
+          "result": "blind_only"
+        }
+      ],
+      "outcomes": {
+        "all": {
+          "blind_only": 3,
+          "both_fail": 1,
+          "both_pass": 92,
+          "regular_only": 6
+        },
+        "both_unseen": {
+          "blind_only": 3,
+          "both_fail": 1,
+          "both_pass": 29,
+          "regular_only": 1
+        },
+        "regular_goal_seen": {
+          "both_pass": 63,
+          "regular_only": 5
+        }
+      },
+      "pairs": 102
+    },
+    "results_by_geometry": {
+      "new_geometry": {
+        "new_goal_fail": 6,
+        "new_goal_pass": 149,
+        "seen_goal_pass": 73
+      },
+      "seen_geometry": {
+        "new_goal_fail": 8,
+        "new_goal_pass": 52,
+        "seen_goal_pass": 31
+      }
+    },
+    "results_by_wording": {
+      "all": {
+        "cases": 319,
+        "new_goal_fail": 14,
+        "new_goal_pass": 201,
+        "seen_goal_pass": 104
+      },
+      "blind": {
+        "cases": 102,
+        "new_goal_fail": 7,
+        "new_goal_pass": 95
+      },
+      "construction": {
+        "cases": 1,
+        "new_goal_pass": 1
+      },
+      "intent": {
+        "cases": 18,
+        "new_goal_fail": 3,
+        "new_goal_pass": 15
+      },
+      "regular": {
+        "cases": 102,
+        "new_goal_fail": 4,
+        "new_goal_pass": 30,
+        "seen_goal_pass": 68
+      },
+      "reserve": {
+        "cases": 36,
+        "seen_goal_pass": 36
+      },
+      "stress": {
+        "cases": 60,
+        "new_goal_pass": 60
+      }
+    },
+    "shared_goals": 34,
+    "unique_physical_starts": 198
+  },
+  "sha256": {
+    "mc_harbor/results/v4/combined.json": "b73b3f1df56d871ee9ee0da71de0852903710ff1a5a07524b94a1692c084ca6e",
+    "models/unified.json": "2b19ce189f2ed16147df73930ffc62fedb2514f0ee24d4c1e3998a9d0f9652bd",
+    "training_data/v3.jsonl": "9b1f0ab98a0cfc077a1fff6e267a434f3159a78eaefb41fffc2538d611014b4b",
+    "training_data/v4.jsonl": "3b5af758487fd55a14efba73d28c93a8bdd12edb6e8430eda0112da1d8e2e478"
+  },
+  "training": {
+    "distinct_plans": 105,
+    "examples": 55818,
+    "feature_patterns_with_multiple_labels": 21,
+    "first_perfect_training_epoch": 5,
+    "geometries": 100,
+    "goal_feature_pairs_with_multiple_labels": 0,
+    "maximum_multiplicity": 367,
+    "physical_starts": 905,
+    "repeated_examples": 51756,
+    "rotated_starts": 905,
+    "steps": 9303,
+    "trajectories": 1238,
+    "unique_feature_action": 656,
+    "unique_features": 635,
+    "unique_goal_feature_action": 4062,
+    "unique_goal_features": 4062,
+    "unique_goals": 114,
+    "unique_initial_features": 65,
+    "unique_observation_action": 5965,
+    "unique_start_goalset_plan": 1124,
+    "v3_prefix_steps": 5832,
+    "v3_prefix_trajectories": 1016
+  }
+}

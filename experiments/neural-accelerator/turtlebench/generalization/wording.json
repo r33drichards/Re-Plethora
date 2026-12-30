@@ -1,0 +1,152 @@
+{
+  "augment": {
+    "bridge": [
+      "Build a level path starting underfoot. Advance between blocks, use the full stack and finish over the far end.",
+      "Turn every block in the stack into a flat walkway below you. Move straight ahead between placements and stop above the last block.",
+      "Starting directly underneath, lay a single level row with the whole stack. Travel forward along it and stay over its tip.",
+      "I need a flat crossing from the spot below you. Work straight ahead until the stack runs out, ending atop the final block.",
+      "Use all your blocks for a straight, horizontal span. Begin beneath yourself, advance between placements and halt over the last one.",
+      "Pave forward at a constant height from the square under you. Spend the entire stack and park above the end."
+    ],
+    "stairs": [
+      "Build steps starting underfoot. Rise before advancing between blocks, use the full stack and finish over the top step.",
+      "Turn every block in the stack into a rising staircase below you. Climb then move forward between placements and stop atop the last block.",
+      "Starting directly underneath, lay stairs with the whole stack. Ascend before each forward move and stay over the highest step.",
+      "I need rising steps from the spot below you. Go up then ahead between blocks until the stack runs out, ending atop the final step.",
+      "Use all your blocks for a straight ascending stairway. Begin beneath yourself, rise then advance between placements and halt over the last one.",
+      "Make stairs from the square under you. Climb before moving forward between steps, spend the entire stack and park above the top."
+    ],
+    "tree": [
+      "Harvest the trunk immediately ahead from the bottom up. Keep the leaves intact and stop beside the highest cut.",
+      "Work upward through every log of the tree in front. Spare the canopy and finish where you cut the last log.",
+      "Take all the wood from the upright trunk facing you, lowest log first. Leave foliage alone and hold position beside the top cut.",
+      "I want the trunk ahead cleared from base to crown. Save the leaves and stay next to the uppermost log space.",
+      "Climb beside the tree directly in front and chop each log in turn. Keep the leaves and remain level with the highest cut.",
+      "Starting at the base, remove every trunk block ahead without touching leaves. End alongside the spot of the top log."
+    ],
+    "timber": [
+      "Harvest the trunk immediately ahead from the bottom up. Keep the leaves intact, descend and store all logs in the chest under your starting point.",
+      "Work upward through every log of the tree in front. Spare the canopy, come back down and put the wood into the chest beneath the start.",
+      "Take all the wood from the upright trunk facing you, lowest log first. Leave foliage alone, descend and unload into the chest below your original spot.",
+      "I want the trunk ahead cleared from base to crown. Save the leaves, return to the bottom and deposit every log in the chest below.",
+      "Climb beside the tree directly in front and chop each log in turn. Keep the leaves, then descend to deliver all logs to the chest under the start.",
+      "Starting at the base, remove every trunk block ahead without touching leaves. Come down to your starting position and stash all the wood in the chest underneath."
+    ],
+    "tunnel": [
+      "Mine a straight passage ahead, walking into each opening. Stop in the last space you cleared before bedrock.",
+      "Cut through the blocks in front and advance along the same line until you stand directly against bedrock.",
+      "I need a tunnel straight ahead. Dig and follow the passage forward, ending inside the final cleared space facing bedrock.",
+      "Excavate forward at your current height and enter each new gap. Finish one space short of the bedrock wall.",
+      "Open a straight route in front, moving through the blocks you clear. Stay in the final opening just before bedrock.",
+      "From here, mine forward in a single line to bedrock. Move into the last block's space and stop there."
+    ],
+    "ore": [
+      "Mine only the block immediately ahead if it is ore. Stay in place and leave everything beyond it untouched.",
+      "Check the block in front for ore. Break it only if it qualifies, without moving or disturbing the next block.",
+      "I need just the exposed ore directly ahead, if any. Hold your position and leave all other blocks alone.",
+      "From this spot, extract the adjacent block you face only if it is ore. Stay here and preserve the rest.",
+      "Keep still and take a single ore block only if one touches your front. Leave the deeper material intact.",
+      "Look straight ahead without moving. Remove the nearest adjacent block if it is ore and spare every other block."
+    ]
+  },
+  "validation": {
+    "bridge": [
+      "Lay a flat strip beneath your current position and extend it straight forward. Use up the stack and remain above the final tile.",
+      "Make a level crossing with every block you have. Start below, move ahead between blocks and end over the last one.",
+      "The full stack should become a horizontal path under you. Walk forward as you build and come to rest atop its far end.",
+      "Beginning under the turtle, build a level line by moving forward between placements. Empty the stack and stop on the last block.",
+      "Build a flat deck one block wide from directly beneath you. Advance in a straight line, using the whole stack, and finish above its end.",
+      "Run a straight course of blocks below you at one height. Proceed forward between placements and stay over the block that empties the stack."
+    ],
+    "stairs": [
+      "Lay the first stair beneath your current position. Rise before advancing to each next stair, use up the stack and remain above the final step.",
+      "Make a flight of steps with every block you have. Start below, climb then move ahead between blocks and end over the last one.",
+      "The full stack should become rising stairs under you. Travel up then forward between steps and come to rest atop the highest one.",
+      "Beginning under the turtle, build stairs by ascending before each forward move. Empty the stack and stop on the top step.",
+      "Build a staircase one block wide from directly beneath you. Rise then advance between placements, using the whole stack, and finish above its end.",
+      "Run ascending steps from below you. Go higher before moving ahead between placements and stay over the step that empties the stack."
+    ],
+    "tree": [
+      "Clear every log in the vertical trunk directly ahead, working from the ground up. Spare the leaves and stop beside the last opening.",
+      "Fell the tree in front by cutting upward along its trunk. Leave the canopy untouched and finish beside the former top log.",
+      "Remove the lowest log ahead and continue upward through the entire trunk. Keep all foliage and wait alongside the highest cleared space.",
+      "The tree right in front needs its logs harvested from bottom to top. Preserve the leaves and remain beside your final cut.",
+      "Strip the facing trunk of all its logs in ascending order. Stop level with the top log you removed and leave the leaves alone.",
+      "Take the trunk in front one log at a time as you climb. Do not damage the leaves. Finish next to the highest log space."
+    ],
+    "timber": [
+      "Clear every log in the vertical trunk directly ahead, working from the ground up. Spare the leaves, descend and fill the chest under your starting spot with the logs.",
+      "Fell the tree in front by cutting upward along its trunk. Leave the canopy untouched, go back down and transfer all logs to the chest below the start.",
+      "Remove the lowest log ahead and continue upward through the entire trunk. Keep all foliage, descend to the start and place every log in the chest beneath you.",
+      "The tree right in front needs its logs harvested from bottom to top. Preserve the leaves, climb down and store all the wood in the chest underneath the starting cell.",
+      "Strip the facing trunk of all its logs in ascending order. Leave the leaves alone, then come down and unload the logs into the chest beneath your initial position.",
+      "Take the trunk in front one log at a time as you climb. Avoid the leaves. Return to the base and deliver every log to the chest under the start."
+    ],
+    "tunnel": [
+      "Bore straight ahead, occupying each newly emptied space. Your final position should be in the opening immediately before bedrock.",
+      "Make a horizontal tunnel in the direction you face. Advance through the entire cut and halt when bedrock is directly ahead.",
+      "Dig through the row in front of you, stepping forward as it clears. Finish in the last gap next to bedrock.",
+      "Clear a single straight corridor ahead all the way to bedrock. Follow it forward and park in the final cleared cell.",
+      "Break through the material directly ahead and walk forward along the cut. End inside the passage with bedrock against your front.",
+      "Carve a straight path in front until bedrock blocks further work. Enter every space you mine, including the final one."
+    ],
+    "ore": [
+      "Take only the ore immediately in front of you, if present. Remain stationary and keep the blocks behind it intact.",
+      "Examine the adjacent block you face without changing position. Mine that block alone if it is ore, leaving all others in place.",
+      "If the block touching your front is ore, extract it. Stay put and avoid breaking anything else.",
+      "Keep your current position. Harvest the one block directly in front only when it is ore and protect the rest of the row.",
+      "Only an ore block in the next cell ahead may be removed. Take it if present, stay still and leave the rest untouched.",
+      "Without taking a step, mine the block in front if it contains ore. Preserve every other block, including any farther ore."
+    ]
+  },
+  "test": {
+    "bridge": [
+      "Use the entire stack to bridge straight ahead on one level. Begin under your feet, move forward between blocks and stop over the last.",
+      "Start a horizontal walkway immediately below you. Keep extending it forward until every block is used, then wait above its farthest tile.",
+      "I'd like a flat line of blocks underfoot. Move straight ahead from one placement to the next and finish standing on the last block in the stack.",
+      "Build outward from the cell below you at a fixed height. Advance along a straight path, using all the blocks, and end above the final one.",
+      "Make the whole stack into a level span starting beneath you. Move forward between placements and hold above the far edge.",
+      "Place a straight, flat trail starting right below. Walk forward as you lay all your blocks, stopping on top of the last one."
+    ],
+    "stairs": [
+      "Use the entire stack to build rising steps straight ahead. Begin under your feet, move up then forward between blocks and stop over the last.",
+      "Start a staircase immediately below you. Climb then advance between steps until every block is used, then wait above the highest step.",
+      "I'd like a flight of stairs underfoot. Go up before moving forward to each new placement and finish standing on the last block in the stack.",
+      "Build stairs from the cell below you. Gain height then advance between steps, using all the blocks, and end above the final one.",
+      "Make the whole stack into ascending steps starting beneath you. Move up then forward between placements and hold above the top stair.",
+      "Place the first stair right below. Rise before walking forward between steps as you lay all your blocks, stopping on top of the last one."
+    ],
+    "tree": [
+      "Cut the trunk facing you upward from its base until all the logs are gone. Keep the canopy and stop alongside the highest cut.",
+      "Gather each log in the tree directly ahead by climbing from the bottom. Avoid the leaves and wait beside the last log's former position.",
+      "I'd like all the logs ahead chopped in order from lowest to highest. Preserve the foliage and finish next to the top cut.",
+      "Harvest the entire tree trunk in front as you ascend beside it. Leave leaves in place and stay at the height of your final cut.",
+      "Start with the bottom log of the trunk ahead and work your way to the top. Spare the leaves and end beside the highest opening.",
+      "Chop all the wood in the trunk right in front, working upward. Keep the leaves and stop alongside the highest spot you cleared."
+    ],
+    "timber": [
+      "Cut the trunk facing you upward from its base until all the logs are gone. Keep the canopy, descend and put the logs in the chest beneath your starting square.",
+      "Gather each log in the tree directly ahead by climbing from the bottom. Avoid the leaves and return down to unload every log into the chest under the start.",
+      "I'd like all the logs ahead chopped in order from lowest to highest. Preserve the foliage, come down and deposit the logs in the chest below your starting position.",
+      "Harvest the entire tree trunk in front as you ascend beside it. Leave leaves in place and descend to store all timber in the chest under your original cell.",
+      "Start with the bottom log of the trunk ahead and work your way to the top. Spare the leaves, come down and place the wood in the chest beneath the start.",
+      "Chop all the wood in the trunk right in front, working upward. Keep the leaves, then return to your starting level and send all logs into the chest underneath."
+    ],
+    "tunnel": [
+      "Drive a straight tunnel forward through the blocks ahead. Step into every gap you make and stop in the one immediately before bedrock.",
+      "Mine your way forward in a level line. Move into the last cleared spot so the bedrock wall is right in front.",
+      "I'd like the row ahead dug out to bedrock. Move straight through it as you work and stop inside the final opening.",
+      "Follow a straight course ahead, digging and advancing until only bedrock faces you. Remain in the last cell you cleared.",
+      "Hollow out the passage directly in front and travel forward through each opening. Finish in the gap that borders bedrock.",
+      "Dig straight from your current position toward bedrock. Advance through the excavated spaces and wait in the one just short of bedrock."
+    ],
+    "ore": [
+      "Inspect the first block straight ahead. If it is ore, take just that one. Stay where you are and leave the rest alone.",
+      "Stay on this square and mine only the adjacent block in front if it is ore. Do not touch blocks farther away.",
+      "I'd like a single ore block taken only if it is immediately in front. Hold still and preserve the remainder of the seam.",
+      "Without moving, collect the ore in the cell you face if there is any. Nothing beyond that first block should be disturbed.",
+      "Leave the row intact except for the block against your front if it is ore. Mine only that ore and keep your position.",
+      "Only check the space directly ahead for ore and extract it if found. Do not change position or break any other block."
+    ]
+  }
+}

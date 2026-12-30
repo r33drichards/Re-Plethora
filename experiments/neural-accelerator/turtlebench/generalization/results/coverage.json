@@ -1,0 +1,43 @@
+{
+  "familiar": {
+    "start_vectors": 4,
+    "prompts": 36,
+    "mean_words": 13.64,
+    "teacher_steps": 456,
+    "unique_family_features_action": 59,
+    "teacher_overlap": {}
+  },
+  "augment": {
+    "start_vectors": 36,
+    "prompts": 36,
+    "mean_words": 21.5,
+    "teacher_steps": 456,
+    "unique_family_features_action": 414,
+    "teacher_overlap": {
+      "familiar": 4
+    }
+  },
+  "validation": {
+    "start_vectors": 36,
+    "prompts": 36,
+    "mean_words": 23.28,
+    "teacher_steps": 600,
+    "unique_family_features_action": 504,
+    "teacher_overlap": {
+      "familiar": 18,
+      "augment": 55
+    }
+  },
+  "test": {
+    "start_vectors": 36,
+    "prompts": 36,
+    "mean_words": 24.19,
+    "teacher_steps": 600,
+    "unique_family_features_action": 504,
+    "teacher_overlap": {
+      "familiar": 10,
+      "augment": 46,
+      "validation": 99
+    }
+  }
+}

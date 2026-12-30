@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TurtleBench · Generalization study</title>
+<style>
+:root{--ink:#143739;--moss:#00694e;--dim:#4a6666;--sage:#e3f2eb;--line:#d0ded9;--paper:#f3f6f2;--mono:ui-monospace,Consolas,monospace}
+*{box-sizing:border-box;min-width:0}
+body{font:15px/1.48 system-ui,sans-serif;background:var(--paper);color:var(--ink);margin:0;font-variant-numeric:tabular-nums}
+main{width:min(1140px,94%);margin:auto}
+nav,.row,.bar,.filters,footer{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+nav,footer{padding:16px 0;border-bottom:1px solid var(--line)}
+footer{border-bottom:none;border-top:1px solid var(--line);margin-top:24px}
+.brand,.eyebrow{font:600 12px/1.4 var(--mono);letter-spacing:.055em;text-transform:uppercase}
+.brand{display:flex;align-items:center;gap:10px}
+.eyebrow{color:var(--moss)}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.12;letter-spacing:-.032em}
+h1{max-width:720px;font-size:clamp(31px,4.6vw,52px);letter-spacing:-.055em;text-wrap:balance}
+h2{font-size:23px}
+h3{font-size:17px}
+p{color:var(--dim);max-width:90ch}
+.small,small{font-size:13px;color:var(--dim)}
+header{display:grid;grid-template-columns:1.65fr 1fr;gap:24px;align-items:center;padding:25px 0}
+header p{margin-top:12px;max-width:65ch}
+.highlight{background:#113a39;color:#fff;border-radius:15px;padding:17px 20px}
+.highlight .eyebrow{color:#a7e8cd}
+.highlight strong{display:block;font-size:clamp(26px,3.9vw,39px);letter-spacing:-.05em;line-height:1.22;margin:4px 0}
+.highlight p{color:#d6ece5;font-size:14px}
+button,select{background:#fff;font:500 14px system-ui,sans-serif;color:var(--ink);border:1px solid #b3c8c0;border-radius:8px;padding:8px 12px;min-height:40px;cursor:pointer}
+button:hover,select:hover{background:var(--sage)}
+button[aria-pressed=true]{color:#fff;background:var(--ink);border-color:var(--ink)}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #bf610c;outline-offset:2px}
+.filters{gap:14px;padding:16px 0;border-top:1px solid var(--line)}
+.filters label,.choice{display:flex;gap:7px;align-items:center;flex-wrap:wrap}
+.filters label{font-size:13px;font-weight:550}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+article,section{border:1px solid var(--line);background:#fff;border-radius:15px;padding:19px}
+section{margin-top:15px}
+h2+ p,h3+ p{margin-top:6px}
+.caption{font-size:13px;color:var(--dim);margin-top:6px}
+article .eyebrow,section .eyebrow{margin-bottom:6px}
+.plot{width:100%;display:block;height:198px;margin-top:6px;overflow:visible;touch-action:pan-y}
+.scrub{display:flex;align-items:center;gap:13px;margin:0 3px 12px}
+.scrub label{font-size:12px;white-space:nowrap;font-family:var(--mono);flex-shrink:0}
+input[type=range]{accent-color:var(--moss);margin:0;width:100%;cursor:pointer;height:25px}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:6px 15px}
+.metric{font-size:13px;display:flex;align-items:center;justify-content:space-between;gap:4px;padding:6px 0;border-top:1px solid #e2ebe7;flex-wrap:wrap}
+.metric span{display:flex;align-items:center;gap:6px}
+.key{width:10px;height:10px;background:var(--tone);border-radius:50%;display:inline-block;flex-shrink:0}
+.tally{font:500 12px var(--mono);color:var(--dim)}
+#originalLegend .metric{grid-column:span 2}
+#originalLegend .key{width:16px;height:3px;border-radius:0}
+#originalLegend .metric:first-child .key{background:repeating-linear-gradient(90deg,var(--tone) 0px 6px,transparent 6px 9px)}
+#originalLegend .metric:nth-child(2) .key{background:repeating-linear-gradient(90deg,var(--tone) 0px 3px,transparent 3px 5px)}
+.matrix{margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.cell{position:relative;border-radius:10px;background:var(--paper);padding:11px 13px}
+.cell .value{font-weight:650;font-size:clamp(22px,2.5vw,30px);display:block;letter-spacing:-.04em}
+.cell span{display:block;font-size:12px}
+.cell b{display:flex;align-items:center;gap:6px;font-size:14px}
+.cell .change{font-weight:600}
+.cell .key{border-radius:3px}
+.positive{color:#006743}
+.negative{color:#9a3d25}
+.tables{display:grid;grid-template-columns:1fr 1fr;gap:25px;margin-top:12px}
+table{border-collapse:collapse;width:100%;font-size:13px;text-align:right}
+th,td{padding:7px 5px;border-bottom:1px solid #e1ebe6}
+th{font-weight:560}
+thead{color:var(--dim);font-size:12px}
+th:first-child{text-align:left;padding-left:0}
+tfoot{background:var(--sage);font-weight:650}
+tfoot th{padding-left:5px!important}
+td:last-child,th:last-child{padding-right:6px}
+#family td{font-family:var(--mono)}
+aside{padding-top:12px;font-size:13px;color:var(--dim)}
+.live{border-top:4px solid var(--moss)}
+.live table{margin-top:10px}
+.live small{display:block;margin-top:10px}
+#supplement{border-top-color:#af592c}
+#supplement .eyebrow{color:#97421a}
+#supplement h3{margin-top:20px}
+blockquote{margin:10px 0;padding:12px 16px;background:#fff4e7;border-left:3px solid #b45c25}
+[hidden]{display:none!important}
+details{padding:12px 0 0;font-size:13px;color:var(--dim)}
+summary{cursor:pointer;color:var(--moss);font-weight:600}
+details p{margin-top:6px}
+@media(max-width:865px){
+ header,.pair,.tables{grid-template-columns:1fr}
+ header{gap:14px}.highlight strong{font-size:29px}
+ .tables{gap:18px}.live table{font-size:12px}
+}
+@media(max-width:540px){
+ main{width:95%}body{font-size:14px}
+ nav,footer{padding:12px 0}.brand,.eyebrow{font-size:11px}
+ article,section{padding:14px 11px;border-radius:12px}header{padding:18px 2px}
+ h2{font-size:21px}
+ .highlight{padding:14px}
+ .choice{display:grid;grid-template-columns:1fr 1fr 1fr;width:100%}
+ .choice .eyebrow{grid-column:span 3}
+ .choice button{font-size:13px;padding:7px 3px}
+ label select{max-width:100%}
+ .legend{gap:3px 13px}.metric{font-size:12px}
+ .cell{padding:9px}.cell b{font-size:13px}
+ table,thead{font-size:12px}th,td{padding:7px 3px}
+ .live thead{display:none}
+ .live tbody{display:grid;gap:10px}
+ .live tr{display:grid;grid-template-columns:repeat(3,1fr);padding:9px;background:var(--paper);border-radius:8px}
+ .live td,.live th{border:none;text-align:left;padding:4px}
+ .live th,.live td:nth-child(2){grid-column:span 3;font-size:14px;font-weight:600}
+ .live td:before{content:attr(data-label)' ';color:var(--dim)}
+}
+@media(max-width:380px){th,td{padding:7px 1px}#family th,#family td{font-size:11px}.cell b{display:block}.cell .key{margin-right:4px}}
+@media print{main{width:100%}.filters,button,input[type=range],footer{display:none}article,section{break-inside:avoid}body{background:#fff}}
+</style>
+</head>
+<body>
+<main>
+<nav>
+ <div class="brand"><svg aria-hidden="true" width="28" height="29" viewBox="0 0 28 29"><path fill="#7ce1bb" d="M14 1 27 8 14 15 1 8Z"/><path fill="#00694e" d="M1 8 14 15V28L1 21Z"/><path fill="#143739" d="M14 15 27 8V21L14 28Z"/><path stroke="#fff" stroke-width="2" d="M4 14l3 1.6m1.8 1 2.6 1.4"/></svg>TurtleBench / V4</div>
+ <span class="eyebrow">Generalization study</span>
+</nav>
+<header>
+ <div>
+  <h1>New layouts or new instructions?</h1>
+  <p id="intro"></p>
+ </div>
+ <div class="highlight" aria-live="polite">
+  <div class="eyebrow" id="headline"></div>
+  <strong id="contrast"></strong>
+  <p id="comparison"></p>
+ </div>
+</header>
+<div class="filters">
+ <div class="choice" role="group" aria-label="Variation held out">
+  <span class="eyebrow">Held out</span>
+  <button type="button" data-condition="layout" aria-pressed="false">Layout</button>
+  <button type="button" data-condition="wording" aria-pressed="false">Wording</button>
+  <button type="button" data-condition="both" aria-pressed="true">Both</button>
+ </div>
+ <label>Task family <select id="group"></select></label>
+ <label>Extra training <select id="seed"><option value="all">Three-seed mean</option></select></label>
+</div>
+<div class="pair">
+ <article>
+  <div class="eyebrow">01 / Simulated validation</div>
+  <h2>Original V4 training</h2>
+  <p class="caption">Training counts come from the V4 manifest. Validation uses reconstructed checkpoints on the selected held-out cases.</p>
+  <svg class="plot" id="originalPlot" role="img" aria-label="Original training accuracy and held-out validation performance by epoch"></svg>
+  <div class="scrub"><label for="originalEpoch" id="originalReadout"></label><input type="range" id="originalEpoch" min="1" max="22" step="1" value="5"></div>
+  <div class="legend" id="originalLegend" aria-live="polite"></div>
+ </article>
+ <article>
+  <div class="eyebrow">02 / Simulated validation</div>
+  <h2>Six more epochs</h2>
+  <p class="caption">All four groups start from V4 at epoch 22. The vertical scale adjusts to show differences in episode success.</p>
+  <svg class="plot" id="extensionPlot" role="img" aria-label="Validation success for four training groups over six additional epochs"></svg>
+  <div class="scrub"><label for="extensionEpoch" id="extensionReadout"></label><input type="range" id="extensionEpoch" min="0" max="6" step="1" value="6"></div>
+  <div class="legend" id="extensionLegend" aria-live="polite"></div>
+  <p class="caption" id="episodeNote"></p>
+ </article>
+</div>
+<section>
+ <div class="eyebrow">03 / Simulated test · Fixed final checkpoint</div>
+ <h2 id="testLabel">Success on the held-out test</h2>
+ <p class="caption" id="taskNote"></p>
+ <div class="tables">
+  <div>
+   <h3 id="focus"></h3>
+   <div class="matrix" id="scores"></div>
+   <aside id="rangeNote"></aside>
+  </div>
+  <div>
+   <h3>Success by task family</h3>
+   <table id="family" aria-label="Held-out test success by family in percent"></table>
+  </div>
+ </div>
+ <details><summary>How to read the study</summary>
+  <p>Replay uses familiar layouts and instructions. Layout changes the physical examples. Wording changes the instructions. The fourth group changes both. Each epoch pairs 2,736 examples for that group with 2,736 sampled from V4, for 22 updates.</p>
+  <p>Action accuracy counts agreement with the teacher given a correct history. Episode success requires the turtle to stop with the target world state and no forbidden edits after choosing its own actions.</p>
+  <p>Each family has 12 layouts and six phrasings. Each site supports two goals. Build a flat bridge or ascending stairs, cut a tree or also deposit the timber, mine a tunnel or take just the first ore block.</p>
+  <p>New layouts vary lengths and nearby blocks within those three kinds of site. The same cases recur across seeds, so the range measures training variation on this fixed sample.</p>
+ </details>
+</section>
+<section class="live" id="live" hidden>
+ <div class="eyebrow">04 / Harbor · Real Minecraft</div>
+ <h2>Primary in-world check</h2>
+ <p class="caption" id="liveNote"></p>
+ <table id="game" aria-label="Independent Minecraft checks, passes over trials"></table>
+ <small id="paired" hidden></small>
+ <small>These counts stay fixed when the simulation filters change. The GameTest server accelerated game ticks for correctness checks. Timing comparisons would be unreliable.</small>
+</section>
+<section class="live" id="supplement" hidden>
+ <div class="eyebrow">05 / Harbor · Real Minecraft · Post hoc</div>
+ <h2>Follow-up on the omitted phrasings</h2>
+ <p class="caption" id="supplementNote"></p>
+ <table id="extra" aria-label="Post hoc Minecraft results, passes over trials"></table>
+ <h3>The horizontal walkway regression</h3>
+ <blockquote id="walkway"></blockquote>
+ <p id="walkwayLive"></p>
+ <small id="walkwaySim"></small>
+ <details><summary>Compare the tunnel case</summary>
+  <blockquote id="tunnel"></blockquote>
+  <p id="tunnelLive"></p>
+ </details>
+</section>
+<footer>
+ <span class="small">V4 · Offline review</span>
+ <button type="button" id="download">Save curve data (CSV)</button>
+</footer>
+</main>
+<script>
+(() => {
+'use strict';
+const data=/*DATA*/;
+const el=id=>document.getElementById(id);
+const put=(id,text)=>{el(id).textContent=text};
+const fmt=n=>n.toLocaleString('en-US');
+const pretty={all:'All six families',bridge:'Bridge',stairs:'Stairs',tree:'Tree',timber:'Timber',tunnel:'Tunnel',ore:'Ore',
+              replay:'Replay',layout:'Layout',wording:'Wording',both:'Both',v4:'V4'};
+const colors={replay:'#465c6d',layout:'#105ab7',wording:'#b54c1a',both:'#007652'};
+const notes={layout:'New layouts with familiar instructions',wording:'Familiar layouts with new instructions',both:'New layouts with new instructions'};
+const tones={layout:'new layouts',wording:'new wording',both:'both held out'};
+const num=n=>n.toFixed(1);
+const pct=n=>(n>=99.95&&n<100?n.toFixed(3):num(n))+'%';
+const pp=n=>(n>=.05?'+':n<=-.05?'−':'')+num(Math.abs(n))+' pp';
+const average=list=>list.reduce((s,v)=>s+v,0)/list.length;
+const curves=new Map(data.rows.map(r=>[r.slice(0,7).join('/'),r.slice(7)]));
+const get=(...args)=>curves.get(args.join('/'));
+const rate=(r,j=0)=>100*r[j]/r[j+1];
+const marker=color=>'<i class="key" style="--tone:'+color+'"></i>';
+const labels=['Replay','Layout','Wording','Both'];
+const chart={};
+let condition='both';
+const seeds=()=>el('seed').value==='all'?data.seeds:[Number(el('seed').value)];
+const family=()=>el('group').value;
+const extension=(arm,seed,e,split,f)=>get('extension',arm,seed,e,split,condition,f);
+const test=(arm,f)=>seeds().map(s=>rate(extension(arm,s,6,'test',f)));
+const original=e=>get('original','v4',1603,e,'validation',condition,family());
+function setup(){
+ const first=data.train.find(r=>r[1]===r[2]);
+ const ceiling=data.control?.layout.all===432?' With familiar instructions, V4 already passed all 432 simulated test cases on new layouts, leaving no room to improve on that set.':'';
+ put('intro',fmt(data.decisions)+' teacher decisions × six phrasings produced '+fmt(data.examples)+' training pairs. The '+fmt(data.parameters)+'-parameter head first matched every training action at epoch '+first[0]+'.'+ceiling);
+ for(const f of ['all',...data.families])el('group').add(new Option(pretty[f],f));
+ for(const s of data.seeds)el('seed').add(new Option('Seed '+s,s));
+ document.querySelectorAll('[data-condition]').forEach(b=>b.onclick=()=>{
+   condition=b.dataset.condition;
+   document.querySelectorAll('[data-condition]').forEach(btn=>btn.setAttribute('aria-pressed',String(btn===b)));
+   refresh();
+ });
+ el('group').onchange=el('seed').onchange=refresh;
+ for(const k of ['original','extension']){
+   const range=el(k+'Epoch'),svg=el(k+'Plot');
+   range.oninput=()=>draw(k);
+   svg.addEventListener('pointerdown',event=>{
+     const x=(event.clientX-svg.getBoundingClientRect().left-38)/(svg.clientWidth-52);
+     range.value=Math.round(Number(range.min)+x*(Number(range.max)-Number(range.min)));
+     draw(k);
+   });
+ }
+ function liveTable(d,id){
+   const row=(label,values)=>'<tr><th scope="row">'+label+'</th>'+values.map(([key,n,m])=>'<td data-label="'+key+'">'+n+' / '+m+'</td>').join('')+'</tr>';
+   el(id).innerHTML='<thead><tr><th>Model</th><th>Overall</th>'+data.families.map(f=>'<th>'+pretty[f]+'</th>').join('')+'</tr></thead><tbody>'+
+     ['v4',...data.arms].map(k=>{
+       const r=d.profiles[k];
+       return row(pretty[k],[['Overall',r.passed,r.cases],...data.families.map(f=>[pretty[f],r.by_family[f],d.cases_per_family[f]])]);
+     }).join('')+'</tbody>';
+ }
+ if(data.pilot){
+   const d=data.pilot;
+   put('liveNote',fmt(d.sessions)+' sessions on '+d.matched_starts+' matched cases with both layout and wording held out. Each model saw the same '+d.matched_starts/2+' layouts with two goals per layout. Extra training used seed 1901. Counts show passes per case set.');
+   liveTable(d,'game');
+   const pair=(d.comparisons||[]).find(q=>q.a==='layout'&&q.b==='wording');
+   if(pair){
+     put('paired','Comparing Layout with Wording case by case, both passed '+pair.both+', only Layout passed '+pair.a_only+', only Wording passed '+pair.b_only+' and neither passed '+pair.neither+'.');
+     el('paired').hidden=false;
+   }
+   el('live').hidden=false;
+ }
+ if(data.supplement){
+   const d=data.supplement,w=data.walkway,models=['v4',...data.arms];
+   put('supplementNote','After reviewing the simulated errors, we tested the two phrasings per family omitted from the primary check. These '+d.sessions+' sessions cover '+d.matched_starts+' more cases per model. The same five checkpoints ran again. This selection limits what we can infer about other prompts.');
+   liveTable(d,'extra');
+   for(const id of ['walkway','tunnel']){
+     const c=data[id];
+     put(id,'“'+c.goal+'”');
+     put(id+'Live','One Minecraft start · '+models.map(k=>pretty[k]+(c.live[k]?' passed':' failed')).join(' · ')+'.');
+   }
+   const sim=w.simulated;
+   const stairs=models.filter(k=>sim[k].stairs===sim[k].cases).map(k=>pretty[k]);
+   put('walkwaySim','Simulated passes across 12 new layouts for this wording, with three seeds per extension. '+models.map(k=>pretty[k]+' '+sim[k].passed+'/'+sim[k].cases).join(' · ')+'. '+(stairs.length?stairs.join(' and ')+' built stairs on every attempt.':''));
+   el('supplement').hidden=false;
+ }
+ el('download').onclick=()=>{
+   const heads='phase,arm,seed,epoch,split,condition,family,successes,episodes,correct,steps';
+   const lines=[heads,...data.rows.map(r=>r.join(','))].join('\n')+'\n';
+   const a=document.createElement('a');
+   a.href=URL.createObjectURL(new Blob([lines],{type:'text/csv'}));
+   a.download='turtlebench-curve.csv';a.click();
+   setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+ };
+}
+function refresh(){
+ const chosen=family(),episodes=original(1)[1], ss=seeds();
+ put('headline','Simulation · '+tones[condition]+' · '+(chosen==='all'?'All tasks':pretty[chosen]));
+ const wording=average(test('wording',chosen)),layout=average(test('layout',chosen));
+ const validation=arm=>average(ss.map(s=>rate(extension(arm,s,6,'validation',chosen))));
+ put('contrast',pp(wording-layout)+' on test');
+ put('comparison','Training on new wording scored '+pct(wording)+' versus '+pct(layout)+' for new layouts. The gap on validation was '+pp(validation('wording')-validation('layout')).replace(' pp',' percentage points')+'.');
+ const v4=data.control?.[condition][chosen];
+ const baseline=v4==null?'':' Before extra training, V4 passed '+v4+' of '+episodes+' ('+pct(100*v4/episodes)+').';
+ put('taskNote',notes[condition]+'. Each model ran '+episodes+' test cases for this selection.'+baseline);
+ put('focus',pretty[chosen]+' · '+(ss.length>1?'three-seed mean':'seed '+ss[0]));
+ put('episodeNote',episodes+' validation cases per seed. '+(ss.length>1?'Each line averages the same cases across three seeds.':'Showing one seed.'));
+ const base=average(test('replay',chosen));
+ el('scores').innerHTML=data.arms.map(arm=>{
+  const values=test(arm,chosen),v=average(values),gap=v-base;
+  return '<div class="cell"><b>'+marker(colors[arm])+pretty[arm]+'</b><span class="value">'+pct(v)+'</span>'+
+    '<span class="change '+(gap>.05?'positive':gap<-.05?'negative':'')+'">'+(arm==='replay'?'Replay baseline':pp(gap)+' vs. replay')+'</span>'+
+    '<span>'+(ss.length>1?'Range '+pct(Math.min(...values))+'–'+pct(Math.max(...values)):extension(arm,ss[0],6,'test',chosen)[0]+' of '+episodes+' passed')+'</span></div>';
+ }).join('');
+ put('rangeNote',ss.length>1?'Ranges show the lowest and highest seed scores. Select a seed for exact counts.':'Differences use unrounded success rates.');
+ const row=f=>'<tr><th scope="row">'+(f==='all'?'All':pretty[f])+'</th>'+data.arms.map(arm=>'<td>'+pct(average(test(arm,f)))+'</td>').join('')+'</tr>';
+ el('family').innerHTML='<thead><tr><th>Family</th>'+labels.map(s=>'<th>'+s+'</th>').join('')+'</tr></thead><tbody>'+data.families.map(row).join('')+'</tbody><tfoot>'+row('all')+'</tfoot>';
+ const series=(label,color,dash,values,counts)=>({label,color,dash,values,counts});
+ const val=data.train.map(([i])=>original(i));
+ chart.original=[
+  series('Training actions','#465c6d','7 4',data.train.map(([i,c,t])=>100*c/t),data.train.map(([,c,t])=>fmt(c)+' / '+fmt(t))),
+  series('Validation actions','#105ab7','2 3',val.map(v=>rate(v,2)),val.map(v=>fmt(v[2])+' / '+fmt(v[3]))),
+  series('Validation episodes','#007652','',val.map(v=>rate(v)),val.map(v=>v[0]+' / '+v[1]))
+ ];
+ chart.extension=data.arms.map((arm,i)=>{
+   const stats=Array.from({length:7},(_,e)=>ss.map(seed=>extension(arm,seed,e,'validation',chosen)));
+   return series(pretty[arm],colors[arm],['7 4','2 3','8 3 2 3',''][i],stats.map(a=>average(a.map(r=>rate(r)))),stats.map(a=>a.map(r=>r[0]+' / '+r[1]).join(' · ')));
+ });
+ draw('original');draw('extension');
+}
+function draw(k){
+ const svg=el(k+'Plot'),w=svg.clientWidth,h=svg.clientHeight,range=el(k+'Epoch');
+ if(!w||!h)return;
+ const start=Number(range.min),end=Number(range.max),at=Number(range.value)-start;
+ const series=chart[k],left=38,right=w-14,top=14,bottom=h-25;
+ const values=series.flatMap(s=>s.values);
+ const low=k==='original'?0:Math.max(0,Math.min(90,5*Math.floor((Math.min(...values)-1)/5)));
+ const high=k==='original'?100:Math.min(100,Math.max(low+10,5*Math.ceil((Math.max(...values)+1)/5)));
+ const x=i=>left+(right-left)*i/(end-start),y=v=>bottom-(v-low)*(bottom-top)/(high-low);
+ const line=(x1,y1,x2,y2,stroke,dash='')=>'<line x1="'+x1+'" x2="'+x2+'" y1="'+y1+'" y2="'+y2+'" stroke="'+stroke+'" stroke-dasharray="'+dash+'"/>';
+ const text=(u,v,s,a)=>'<text x="'+u+'" y="'+v+'" text-anchor="'+a+'" fill="#4a6666" font-size="11">'+s+'</text>';
+ const ticks=k==='original'?(w<340?[1,5,10,15,22]:[1,5,10,15,20,22]):[0,1,2,3,4,5,6];
+ const marksY=[low];
+ const step=5*Math.ceil((high-low)/25);
+ for(let v=low+step;v<high-4;v+=step)marksY.push(v);
+ marksY.push(high);
+ let marks=marksY.map(v=>line(left,y(v),right,y(v),'#d8e3de')+text(left-6,y(v)+4,v+'%','end')).join('');
+ marks+=ticks.map(v=>text(x(v-start),h-6,v,'middle')).join('');
+ marks+=line(x(at),top-5,x(at),bottom,'#556b6c','3 3');
+ for(const s of series){
+   const d=s.values.map((v,i)=>(i?'L':'M')+x(i)+' '+y(v)).join(' ');
+   marks+='<path d="'+d+'" stroke="'+s.color+'" stroke-dasharray="'+s.dash+'" stroke-width="2.3" stroke-linejoin="round" fill="none"/>';
+   marks+='<circle cx="'+x(at)+'" cy="'+y(s.values[at])+'" r="4" fill="'+s.color+'" stroke="#fff" stroke-width="1.2"/>';
+ }
+ svg.setAttribute('viewBox','0 0 '+w+' '+h);svg.innerHTML=marks;
+ put(k+'Readout','Epoch '+range.value+' / '+end);
+ el(k+'Legend').innerHTML=series.map(s=>'<div class="metric"><span>'+marker(s.color)+s.label+'</span>'+
+    (k==='original'?'<span class="tally">'+s.counts[at]+'</span>':'')+'<b title="'+s.counts[at]+'">'+pct(s.values[at])+'</b></div>').join('');
+}
+setup();refresh();
+window.addEventListener('resize',()=>{draw('original');draw('extension')});
+})();
+</script>
+</body>
+</html>

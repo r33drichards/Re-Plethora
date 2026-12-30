@@ -53,14 +53,18 @@ def corpus():
             yield dict(id=f"v4-{family}-{i:03}", family=family, fixture=fixture, goals=goals, plan=labels)
 
 
-def train():
+def train(*, on_epoch=None, write=True):
     torch.set_num_threads(1)
     torch.manual_seed(SEED)
     torch.use_deterministic_algorithms(True)
     prior = adapter.Policy(weights=PARENT)
     rows = list(corpus())
     path = DATA / "v4.jsonl"
-    path.write_text("".join(json.dumps(r, separators=(",", ":")) + "\n" for r in rows))
+    corpus_text = "".join(json.dumps(r, separators=(",", ":")) + "\n" for r in rows)
+    if write:
+        path.write_text(corpus_text)
+    elif path.read_text() != corpus_text:
+        raise ValueError("Published V4 corpus does not match the generator")
     prior.encode([goal for r in rows for goal in r["goals"]])
     x, y, original = [], [], []
     for r in rows:
@@ -103,6 +107,10 @@ def train():
             matches = net(x).argmax(1) == y
             history.append(dict(epoch=epoch+1, original=int(matches[old].sum()), added=int(matches[~old].sum())))
             print(history[-1], flush=True)
+            if on_epoch is not None:
+                on_epoch(epoch + 1, net)
+    if not write:
+        return history
     np.savez_compressed(WEIGHTS, mean=prior.mean, actions=ACTIONS,
                         **{k: t.numpy() for k, t in net.state_dict().items()})
     report = dict(parent=PARENT.name, seed=SEED, device="cpu", torch=torch.__version__,

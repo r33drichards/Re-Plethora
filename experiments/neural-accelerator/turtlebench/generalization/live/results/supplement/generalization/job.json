@@ -1,0 +1,64 @@
+{
+    "schema_version": 1,
+    "id": "3a06d940-a64f-4ff8-9c4e-413abebc11cf",
+    "started_at": "2026-12-30T09:01:55.520255",
+    "updated_at": "2026-12-30T09:04:15.395313",
+    "finished_at": "2026-12-30T09:04:15.395313",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "minecraft-v4-generalization__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "both": 0.9166666666666666,
+                        "layout": 0.9166666666666666,
+                        "replay": 0.9166666666666666,
+                        "v4": 0.9166666666666666,
+                        "wording": 0.9166666666666666
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "both": {
+                        "0.9166666666666666": [
+                            "generalization__ATEzGHq"
+                        ]
+                    },
+                    "layout": {
+                        "0.9166666666666666": [
+                            "generalization__ATEzGHq"
+                        ]
+                    },
+                    "replay": {
+                        "0.9166666666666666": [
+                            "generalization__ATEzGHq"
+                        ]
+                    },
+                    "v4": {
+                        "0.9166666666666666": [
+                            "generalization__ATEzGHq"
+                        ]
+                    },
+                    "wording": {
+                        "0.9166666666666666": [
+                            "generalization__ATEzGHq"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

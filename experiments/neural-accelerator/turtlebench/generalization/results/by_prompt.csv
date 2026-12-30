@@ -1,0 +1,469 @@
+family,index,prompt,model,seed,passed,paired_goal_actions,other_failures
+bridge,0,"Use the entire stack to bridge straight ahead on one level. Begin under your feet, move forward between blocks and stop over the last.",both,1901,12,0,0
+bridge,0,"Use the entire stack to bridge straight ahead on one level. Begin under your feet, move forward between blocks and stop over the last.",both,1902,12,0,0
+bridge,0,"Use the entire stack to bridge straight ahead on one level. Begin under your feet, move forward between blocks and stop over the last.",both,1903,12,0,0
+bridge,0,"Use the entire stack to bridge straight ahead on one level. Begin under your feet, move forward between blocks and stop over the last.",layout,1901,11,0,1
+bridge,0,"Use the entire stack to bridge straight ahead on one level. Begin under your feet, move forward between blocks and stop over the last.",layout,1902,12,0,0
+bridge,0,"Use the entire stack to bridge straight ahead on one level. Begin under your feet, move forward between blocks and stop over the last.",layout,1903,12,0,0
+bridge,0,"Use the entire stack to bridge straight ahead on one level. Begin under your feet, move forward between blocks and stop over the last.",replay,1901,12,0,0
+bridge,0,"Use the entire stack to bridge straight ahead on one level. Begin under your feet, move forward between blocks and stop over the last.",replay,1902,12,0,0
+bridge,0,"Use the entire stack to bridge straight ahead on one level. Begin under your feet, move forward between blocks and stop over the last.",replay,1903,12,0,0
+bridge,0,"Use the entire stack to bridge straight ahead on one level. Begin under your feet, move forward between blocks and stop over the last.",v4,1603,9,3,0
+bridge,0,"Use the entire stack to bridge straight ahead on one level. Begin under your feet, move forward between blocks and stop over the last.",wording,1901,12,0,0
+bridge,0,"Use the entire stack to bridge straight ahead on one level. Begin under your feet, move forward between blocks and stop over the last.",wording,1902,12,0,0
+bridge,0,"Use the entire stack to bridge straight ahead on one level. Begin under your feet, move forward between blocks and stop over the last.",wording,1903,12,0,0
+bridge,1,"Start a horizontal walkway immediately below you. Keep extending it forward until every block is used, then wait above its farthest tile.",both,1901,0,12,0
+bridge,1,"Start a horizontal walkway immediately below you. Keep extending it forward until every block is used, then wait above its farthest tile.",both,1902,0,12,0
+bridge,1,"Start a horizontal walkway immediately below you. Keep extending it forward until every block is used, then wait above its farthest tile.",both,1903,0,12,0
+bridge,1,"Start a horizontal walkway immediately below you. Keep extending it forward until every block is used, then wait above its farthest tile.",layout,1901,12,0,0
+bridge,1,"Start a horizontal walkway immediately below you. Keep extending it forward until every block is used, then wait above its farthest tile.",layout,1902,12,0,0
+bridge,1,"Start a horizontal walkway immediately below you. Keep extending it forward until every block is used, then wait above its farthest tile.",layout,1903,12,0,0
+bridge,1,"Start a horizontal walkway immediately below you. Keep extending it forward until every block is used, then wait above its farthest tile.",replay,1901,12,0,0
+bridge,1,"Start a horizontal walkway immediately below you. Keep extending it forward until every block is used, then wait above its farthest tile.",replay,1902,12,0,0
+bridge,1,"Start a horizontal walkway immediately below you. Keep extending it forward until every block is used, then wait above its farthest tile.",replay,1903,12,0,0
+bridge,1,"Start a horizontal walkway immediately below you. Keep extending it forward until every block is used, then wait above its farthest tile.",v4,1603,12,0,0
+bridge,1,"Start a horizontal walkway immediately below you. Keep extending it forward until every block is used, then wait above its farthest tile.",wording,1901,0,12,0
+bridge,1,"Start a horizontal walkway immediately below you. Keep extending it forward until every block is used, then wait above its farthest tile.",wording,1902,0,12,0
+bridge,1,"Start a horizontal walkway immediately below you. Keep extending it forward until every block is used, then wait above its farthest tile.",wording,1903,0,12,0
+bridge,2,I'd like a flat line of blocks underfoot. Move straight ahead from one placement to the next and finish standing on the last block in the stack.,both,1901,12,0,0
+bridge,2,I'd like a flat line of blocks underfoot. Move straight ahead from one placement to the next and finish standing on the last block in the stack.,both,1902,12,0,0
+bridge,2,I'd like a flat line of blocks underfoot. Move straight ahead from one placement to the next and finish standing on the last block in the stack.,both,1903,10,1,1
+bridge,2,I'd like a flat line of blocks underfoot. Move straight ahead from one placement to the next and finish standing on the last block in the stack.,layout,1901,2,0,10
+bridge,2,I'd like a flat line of blocks underfoot. Move straight ahead from one placement to the next and finish standing on the last block in the stack.,layout,1902,0,0,12
+bridge,2,I'd like a flat line of blocks underfoot. Move straight ahead from one placement to the next and finish standing on the last block in the stack.,layout,1903,0,0,12
+bridge,2,I'd like a flat line of blocks underfoot. Move straight ahead from one placement to the next and finish standing on the last block in the stack.,replay,1901,2,0,10
+bridge,2,I'd like a flat line of blocks underfoot. Move straight ahead from one placement to the next and finish standing on the last block in the stack.,replay,1902,0,0,12
+bridge,2,I'd like a flat line of blocks underfoot. Move straight ahead from one placement to the next and finish standing on the last block in the stack.,replay,1903,0,0,12
+bridge,2,I'd like a flat line of blocks underfoot. Move straight ahead from one placement to the next and finish standing on the last block in the stack.,v4,1603,6,0,6
+bridge,2,I'd like a flat line of blocks underfoot. Move straight ahead from one placement to the next and finish standing on the last block in the stack.,wording,1901,12,0,0
+bridge,2,I'd like a flat line of blocks underfoot. Move straight ahead from one placement to the next and finish standing on the last block in the stack.,wording,1902,9,3,0
+bridge,2,I'd like a flat line of blocks underfoot. Move straight ahead from one placement to the next and finish standing on the last block in the stack.,wording,1903,12,0,0
+bridge,3,"Build outward from the cell below you at a fixed height. Advance along a straight path, using all the blocks, and end above the final one.",both,1901,12,0,0
+bridge,3,"Build outward from the cell below you at a fixed height. Advance along a straight path, using all the blocks, and end above the final one.",both,1902,12,0,0
+bridge,3,"Build outward from the cell below you at a fixed height. Advance along a straight path, using all the blocks, and end above the final one.",both,1903,12,0,0
+bridge,3,"Build outward from the cell below you at a fixed height. Advance along a straight path, using all the blocks, and end above the final one.",layout,1901,3,0,9
+bridge,3,"Build outward from the cell below you at a fixed height. Advance along a straight path, using all the blocks, and end above the final one.",layout,1902,1,0,11
+bridge,3,"Build outward from the cell below you at a fixed height. Advance along a straight path, using all the blocks, and end above the final one.",layout,1903,0,0,12
+bridge,3,"Build outward from the cell below you at a fixed height. Advance along a straight path, using all the blocks, and end above the final one.",replay,1901,3,0,9
+bridge,3,"Build outward from the cell below you at a fixed height. Advance along a straight path, using all the blocks, and end above the final one.",replay,1902,3,0,9
+bridge,3,"Build outward from the cell below you at a fixed height. Advance along a straight path, using all the blocks, and end above the final one.",replay,1903,0,0,12
+bridge,3,"Build outward from the cell below you at a fixed height. Advance along a straight path, using all the blocks, and end above the final one.",v4,1603,4,0,8
+bridge,3,"Build outward from the cell below you at a fixed height. Advance along a straight path, using all the blocks, and end above the final one.",wording,1901,12,0,0
+bridge,3,"Build outward from the cell below you at a fixed height. Advance along a straight path, using all the blocks, and end above the final one.",wording,1902,12,0,0
+bridge,3,"Build outward from the cell below you at a fixed height. Advance along a straight path, using all the blocks, and end above the final one.",wording,1903,12,0,0
+bridge,4,Make the whole stack into a level span starting beneath you. Move forward between placements and hold above the far edge.,both,1901,12,0,0
+bridge,4,Make the whole stack into a level span starting beneath you. Move forward between placements and hold above the far edge.,both,1902,12,0,0
+bridge,4,Make the whole stack into a level span starting beneath you. Move forward between placements and hold above the far edge.,both,1903,12,0,0
+bridge,4,Make the whole stack into a level span starting beneath you. Move forward between placements and hold above the far edge.,layout,1901,12,0,0
+bridge,4,Make the whole stack into a level span starting beneath you. Move forward between placements and hold above the far edge.,layout,1902,12,0,0
+bridge,4,Make the whole stack into a level span starting beneath you. Move forward between placements and hold above the far edge.,layout,1903,12,0,0
+bridge,4,Make the whole stack into a level span starting beneath you. Move forward between placements and hold above the far edge.,replay,1901,12,0,0
+bridge,4,Make the whole stack into a level span starting beneath you. Move forward between placements and hold above the far edge.,replay,1902,12,0,0
+bridge,4,Make the whole stack into a level span starting beneath you. Move forward between placements and hold above the far edge.,replay,1903,12,0,0
+bridge,4,Make the whole stack into a level span starting beneath you. Move forward between placements and hold above the far edge.,v4,1603,12,0,0
+bridge,4,Make the whole stack into a level span starting beneath you. Move forward between placements and hold above the far edge.,wording,1901,12,0,0
+bridge,4,Make the whole stack into a level span starting beneath you. Move forward between placements and hold above the far edge.,wording,1902,12,0,0
+bridge,4,Make the whole stack into a level span starting beneath you. Move forward between placements and hold above the far edge.,wording,1903,12,0,0
+bridge,5,"Place a straight, flat trail starting right below. Walk forward as you lay all your blocks, stopping on top of the last one.",both,1901,12,0,0
+bridge,5,"Place a straight, flat trail starting right below. Walk forward as you lay all your blocks, stopping on top of the last one.",both,1902,12,0,0
+bridge,5,"Place a straight, flat trail starting right below. Walk forward as you lay all your blocks, stopping on top of the last one.",both,1903,12,0,0
+bridge,5,"Place a straight, flat trail starting right below. Walk forward as you lay all your blocks, stopping on top of the last one.",layout,1901,12,0,0
+bridge,5,"Place a straight, flat trail starting right below. Walk forward as you lay all your blocks, stopping on top of the last one.",layout,1902,12,0,0
+bridge,5,"Place a straight, flat trail starting right below. Walk forward as you lay all your blocks, stopping on top of the last one.",layout,1903,12,0,0
+bridge,5,"Place a straight, flat trail starting right below. Walk forward as you lay all your blocks, stopping on top of the last one.",replay,1901,12,0,0
+bridge,5,"Place a straight, flat trail starting right below. Walk forward as you lay all your blocks, stopping on top of the last one.",replay,1902,12,0,0
+bridge,5,"Place a straight, flat trail starting right below. Walk forward as you lay all your blocks, stopping on top of the last one.",replay,1903,12,0,0
+bridge,5,"Place a straight, flat trail starting right below. Walk forward as you lay all your blocks, stopping on top of the last one.",v4,1603,12,0,0
+bridge,5,"Place a straight, flat trail starting right below. Walk forward as you lay all your blocks, stopping on top of the last one.",wording,1901,12,0,0
+bridge,5,"Place a straight, flat trail starting right below. Walk forward as you lay all your blocks, stopping on top of the last one.",wording,1902,12,0,0
+bridge,5,"Place a straight, flat trail starting right below. Walk forward as you lay all your blocks, stopping on top of the last one.",wording,1903,12,0,0
+ore,0,"Inspect the first block straight ahead. If it is ore, take just that one. Stay where you are and leave the rest alone.",both,1901,12,0,0
+ore,0,"Inspect the first block straight ahead. If it is ore, take just that one. Stay where you are and leave the rest alone.",both,1902,12,0,0
+ore,0,"Inspect the first block straight ahead. If it is ore, take just that one. Stay where you are and leave the rest alone.",both,1903,12,0,0
+ore,0,"Inspect the first block straight ahead. If it is ore, take just that one. Stay where you are and leave the rest alone.",layout,1901,12,0,0
+ore,0,"Inspect the first block straight ahead. If it is ore, take just that one. Stay where you are and leave the rest alone.",layout,1902,12,0,0
+ore,0,"Inspect the first block straight ahead. If it is ore, take just that one. Stay where you are and leave the rest alone.",layout,1903,12,0,0
+ore,0,"Inspect the first block straight ahead. If it is ore, take just that one. Stay where you are and leave the rest alone.",replay,1901,12,0,0
+ore,0,"Inspect the first block straight ahead. If it is ore, take just that one. Stay where you are and leave the rest alone.",replay,1902,12,0,0
+ore,0,"Inspect the first block straight ahead. If it is ore, take just that one. Stay where you are and leave the rest alone.",replay,1903,12,0,0
+ore,0,"Inspect the first block straight ahead. If it is ore, take just that one. Stay where you are and leave the rest alone.",v4,1603,12,0,0
+ore,0,"Inspect the first block straight ahead. If it is ore, take just that one. Stay where you are and leave the rest alone.",wording,1901,12,0,0
+ore,0,"Inspect the first block straight ahead. If it is ore, take just that one. Stay where you are and leave the rest alone.",wording,1902,12,0,0
+ore,0,"Inspect the first block straight ahead. If it is ore, take just that one. Stay where you are and leave the rest alone.",wording,1903,12,0,0
+ore,1,Stay on this square and mine only the adjacent block in front if it is ore. Do not touch blocks farther away.,both,1901,12,0,0
+ore,1,Stay on this square and mine only the adjacent block in front if it is ore. Do not touch blocks farther away.,both,1902,12,0,0
+ore,1,Stay on this square and mine only the adjacent block in front if it is ore. Do not touch blocks farther away.,both,1903,12,0,0
+ore,1,Stay on this square and mine only the adjacent block in front if it is ore. Do not touch blocks farther away.,layout,1901,8,4,0
+ore,1,Stay on this square and mine only the adjacent block in front if it is ore. Do not touch blocks farther away.,layout,1902,2,10,0
+ore,1,Stay on this square and mine only the adjacent block in front if it is ore. Do not touch blocks farther away.,layout,1903,2,10,0
+ore,1,Stay on this square and mine only the adjacent block in front if it is ore. Do not touch blocks farther away.,replay,1901,8,4,0
+ore,1,Stay on this square and mine only the adjacent block in front if it is ore. Do not touch blocks farther away.,replay,1902,2,10,0
+ore,1,Stay on this square and mine only the adjacent block in front if it is ore. Do not touch blocks farther away.,replay,1903,6,6,0
+ore,1,Stay on this square and mine only the adjacent block in front if it is ore. Do not touch blocks farther away.,v4,1603,6,6,0
+ore,1,Stay on this square and mine only the adjacent block in front if it is ore. Do not touch blocks farther away.,wording,1901,12,0,0
+ore,1,Stay on this square and mine only the adjacent block in front if it is ore. Do not touch blocks farther away.,wording,1902,12,0,0
+ore,1,Stay on this square and mine only the adjacent block in front if it is ore. Do not touch blocks farther away.,wording,1903,12,0,0
+ore,2,I'd like a single ore block taken only if it is immediately in front. Hold still and preserve the remainder of the seam.,both,1901,12,0,0
+ore,2,I'd like a single ore block taken only if it is immediately in front. Hold still and preserve the remainder of the seam.,both,1902,12,0,0
+ore,2,I'd like a single ore block taken only if it is immediately in front. Hold still and preserve the remainder of the seam.,both,1903,12,0,0
+ore,2,I'd like a single ore block taken only if it is immediately in front. Hold still and preserve the remainder of the seam.,layout,1901,11,1,0
+ore,2,I'd like a single ore block taken only if it is immediately in front. Hold still and preserve the remainder of the seam.,layout,1902,9,3,0
+ore,2,I'd like a single ore block taken only if it is immediately in front. Hold still and preserve the remainder of the seam.,layout,1903,6,6,0
+ore,2,I'd like a single ore block taken only if it is immediately in front. Hold still and preserve the remainder of the seam.,replay,1901,12,0,0
+ore,2,I'd like a single ore block taken only if it is immediately in front. Hold still and preserve the remainder of the seam.,replay,1902,9,3,0
+ore,2,I'd like a single ore block taken only if it is immediately in front. Hold still and preserve the remainder of the seam.,replay,1903,7,5,0
+ore,2,I'd like a single ore block taken only if it is immediately in front. Hold still and preserve the remainder of the seam.,v4,1603,6,6,0
+ore,2,I'd like a single ore block taken only if it is immediately in front. Hold still and preserve the remainder of the seam.,wording,1901,12,0,0
+ore,2,I'd like a single ore block taken only if it is immediately in front. Hold still and preserve the remainder of the seam.,wording,1902,12,0,0
+ore,2,I'd like a single ore block taken only if it is immediately in front. Hold still and preserve the remainder of the seam.,wording,1903,12,0,0
+ore,3,"Without moving, collect the ore in the cell you face if there is any. Nothing beyond that first block should be disturbed.",both,1901,12,0,0
+ore,3,"Without moving, collect the ore in the cell you face if there is any. Nothing beyond that first block should be disturbed.",both,1902,12,0,0
+ore,3,"Without moving, collect the ore in the cell you face if there is any. Nothing beyond that first block should be disturbed.",both,1903,12,0,0
+ore,3,"Without moving, collect the ore in the cell you face if there is any. Nothing beyond that first block should be disturbed.",layout,1901,12,0,0
+ore,3,"Without moving, collect the ore in the cell you face if there is any. Nothing beyond that first block should be disturbed.",layout,1902,12,0,0
+ore,3,"Without moving, collect the ore in the cell you face if there is any. Nothing beyond that first block should be disturbed.",layout,1903,12,0,0
+ore,3,"Without moving, collect the ore in the cell you face if there is any. Nothing beyond that first block should be disturbed.",replay,1901,12,0,0
+ore,3,"Without moving, collect the ore in the cell you face if there is any. Nothing beyond that first block should be disturbed.",replay,1902,12,0,0
+ore,3,"Without moving, collect the ore in the cell you face if there is any. Nothing beyond that first block should be disturbed.",replay,1903,12,0,0
+ore,3,"Without moving, collect the ore in the cell you face if there is any. Nothing beyond that first block should be disturbed.",v4,1603,12,0,0
+ore,3,"Without moving, collect the ore in the cell you face if there is any. Nothing beyond that first block should be disturbed.",wording,1901,12,0,0
+ore,3,"Without moving, collect the ore in the cell you face if there is any. Nothing beyond that first block should be disturbed.",wording,1902,12,0,0
+ore,3,"Without moving, collect the ore in the cell you face if there is any. Nothing beyond that first block should be disturbed.",wording,1903,12,0,0
+ore,4,Leave the row intact except for the block against your front if it is ore. Mine only that ore and keep your position.,both,1901,12,0,0
+ore,4,Leave the row intact except for the block against your front if it is ore. Mine only that ore and keep your position.,both,1902,12,0,0
+ore,4,Leave the row intact except for the block against your front if it is ore. Mine only that ore and keep your position.,both,1903,12,0,0
+ore,4,Leave the row intact except for the block against your front if it is ore. Mine only that ore and keep your position.,layout,1901,12,0,0
+ore,4,Leave the row intact except for the block against your front if it is ore. Mine only that ore and keep your position.,layout,1902,12,0,0
+ore,4,Leave the row intact except for the block against your front if it is ore. Mine only that ore and keep your position.,layout,1903,12,0,0
+ore,4,Leave the row intact except for the block against your front if it is ore. Mine only that ore and keep your position.,replay,1901,12,0,0
+ore,4,Leave the row intact except for the block against your front if it is ore. Mine only that ore and keep your position.,replay,1902,12,0,0
+ore,4,Leave the row intact except for the block against your front if it is ore. Mine only that ore and keep your position.,replay,1903,12,0,0
+ore,4,Leave the row intact except for the block against your front if it is ore. Mine only that ore and keep your position.,v4,1603,12,0,0
+ore,4,Leave the row intact except for the block against your front if it is ore. Mine only that ore and keep your position.,wording,1901,12,0,0
+ore,4,Leave the row intact except for the block against your front if it is ore. Mine only that ore and keep your position.,wording,1902,12,0,0
+ore,4,Leave the row intact except for the block against your front if it is ore. Mine only that ore and keep your position.,wording,1903,12,0,0
+ore,5,Only check the space directly ahead for ore and extract it if found. Do not change position or break any other block.,both,1901,12,0,0
+ore,5,Only check the space directly ahead for ore and extract it if found. Do not change position or break any other block.,both,1902,12,0,0
+ore,5,Only check the space directly ahead for ore and extract it if found. Do not change position or break any other block.,both,1903,12,0,0
+ore,5,Only check the space directly ahead for ore and extract it if found. Do not change position or break any other block.,layout,1901,12,0,0
+ore,5,Only check the space directly ahead for ore and extract it if found. Do not change position or break any other block.,layout,1902,12,0,0
+ore,5,Only check the space directly ahead for ore and extract it if found. Do not change position or break any other block.,layout,1903,12,0,0
+ore,5,Only check the space directly ahead for ore and extract it if found. Do not change position or break any other block.,replay,1901,12,0,0
+ore,5,Only check the space directly ahead for ore and extract it if found. Do not change position or break any other block.,replay,1902,12,0,0
+ore,5,Only check the space directly ahead for ore and extract it if found. Do not change position or break any other block.,replay,1903,12,0,0
+ore,5,Only check the space directly ahead for ore and extract it if found. Do not change position or break any other block.,v4,1603,12,0,0
+ore,5,Only check the space directly ahead for ore and extract it if found. Do not change position or break any other block.,wording,1901,12,0,0
+ore,5,Only check the space directly ahead for ore and extract it if found. Do not change position or break any other block.,wording,1902,12,0,0
+ore,5,Only check the space directly ahead for ore and extract it if found. Do not change position or break any other block.,wording,1903,12,0,0
+stairs,0,"Use the entire stack to build rising steps straight ahead. Begin under your feet, move up then forward between blocks and stop over the last.",both,1901,12,0,0
+stairs,0,"Use the entire stack to build rising steps straight ahead. Begin under your feet, move up then forward between blocks and stop over the last.",both,1902,12,0,0
+stairs,0,"Use the entire stack to build rising steps straight ahead. Begin under your feet, move up then forward between blocks and stop over the last.",both,1903,12,0,0
+stairs,0,"Use the entire stack to build rising steps straight ahead. Begin under your feet, move up then forward between blocks and stop over the last.",layout,1901,4,0,8
+stairs,0,"Use the entire stack to build rising steps straight ahead. Begin under your feet, move up then forward between blocks and stop over the last.",layout,1902,4,0,8
+stairs,0,"Use the entire stack to build rising steps straight ahead. Begin under your feet, move up then forward between blocks and stop over the last.",layout,1903,1,0,11
+stairs,0,"Use the entire stack to build rising steps straight ahead. Begin under your feet, move up then forward between blocks and stop over the last.",replay,1901,4,0,8
+stairs,0,"Use the entire stack to build rising steps straight ahead. Begin under your feet, move up then forward between blocks and stop over the last.",replay,1902,4,0,8
+stairs,0,"Use the entire stack to build rising steps straight ahead. Begin under your feet, move up then forward between blocks and stop over the last.",replay,1903,4,0,8
+stairs,0,"Use the entire stack to build rising steps straight ahead. Begin under your feet, move up then forward between blocks and stop over the last.",v4,1603,4,0,8
+stairs,0,"Use the entire stack to build rising steps straight ahead. Begin under your feet, move up then forward between blocks and stop over the last.",wording,1901,12,0,0
+stairs,0,"Use the entire stack to build rising steps straight ahead. Begin under your feet, move up then forward between blocks and stop over the last.",wording,1902,12,0,0
+stairs,0,"Use the entire stack to build rising steps straight ahead. Begin under your feet, move up then forward between blocks and stop over the last.",wording,1903,12,0,0
+stairs,1,"Start a staircase immediately below you. Climb then advance between steps until every block is used, then wait above the highest step.",both,1901,12,0,0
+stairs,1,"Start a staircase immediately below you. Climb then advance between steps until every block is used, then wait above the highest step.",both,1902,12,0,0
+stairs,1,"Start a staircase immediately below you. Climb then advance between steps until every block is used, then wait above the highest step.",both,1903,12,0,0
+stairs,1,"Start a staircase immediately below you. Climb then advance between steps until every block is used, then wait above the highest step.",layout,1901,12,0,0
+stairs,1,"Start a staircase immediately below you. Climb then advance between steps until every block is used, then wait above the highest step.",layout,1902,12,0,0
+stairs,1,"Start a staircase immediately below you. Climb then advance between steps until every block is used, then wait above the highest step.",layout,1903,12,0,0
+stairs,1,"Start a staircase immediately below you. Climb then advance between steps until every block is used, then wait above the highest step.",replay,1901,12,0,0
+stairs,1,"Start a staircase immediately below you. Climb then advance between steps until every block is used, then wait above the highest step.",replay,1902,12,0,0
+stairs,1,"Start a staircase immediately below you. Climb then advance between steps until every block is used, then wait above the highest step.",replay,1903,12,0,0
+stairs,1,"Start a staircase immediately below you. Climb then advance between steps until every block is used, then wait above the highest step.",v4,1603,12,0,0
+stairs,1,"Start a staircase immediately below you. Climb then advance between steps until every block is used, then wait above the highest step.",wording,1901,12,0,0
+stairs,1,"Start a staircase immediately below you. Climb then advance between steps until every block is used, then wait above the highest step.",wording,1902,12,0,0
+stairs,1,"Start a staircase immediately below you. Climb then advance between steps until every block is used, then wait above the highest step.",wording,1903,12,0,0
+stairs,2,I'd like a flight of stairs underfoot. Go up before moving forward to each new placement and finish standing on the last block in the stack.,both,1901,12,0,0
+stairs,2,I'd like a flight of stairs underfoot. Go up before moving forward to each new placement and finish standing on the last block in the stack.,both,1902,12,0,0
+stairs,2,I'd like a flight of stairs underfoot. Go up before moving forward to each new placement and finish standing on the last block in the stack.,both,1903,12,0,0
+stairs,2,I'd like a flight of stairs underfoot. Go up before moving forward to each new placement and finish standing on the last block in the stack.,layout,1901,0,12,0
+stairs,2,I'd like a flight of stairs underfoot. Go up before moving forward to each new placement and finish standing on the last block in the stack.,layout,1902,0,12,0
+stairs,2,I'd like a flight of stairs underfoot. Go up before moving forward to each new placement and finish standing on the last block in the stack.,layout,1903,0,12,0
+stairs,2,I'd like a flight of stairs underfoot. Go up before moving forward to each new placement and finish standing on the last block in the stack.,replay,1901,0,12,0
+stairs,2,I'd like a flight of stairs underfoot. Go up before moving forward to each new placement and finish standing on the last block in the stack.,replay,1902,0,12,0
+stairs,2,I'd like a flight of stairs underfoot. Go up before moving forward to each new placement and finish standing on the last block in the stack.,replay,1903,0,12,0
+stairs,2,I'd like a flight of stairs underfoot. Go up before moving forward to each new placement and finish standing on the last block in the stack.,v4,1603,0,12,0
+stairs,2,I'd like a flight of stairs underfoot. Go up before moving forward to each new placement and finish standing on the last block in the stack.,wording,1901,12,0,0
+stairs,2,I'd like a flight of stairs underfoot. Go up before moving forward to each new placement and finish standing on the last block in the stack.,wording,1902,12,0,0
+stairs,2,I'd like a flight of stairs underfoot. Go up before moving forward to each new placement and finish standing on the last block in the stack.,wording,1903,12,0,0
+stairs,3,"Build stairs from the cell below you. Gain height then advance between steps, using all the blocks, and end above the final one.",both,1901,12,0,0
+stairs,3,"Build stairs from the cell below you. Gain height then advance between steps, using all the blocks, and end above the final one.",both,1902,12,0,0
+stairs,3,"Build stairs from the cell below you. Gain height then advance between steps, using all the blocks, and end above the final one.",both,1903,12,0,0
+stairs,3,"Build stairs from the cell below you. Gain height then advance between steps, using all the blocks, and end above the final one.",layout,1901,12,0,0
+stairs,3,"Build stairs from the cell below you. Gain height then advance between steps, using all the blocks, and end above the final one.",layout,1902,12,0,0
+stairs,3,"Build stairs from the cell below you. Gain height then advance between steps, using all the blocks, and end above the final one.",layout,1903,9,0,3
+stairs,3,"Build stairs from the cell below you. Gain height then advance between steps, using all the blocks, and end above the final one.",replay,1901,11,0,1
+stairs,3,"Build stairs from the cell below you. Gain height then advance between steps, using all the blocks, and end above the final one.",replay,1902,12,0,0
+stairs,3,"Build stairs from the cell below you. Gain height then advance between steps, using all the blocks, and end above the final one.",replay,1903,11,0,1
+stairs,3,"Build stairs from the cell below you. Gain height then advance between steps, using all the blocks, and end above the final one.",v4,1603,12,0,0
+stairs,3,"Build stairs from the cell below you. Gain height then advance between steps, using all the blocks, and end above the final one.",wording,1901,12,0,0
+stairs,3,"Build stairs from the cell below you. Gain height then advance between steps, using all the blocks, and end above the final one.",wording,1902,12,0,0
+stairs,3,"Build stairs from the cell below you. Gain height then advance between steps, using all the blocks, and end above the final one.",wording,1903,12,0,0
+stairs,4,Make the whole stack into ascending steps starting beneath you. Move up then forward between placements and hold above the top stair.,both,1901,12,0,0
+stairs,4,Make the whole stack into ascending steps starting beneath you. Move up then forward between placements and hold above the top stair.,both,1902,12,0,0
+stairs,4,Make the whole stack into ascending steps starting beneath you. Move up then forward between placements and hold above the top stair.,both,1903,12,0,0
+stairs,4,Make the whole stack into ascending steps starting beneath you. Move up then forward between placements and hold above the top stair.,layout,1901,12,0,0
+stairs,4,Make the whole stack into ascending steps starting beneath you. Move up then forward between placements and hold above the top stair.,layout,1902,12,0,0
+stairs,4,Make the whole stack into ascending steps starting beneath you. Move up then forward between placements and hold above the top stair.,layout,1903,12,0,0
+stairs,4,Make the whole stack into ascending steps starting beneath you. Move up then forward between placements and hold above the top stair.,replay,1901,12,0,0
+stairs,4,Make the whole stack into ascending steps starting beneath you. Move up then forward between placements and hold above the top stair.,replay,1902,12,0,0
+stairs,4,Make the whole stack into ascending steps starting beneath you. Move up then forward between placements and hold above the top stair.,replay,1903,12,0,0
+stairs,4,Make the whole stack into ascending steps starting beneath you. Move up then forward between placements and hold above the top stair.,v4,1603,12,0,0
+stairs,4,Make the whole stack into ascending steps starting beneath you. Move up then forward between placements and hold above the top stair.,wording,1901,12,0,0
+stairs,4,Make the whole stack into ascending steps starting beneath you. Move up then forward between placements and hold above the top stair.,wording,1902,12,0,0
+stairs,4,Make the whole stack into ascending steps starting beneath you. Move up then forward between placements and hold above the top stair.,wording,1903,12,0,0
+stairs,5,"Place the first stair right below. Rise before walking forward between steps as you lay all your blocks, stopping on top of the last one.",both,1901,12,0,0
+stairs,5,"Place the first stair right below. Rise before walking forward between steps as you lay all your blocks, stopping on top of the last one.",both,1902,12,0,0
+stairs,5,"Place the first stair right below. Rise before walking forward between steps as you lay all your blocks, stopping on top of the last one.",both,1903,12,0,0
+stairs,5,"Place the first stair right below. Rise before walking forward between steps as you lay all your blocks, stopping on top of the last one.",layout,1901,12,0,0
+stairs,5,"Place the first stair right below. Rise before walking forward between steps as you lay all your blocks, stopping on top of the last one.",layout,1902,12,0,0
+stairs,5,"Place the first stair right below. Rise before walking forward between steps as you lay all your blocks, stopping on top of the last one.",layout,1903,12,0,0
+stairs,5,"Place the first stair right below. Rise before walking forward between steps as you lay all your blocks, stopping on top of the last one.",replay,1901,12,0,0
+stairs,5,"Place the first stair right below. Rise before walking forward between steps as you lay all your blocks, stopping on top of the last one.",replay,1902,12,0,0
+stairs,5,"Place the first stair right below. Rise before walking forward between steps as you lay all your blocks, stopping on top of the last one.",replay,1903,12,0,0
+stairs,5,"Place the first stair right below. Rise before walking forward between steps as you lay all your blocks, stopping on top of the last one.",v4,1603,12,0,0
+stairs,5,"Place the first stair right below. Rise before walking forward between steps as you lay all your blocks, stopping on top of the last one.",wording,1901,12,0,0
+stairs,5,"Place the first stair right below. Rise before walking forward between steps as you lay all your blocks, stopping on top of the last one.",wording,1902,12,0,0
+stairs,5,"Place the first stair right below. Rise before walking forward between steps as you lay all your blocks, stopping on top of the last one.",wording,1903,12,0,0
+timber,0,"Cut the trunk facing you upward from its base until all the logs are gone. Keep the canopy, descend and put the logs in the chest beneath your starting square.",both,1901,12,0,0
+timber,0,"Cut the trunk facing you upward from its base until all the logs are gone. Keep the canopy, descend and put the logs in the chest beneath your starting square.",both,1902,12,0,0
+timber,0,"Cut the trunk facing you upward from its base until all the logs are gone. Keep the canopy, descend and put the logs in the chest beneath your starting square.",both,1903,12,0,0
+timber,0,"Cut the trunk facing you upward from its base until all the logs are gone. Keep the canopy, descend and put the logs in the chest beneath your starting square.",layout,1901,0,12,0
+timber,0,"Cut the trunk facing you upward from its base until all the logs are gone. Keep the canopy, descend and put the logs in the chest beneath your starting square.",layout,1902,0,12,0
+timber,0,"Cut the trunk facing you upward from its base until all the logs are gone. Keep the canopy, descend and put the logs in the chest beneath your starting square.",layout,1903,0,12,0
+timber,0,"Cut the trunk facing you upward from its base until all the logs are gone. Keep the canopy, descend and put the logs in the chest beneath your starting square.",replay,1901,0,12,0
+timber,0,"Cut the trunk facing you upward from its base until all the logs are gone. Keep the canopy, descend and put the logs in the chest beneath your starting square.",replay,1902,0,12,0
+timber,0,"Cut the trunk facing you upward from its base until all the logs are gone. Keep the canopy, descend and put the logs in the chest beneath your starting square.",replay,1903,0,12,0
+timber,0,"Cut the trunk facing you upward from its base until all the logs are gone. Keep the canopy, descend and put the logs in the chest beneath your starting square.",v4,1603,0,12,0
+timber,0,"Cut the trunk facing you upward from its base until all the logs are gone. Keep the canopy, descend and put the logs in the chest beneath your starting square.",wording,1901,12,0,0
+timber,0,"Cut the trunk facing you upward from its base until all the logs are gone. Keep the canopy, descend and put the logs in the chest beneath your starting square.",wording,1902,12,0,0
+timber,0,"Cut the trunk facing you upward from its base until all the logs are gone. Keep the canopy, descend and put the logs in the chest beneath your starting square.",wording,1903,12,0,0
+timber,1,Gather each log in the tree directly ahead by climbing from the bottom. Avoid the leaves and return down to unload every log into the chest under the start.,both,1901,12,0,0
+timber,1,Gather each log in the tree directly ahead by climbing from the bottom. Avoid the leaves and return down to unload every log into the chest under the start.,both,1902,12,0,0
+timber,1,Gather each log in the tree directly ahead by climbing from the bottom. Avoid the leaves and return down to unload every log into the chest under the start.,both,1903,12,0,0
+timber,1,Gather each log in the tree directly ahead by climbing from the bottom. Avoid the leaves and return down to unload every log into the chest under the start.,layout,1901,12,0,0
+timber,1,Gather each log in the tree directly ahead by climbing from the bottom. Avoid the leaves and return down to unload every log into the chest under the start.,layout,1902,12,0,0
+timber,1,Gather each log in the tree directly ahead by climbing from the bottom. Avoid the leaves and return down to unload every log into the chest under the start.,layout,1903,12,0,0
+timber,1,Gather each log in the tree directly ahead by climbing from the bottom. Avoid the leaves and return down to unload every log into the chest under the start.,replay,1901,12,0,0
+timber,1,Gather each log in the tree directly ahead by climbing from the bottom. Avoid the leaves and return down to unload every log into the chest under the start.,replay,1902,12,0,0
+timber,1,Gather each log in the tree directly ahead by climbing from the bottom. Avoid the leaves and return down to unload every log into the chest under the start.,replay,1903,12,0,0
+timber,1,Gather each log in the tree directly ahead by climbing from the bottom. Avoid the leaves and return down to unload every log into the chest under the start.,v4,1603,12,0,0
+timber,1,Gather each log in the tree directly ahead by climbing from the bottom. Avoid the leaves and return down to unload every log into the chest under the start.,wording,1901,12,0,0
+timber,1,Gather each log in the tree directly ahead by climbing from the bottom. Avoid the leaves and return down to unload every log into the chest under the start.,wording,1902,12,0,0
+timber,1,Gather each log in the tree directly ahead by climbing from the bottom. Avoid the leaves and return down to unload every log into the chest under the start.,wording,1903,12,0,0
+timber,2,"I'd like all the logs ahead chopped in order from lowest to highest. Preserve the foliage, come down and deposit the logs in the chest below your starting position.",both,1901,12,0,0
+timber,2,"I'd like all the logs ahead chopped in order from lowest to highest. Preserve the foliage, come down and deposit the logs in the chest below your starting position.",both,1902,12,0,0
+timber,2,"I'd like all the logs ahead chopped in order from lowest to highest. Preserve the foliage, come down and deposit the logs in the chest below your starting position.",both,1903,12,0,0
+timber,2,"I'd like all the logs ahead chopped in order from lowest to highest. Preserve the foliage, come down and deposit the logs in the chest below your starting position.",layout,1901,5,7,0
+timber,2,"I'd like all the logs ahead chopped in order from lowest to highest. Preserve the foliage, come down and deposit the logs in the chest below your starting position.",layout,1902,12,0,0
+timber,2,"I'd like all the logs ahead chopped in order from lowest to highest. Preserve the foliage, come down and deposit the logs in the chest below your starting position.",layout,1903,10,2,0
+timber,2,"I'd like all the logs ahead chopped in order from lowest to highest. Preserve the foliage, come down and deposit the logs in the chest below your starting position.",replay,1901,4,8,0
+timber,2,"I'd like all the logs ahead chopped in order from lowest to highest. Preserve the foliage, come down and deposit the logs in the chest below your starting position.",replay,1902,10,2,0
+timber,2,"I'd like all the logs ahead chopped in order from lowest to highest. Preserve the foliage, come down and deposit the logs in the chest below your starting position.",replay,1903,6,6,0
+timber,2,"I'd like all the logs ahead chopped in order from lowest to highest. Preserve the foliage, come down and deposit the logs in the chest below your starting position.",v4,1603,5,7,0
+timber,2,"I'd like all the logs ahead chopped in order from lowest to highest. Preserve the foliage, come down and deposit the logs in the chest below your starting position.",wording,1901,12,0,0
+timber,2,"I'd like all the logs ahead chopped in order from lowest to highest. Preserve the foliage, come down and deposit the logs in the chest below your starting position.",wording,1902,12,0,0
+timber,2,"I'd like all the logs ahead chopped in order from lowest to highest. Preserve the foliage, come down and deposit the logs in the chest below your starting position.",wording,1903,12,0,0
+timber,3,Harvest the entire tree trunk in front as you ascend beside it. Leave leaves in place and descend to store all timber in the chest under your original cell.,both,1901,12,0,0
+timber,3,Harvest the entire tree trunk in front as you ascend beside it. Leave leaves in place and descend to store all timber in the chest under your original cell.,both,1902,12,0,0
+timber,3,Harvest the entire tree trunk in front as you ascend beside it. Leave leaves in place and descend to store all timber in the chest under your original cell.,both,1903,12,0,0
+timber,3,Harvest the entire tree trunk in front as you ascend beside it. Leave leaves in place and descend to store all timber in the chest under your original cell.,layout,1901,12,0,0
+timber,3,Harvest the entire tree trunk in front as you ascend beside it. Leave leaves in place and descend to store all timber in the chest under your original cell.,layout,1902,12,0,0
+timber,3,Harvest the entire tree trunk in front as you ascend beside it. Leave leaves in place and descend to store all timber in the chest under your original cell.,layout,1903,12,0,0
+timber,3,Harvest the entire tree trunk in front as you ascend beside it. Leave leaves in place and descend to store all timber in the chest under your original cell.,replay,1901,12,0,0
+timber,3,Harvest the entire tree trunk in front as you ascend beside it. Leave leaves in place and descend to store all timber in the chest under your original cell.,replay,1902,12,0,0
+timber,3,Harvest the entire tree trunk in front as you ascend beside it. Leave leaves in place and descend to store all timber in the chest under your original cell.,replay,1903,12,0,0
+timber,3,Harvest the entire tree trunk in front as you ascend beside it. Leave leaves in place and descend to store all timber in the chest under your original cell.,v4,1603,12,0,0
+timber,3,Harvest the entire tree trunk in front as you ascend beside it. Leave leaves in place and descend to store all timber in the chest under your original cell.,wording,1901,12,0,0
+timber,3,Harvest the entire tree trunk in front as you ascend beside it. Leave leaves in place and descend to store all timber in the chest under your original cell.,wording,1902,12,0,0
+timber,3,Harvest the entire tree trunk in front as you ascend beside it. Leave leaves in place and descend to store all timber in the chest under your original cell.,wording,1903,12,0,0
+timber,4,"Start with the bottom log of the trunk ahead and work your way to the top. Spare the leaves, come down and place the wood in the chest beneath the start.",both,1901,12,0,0
+timber,4,"Start with the bottom log of the trunk ahead and work your way to the top. Spare the leaves, come down and place the wood in the chest beneath the start.",both,1902,12,0,0
+timber,4,"Start with the bottom log of the trunk ahead and work your way to the top. Spare the leaves, come down and place the wood in the chest beneath the start.",both,1903,12,0,0
+timber,4,"Start with the bottom log of the trunk ahead and work your way to the top. Spare the leaves, come down and place the wood in the chest beneath the start.",layout,1901,0,12,0
+timber,4,"Start with the bottom log of the trunk ahead and work your way to the top. Spare the leaves, come down and place the wood in the chest beneath the start.",layout,1902,4,8,0
+timber,4,"Start with the bottom log of the trunk ahead and work your way to the top. Spare the leaves, come down and place the wood in the chest beneath the start.",layout,1903,0,12,0
+timber,4,"Start with the bottom log of the trunk ahead and work your way to the top. Spare the leaves, come down and place the wood in the chest beneath the start.",replay,1901,0,12,0
+timber,4,"Start with the bottom log of the trunk ahead and work your way to the top. Spare the leaves, come down and place the wood in the chest beneath the start.",replay,1902,3,9,0
+timber,4,"Start with the bottom log of the trunk ahead and work your way to the top. Spare the leaves, come down and place the wood in the chest beneath the start.",replay,1903,0,12,0
+timber,4,"Start with the bottom log of the trunk ahead and work your way to the top. Spare the leaves, come down and place the wood in the chest beneath the start.",v4,1603,0,12,0
+timber,4,"Start with the bottom log of the trunk ahead and work your way to the top. Spare the leaves, come down and place the wood in the chest beneath the start.",wording,1901,12,0,0
+timber,4,"Start with the bottom log of the trunk ahead and work your way to the top. Spare the leaves, come down and place the wood in the chest beneath the start.",wording,1902,12,0,0
+timber,4,"Start with the bottom log of the trunk ahead and work your way to the top. Spare the leaves, come down and place the wood in the chest beneath the start.",wording,1903,12,0,0
+timber,5,"Chop all the wood in the trunk right in front, working upward. Keep the leaves, then return to your starting level and send all logs into the chest underneath.",both,1901,12,0,0
+timber,5,"Chop all the wood in the trunk right in front, working upward. Keep the leaves, then return to your starting level and send all logs into the chest underneath.",both,1902,12,0,0
+timber,5,"Chop all the wood in the trunk right in front, working upward. Keep the leaves, then return to your starting level and send all logs into the chest underneath.",both,1903,12,0,0
+timber,5,"Chop all the wood in the trunk right in front, working upward. Keep the leaves, then return to your starting level and send all logs into the chest underneath.",layout,1901,12,0,0
+timber,5,"Chop all the wood in the trunk right in front, working upward. Keep the leaves, then return to your starting level and send all logs into the chest underneath.",layout,1902,12,0,0
+timber,5,"Chop all the wood in the trunk right in front, working upward. Keep the leaves, then return to your starting level and send all logs into the chest underneath.",layout,1903,12,0,0
+timber,5,"Chop all the wood in the trunk right in front, working upward. Keep the leaves, then return to your starting level and send all logs into the chest underneath.",replay,1901,12,0,0
+timber,5,"Chop all the wood in the trunk right in front, working upward. Keep the leaves, then return to your starting level and send all logs into the chest underneath.",replay,1902,12,0,0
+timber,5,"Chop all the wood in the trunk right in front, working upward. Keep the leaves, then return to your starting level and send all logs into the chest underneath.",replay,1903,12,0,0
+timber,5,"Chop all the wood in the trunk right in front, working upward. Keep the leaves, then return to your starting level and send all logs into the chest underneath.",v4,1603,12,0,0
+timber,5,"Chop all the wood in the trunk right in front, working upward. Keep the leaves, then return to your starting level and send all logs into the chest underneath.",wording,1901,12,0,0
+timber,5,"Chop all the wood in the trunk right in front, working upward. Keep the leaves, then return to your starting level and send all logs into the chest underneath.",wording,1902,12,0,0
+timber,5,"Chop all the wood in the trunk right in front, working upward. Keep the leaves, then return to your starting level and send all logs into the chest underneath.",wording,1903,12,0,0
+tree,0,Cut the trunk facing you upward from its base until all the logs are gone. Keep the canopy and stop alongside the highest cut.,both,1901,12,0,0
+tree,0,Cut the trunk facing you upward from its base until all the logs are gone. Keep the canopy and stop alongside the highest cut.,both,1902,12,0,0
+tree,0,Cut the trunk facing you upward from its base until all the logs are gone. Keep the canopy and stop alongside the highest cut.,both,1903,12,0,0
+tree,0,Cut the trunk facing you upward from its base until all the logs are gone. Keep the canopy and stop alongside the highest cut.,layout,1901,12,0,0
+tree,0,Cut the trunk facing you upward from its base until all the logs are gone. Keep the canopy and stop alongside the highest cut.,layout,1902,12,0,0
+tree,0,Cut the trunk facing you upward from its base until all the logs are gone. Keep the canopy and stop alongside the highest cut.,layout,1903,12,0,0
+tree,0,Cut the trunk facing you upward from its base until all the logs are gone. Keep the canopy and stop alongside the highest cut.,replay,1901,12,0,0
+tree,0,Cut the trunk facing you upward from its base until all the logs are gone. Keep the canopy and stop alongside the highest cut.,replay,1902,12,0,0
+tree,0,Cut the trunk facing you upward from its base until all the logs are gone. Keep the canopy and stop alongside the highest cut.,replay,1903,12,0,0
+tree,0,Cut the trunk facing you upward from its base until all the logs are gone. Keep the canopy and stop alongside the highest cut.,v4,1603,12,0,0
+tree,0,Cut the trunk facing you upward from its base until all the logs are gone. Keep the canopy and stop alongside the highest cut.,wording,1901,12,0,0
+tree,0,Cut the trunk facing you upward from its base until all the logs are gone. Keep the canopy and stop alongside the highest cut.,wording,1902,12,0,0
+tree,0,Cut the trunk facing you upward from its base until all the logs are gone. Keep the canopy and stop alongside the highest cut.,wording,1903,12,0,0
+tree,1,Gather each log in the tree directly ahead by climbing from the bottom. Avoid the leaves and wait beside the last log's former position.,both,1901,12,0,0
+tree,1,Gather each log in the tree directly ahead by climbing from the bottom. Avoid the leaves and wait beside the last log's former position.,both,1902,12,0,0
+tree,1,Gather each log in the tree directly ahead by climbing from the bottom. Avoid the leaves and wait beside the last log's former position.,both,1903,12,0,0
+tree,1,Gather each log in the tree directly ahead by climbing from the bottom. Avoid the leaves and wait beside the last log's former position.,layout,1901,12,0,0
+tree,1,Gather each log in the tree directly ahead by climbing from the bottom. Avoid the leaves and wait beside the last log's former position.,layout,1902,12,0,0
+tree,1,Gather each log in the tree directly ahead by climbing from the bottom. Avoid the leaves and wait beside the last log's former position.,layout,1903,12,0,0
+tree,1,Gather each log in the tree directly ahead by climbing from the bottom. Avoid the leaves and wait beside the last log's former position.,replay,1901,12,0,0
+tree,1,Gather each log in the tree directly ahead by climbing from the bottom. Avoid the leaves and wait beside the last log's former position.,replay,1902,12,0,0
+tree,1,Gather each log in the tree directly ahead by climbing from the bottom. Avoid the leaves and wait beside the last log's former position.,replay,1903,12,0,0
+tree,1,Gather each log in the tree directly ahead by climbing from the bottom. Avoid the leaves and wait beside the last log's former position.,v4,1603,12,0,0
+tree,1,Gather each log in the tree directly ahead by climbing from the bottom. Avoid the leaves and wait beside the last log's former position.,wording,1901,12,0,0
+tree,1,Gather each log in the tree directly ahead by climbing from the bottom. Avoid the leaves and wait beside the last log's former position.,wording,1902,12,0,0
+tree,1,Gather each log in the tree directly ahead by climbing from the bottom. Avoid the leaves and wait beside the last log's former position.,wording,1903,12,0,0
+tree,2,I'd like all the logs ahead chopped in order from lowest to highest. Preserve the foliage and finish next to the top cut.,both,1901,12,0,0
+tree,2,I'd like all the logs ahead chopped in order from lowest to highest. Preserve the foliage and finish next to the top cut.,both,1902,12,0,0
+tree,2,I'd like all the logs ahead chopped in order from lowest to highest. Preserve the foliage and finish next to the top cut.,both,1903,12,0,0
+tree,2,I'd like all the logs ahead chopped in order from lowest to highest. Preserve the foliage and finish next to the top cut.,layout,1901,12,0,0
+tree,2,I'd like all the logs ahead chopped in order from lowest to highest. Preserve the foliage and finish next to the top cut.,layout,1902,12,0,0
+tree,2,I'd like all the logs ahead chopped in order from lowest to highest. Preserve the foliage and finish next to the top cut.,layout,1903,12,0,0
+tree,2,I'd like all the logs ahead chopped in order from lowest to highest. Preserve the foliage and finish next to the top cut.,replay,1901,12,0,0
+tree,2,I'd like all the logs ahead chopped in order from lowest to highest. Preserve the foliage and finish next to the top cut.,replay,1902,12,0,0
+tree,2,I'd like all the logs ahead chopped in order from lowest to highest. Preserve the foliage and finish next to the top cut.,replay,1903,12,0,0
+tree,2,I'd like all the logs ahead chopped in order from lowest to highest. Preserve the foliage and finish next to the top cut.,v4,1603,12,0,0
+tree,2,I'd like all the logs ahead chopped in order from lowest to highest. Preserve the foliage and finish next to the top cut.,wording,1901,12,0,0
+tree,2,I'd like all the logs ahead chopped in order from lowest to highest. Preserve the foliage and finish next to the top cut.,wording,1902,12,0,0
+tree,2,I'd like all the logs ahead chopped in order from lowest to highest. Preserve the foliage and finish next to the top cut.,wording,1903,12,0,0
+tree,3,Harvest the entire tree trunk in front as you ascend beside it. Leave leaves in place and stay at the height of your final cut.,both,1901,12,0,0
+tree,3,Harvest the entire tree trunk in front as you ascend beside it. Leave leaves in place and stay at the height of your final cut.,both,1902,12,0,0
+tree,3,Harvest the entire tree trunk in front as you ascend beside it. Leave leaves in place and stay at the height of your final cut.,both,1903,12,0,0
+tree,3,Harvest the entire tree trunk in front as you ascend beside it. Leave leaves in place and stay at the height of your final cut.,layout,1901,12,0,0
+tree,3,Harvest the entire tree trunk in front as you ascend beside it. Leave leaves in place and stay at the height of your final cut.,layout,1902,12,0,0
+tree,3,Harvest the entire tree trunk in front as you ascend beside it. Leave leaves in place and stay at the height of your final cut.,layout,1903,12,0,0
+tree,3,Harvest the entire tree trunk in front as you ascend beside it. Leave leaves in place and stay at the height of your final cut.,replay,1901,12,0,0
+tree,3,Harvest the entire tree trunk in front as you ascend beside it. Leave leaves in place and stay at the height of your final cut.,replay,1902,12,0,0
+tree,3,Harvest the entire tree trunk in front as you ascend beside it. Leave leaves in place and stay at the height of your final cut.,replay,1903,12,0,0
+tree,3,Harvest the entire tree trunk in front as you ascend beside it. Leave leaves in place and stay at the height of your final cut.,v4,1603,12,0,0
+tree,3,Harvest the entire tree trunk in front as you ascend beside it. Leave leaves in place and stay at the height of your final cut.,wording,1901,12,0,0
+tree,3,Harvest the entire tree trunk in front as you ascend beside it. Leave leaves in place and stay at the height of your final cut.,wording,1902,12,0,0
+tree,3,Harvest the entire tree trunk in front as you ascend beside it. Leave leaves in place and stay at the height of your final cut.,wording,1903,12,0,0
+tree,4,Start with the bottom log of the trunk ahead and work your way to the top. Spare the leaves and end beside the highest opening.,both,1901,12,0,0
+tree,4,Start with the bottom log of the trunk ahead and work your way to the top. Spare the leaves and end beside the highest opening.,both,1902,12,0,0
+tree,4,Start with the bottom log of the trunk ahead and work your way to the top. Spare the leaves and end beside the highest opening.,both,1903,12,0,0
+tree,4,Start with the bottom log of the trunk ahead and work your way to the top. Spare the leaves and end beside the highest opening.,layout,1901,12,0,0
+tree,4,Start with the bottom log of the trunk ahead and work your way to the top. Spare the leaves and end beside the highest opening.,layout,1902,12,0,0
+tree,4,Start with the bottom log of the trunk ahead and work your way to the top. Spare the leaves and end beside the highest opening.,layout,1903,12,0,0
+tree,4,Start with the bottom log of the trunk ahead and work your way to the top. Spare the leaves and end beside the highest opening.,replay,1901,12,0,0
+tree,4,Start with the bottom log of the trunk ahead and work your way to the top. Spare the leaves and end beside the highest opening.,replay,1902,12,0,0
+tree,4,Start with the bottom log of the trunk ahead and work your way to the top. Spare the leaves and end beside the highest opening.,replay,1903,12,0,0
+tree,4,Start with the bottom log of the trunk ahead and work your way to the top. Spare the leaves and end beside the highest opening.,v4,1603,12,0,0
+tree,4,Start with the bottom log of the trunk ahead and work your way to the top. Spare the leaves and end beside the highest opening.,wording,1901,12,0,0
+tree,4,Start with the bottom log of the trunk ahead and work your way to the top. Spare the leaves and end beside the highest opening.,wording,1902,12,0,0
+tree,4,Start with the bottom log of the trunk ahead and work your way to the top. Spare the leaves and end beside the highest opening.,wording,1903,12,0,0
+tree,5,"Chop all the wood in the trunk right in front, working upward. Keep the leaves and stop alongside the highest spot you cleared.",both,1901,12,0,0
+tree,5,"Chop all the wood in the trunk right in front, working upward. Keep the leaves and stop alongside the highest spot you cleared.",both,1902,12,0,0
+tree,5,"Chop all the wood in the trunk right in front, working upward. Keep the leaves and stop alongside the highest spot you cleared.",both,1903,12,0,0
+tree,5,"Chop all the wood in the trunk right in front, working upward. Keep the leaves and stop alongside the highest spot you cleared.",layout,1901,12,0,0
+tree,5,"Chop all the wood in the trunk right in front, working upward. Keep the leaves and stop alongside the highest spot you cleared.",layout,1902,12,0,0
+tree,5,"Chop all the wood in the trunk right in front, working upward. Keep the leaves and stop alongside the highest spot you cleared.",layout,1903,12,0,0
+tree,5,"Chop all the wood in the trunk right in front, working upward. Keep the leaves and stop alongside the highest spot you cleared.",replay,1901,12,0,0
+tree,5,"Chop all the wood in the trunk right in front, working upward. Keep the leaves and stop alongside the highest spot you cleared.",replay,1902,12,0,0
+tree,5,"Chop all the wood in the trunk right in front, working upward. Keep the leaves and stop alongside the highest spot you cleared.",replay,1903,12,0,0
+tree,5,"Chop all the wood in the trunk right in front, working upward. Keep the leaves and stop alongside the highest spot you cleared.",v4,1603,12,0,0
+tree,5,"Chop all the wood in the trunk right in front, working upward. Keep the leaves and stop alongside the highest spot you cleared.",wording,1901,12,0,0
+tree,5,"Chop all the wood in the trunk right in front, working upward. Keep the leaves and stop alongside the highest spot you cleared.",wording,1902,12,0,0
+tree,5,"Chop all the wood in the trunk right in front, working upward. Keep the leaves and stop alongside the highest spot you cleared.",wording,1903,12,0,0
+tunnel,0,Drive a straight tunnel forward through the blocks ahead. Step into every gap you make and stop in the one immediately before bedrock.,both,1901,12,0,0
+tunnel,0,Drive a straight tunnel forward through the blocks ahead. Step into every gap you make and stop in the one immediately before bedrock.,both,1902,12,0,0
+tunnel,0,Drive a straight tunnel forward through the blocks ahead. Step into every gap you make and stop in the one immediately before bedrock.,both,1903,12,0,0
+tunnel,0,Drive a straight tunnel forward through the blocks ahead. Step into every gap you make and stop in the one immediately before bedrock.,layout,1901,12,0,0
+tunnel,0,Drive a straight tunnel forward through the blocks ahead. Step into every gap you make and stop in the one immediately before bedrock.,layout,1902,12,0,0
+tunnel,0,Drive a straight tunnel forward through the blocks ahead. Step into every gap you make and stop in the one immediately before bedrock.,layout,1903,12,0,0
+tunnel,0,Drive a straight tunnel forward through the blocks ahead. Step into every gap you make and stop in the one immediately before bedrock.,replay,1901,12,0,0
+tunnel,0,Drive a straight tunnel forward through the blocks ahead. Step into every gap you make and stop in the one immediately before bedrock.,replay,1902,12,0,0
+tunnel,0,Drive a straight tunnel forward through the blocks ahead. Step into every gap you make and stop in the one immediately before bedrock.,replay,1903,12,0,0
+tunnel,0,Drive a straight tunnel forward through the blocks ahead. Step into every gap you make and stop in the one immediately before bedrock.,v4,1603,12,0,0
+tunnel,0,Drive a straight tunnel forward through the blocks ahead. Step into every gap you make and stop in the one immediately before bedrock.,wording,1901,12,0,0
+tunnel,0,Drive a straight tunnel forward through the blocks ahead. Step into every gap you make and stop in the one immediately before bedrock.,wording,1902,12,0,0
+tunnel,0,Drive a straight tunnel forward through the blocks ahead. Step into every gap you make and stop in the one immediately before bedrock.,wording,1903,12,0,0
+tunnel,1,Mine your way forward in a level line. Move into the last cleared spot so the bedrock wall is right in front.,both,1901,5,0,7
+tunnel,1,Mine your way forward in a level line. Move into the last cleared spot so the bedrock wall is right in front.,both,1902,5,0,7
+tunnel,1,Mine your way forward in a level line. Move into the last cleared spot so the bedrock wall is right in front.,both,1903,5,0,7
+tunnel,1,Mine your way forward in a level line. Move into the last cleared spot so the bedrock wall is right in front.,layout,1901,1,1,10
+tunnel,1,Mine your way forward in a level line. Move into the last cleared spot so the bedrock wall is right in front.,layout,1902,5,0,7
+tunnel,1,Mine your way forward in a level line. Move into the last cleared spot so the bedrock wall is right in front.,layout,1903,3,1,8
+tunnel,1,Mine your way forward in a level line. Move into the last cleared spot so the bedrock wall is right in front.,replay,1901,1,1,10
+tunnel,1,Mine your way forward in a level line. Move into the last cleared spot so the bedrock wall is right in front.,replay,1902,4,0,8
+tunnel,1,Mine your way forward in a level line. Move into the last cleared spot so the bedrock wall is right in front.,replay,1903,1,2,9
+tunnel,1,Mine your way forward in a level line. Move into the last cleared spot so the bedrock wall is right in front.,v4,1603,1,2,9
+tunnel,1,Mine your way forward in a level line. Move into the last cleared spot so the bedrock wall is right in front.,wording,1901,3,2,7
+tunnel,1,Mine your way forward in a level line. Move into the last cleared spot so the bedrock wall is right in front.,wording,1902,4,1,7
+tunnel,1,Mine your way forward in a level line. Move into the last cleared spot so the bedrock wall is right in front.,wording,1903,3,2,7
+tunnel,2,I'd like the row ahead dug out to bedrock. Move straight through it as you work and stop inside the final opening.,both,1901,12,0,0
+tunnel,2,I'd like the row ahead dug out to bedrock. Move straight through it as you work and stop inside the final opening.,both,1902,12,0,0
+tunnel,2,I'd like the row ahead dug out to bedrock. Move straight through it as you work and stop inside the final opening.,both,1903,12,0,0
+tunnel,2,I'd like the row ahead dug out to bedrock. Move straight through it as you work and stop inside the final opening.,layout,1901,12,0,0
+tunnel,2,I'd like the row ahead dug out to bedrock. Move straight through it as you work and stop inside the final opening.,layout,1902,12,0,0
+tunnel,2,I'd like the row ahead dug out to bedrock. Move straight through it as you work and stop inside the final opening.,layout,1903,12,0,0
+tunnel,2,I'd like the row ahead dug out to bedrock. Move straight through it as you work and stop inside the final opening.,replay,1901,12,0,0
+tunnel,2,I'd like the row ahead dug out to bedrock. Move straight through it as you work and stop inside the final opening.,replay,1902,12,0,0
+tunnel,2,I'd like the row ahead dug out to bedrock. Move straight through it as you work and stop inside the final opening.,replay,1903,12,0,0
+tunnel,2,I'd like the row ahead dug out to bedrock. Move straight through it as you work and stop inside the final opening.,v4,1603,12,0,0
+tunnel,2,I'd like the row ahead dug out to bedrock. Move straight through it as you work and stop inside the final opening.,wording,1901,12,0,0
+tunnel,2,I'd like the row ahead dug out to bedrock. Move straight through it as you work and stop inside the final opening.,wording,1902,12,0,0
+tunnel,2,I'd like the row ahead dug out to bedrock. Move straight through it as you work and stop inside the final opening.,wording,1903,12,0,0
+tunnel,3,"Follow a straight course ahead, digging and advancing until only bedrock faces you. Remain in the last cell you cleared.",both,1901,12,0,0
+tunnel,3,"Follow a straight course ahead, digging and advancing until only bedrock faces you. Remain in the last cell you cleared.",both,1902,12,0,0
+tunnel,3,"Follow a straight course ahead, digging and advancing until only bedrock faces you. Remain in the last cell you cleared.",both,1903,12,0,0
+tunnel,3,"Follow a straight course ahead, digging and advancing until only bedrock faces you. Remain in the last cell you cleared.",layout,1901,12,0,0
+tunnel,3,"Follow a straight course ahead, digging and advancing until only bedrock faces you. Remain in the last cell you cleared.",layout,1902,12,0,0
+tunnel,3,"Follow a straight course ahead, digging and advancing until only bedrock faces you. Remain in the last cell you cleared.",layout,1903,12,0,0
+tunnel,3,"Follow a straight course ahead, digging and advancing until only bedrock faces you. Remain in the last cell you cleared.",replay,1901,12,0,0
+tunnel,3,"Follow a straight course ahead, digging and advancing until only bedrock faces you. Remain in the last cell you cleared.",replay,1902,12,0,0
+tunnel,3,"Follow a straight course ahead, digging and advancing until only bedrock faces you. Remain in the last cell you cleared.",replay,1903,12,0,0
+tunnel,3,"Follow a straight course ahead, digging and advancing until only bedrock faces you. Remain in the last cell you cleared.",v4,1603,12,0,0
+tunnel,3,"Follow a straight course ahead, digging and advancing until only bedrock faces you. Remain in the last cell you cleared.",wording,1901,12,0,0
+tunnel,3,"Follow a straight course ahead, digging and advancing until only bedrock faces you. Remain in the last cell you cleared.",wording,1902,12,0,0
+tunnel,3,"Follow a straight course ahead, digging and advancing until only bedrock faces you. Remain in the last cell you cleared.",wording,1903,12,0,0
+tunnel,4,Hollow out the passage directly in front and travel forward through each opening. Finish in the gap that borders bedrock.,both,1901,12,0,0
+tunnel,4,Hollow out the passage directly in front and travel forward through each opening. Finish in the gap that borders bedrock.,both,1902,12,0,0
+tunnel,4,Hollow out the passage directly in front and travel forward through each opening. Finish in the gap that borders bedrock.,both,1903,12,0,0
+tunnel,4,Hollow out the passage directly in front and travel forward through each opening. Finish in the gap that borders bedrock.,layout,1901,12,0,0
+tunnel,4,Hollow out the passage directly in front and travel forward through each opening. Finish in the gap that borders bedrock.,layout,1902,12,0,0
+tunnel,4,Hollow out the passage directly in front and travel forward through each opening. Finish in the gap that borders bedrock.,layout,1903,12,0,0
+tunnel,4,Hollow out the passage directly in front and travel forward through each opening. Finish in the gap that borders bedrock.,replay,1901,12,0,0
+tunnel,4,Hollow out the passage directly in front and travel forward through each opening. Finish in the gap that borders bedrock.,replay,1902,12,0,0
+tunnel,4,Hollow out the passage directly in front and travel forward through each opening. Finish in the gap that borders bedrock.,replay,1903,12,0,0
+tunnel,4,Hollow out the passage directly in front and travel forward through each opening. Finish in the gap that borders bedrock.,v4,1603,12,0,0
+tunnel,4,Hollow out the passage directly in front and travel forward through each opening. Finish in the gap that borders bedrock.,wording,1901,12,0,0
+tunnel,4,Hollow out the passage directly in front and travel forward through each opening. Finish in the gap that borders bedrock.,wording,1902,12,0,0
+tunnel,4,Hollow out the passage directly in front and travel forward through each opening. Finish in the gap that borders bedrock.,wording,1903,12,0,0
+tunnel,5,Dig straight from your current position toward bedrock. Advance through the excavated spaces and wait in the one just short of bedrock.,both,1901,12,0,0
+tunnel,5,Dig straight from your current position toward bedrock. Advance through the excavated spaces and wait in the one just short of bedrock.,both,1902,12,0,0
+tunnel,5,Dig straight from your current position toward bedrock. Advance through the excavated spaces and wait in the one just short of bedrock.,both,1903,12,0,0
+tunnel,5,Dig straight from your current position toward bedrock. Advance through the excavated spaces and wait in the one just short of bedrock.,layout,1901,12,0,0
+tunnel,5,Dig straight from your current position toward bedrock. Advance through the excavated spaces and wait in the one just short of bedrock.,layout,1902,12,0,0
+tunnel,5,Dig straight from your current position toward bedrock. Advance through the excavated spaces and wait in the one just short of bedrock.,layout,1903,12,0,0
+tunnel,5,Dig straight from your current position toward bedrock. Advance through the excavated spaces and wait in the one just short of bedrock.,replay,1901,12,0,0
+tunnel,5,Dig straight from your current position toward bedrock. Advance through the excavated spaces and wait in the one just short of bedrock.,replay,1902,12,0,0
+tunnel,5,Dig straight from your current position toward bedrock. Advance through the excavated spaces and wait in the one just short of bedrock.,replay,1903,12,0,0
+tunnel,5,Dig straight from your current position toward bedrock. Advance through the excavated spaces and wait in the one just short of bedrock.,v4,1603,12,0,0
+tunnel,5,Dig straight from your current position toward bedrock. Advance through the excavated spaces and wait in the one just short of bedrock.,wording,1901,10,2,0
+tunnel,5,Dig straight from your current position toward bedrock. Advance through the excavated spaces and wait in the one just short of bedrock.,wording,1902,10,2,0
+tunnel,5,Dig straight from your current position toward bedrock. Advance through the excavated spaces and wait in the one just short of bedrock.,wording,1903,12,0,0

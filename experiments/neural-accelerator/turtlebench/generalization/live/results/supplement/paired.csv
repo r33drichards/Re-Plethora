@@ -1,0 +1,13 @@
+id,family,both,layout,replay,v4,wording
+test-bridge-01-g1,bridge,0,1,1,1,0
+test-stairs-01-g1,stairs,1,1,1,1,1
+test-bridge-06-g3,bridge,1,1,1,1,1
+test-stairs-06-g3,stairs,1,1,1,1,1
+test-timber-01-g1,timber,1,1,1,1,1
+test-tree-01-g1,tree,1,1,1,1,1
+test-timber-06-g3,timber,1,1,1,1,1
+test-tree-06-g3,tree,1,1,1,1,1
+test-tunnel-01-g1,tunnel,1,0,0,0,1
+test-ore-01-g1,ore,1,1,1,1,1
+test-tunnel-06-g3,tunnel,1,1,1,1,1
+test-ore-06-g3,ore,1,1,1,1,1
