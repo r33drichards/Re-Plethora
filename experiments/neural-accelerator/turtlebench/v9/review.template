@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TurtleBench V9 · The clause order test</title>
+<style>
+:root{--ink:#172f38;--muted:#475f66;--grey:#637980;--green:#087460;--red:#ae412b;--base:#f4f5ef;--paper:#fffefa;--edge:#c9d5cf;--blue:#214ac2;--soft:#e5ede6;--gold:#f7de8c}
+*{box-sizing:border-box}html{scroll-padding:16px}body{margin:0;background:var(--base);color:var(--ink);font:16px/1.55 system-ui,sans-serif}main,nav,footer{width:min(1150px,92%);margin:auto}
+nav,footer,.row,.tools,.title{display:flex;align-items:center;flex-wrap:wrap;gap:12px;justify-content:space-between}nav,footer{padding:20px 0}.title{font-weight:750;font-size:21px;letter-spacing:-1px;gap:9px}nav a{font-size:14px;text-decoration:none;color:var(--blue);font-weight:600}nav a:hover{text-decoration:underline}
+.grid,.two,.hero,.scores,.lines{display:grid;gap:18px;grid-template-columns:repeat(2,minmax(0,1fr))}.hero{grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}.scores,.lines{grid-template-columns:repeat(3,minmax(0,1fr))}section{border-top:1px solid var(--edge);padding:38px 0}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.08;letter-spacing:-.05em}h1{font-size:clamp(41px,5.1vw,70px);margin:18px 0}h2{font-size:clamp(30px,3.6vw,45px);margin:10px 0 16px}h3{font-size:21px}p{color:var(--muted);max-width:78ch}p+p{margin-top:10px}strong{color:var(--ink)}.lede{font-size:18px;max-width:48ch}.small,small,footer{font-size:14px;color:var(--muted)}.mono,.k,th,code,pre{font:13px/1.5 ui-monospace,"DejaVu Sans Mono",monospace}.k,th{color:var(--blue);text-transform:uppercase;font-weight:700;letter-spacing:1.1px;font-size:12px}
+.card,.board{padding:21px;background:var(--paper);border:1px solid var(--edge);border-radius:11px;min-width:0}.board{color:white;background:#11353c;padding:27px;border:0}.board .k{color:#a7f7c6}.board .small{color:#d0e2e3}.scoreboard{display:grid;grid-template-columns:64px 1fr 75px;gap:12px;align-items:center;margin:18px 0 8px}.scoreboard b{text-align:right;font-size:21px;letter-spacing:-1px}.bar{height:16px;background:#466369;border-radius:3px;overflow:hidden}.bar i{height:100%;background:#9cbec3;display:block}.bar .lab{background:var(--gold)}.bar .v9{background:#82e4b3}.pad{margin-top:20px}.summary{background:#e1ebe2;padding:18px 22px;max-width:none;border-left:4px solid var(--green);border-radius:3px}.fig{font-size:29px;letter-spacing:-1.4px;line-height:1.4;font-weight:760}.mini{padding:10px;border:1px solid var(--edge);border-radius:5px;background:#edf3ec}.mini b{display:block;font-size:16px;overflow-wrap:anywhere}.mini.on{background:#d4eedf;border-color:var(--green)}.mini.off{background:#f2f2ec}.delta{background:#fbf1c9;border-radius:5px;padding:8px 12px;font:14px/1.4 ui-monospace,monospace;overflow-wrap:anywhere}.good{color:var(--green);font-weight:700}.bad{color:var(--red);font-weight:700}
+button,select{cursor:pointer;background:var(--paper);border:1px solid #96a8a4;max-width:100%;padding:9px 13px;font:inherit;color:var(--ink);border-radius:6px}button:hover,select:hover{border-color:var(--blue);color:var(--blue)}button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #c37307}button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:white}button:disabled{opacity:.4;cursor:default}
+.prompt{font:clamp(19px,2vw,24px)/1.5 Georgia,serif;margin:18px 0;border-left:4px solid var(--blue);padding:4px 0 4px 20px;max-width:1000px}.tools{justify-content:start}.hint{border-top:1px solid var(--edge);padding:14px 0 0;margin-top:16px}
+.scroller{max-width:100%;overflow:auto;background:var(--paper);border:1px solid var(--edge);border-radius:9px;margin-top:18px}table{border-collapse:collapse;width:100%;font-size:15px;white-space:nowrap;font-variant-numeric:tabular-nums}td,th{padding:12px 15px;text-align:right;border-bottom:1px solid var(--edge)}th{background:#e3ece6;color:var(--muted);font-size:11px}td:first-child,th:first-child{text-align:left}tr:last-child td{border-bottom:0}td.pick{font-weight:730;color:var(--blue)}.case-row{padding:14px 0;border-top:1px solid var(--edge);overflow-wrap:anywhere}code{display:block;color:var(--muted);margin-top:4px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:380px;overflow:auto;padding:14px;border-radius:6px;background:#102d35;color:#e2fff1}details{margin-top:10px}summary{cursor:pointer;font-weight:650;color:var(--blue);font-size:14px}
+.chips{display:grid;grid-template-columns:repeat(16,1fr);gap:6px;margin:15px 0}.chips button{aspect-ratio:1;line-height:1;padding:0;border:1px solid #b3c4c2;border-radius:5px;font-size:13px;background:#dfe7e1}.chips button.good{background:#166657;color:white;border-color:#166657}.chips button.chosen{outline:3px solid #234de3;outline-offset:1px}
+@media(max-width:790px){.hero,.two,.scores,.lines{grid-template-columns:1fr;gap:16px}.hero{gap:23px}section{padding:27px 0}.board,.card{padding:16px}.chips{grid-template-columns:repeat(8,1fr)}.grid{gap:9px}.tools,nav,.row{gap:8px}nav a{font-size:13px}.k{font-size:11px}select,button{padding:8px;font-size:14px}th,td{padding:10px;font-size:13px}.fig{font-size:26px}.mini b{font-size:14px}}
+</style></head><body>
+<nav><div class="title"><svg width="43" height="30" viewBox="0 0 43 30" aria-hidden="true" shape-rendering="crispEdges"><path fill="#11504a" d="M2 9h5V4h5V1h15v4h5v13h-4v7h-7v-5H12v6H5v-7H2Z"/><path fill="#49b589" d="M7 9h5V5h13v4h4v6H7Z"/><path fill="#0e63d6" d="M30 10h12v11H30Z"/><path fill="#fff" d="M37 12h3v3h-3Z"/></svg>TurtleBench <span style="color:var(--blue)">V9</span></div><div class="tools"><a href="#inspect">Explore trials</a><a href="#order">Clause order</a><a href="#suites">Seven suites</a><a href="#training">Training</a><a href="#disk">Onboard</a></div></nav>
+<main>
+<section><div class="hero">
+<div><div class="k">Minecraft 1.21.1 &nbsp; / &nbsp; CC:Tweaked &nbsp; / &nbsp; Harbor</div>
+<h1>What if “false” comes first?</h1>
+<p class="lede">Swap two clauses and the turtle should do the same job. Change one fact in the world and it should do the opposite job.</p>
+<p>V9 learns which action belongs to each outcome before reading the sensors. We tested each assignment in both orders on both worlds.</p></div>
+<div class="board"><div class="k">Sealed Order suite &nbsp; / &nbsp; 64 assignments</div><h3 style="margin-top:8px">All four episodes correct</h3>
+<div id="scoreboard"></div><div class="small pad" id="infer"></div></div></div>
+<p class="summary pad" id="lead"></p></section>
+<section id="inspect"><div class="k">01 &nbsp; / &nbsp; Matched Minecraft trials</div>
+<h2>Switch the words. Compare the worlds.</h2>
+<p>Each square represents four live episodes. Green means V9 finished all four. Select one to explore its commands, or filter for assignments where the models disagree.</p>
+<div id="chips" class="chips"></div>
+<div class="row"><div class="tools"><select id="filter" aria-label="Filter assignments"><option value="all">All 64 assignments</option><option value="wins">V9 alone passes</option><option value="loss">V9 loses to either</option><option value="lucky">Passed with wrong expression</option><option value="partial">V9 partial success</option><option value="fallback">V9 fallback used</option><option value="miss">All incomplete</option></select><select id="pick" aria-label="Choose assignment"></select></div>
+<div class="tools"><button id="prev" aria-label="Previous assignment">←</button><small id="num"></small><button id="next" aria-label="Next assignment">→</button></div></div>
+<div class="row pad"><div class="tools"><button id="pos" aria-pressed="true">True clause first</button><button id="neg" aria-pressed="false">False clause first</button></div><div id="mini" class="mono"></div></div>
+<div aria-live="polite" id="detail"></div></section>
+<section id="order"><div class="k">02 &nbsp; / &nbsp; Sealed test</div><h2>How sensitive was each model to order?</h2>
+<p>Each column asks a different question. Passing the same world twice checks word order. Passing two worlds under the same prompt checks whether the turtle followed the changed reading.</p>
+<div class="scroller"><table><thead><tr><th>Model</th><th>True first</th><th>False first</th><th>Both orders</th><th>Both worlds</th><th>All four</th></tr></thead><tbody id="orderRows"></tbody></table></div>
+<div class="scroller"><table><thead><tr><th>All four by group</th><th>Inventory</th><th>Spatial</th><th>Arithmetic</th><th>Mixed</th></tr></thead><tbody id="domain"></tbody></table></div>
+<p class="small pad" id="coverage"></p>
+<div class="two pad"><div class="card"><div class="k">Did it learn the binding?</div><h3 class="pad">42 shared instructions</h3><p id="binding" class="pad"></p></div><div class="card"><div class="k">Position-only control</div><h3 class="pad" id="pc"></h3><p class="pad">This separate run used the V9 reader and arithmetic. Whenever it compiled a program, the first action was always treated as true. Its losses came from prompts with the false action first.</p></div></div>
+<details><summary>How certain is the difference?</summary><div id="stats"></div><p class="small pad">Each of 32 scene pairs contributes two assignments. The exact two-sided test swaps model labels for whole scene pairs. Holm adjustment covers two primary comparisons. The 95% intervals resample scene pairs within each domain 20,000 times. These estimates exclude variation from retraining.</p></details>
+</section>
+<section id="suites"><div class="k">03 &nbsp; / &nbsp; Retention</div><h2>All seven Minecraft suites</h2>
+<p>V9 played every request. The first six rows compare its results to previously recorded V8 and TurtleLab runs with matching openings. All three policies ran fresh in the Order suite.</p>
+<div class="scroller"><table><thead><tr><th>Suite</th><th>Requests</th><th>V8</th><th>Lab</th><th>V9</th><th>V9 vs V8</th><th>V9 vs Lab</th></tr></thead><tbody id="allRows"></tbody></table></div>
+<p id="gates" class="small pad"></p></section>
+<section id="training"><div class="k">04 &nbsp; / &nbsp; Development simulator</div><h2>Why the training seed matters</h2>
+<p>Two runs shared 24,000 labeled instructions. The screen used 320 four-episode groups. After selection we removed just the opening “Use the first reading.” to see how much that phrase mattered.</p>
+<div class="scroller"><table><thead><tr><th>Seed</th><th>Compiled</th><th>Complete</th><th>Compiled without prefix</th><th>Complete without prefix</th></tr></thead><tbody id="seeds"></tbody></table></div>
+<p class="small pad">Seed 9201 frequently interpreted “first” as inventory slot one. The original development scores selected seed 9202 before the sealed results were available.</p></section>
+<section id="disk"><div class="k">05 &nbsp; / &nbsp; Independent onboard trials</div><h2>4.14 MB on a 7 MB floppy</h2>
+<p>Harbor ran inference on the host and sent primitive calls to live turtles. In the three additional Minecraft GameTests below, the turtle ran V9 inside CC:Tweaked. Times include startup and concurrent server load.</p>
+<div class="lines pad" id="onboard"></div>
+</section></main>
+<footer><span>TurtleBench V9 &nbsp; / &nbsp; Offline evidence viewer</span><button id="download">Download displayed data ↓</button></footer>
+<script>
+const d=__EVIDENCE__;
+const $=id=>document.getElementById(id), M=["v8","lab","v9"], label={v8:"V8",lab:"Lab",v9:"V9"};
+const text=t=>String(t).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;");
+const sign=n=>(n>0?"+":"")+n, fmt=p=>p<.001?"<0.001":p.toFixed(3), status=b=>b?'<b class="good">Pass</b>':'<b class="bad">Fail</b>';
+const passed=(g,m)=>g.filter(x=>x.models[m].ok).length;
+const full=(g,m)=>passed(g,m)===4;
+const tr=a=>"<tr>"+a.map(t=>"<td>"+t+"</td>").join("")+"</tr>";
+const board=d.suites.order.models;
+$("scoreboard").innerHTML=M.map(m=>'<div class="scoreboard"><strong style="color:white">'+label[m]+'</strong><div class="bar"><i class="'+m+'" style="width:'+100*d.order[m].complete/64+'%"></i></div><b>'+d.order[m].complete+'/64</b></div>').join("");
+$("infer").textContent="V9 compared with Lab · "+d.checks.lab.wins+" gains · "+d.checks.lab.losses+" losses · adjusted p "+fmt(d.checks.lab.p_holm);
+$("lead").textContent="V9 passed "+board.v9.passed+"/256 individual requests. It completed all four on "+d.order.v9.complete+" of 64 assignments. "+(64-d.order.v9.complete)+" assignments still had at least one failure. All four runs must finish with the expected edits, heading, selected slot and stop.";
+const filters={all:g=>true,wins:g=>full(g,"v9")&&!full(g,"v8")&&!full(g,"lab"),loss:g=>!full(g,"v9")&&(full(g,"v8")||full(g,"lab")),lucky:g=>g.some(x=>x.audit.exact===false && x.models.v9.ok),partial:g=>[1,2,3].includes(passed(g,"v9")),fallback:g=>g.some(x=>x.models.v9.routing.method==="v8"),miss:g=>M.every(m=>!full(g,m))};
+let visible=[],selected=0,order=0;
+const list=d.examples;
+$("chips").innerHTML=list.map((g,i)=>'<button class="'+(full(g,"v9")?"good":"")+'" data-index="'+i+'" aria-label="Assignment '+(i+1)+', '+passed(g,"v9")+' passes">'+(i+1)+'</button>').join("");
+function difference(a,b){
+ const parts=[];
+ for(const key of ["items","blocks"]){
+   const rows=new Set(b[key].map(v=>JSON.stringify(v)));
+   for(const v of a[key]){
+     if(!rows.has(JSON.stringify(v)))parts.push(key==="items"?v[2]+" × "+v[1]+" in slot "+v[0]:v[3]+" at ("+v.slice(0,3).join(", ")+")");
+   }
+ }
+ return text(parts.join(" · "));
+}
+function slots(e){
+ const r=e.routing;
+ if(r.method!=="slots")return '<div class="mini pad"><b>V8 selector fallback</b><small>The reader did not produce a complete supported expression.</small></div>';
+ const op={gt:">",lt:"<",le:"≤",ge:"≥",ne:"≠",eq:"="};
+ return '<div class="grid pad">'+["true","false"].map((k,i)=>'<div class="mini '+(r.branch===i?"on":"off")+'"><small>'+k.toUpperCase()+(r.branch===i?" · chosen":"")+'</small><b>'+text(r[k+"_job"])+'</b></div>').join("")+'</div><code>V9 tested '+text(r.values.join(" "+op[r.program.relation]+" "))+' → '+r.truth+'</code>';
+}
+function audit(x){
+ const a=x.audit;
+ const title=a.exact===null?"No explicit expression":a.exact?"Equivalent expression and jobs":"Different expression or jobs";
+ const clause=l=>l.map(([term,sign],i)=>(i?(sign===1?" + ":" − "):"")+term).join("");
+ let result='<div class="small hint"><b>'+title+'</b><code>Expected '+a.values.join(" "+text(a.reference.split(" ")[1])+" ")+'</code>';
+ if(a.expression){const [l,rhs,r]=a.expression;result+='<code>Read as '+text(clause(l)+" "+rhs+" "+clause(r))+'</code>'}
+ return result+'</div>';
+}
+function world(x,y,i){
+ const runs=M.map(m=>{
+  const e=x.models[m], r=e.routing;
+  return '<div class="case-row"><div class="row"><strong>'+label[m]+' &nbsp; '+text(r.job||r.route)+'</strong>'+status(e.ok)+'</div><code>'+text(e.path.join(" → "))+'</code></div>';
+ }).join("");
+ const raw=JSON.stringify({reading:x.observation,decisions:x.models},null,2);
+ return '<div class="card"><div class="row"><span class="k">World '+i+'</span><small>'+text(x.id)+'</small></div><div class="delta pad">'+difference(x.observation,y.observation)+'</div><p class="pad">Expected for '+String(x.truth).toUpperCase()+' &nbsp; <strong>'+text(x.expected)+'</strong></p>'+slots(x.models.v9)+audit(x)+'<div class="pad">'+runs+'</div><details><summary>Raw sensors, slot scores and actions</summary><pre>'+text(raw)+'</pre></details></div>';
+}
+function view(i){
+ const g=list[i];selected=i;
+ $("pick").value=String(i);
+ $("num").textContent=(visible.indexOf(i)+1)+" / "+visible.length;
+ $("mini").textContent=M.map(m=>label[m]+" "+passed(g,m)+"/4").join("  ·  ");
+ [...$("chips").children].forEach((b,j)=>b.classList.toggle("chosen",i===j));
+ $("pos").setAttribute("aria-pressed",String(!order));
+ $("neg").setAttribute("aria-pressed",String(!!order));
+ const a=g[order],b=g[order+2];
+ $("detail").innerHTML='<div class="prompt">'+text(a.goal)+'</div><div class="small">'+[a.group,a.family,a.binding+" assignments"].map(text).join(" &nbsp;·&nbsp; ")+'</div><div class="two pad">'+world(a,b,"A")+world(b,a,"B")+'</div>';
+}
+function refresh(i){
+ visible=list.map((g,j)=>j).filter(j=>filters[$("filter").value](list[j]));
+ $("pick").innerHTML=visible.map(j=>'<option value="'+j+'">'+(j+1)+' · '+text(list[j][0].rule)+' / '+list[j][0].assignment+'</option>').join("");
+ view(visible.includes(i)?i:visible[0]);
+}
+for(const option of $("filter").options)option.disabled=!list.some(filters[option.value]);
+$("chips").onclick=e=>{if(e.target.matches("button")){$("filter").value="all";refresh(+e.target.dataset.index)}};
+$("pos").onclick=()=>{order=0;view(selected)};$("neg").onclick=()=>{order=1;view(selected)};
+$("pick").onchange=()=>view(+$("pick").value);
+$("filter").onchange=()=>refresh();
+for(const [key,n] of [["prev",-1],["next",1]])$(key).onclick=()=>view(visible[(visible.indexOf(selected)+n+visible.length)%visible.length]);
+refresh(list.findIndex(g=>filters.wins(g)&&!filters.fallback(g)));
+$("orderRows").innerHTML=M.map(m=>{const r=d.order[m],o=r.passes_by_order;return tr([label[m],o["positive-first"]+"/128",o["negative-first"]+"/128",r.order_pairs_both+"/128",board[m].pairs+"/128",r.complete+"/64"])}).join("");
+$("domain").innerHTML=M.map(m=>tr([label[m],...["inventory","spatial","arithmetic","mixed"].map(k=>(d.order[m].group_complete[k]||0)+"/16")])).join("");
+const path=d.order.v9.by_path;
+$("coverage").textContent="V9 compiled "+path.slots.n+" of 256 requests into explicit slots and passed "+path.slots.passed+" of them. On the "+path.v8.n+" fallbacks it passed "+path.v8.passed+". The reference completed "+d.reference+"/256. The compiler selected its own subset, so the two rates are not a controlled comparison.";
+$("binding").textContent="Both readers produced the same comparison in all 42 cases they could parse together. They got 35 comparisons right. V9 assigned both actions correctly on "+d.shared.v9.binding_match+" of 42, versus "+d.shared.lab.binding_match+" for Lab.";
+$("pc").textContent=d.position.passed+"/256 requests · "+d.position.complete+"/64 complete";
+$("stats").innerHTML="<div class='scroller'><table><thead><tr><th>V9 against</th><th>Gains</th><th>Losses</th><th>Δ points</th><th>95% interval</th><th>Adjusted p</th></tr></thead><tbody>"+["v8","lab"].map(m=>{const r=d.checks[m];return tr([label[m],r.wins,r.losses,sign(+r.delta_pp.toFixed(2)),r.ci95_pp.map(n=>n.toFixed(2)).join(" to "),text(fmt(r.p_holm))])}).join("")+"</tbody></table></div>";
+$("allRows").innerHTML=["original","contrast","sealed","rules","transfer","blind","order"].map(k=>{
+ const s=d.suites[k],v=s.models.v9.passed;
+ return tr([k==="blind"?"Lab blind":k[0].toUpperCase()+k.slice(1),s.n,s.models.v8.passed,s.models.lab.passed,"<strong>"+v+"</strong>",sign(v-s.models.v8.passed),sign(v-s.models.lab.passed)]);
+}).join("");
+$("gates").textContent="Predefined checks · "+[["original","Original within two points"],["retention","Prior four holdouts preserved"],["order","Beat both controls on Order"]].map(([k,n])=>n+" "+(d.gates[k]?"✓":"✗")).join("  ·  ");
+$("seeds").innerHTML=Object.entries(d.seeds.seeds).map(([s,r])=>tr([s,...[r.original,r.without_prefix].flatMap(v=>[v.compiled+"/1,280",v.quartets+"/320"])])).join("");
+$("onboard").innerHTML=d.onboard.map((o,i)=>'<div class="card"><div class="row"><div class="k">'+["Return for fuel","Two gold blocks","Three gold blocks"][i]+'</div>'+status(o.passed)+'</div><div class="fig">'+(o.timing.elapsed_ms/1000).toFixed(3)+' s</div><p>'+text(i?o.actions.join(" → "):"12 raw iron · 61 fuel")+'</p><details><summary>Trial record</summary><pre>'+text(JSON.stringify(o,null,2))+'</pre></details></div>').join("");
+$("download").onclick=()=>{
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(d,null,2)],{type:"application/json"}));
+ a.download="V9-order.json";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+};
+</script></body></html>
