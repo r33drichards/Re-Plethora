@@ -1,0 +1,308 @@
+[
+  {
+    "title": "Deep Reinforcement Learning at the Edge of the Statistical Precipice",
+    "authors": "Rishabh Agarwal et al.",
+    "year": "2021",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=10"
+  },
+  {
+    "title": "GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning",
+    "authors": "Lakshya A. Agrawal et al.",
+    "year": "2026",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=10"
+  },
+  {
+    "title": "Conformal risk control",
+    "authors": "Anastasios Nikolas Angelopoulos et al.",
+    "year": "2024",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=10"
+  },
+  {
+    "title": "A Racing Algorithm for Configuring Metaheuristics",
+    "authors": "Mauro Birattari et al.",
+    "year": "2002",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=10"
+  },
+  {
+    "title": "Accounting for Variance in Machine Learning Benchmarks",
+    "authors": "Xavier Bouthillier et al.",
+    "year": "2021",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=10"
+  },
+  {
+    "title": "With Little Power Comes Great Responsibility",
+    "authors": "Dallas Card et al.",
+    "year": "2020",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=10"
+  },
+  {
+    "title": "From Failed Trajectories to Reliable LLM Agents: Diagnosing and Repairing Harness Flaws",
+    "authors": "Mengzhuo Chen et al.",
+    "year": "2026",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=10"
+  },
+  {
+    "title": "Statistical Power Analysis for the Behavioral Sciences",
+    "authors": "Jacob Cohen",
+    "year": "1988",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=10"
+  },
+  {
+    "title": "The Hitchhiker’s Guide to Testing Statistical Significance in Natural Language Processing",
+    "authors": "Rotem Dror et al.",
+    "year": "2018",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=10"
+  },
+  {
+    "title": "Promptbreeder: Self-Referential Self-Improvement via Prompt Evolution",
+    "authors": "Chrisantha Fernando et al.",
+    "year": "2024",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=10"
+  },
+  {
+    "title": "A Survey of Self-Evolving Agents: What, When, How, and Where to Evolve on the Path to Artificial Super Intelligence",
+    "authors": "Huan-ang Gao et al.",
+    "year": "2026",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=10"
+  },
+  {
+    "title": "Time-uniform, nonparametric, nonasymptotic confidence sequences",
+    "authors": "Steven R Howard et al.",
+    "year": "2021",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=11"
+  },
+  {
+    "title": "Automated Design of Agentic Systems",
+    "authors": "Shengran Hu et al.",
+    "year": "2025",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=11"
+  },
+  {
+    "title": "Non-stochastic Best Arm Identification and Hyperparameter Optimization",
+    "authors": "Kevin Jamieson and Ameet Talwalkar",
+    "year": "2016",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=11"
+  },
+  {
+    "title": "Group sequential methods with applications to clinical trials",
+    "authors": "Christopher Jennison and Bruce W Turnbull",
+    "year": "1999",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=11"
+  },
+  {
+    "title": "HoVer: A Dataset for Many-Hop Fact Extraction And Claim Verification",
+    "authors": "Yichen Jiang et al.",
+    "year": "2020",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=11"
+  },
+  {
+    "title": "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines",
+    "authors": "Omar Khattab et al.",
+    "year": "2023",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=11"
+  },
+  {
+    "title": "Meta-Harness: End-to-End Optimization of Model Harnesses",
+    "authors": "Yoonho Lee et al.",
+    "year": "2026",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=11"
+  },
+  {
+    "title": "A System for Massively Parallel Hyperparameter Tuning",
+    "authors": "Liam Li et al.",
+    "year": "2020",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=11"
+  },
+  {
+    "title": "Hyperband: A Novel Bandit-Based Approach to Hyperparameter Optimization",
+    "authors": "Lisha Li et al.",
+    "year": "2017",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=11"
+  },
+  {
+    "title": "Same signal, opposite meaning: Direction-informed adaptive learning for llm agents",
+    "authors": "Ziming Li et al.",
+    "year": "2026a",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=11"
+  },
+  {
+    "title": "Swe-trail: History-guided trajectory collection for coding agent training",
+    "authors": "Ziming Li et al.",
+    "year": "2026b",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=11"
+  },
+  {
+    "title": "Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses",
+    "authors": "Jiahang Lin et al.",
+    "year": "2026",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=11"
+  },
+  {
+    "title": "HarnessBank: Semantic Gene-Bank Search with Gated Verification for Agent-Harness Self-Evolution",
+    "authors": "Xiaotian Luo et al.",
+    "year": "2026",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=11"
+  },
+  {
+    "title": "Proplay: Procedural world models for self-evolving llm agents",
+    "authors": "Yijun Ma et al.",
+    "year": "2026",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=11"
+  },
+  {
+    "title": "Quantifying Variance in Evaluation Benchmarks",
+    "authors": "Lovish Madaan et al.",
+    "year": "2024",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=11"
+  },
+  {
+    "title": "Hoeffding Races: Accelerating Model Selection Search for Classification and Function Approximation",
+    "authors": "Oded Maron and Andrew W. Moore",
+    "year": "1993",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=11"
+  },
+  {
+    "title": "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations",
+    "authors": "Evan Miller",
+    "year": "2024",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=11"
+  },
+  {
+    "title": "A multiple testing procedure for clinical trials",
+    "authors": "Peter C O’Brien and Thomas R Fleming",
+    "year": "1979",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=11"
+  },
+  {
+    "title": "Optimizing Instructions and Demonstrations for Multi-Stage Language Model Programs",
+    "authors": "Krista Opsahl-Ong et al.",
+    "year": "2024",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=11"
+  },
+  {
+    "title": "The Berkeley Function Calling Leaderboard (BFCL): From Tool Use to Agentic Evaluation of Large Language Models",
+    "authors": "Shishir G. Patil et al.",
+    "year": "2025",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=12"
+  },
+  {
+    "title": "tinyBenchmarks: evaluating LLMs with fewer examples",
+    "authors": "Felipe Maia Polo et al.",
+    "year": "2024",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=12"
+  },
+  {
+    "title": "Qwen3 Technical Report",
+    "authors": "Qwen Team",
+    "year": "2025",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=12"
+  },
+  {
+    "title": "Game-theoretic statistics and safe anytime-valid inference",
+    "authors": "Aaditya Ramdas et al.",
+    "year": "2022",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=12"
+  },
+  {
+    "title": "PACE: Anytime-Valid Acceptance Tests for Self-Evolving Agents",
+    "authors": "Zayx Shawn",
+    "year": "2026",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=12"
+  },
+  {
+    "title": "Sequential Tests of Statistical Hypotheses",
+    "authors": "Abraham Wald",
+    "year": "1945",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=12"
+  },
+  {
+    "title": "Cer-Eval: Certifiable and Cost-Efficient Evaluation Framework for LLMs",
+    "authors": "Ganghua Wang et al.",
+    "year": "2025",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=12"
+  },
+  {
+    "title": "ModularRSI: Modular and Generalizable Recursive Harness Self-Improvement",
+    "authors": "Siwei Wu et al.",
+    "year": "2026",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=12"
+  },
+  {
+    "title": "RRSI: Regularized Recursive Self-Improvement of Agent Harnesses",
+    "authors": "Peng Xia et al.",
+    "year": "2026",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=12"
+  },
+  {
+    "title": "Verify Smarter, Evolve Further: Efficient Harness Evolution through Behavior-Aware Verification",
+    "authors": "Jinghan Xu et al.",
+    "year": "2026",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=12"
+  },
+  {
+    "title": "Large Language Models as Optimizers",
+    "authors": "Chengrun Yang et al.",
+    "year": "2024",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=12"
+  },
+  {
+    "title": "SkillOpt: Executive Strategy for Self-Evolving Agent Skills",
+    "authors": "Yifan Yang et al.",
+    "year": "2026",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=12"
+  },
+  {
+    "title": "HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering",
+    "authors": "Zhilin Yang et al.",
+    "year": "2018",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=12"
+  },
+  {
+    "title": "WebShop: Towards Scalable Real-World Web Interaction with Grounded Language Agents",
+    "authors": "Shunyu Yao et al.",
+    "year": "2022",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=12"
+  },
+  {
+    "title": "Gödel Agent: A Self-Referential Agent Framework for Recursively Self-Improvement",
+    "authors": "Xunjian Yin et al.",
+    "year": "2025",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=12"
+  },
+  {
+    "title": "TextGrad: Automatic \"Differentiation\" via Text",
+    "authors": "Mert Yüksekgönül et al.",
+    "year": "2024",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=12"
+  },
+  {
+    "title": "Self-Taught Optimizer (STOP): Recursively Self-Improving Code Generation",
+    "authors": "Eric Zelikman et al.",
+    "year": "2023",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=12"
+  },
+  {
+    "title": "The resolution hypothesis: Agent evolution’s key is identifying improvements",
+    "authors": "Yuanhao Zeng et al.",
+    "year": "2026",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=12"
+  },
+  {
+    "title": "Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents",
+    "authors": "Jenny Zhang et al.",
+    "year": "2026",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=12"
+  },
+  {
+    "title": "AFlow: Automating Agentic Workflow Generation",
+    "authors": "Jiayi Zhang et al.",
+    "year": "2025",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=13"
+  },
+  {
+    "title": "CELEUS: Certifiable and Efficient LLM Evaluation via E-Processes",
+    "authors": "Zhijian Zhou et al.",
+    "year": "2026",
+    "link": "https://arxiv.org/pdf/2612.43788v1#page=13"
+  }
+]

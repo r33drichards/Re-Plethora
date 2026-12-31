@@ -1,0 +1,81 @@
+{
+  "quotas_bytes": {
+    "computer_space_limit": 1000000,
+    "floppy_space_limit": 125000
+  },
+  "custom_trial_disk_bytes": 8388608,
+  "tact": {
+    "shipped_files_bytes": {
+      "tact.lua": 7443,
+      "model/LICENSE": 1073,
+      "model/manifest.lua": 3459,
+      "model/gains.f32": 65536,
+      "model/tokenizer.bin": 26844,
+      "model/tact.safetensors": 2397580
+    },
+    "shipped_total_bytes": 2501935,
+    "embedding_alone_bytes": 1048576,
+    "encoder_tensor_bytes": 1586204
+  },
+  "assumptions": [
+    "Decimal limits for the turtle and ordinary floppy. The 8 MiB test disk was custom.",
+    "Count file payloads only. Filesystem allocation, Java mods and memory use are separate.",
+    "V6 NPZ is a host checkpoint. A Lua loader and numerical parity tests are still needed.",
+    "Native estimates retain dense float32 heads and packed support, with no pending head.",
+    "Encoder lower bound uses the existing packed tensor layout and original tokenizer.",
+    "Fixed-goal estimate requires external precomputation for each new instruction."
+  ],
+  "policy": {
+    "sha256": "edf983a90e07084f49c907d1ee63954b934970f69cb9f4b54c307822cd0d5a47",
+    "npz_file_bytes": 1075638,
+    "all_array_bytes": 1165047,
+    "prior": {
+      "parameters": 102820,
+      "bytes": 411280
+    },
+    "controller": {
+      "parameters": 183779,
+      "bytes": 735116
+    },
+    "pending_head_included_in_controller": {
+      "parameters": 776,
+      "bytes": 3104
+    },
+    "other_array_bytes": {
+      "actions": 720,
+      "mean": 2048,
+      "center": 8,
+      "support": 15875
+    },
+    "support_rows": 635,
+    "inference_arrays_bytes": 1161223,
+    "fixed_goal_projected_arrays_bytes": 504007
+  },
+  "layouts": {
+    "checkpoint_only": {
+      "bytes": 1075638,
+      "turtle_bytes_left": -75638,
+      "floppy_bytes_left": -950638
+    },
+    "fixed_goal_projected_arrays_only": {
+      "bytes": 504007,
+      "turtle_bytes_left": 495993,
+      "floppy_bytes_left": -379007
+    },
+    "dynamic_goal_policy_arrays_only": {
+      "bytes": 1161223,
+      "turtle_bytes_left": -161223,
+      "floppy_bytes_left": -1036223
+    },
+    "dynamic_goal_minimum_before_code": {
+      "bytes": 2774271,
+      "turtle_bytes_left": -1774271,
+      "floppy_bytes_left": -2649271
+    },
+    "dynamic_goal_with_shipped_tact_before_policy_code": {
+      "bytes": 3663158,
+      "turtle_bytes_left": -2663158,
+      "floppy_bytes_left": -3538158
+    }
+  }
+}

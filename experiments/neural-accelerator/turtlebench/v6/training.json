@@ -1,0 +1,754 @@
+{
+  "actions": [
+    "forward",
+    "back",
+    "up",
+    "down",
+    "turnLeft",
+    "turnRight",
+    "dig",
+    "digUp",
+    "digDown",
+    "place",
+    "placeUp",
+    "placeDown",
+    "suck",
+    "suckDown",
+    "drop",
+    "dropDown",
+    "select1",
+    "select2",
+    "refuel",
+    "stop"
+  ],
+  "batch": 640,
+  "checkpoint_sha256": "edf983a90e07084f49c907d1ee63954b934970f69cb9f4b54c307822cd0d5a47",
+  "epochs": 18,
+  "frozen_head": 102820,
+  "inputs": {
+    "lexical": 512,
+    "sensors": 330,
+    "tact": 512
+  },
+  "lr": 0.0023,
+  "midpoint": 1.5,
+  "optimizer": "AdamW with cosine annealing",
+  "passed_retention_gate": true,
+  "prior_dev": {
+    "development": 56,
+    "midpoint": null,
+    "n": 1584,
+    "n_old": 1238,
+    "n_unseen": 553,
+    "retained": 990,
+    "sites_multiple": 3,
+    "status": {
+      "cycle": 21,
+      "invalid": 936,
+      "pass": 56,
+      "wrong_edit": 212,
+      "wrong_stop": 359
+    },
+    "unseen": 9
+  },
+  "prior_sha256": "903f1c4c7b04f4d1744123893134f4f947e10241aa79ebf826d498f7087ded98",
+  "protocol": "e9cae2199a075c06fe46f14fbc2676a1bc64409f9da5744f73566f0317329c9e",
+  "runtime_mask": false,
+  "screen": [
+    {
+      "arm": "full",
+      "closed_loop": [
+        {
+          "development": 1247,
+          "midpoint": 1.5,
+          "n": 1584,
+          "n_old": 1238,
+          "n_unseen": 553,
+          "retained": 1034,
+          "sites_multiple": 237,
+          "status": {
+            "cycle": 19,
+            "invalid": 13,
+            "pass": 1247,
+            "wrong_edit": 63,
+            "wrong_stop": 242
+          },
+          "unseen": 268
+        },
+        {
+          "development": 1124,
+          "midpoint": 3.5,
+          "n": 1584,
+          "n_old": 1238,
+          "n_unseen": 553,
+          "retained": 1029,
+          "sites_multiple": 221,
+          "status": {
+            "cycle": 32,
+            "invalid": 49,
+            "pass": 1124,
+            "wrong_edit": 83,
+            "wrong_stop": 296
+          },
+          "unseen": 248
+        },
+        {
+          "development": 947,
+          "midpoint": 5.5,
+          "n": 1584,
+          "n_old": 1238,
+          "n_unseen": 553,
+          "retained": 1029,
+          "sites_multiple": 185,
+          "status": {
+            "cycle": 32,
+            "invalid": 192,
+            "pass": 947,
+            "wrong_edit": 60,
+            "wrong_stop": 353
+          },
+          "unseen": 217
+        },
+        {
+          "development": 425,
+          "midpoint": 8.5,
+          "n": 1584,
+          "n_old": 1238,
+          "n_unseen": 553,
+          "retained": 1029,
+          "sites_multiple": 93,
+          "status": {
+            "cycle": 5,
+            "invalid": 593,
+            "pass": 425,
+            "wrong_edit": 165,
+            "wrong_stop": 396
+          },
+          "unseen": 83
+        }
+      ],
+      "history": [
+        {
+          "dev_actions": 0.6342695794323079,
+          "dev_path": 0.3213383838383838,
+          "epoch": 1,
+          "novel_path": 0.21699819168173598,
+          "retention_path": 0.6575121163166397
+        },
+        {
+          "dev_actions": 0.7611829395155298,
+          "dev_path": 0.5119949494949495,
+          "epoch": 2,
+          "novel_path": 0.325497287522604,
+          "retention_path": 0.8925686591276252
+        },
+        {
+          "dev_actions": 0.8148313270916927,
+          "dev_path": 0.6243686868686869,
+          "epoch": 3,
+          "novel_path": 0.37613019891500904,
+          "retention_path": 0.877221324717286
+        },
+        {
+          "dev_actions": 0.8417298261257244,
+          "dev_path": 0.6912878787878788,
+          "epoch": 4,
+          "novel_path": 0.43399638336347196,
+          "retention_path": 0.9119547657512116
+        },
+        {
+          "dev_actions": 0.868776935651657,
+          "dev_path": 0.7380050505050505,
+          "epoch": 5,
+          "novel_path": 0.45750452079566006,
+          "retention_path": 0.9426494345718901
+        },
+        {
+          "dev_actions": 0.8757616287709913,
+          "dev_path": 0.7563131313131313,
+          "epoch": 6,
+          "novel_path": 0.47739602169981915,
+          "retention_path": 0.9361873990306947
+        },
+        {
+          "dev_actions": 0.887947689106851,
+          "dev_path": 0.7866161616161617,
+          "epoch": 7,
+          "novel_path": 0.5009041591320073,
+          "retention_path": 0.9305331179321487
+        },
+        {
+          "dev_actions": 0.8834893743498291,
+          "dev_path": 0.7872474747474747,
+          "epoch": 8,
+          "novel_path": 0.5027124773960217,
+          "retention_path": 0.9281098546042004
+        },
+        {
+          "dev_actions": 0.8931490563233764,
+          "dev_path": 0.8005050505050505,
+          "epoch": 9,
+          "novel_path": 0.5171790235081374,
+          "retention_path": 0.9353796445880452
+        },
+        {
+          "dev_actions": 0.8872046366473473,
+          "dev_path": 0.8036616161616161,
+          "epoch": 10,
+          "novel_path": 0.5117540687160941,
+          "retention_path": 0.8747980613893377
+        },
+        {
+          "dev_actions": 0.888987962550156,
+          "dev_path": 0.8017676767676768,
+          "epoch": 11,
+          "novel_path": 0.5063291139240507,
+          "retention_path": 0.8877221324717286
+        },
+        {
+          "dev_actions": 0.8885421310744539,
+          "dev_path": 0.7998737373737373,
+          "epoch": 12,
+          "novel_path": 0.49909584086799275,
+          "retention_path": 0.8303715670436187
+        },
+        {
+          "dev_actions": 0.8866101946797443,
+          "dev_path": 0.8017676767676768,
+          "epoch": 13,
+          "novel_path": 0.5009041591320073,
+          "retention_path": 0.8069466882067852
+        },
+        {
+          "dev_actions": 0.8900282359934611,
+          "dev_path": 0.8074494949494949,
+          "epoch": 14,
+          "novel_path": 0.5027124773960217,
+          "retention_path": 0.8190630048465266
+        },
+        {
+          "dev_actions": 0.8912171199286669,
+          "dev_path": 0.8074494949494949,
+          "epoch": 15,
+          "novel_path": 0.5117540687160941,
+          "retention_path": 0.8287560581583199
+        },
+        {
+          "dev_actions": 0.8894337940258582,
+          "dev_path": 0.8087121212121212,
+          "epoch": 16,
+          "novel_path": 0.5117540687160941,
+          "retention_path": 0.8077544426494345
+        },
+        {
+          "dev_actions": 0.8904740674691634,
+          "dev_path": 0.8093434343434344,
+          "epoch": 17,
+          "novel_path": 0.5135623869801085,
+          "retention_path": 0.8287560581583199
+        },
+        {
+          "dev_actions": 0.8882449100906524,
+          "dev_path": 0.8068181818181818,
+          "epoch": 18,
+          "novel_path": 0.49909584086799275,
+          "retention_path": 0.81421647819063
+        }
+      ],
+      "seed": 6101,
+      "sha256": "8e6e3c549578bc9ceba4b5cc054c2894646b22236a8462d393e2f6c64a49a798",
+      "source": "4ddf3d15e01affb472f8ab7953e1627de8b9c6bf12d6d2e4e35f4f1d365f6094",
+      "table": "0019c21cab452035aec760613ffff918b5004b1c627afc83d65f27979ac51a3a"
+    },
+    {
+      "arm": "full",
+      "closed_loop": [
+        {
+          "development": 1258,
+          "midpoint": 1.5,
+          "n": 1584,
+          "n_old": 1238,
+          "n_unseen": 553,
+          "retained": 1034,
+          "sites_multiple": 237,
+          "status": {
+            "cycle": 36,
+            "invalid": 16,
+            "pass": 1258,
+            "wrong_edit": 73,
+            "wrong_stop": 201
+          },
+          "unseen": 282
+        },
+        {
+          "development": 1137,
+          "midpoint": 3.5,
+          "n": 1584,
+          "n_old": 1238,
+          "n_unseen": 553,
+          "retained": 1029,
+          "sites_multiple": 222,
+          "status": {
+            "cycle": 47,
+            "invalid": 54,
+            "pass": 1137,
+            "wrong_edit": 89,
+            "wrong_stop": 257
+          },
+          "unseen": 258
+        },
+        {
+          "development": 944,
+          "midpoint": 5.5,
+          "n": 1584,
+          "n_old": 1238,
+          "n_unseen": 553,
+          "retained": 1029,
+          "sites_multiple": 185,
+          "status": {
+            "cycle": 36,
+            "invalid": 159,
+            "pass": 944,
+            "wrong_edit": 70,
+            "wrong_stop": 375
+          },
+          "unseen": 221
+        },
+        {
+          "development": 424,
+          "midpoint": 8.5,
+          "n": 1584,
+          "n_old": 1238,
+          "n_unseen": 553,
+          "retained": 1029,
+          "sites_multiple": 92,
+          "status": {
+            "cycle": 6,
+            "invalid": 591,
+            "pass": 424,
+            "wrong_edit": 170,
+            "wrong_stop": 393
+          },
+          "unseen": 87
+        }
+      ],
+      "history": [
+        {
+          "dev_actions": 0.6265418338534701,
+          "dev_path": 0.28914141414141414,
+          "epoch": 1,
+          "novel_path": 0.18264014466546113,
+          "retention_path": 0.5105008077544426
+        },
+        {
+          "dev_actions": 0.7666815277158567,
+          "dev_path": 0.5006313131313131,
+          "epoch": 2,
+          "novel_path": 0.3092224231464738,
+          "retention_path": 0.9046849757673667
+        },
+        {
+          "dev_actions": 0.8296923762817655,
+          "dev_path": 0.6275252525252525,
+          "epoch": 3,
+          "novel_path": 0.3833634719710669,
+          "retention_path": 0.8303715670436187
+        },
+        {
+          "dev_actions": 0.8568880962995987,
+          "dev_path": 0.6792929292929293,
+          "epoch": 4,
+          "novel_path": 0.42495479204339964,
+          "retention_path": 0.8618739903069467
+        },
+        {
+          "dev_actions": 0.880814385495616,
+          "dev_path": 0.7525252525252525,
+          "epoch": 5,
+          "novel_path": 0.49547920433996384,
+          "retention_path": 0.8796445880452343
+        },
+        {
+          "dev_actions": 0.8836379848417298,
+          "dev_path": 0.7626262626262627,
+          "epoch": 6,
+          "novel_path": 0.4972875226039783,
+          "retention_path": 0.8126009693053312
+        },
+        {
+          "dev_actions": 0.8768019022142963,
+          "dev_path": 0.7702020202020202,
+          "epoch": 7,
+          "novel_path": 0.47920433996383366,
+          "retention_path": 0.7705977382875606
+        },
+        {
+          "dev_actions": 0.8855699212364393,
+          "dev_path": 0.7897727272727273,
+          "epoch": 8,
+          "novel_path": 0.4972875226039783,
+          "retention_path": 0.802907915993538
+        },
+        {
+          "dev_actions": 0.8852727002526378,
+          "dev_path": 0.7929292929292929,
+          "epoch": 9,
+          "novel_path": 0.5081374321880651,
+          "retention_path": 0.7867528271405493
+        },
+        {
+          "dev_actions": 0.8907712884529648,
+          "dev_path": 0.8055555555555556,
+          "epoch": 10,
+          "novel_path": 0.5117540687160941,
+          "retention_path": 0.7407108239095315
+        },
+        {
+          "dev_actions": 0.887353247139248,
+          "dev_path": 0.8005050505050505,
+          "epoch": 11,
+          "novel_path": 0.5063291139240507,
+          "retention_path": 0.789983844911147
+        },
+        {
+          "dev_actions": 0.8897310150096597,
+          "dev_path": 0.8011363636363636,
+          "epoch": 12,
+          "novel_path": 0.5117540687160941,
+          "retention_path": 0.8537964458804523
+        },
+        {
+          "dev_actions": 0.8924060038638728,
+          "dev_path": 0.8093434343434344,
+          "epoch": 13,
+          "novel_path": 0.5099457504520796,
+          "retention_path": 0.8061389337641357
+        },
+        {
+          "dev_actions": 0.8941893297666815,
+          "dev_path": 0.8106060606060606,
+          "epoch": 14,
+          "novel_path": 0.515370705244123,
+          "retention_path": 0.8683360258481422
+        },
+        {
+          "dev_actions": 0.8907712884529648,
+          "dev_path": 0.8093434343434344,
+          "epoch": 15,
+          "novel_path": 0.5135623869801085,
+          "retention_path": 0.8182552504038773
+        },
+        {
+          "dev_actions": 0.8930004458314758,
+          "dev_path": 0.8106060606060606,
+          "epoch": 16,
+          "novel_path": 0.5117540687160941,
+          "retention_path": 0.7972536348949919
+        },
+        {
+          "dev_actions": 0.8907712884529648,
+          "dev_path": 0.8099747474747475,
+          "epoch": 17,
+          "novel_path": 0.5135623869801085,
+          "retention_path": 0.77140549273021
+        },
+        {
+          "dev_actions": 0.8922573933719721,
+          "dev_path": 0.8125,
+          "epoch": 18,
+          "novel_path": 0.5171790235081374,
+          "retention_path": 0.7609046849757674
+        }
+      ],
+      "seed": 6102,
+      "sha256": "b4fe56b05f9a823d2cdf5e454652273e1632654bd560683feea262eda6458523",
+      "source": "4ddf3d15e01affb472f8ab7953e1627de8b9c6bf12d6d2e4e35f4f1d365f6094",
+      "table": "0019c21cab452035aec760613ffff918b5004b1c627afc83d65f27979ac51a3a"
+    },
+    {
+      "arm": "full",
+      "closed_loop": [
+        {
+          "development": 1249,
+          "midpoint": 1.5,
+          "n": 1584,
+          "n_old": 1238,
+          "n_unseen": 553,
+          "retained": 1034,
+          "sites_multiple": 235,
+          "status": {
+            "cycle": 21,
+            "invalid": 5,
+            "pass": 1249,
+            "wrong_edit": 37,
+            "wrong_stop": 272
+          },
+          "unseen": 276
+        },
+        {
+          "development": 1122,
+          "midpoint": 3.5,
+          "n": 1584,
+          "n_old": 1238,
+          "n_unseen": 553,
+          "retained": 1029,
+          "sites_multiple": 221,
+          "status": {
+            "cycle": 32,
+            "invalid": 45,
+            "pass": 1122,
+            "wrong_edit": 56,
+            "wrong_stop": 329
+          },
+          "unseen": 247
+        },
+        {
+          "development": 953,
+          "midpoint": 5.5,
+          "n": 1584,
+          "n_old": 1238,
+          "n_unseen": 553,
+          "retained": 1029,
+          "sites_multiple": 185,
+          "status": {
+            "cycle": 31,
+            "invalid": 182,
+            "pass": 953,
+            "wrong_edit": 59,
+            "wrong_stop": 359
+          },
+          "unseen": 230
+        },
+        {
+          "development": 428,
+          "midpoint": 8.5,
+          "n": 1584,
+          "n_old": 1238,
+          "n_unseen": 553,
+          "retained": 1029,
+          "sites_multiple": 97,
+          "status": {
+            "cycle": 8,
+            "invalid": 586,
+            "pass": 428,
+            "wrong_edit": 163,
+            "wrong_stop": 399
+          },
+          "unseen": 85
+        }
+      ],
+      "history": [
+        {
+          "dev_actions": 0.628176549264378,
+          "dev_path": 0.29924242424242425,
+          "epoch": 1,
+          "novel_path": 0.1844484629294756,
+          "retention_path": 0.6704361873990307
+        },
+        {
+          "dev_actions": 0.7556843513152028,
+          "dev_path": 0.5082070707070707,
+          "epoch": 2,
+          "novel_path": 0.28390596745027125,
+          "retention_path": 0.81421647819063
+        },
+        {
+          "dev_actions": 0.8143854956159905,
+          "dev_path": 0.6174242424242424,
+          "epoch": 3,
+          "novel_path": 0.35443037974683544,
+          "retention_path": 0.8481421647819063
+        },
+        {
+          "dev_actions": 0.8423242680933274,
+          "dev_path": 0.69760101010101,
+          "epoch": 4,
+          "novel_path": 0.43037974683544306,
+          "retention_path": 0.7988691437802908
+        },
+        {
+          "dev_actions": 0.8515381185911726,
+          "dev_path": 0.7241161616161617,
+          "epoch": 5,
+          "novel_path": 0.42857142857142855,
+          "retention_path": 0.7697899838449112
+        },
+        {
+          "dev_actions": 0.8669936097488483,
+          "dev_path": 0.7651515151515151,
+          "epoch": 6,
+          "novel_path": 0.4755877034358047,
+          "retention_path": 0.8126009693053312
+        },
+        {
+          "dev_actions": 0.8757616287709913,
+          "dev_path": 0.7746212121212122,
+          "epoch": 7,
+          "novel_path": 0.47377938517179025,
+          "retention_path": 0.7827140549273021
+        },
+        {
+          "dev_actions": 0.8760588497547926,
+          "dev_path": 0.7790404040404041,
+          "epoch": 8,
+          "novel_path": 0.488245931283906,
+          "retention_path": 0.7867528271405493
+        },
+        {
+          "dev_actions": 0.8768019022142963,
+          "dev_path": 0.7859848484848485,
+          "epoch": 9,
+          "novel_path": 0.4810126582278481,
+          "retention_path": 0.7552504038772213
+        },
+        {
+          "dev_actions": 0.8772477336899985,
+          "dev_path": 0.7897727272727273,
+          "epoch": 10,
+          "novel_path": 0.4918625678119349,
+          "retention_path": 0.8012924071082391
+        },
+        {
+          "dev_actions": 0.8776935651657007,
+          "dev_path": 0.7973484848484849,
+          "epoch": 11,
+          "novel_path": 0.49547920433996384,
+          "retention_path": 0.7342487883683361
+        },
+        {
+          "dev_actions": 0.882449100906524,
+          "dev_path": 0.803030303030303,
+          "epoch": 12,
+          "novel_path": 0.5045207956600362,
+          "retention_path": 0.7802907915993538
+        },
+        {
+          "dev_actions": 0.8814088274632189,
+          "dev_path": 0.8061868686868687,
+          "epoch": 13,
+          "novel_path": 0.5081374321880651,
+          "retention_path": 0.7673667205169629
+        },
+        {
+          "dev_actions": 0.8828949323822262,
+          "dev_path": 0.8068181818181818,
+          "epoch": 14,
+          "novel_path": 0.5117540687160941,
+          "retention_path": 0.7738287560581584
+        },
+        {
+          "dev_actions": 0.8827463218903254,
+          "dev_path": 0.8074494949494949,
+          "epoch": 15,
+          "novel_path": 0.5081374321880651,
+          "retention_path": 0.778675282714055
+        },
+        {
+          "dev_actions": 0.8820032694308219,
+          "dev_path": 0.8061868686868687,
+          "epoch": 16,
+          "novel_path": 0.5099457504520796,
+          "retention_path": 0.752827140549273
+        },
+        {
+          "dev_actions": 0.8799227225442117,
+          "dev_path": 0.8055555555555556,
+          "epoch": 17,
+          "novel_path": 0.5063291139240507,
+          "retention_path": 0.7358642972536349
+        },
+        {
+          "dev_actions": 0.8831921533660276,
+          "dev_path": 0.8055555555555556,
+          "epoch": 18,
+          "novel_path": 0.5027124773960217,
+          "retention_path": 0.752827140549273
+        }
+      ],
+      "seed": 6103,
+      "sha256": "ebd3aa22d19aa9aef31dd22f53262d4eaee5bc157377b0a433c18c1bb19e26e4",
+      "source": "4ddf3d15e01affb472f8ab7953e1627de8b9c6bf12d6d2e4e35f4f1d365f6094",
+      "table": "0019c21cab452035aec760613ffff918b5004b1c627afc83d65f27979ac51a3a"
+    }
+  ],
+  "seeds": [
+    6101,
+    6102,
+    6103
+  ],
+  "selected_seed": 6102,
+  "selection": "4256f493ecf4454ca770bb43d75e7d8b429f17b8fb185ae3e9ff51a516d35368",
+  "support": 635,
+  "torch": "2.8.0+cpu",
+  "trainable": 183779,
+  "training": {
+    "branches": 11538,
+    "changes": {
+      "ambiguous_disagreement": 45,
+      "enough_fuel_boundary": 20,
+      "last_safe": 80,
+      "unresolved": 42
+    },
+    "complete_states": 7520,
+    "episodes.jsonl": "71fc8ecdd3e3b7e8a883d14bea1b5176a3e37f23a9d91b37cd6844e64635f264",
+    "interventions.jsonl": "ca3e4b8118f5278c9432f8f328c0a491d0c224a4f645d9b616a586867e1ec60a",
+    "new_wordings": 2829,
+    "prompt_intersections": {
+      "contrast": 0,
+      "original": 34,
+      "sealed": 0
+    },
+    "recovered_actions": {
+      "select2": 24,
+      "turnLeft": 27,
+      "turnRight": 76
+    },
+    "recoveries": 127,
+    "retention_probes": {
+      "beacon": "Park facing the gold block at close range, coming straight up to it without mining.",
+      "beacon-build": "Make the 3 by 3 mineral pad extending forward and right complete, with a working beacon in the middle. Park over the center of the near row looking back.",
+      "blocked": "Without digging or refueling, go one block forward if possible.",
+      "bridge": "Use every selected block for a flat bridge starting below you. Stay above the last tile.",
+      "carrots": "Renew the carrot crop right ahead if it's fully grown. Don't touch it before then.",
+      "column": "Turn the selected material into a one-block-wide tower in front. Stay beside the final layer.",
+      "delivery": "Unload the whole active stack into the neighboring chest. Hang on to everything else.",
+      "fuel": "Top up with one unit of the active fuel stack if and only if fuel is below 80.",
+      "fuel-return": "Mine ahead until you stand in the final space before bedrock. Short of fuel? Return to the chest set into the floor behind you before it's too late, use its coal and resume.",
+      "ore": "Work from this position. If there's no ore immediately ahead, there's nothing to mine.",
+      "pickup": "The loose stack in front belongs in the lower chest. Put it all there.",
+      "repair": "The block right in front needs replacing. Use one unit of the material you have selected.",
+      "sort": "The chest underneath needs just the logs. Deliver the full log stack there.",
+      "stairs": "Use up the current stack on stairs that climb straight ahead. Start below you and rise before moving on to each next step.",
+      "timber": "Work up the trunk ahead from its base, then come back down and store all the logs in the chest underneath.",
+      "tree": "Work up the tree in front taking only trunk logs. End beside the space where the highest log was, with the wood on board.",
+      "tunnel": "Keep going straight through the rock, entering each gap. Bedrock marks the end.",
+      "turn-only": "Stay on this spot and turn left once without touching any supplies.",
+      "wheat": "Renew the wheat crop right ahead if it's fully grown. Don't touch it before then."
+    },
+    "shared_next_rows": 4288,
+    "sources": {
+      "adapter": "2b56610b5757b8c57fab936576ad7d491fbbd4679cdfefd6b9cf1120f3c54c53",
+      "data": "ebd2b16fd0fd18b16a25828d846462aa72ad7672f0bb8b93541d83d4aaa465a0",
+      "demos.py": "59dc801819a541065b8fbc58281e243fe7bea87ccb75176b902bd24c521bfb68",
+      "engine": "509f02bece5fab4f033f5990966fe9c958102c1a00a4914a61dd860b69735b02",
+      "features": "8057ab2100b812e3eefee009769f6696397568dbf801e39e56c57f93fc35dd84",
+      "isolate.py": "b606883789c7c281efe5c4c2d12022f10b8cfbc64fff21673b82495f7f70df02",
+      "manifest": "49a3aa14196387d2e8a1c2682350c705b64d6806759e9f4f0774241feff04a6d",
+      "parent": "903f1c4c7b04f4d1744123893134f4f947e10241aa79ebf826d498f7087ded98",
+      "policy.py": "86c21e03a6c1f10be669fdf49c25f72dfd016295bef66b6198d0a16bb69ce84f",
+      "practice": "cdd26ebd3b7f737915f892c44049c1c791668c1aeaca170f7400afc9856aafcf",
+      "prepare": "b436a2b274eb3a9f593500308c4439e42089b7ad10fb685477bda304b4001c3f",
+      "prepare.py": "b140dc3b710b21789bc32fde8527afe304468283b17fb7d81241b8fa804c3121",
+      "rewrite.py": "8a5cad358ced4a44b58e1b7164b4220b6e9b2ede80bdf7b8778af1fba914da4f",
+      "sealed/manifest.json": "8aafd4857602937c7c2024d55020b377868c8a5ba10f31ef3f41d9fa800083db",
+      "v5": "76556a1b8ccf465a8ed36562962986e0e2e7203f9c7c79a3cb2d8b156f0bb3e4",
+      "world": "6629181d5c8cfd36d1e39137ee3d328b6ac5283d6b6dc9fe65b6fe9116496578"
+    },
+    "table.npz": "0019c21cab452035aec760613ffff918b5004b1c627afc83d65f27979ac51a3a",
+    "teacher_rows": 38743,
+    "training_episodes": 7520,
+    "training_texts": 4310,
+    "validation_unseen": 553
+  },
+  "updates": 80
+}

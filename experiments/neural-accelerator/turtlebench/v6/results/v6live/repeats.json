@@ -1,0 +1,167 @@
+{
+  "note": "Fresh versus earlier Minecraft runs, matched by checkpoint, task and fixture. Two observations per legacy case do not identify the variance of a new layout or seed. Active time includes inference and turtle calls. Setup and settling are separate. Tick targets are 50 ms for normal and 5 ms for accelerated. Timings depend on host load, caching, failures and number of actions. These are not matched speed tests.",
+  "repeats": {
+    "v4_contrast": {
+      "after": 36,
+      "before": 36,
+      "changed": {
+        "commands": 0,
+        "first_bits": 0,
+        "first_observation": 0,
+        "gained": 0,
+        "lost": 0,
+        "verdict": 0
+      },
+      "ids": {
+        "commands": [],
+        "first_bits": [],
+        "first_observation": [],
+        "gained": [],
+        "lost": [],
+        "verdict": []
+      },
+      "n": 480,
+      "previous_archive": "04cc2b0f3d729a69f8b57eb1d82b533c1730d616d558aa90edf934e84bece5e5"
+    },
+    "v4_original": {
+      "after": 305,
+      "before": 305,
+      "changed": {
+        "commands": 0,
+        "first_bits": 0,
+        "first_observation": 0,
+        "gained": 0,
+        "lost": 0,
+        "verdict": 0
+      },
+      "ids": {
+        "commands": [],
+        "first_bits": [],
+        "first_observation": [],
+        "gained": [],
+        "lost": [],
+        "verdict": []
+      },
+      "n": 319,
+      "previous_archive": "86b659dcb685745fd019972471c736df2f10cc27ac2a859a6b6ffcde73bf5cd6"
+    },
+    "v5_contrast": {
+      "after": 53,
+      "before": 53,
+      "changed": {
+        "commands": 0,
+        "first_bits": 0,
+        "first_observation": 0,
+        "gained": 0,
+        "lost": 0,
+        "verdict": 0
+      },
+      "ids": {
+        "commands": [],
+        "first_bits": [],
+        "first_observation": [],
+        "gained": [],
+        "lost": [],
+        "verdict": []
+      },
+      "n": 480,
+      "previous_archive": "596bdb57d5a91085a4b47161c1fa8474452a0f3f977e09f8a99decaab391ee96"
+    },
+    "v5_original": {
+      "after": 251,
+      "before": 251,
+      "changed": {
+        "commands": 0,
+        "first_bits": 0,
+        "first_observation": 0,
+        "gained": 0,
+        "lost": 0,
+        "verdict": 0
+      },
+      "ids": {
+        "commands": [],
+        "first_bits": [],
+        "first_observation": [],
+        "gained": [],
+        "lost": [],
+        "verdict": []
+      },
+      "n": 319,
+      "previous_archive": "54a7b659e329499d05271684ea228cf0c2960e88d43cfa11a3654ff5d7e5bfe6"
+    }
+  },
+  "timing": {
+    "v4": {
+      "accelerated": {
+        "active_ms": 812369,
+        "calls": 5872,
+        "decisions": 6542,
+        "mean_decision_ms": 31.281,
+        "median_decision_ms": 1.408,
+        "median_episode_ms": 409.0,
+        "n": 910,
+        "settle_ms": 22499,
+        "setup_ms": 471534
+      },
+      "normal": {
+        "active_ms": 84469,
+        "calls": 70,
+        "decisions": 73,
+        "mean_decision_ms": 23.917,
+        "median_decision_ms": 4.334,
+        "median_episode_ms": 340,
+        "n": 9,
+        "settle_ms": 38324,
+        "setup_ms": 5598
+      }
+    },
+    "v5": {
+      "accelerated": {
+        "active_ms": 962292,
+        "calls": 6987,
+        "decisions": 7764,
+        "mean_decision_ms": 30.396,
+        "median_decision_ms": 1.3695,
+        "median_episode_ms": 509.0,
+        "n": 910,
+        "settle_ms": 19760,
+        "setup_ms": 476149
+      },
+      "normal": {
+        "active_ms": 59419,
+        "calls": 101,
+        "decisions": 109,
+        "mean_decision_ms": 34.722,
+        "median_decision_ms": 1.81,
+        "median_episode_ms": 1864,
+        "n": 9,
+        "settle_ms": 31425,
+        "setup_ms": 6296
+      }
+    },
+    "v6": {
+      "accelerated": {
+        "active_ms": 880115,
+        "calls": 6383,
+        "decisions": 7212,
+        "mean_decision_ms": 23.005,
+        "median_decision_ms": 4.0055,
+        "median_episode_ms": 253.5,
+        "n": 910,
+        "settle_ms": 16415,
+        "setup_ms": 306896
+      },
+      "normal": {
+        "active_ms": 53661,
+        "calls": 100,
+        "decisions": 108,
+        "mean_decision_ms": 22.464,
+        "median_decision_ms": 4.0155,
+        "median_episode_ms": 1069,
+        "n": 9,
+        "settle_ms": 30000,
+        "setup_ms": 5380
+      }
+    }
+  }
+}

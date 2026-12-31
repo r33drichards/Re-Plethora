@@ -1,0 +1,249 @@
+[
+  {
+    "title": "Terminal-bench 4.0 benchmark",
+    "authors": "Analysis",
+    "year": "2026",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib3"
+  },
+  {
+    "title": "Prediction-powered inference",
+    "authors": "Angelopoulos et al.",
+    "year": "2023a",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib1",
+    "direct": "https://arxiv.org/abs/2301.09633"
+  },
+  {
+    "title": "PPI++: efficient prediction-powered inference",
+    "authors": "Angelopoulos et al.",
+    "year": "2023b",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib2",
+    "direct": "https://arxiv.org/abs/2311.01453"
+  },
+  {
+    "title": "Trajectory-aware benchmark subset selection for cost-efficient software engineering agent regression testing",
+    "authors": "Ayyad et al.",
+    "year": "2026",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib5",
+    "direct": "https://arxiv.org/abs/2609.24928"
+  },
+  {
+    "title": "Batch adaptive designs to improve efficiency in social science experiments",
+    "authors": "Blackwell et al.",
+    "year": "2023",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib6"
+  },
+  {
+    "title": "Item response theory",
+    "authors": "Cai et al.",
+    "year": "2016",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib7"
+  },
+  {
+    "title": "On the performance of the neyman allocation with small pilots",
+    "authors": "Cai and Rafi",
+    "year": "2022",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib8",
+    "direct": "https://arxiv.org/abs/2206.04643"
+  },
+  {
+    "title": "Learning compact representations of llm abilities via item response theory",
+    "authors": "Chen et al.",
+    "year": "2025",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib9",
+    "direct": "https://arxiv.org/abs/2510.00844"
+  },
+  {
+    "title": "Efficient inference for noisy llm-as-a-judge evaluation",
+    "authors": "Chen et al.",
+    "year": "2026",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib10",
+    "direct": "https://arxiv.org/abs/2601.05420"
+  },
+  {
+    "title": "Clip-ogd: an experimental design for adaptive neyman allocation in sequential experiments",
+    "authors": "Dai et al.",
+    "year": "2023",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib11",
+    "direct": "https://arxiv.org/abs/2305.17187"
+  },
+  {
+    "title": "Agent psychometrics: task-level performance prediction in agentic coding benchmarks",
+    "authors": "Ge et al.",
+    "year": "2026",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib12",
+    "direct": "https://arxiv.org/abs/2604.00594"
+  },
+  {
+    "title": "Confidence intervals for policy evaluation in adaptive experiments",
+    "authors": "Hadad et al.",
+    "year": "2019",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib13",
+    "direct": "https://arxiv.org/abs/1911.02768"
+  },
+  {
+    "title": "Adaptive experimental design using the propensity score",
+    "authors": "Hahn et al.",
+    "year": "2011",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib14"
+  },
+  {
+    "title": "Measuring massive multitask language understanding",
+    "authors": "Hendrycks et al.",
+    "year": "2020",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib15"
+  },
+  {
+    "title": "ProEval: proactive failure discovery and efficient performance estimation for generative ai evaluation",
+    "authors": "Huang et al.",
+    "year": "2026",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib16",
+    "direct": "https://arxiv.org/abs/2604.23099"
+  },
+  {
+    "title": "LiveCodeBench: holistic and contamination free evaluation of large language models for code",
+    "authors": "Jain et al.",
+    "year": "2024",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib17"
+  },
+  {
+    "title": "BIG-bench extra hard",
+    "authors": "Kazemi et al.",
+    "year": "2025",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib18"
+  },
+  {
+    "title": "Resolution diagnostics for paired llm evaluation",
+    "authors": "Kotawala",
+    "year": "2026",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib19",
+    "direct": "https://arxiv.org/abs/2605.30315"
+  },
+  {
+    "title": "Building an evaluation scale using item response theory",
+    "authors": "Lalor et al.",
+    "year": "2016",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib20"
+  },
+  {
+    "title": "Adaptive testing for llm evaluation: a psychometric alternative to static benchmarks",
+    "authors": "Li et al.",
+    "year": "2026",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib21"
+  },
+  {
+    "title": "On the limited memory bfgs method for large scale optimization",
+    "authors": "Liu and Nocedal",
+    "year": "1989",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib22"
+  },
+  {
+    "title": "KOR-bench: benchmarking language models on knowledge-orthogonal reasoning tasks",
+    "authors": "Ma et al.",
+    "year": "2024",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib23"
+  },
+  {
+    "title": "MAA invitational competitions: aime",
+    "authors": "MAA",
+    "year": "Web Page",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib24"
+  },
+  {
+    "title": "Terminal-bench: benchmarking agents on hard, realistic tasks in command line interfaces",
+    "authors": "Merrill et al.",
+    "year": "2026",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib25"
+  },
+  {
+    "title": "TS-neyman: posterior sampling for adaptive stratified estimation",
+    "authors": "Morikawa et al.",
+    "year": "2026",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib26",
+    "direct": "https://arxiv.org/abs/2606.08418"
+  },
+  {
+    "title": "On the two different aspects of the representative method: the method of stratified sampling and the method of purposive selection",
+    "authors": "Neyman",
+    "year": "1934",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib27"
+  },
+  {
+    "title": "AIME datasets from 1983 to 2025",
+    "authors": "Pandores",
+    "year": "Dataset",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib28"
+  },
+  {
+    "title": "TinyBenchmarks: evaluating llms with fewer examples",
+    "authors": "Polo et al.",
+    "year": "2024",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib29",
+    "direct": "https://arxiv.org/abs/2402.14992"
+  },
+  {
+    "title": "Generalizing verifiable instruction following",
+    "authors": "Pyatkin et al.",
+    "year": "2025",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib30"
+  },
+  {
+    "title": "Evaluation examples are not equally informative: how should that change nlp leaderboards?",
+    "authors": "Rodriguez et al.",
+    "year": "2021",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib31"
+  },
+  {
+    "title": "E-valuator: reliable agent verifiers with sequential hypothesis testing",
+    "authors": "Sadhuka et al.",
+    "year": "2025",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib32",
+    "direct": "https://arxiv.org/abs/2512.03109"
+  },
+  {
+    "title": "Speculative evaluation of stochastic llms",
+    "authors": "Shen et al.",
+    "year": "2026",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib33",
+    "direct": "https://arxiv.org/abs/2609.28560"
+  },
+  {
+    "title": "EarlyEval: cheaper agent evaluation via early outcome prediction",
+    "authors": "Shi et al.",
+    "year": "2026",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib34",
+    "direct": "https://arxiv.org/abs/2609.02783"
+  },
+  {
+    "title": "MMLU-pro: a more robust and challenging multi-task language understanding benchmark",
+    "authors": "Wang et al.",
+    "year": "2024",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib35"
+  },
+  {
+    "title": "Before the rollout ends: early terminal reward prediction for long-horizon coding agents",
+    "authors": "Yao et al.",
+    "year": "2026",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib36",
+    "direct": "https://arxiv.org/abs/2609.31995"
+  },
+  {
+    "title": "How reliable is language model micro-benchmarking?",
+    "authors": "Yauney et al.",
+    "year": "2025",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib37",
+    "direct": "https://arxiv.org/abs/2510.08730"
+  },
+  {
+    "title": "CELEUS: certifiable and efficient llm evaluation via e-processes",
+    "authors": "Zhou et al.",
+    "year": "2026",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib4",
+    "direct": "https://arxiv.org/abs/2606.20820"
+  },
+  {
+    "title": "BigCodeBench: benchmarking code generation with diverse function calls and complex instructions",
+    "authors": "Zhuo et al.",
+    "year": "2024",
+    "link": "https://arxiv.org/html/2612.43785v1#bib.bib38"
+  }
+]
