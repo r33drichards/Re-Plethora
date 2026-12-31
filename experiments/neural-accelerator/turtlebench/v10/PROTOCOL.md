@@ -1,0 +1,13 @@
+# V10 evaluation contract
+
+Test one change to the frozen V9 system. A new supervised reader emits spatial and arithmetic expressions. The existing slot network, conditional controller, V9 fallback, TACT and V6 fallback and primitive command interface stay frozen. Use the first raw scan to resolve orientation, material, region and signed operands. Expressions are executable and must expose each operand value plus the comparison. Fallback is allowed. Track how often it occurs.
+
+## Selection
+
+Generate 16,000 pairs of synthetic statements with explicit semantic tags. Fit two width-96 neural readers, seeds 10201 and 10202, with the same 2,800 updates and minibatch sequence. No Minecraft benchmark instructions or labels enter training. Check exclusions by fingerprint against the seven previous suites and an independently sealed eighth. Keep the model designer blind to its content and scores until after the freeze. Use independent development scenes and both action clause orders. Preserve the underlying counts while moving material to change which region contains it. Choose the model that maximizes successful four-episode assignments on the development simulator. Break ties by individual passes, then lower seed. Require 98% of legacy development routing and a floppy budget of 7,000,000 bytes. Save candidate curves and hashes. A post-selection control replaces region-specific counts by whole-display totals without changing the prompt, job mapping or actions available. Report it separately. No revision based on the benchmark results.
+
+## Confirmation
+
+Run V9 and V10 fresh in Minecraft across all eight suites. The primary endpoint on Spatial is all four trials for one assignment, both worlds and both clause orders. Every endpoint must pass the independent grader. Run reference plans in separate sessions as a feasibility check. Compare paired assignment outcomes by an exact two-sided test swapping the labels at the scene-pair level. Report the paired 95% interval using 20,000 bootstrap draws of whole scene pairs within group. Secondary descriptive results include single-episode and paired-scene completion, false-first performance, component coverage and all historical regressions.
+
+Check the same complete assignments on Order. Retain V9 as the reference if V10 drops more than two points on Original, regresses across the other prior suites in aggregate, loses complete Order assignments in aggregate or does not improve the Spatial primary endpoint. Do not auto-deploy. Keep separate the three or more onboard trials, the Harbor runs with real CC:Tweaked commands and host inference, and the local development simulator. All eight suites are regression-only for subsequent research.

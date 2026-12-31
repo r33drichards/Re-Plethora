@@ -1,0 +1,3168 @@
+{
+  "affected": 22,
+  "correct": 78,
+  "correct_after": 90,
+  "gains": 12,
+  "losses": 0,
+  "native": 90,
+  "note": "Exploratory head-only test on native V10 programs. No change to policy or live scores.",
+  "records": [
+    {
+      "ablated": [
+        "dig back",
+        "dig right"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "dig back",
+        "dig right"
+      ],
+      "held": [
+        "dig back",
+        "dig right"
+      ],
+      "id": "spatial-01-a-1",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "dig right",
+        "dig back"
+      ]
+    },
+    {
+      "ablated": [
+        "dig right",
+        "dig back"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "dig right",
+        "dig back"
+      ],
+      "held": [
+        "dig right",
+        "dig back"
+      ],
+      "id": "spatial-01-a-2",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "dig back",
+        "dig right"
+      ]
+    },
+    {
+      "ablated": [
+        "dig right",
+        "dig back"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "dig right",
+        "dig back"
+      ],
+      "held": [
+        "dig right",
+        "dig back"
+      ],
+      "id": "spatial-01-a-3",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "dig right",
+        "dig back"
+      ]
+    },
+    {
+      "ablated": [
+        "dig back",
+        "dig right"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "dig back",
+        "dig right"
+      ],
+      "held": [
+        "dig back",
+        "dig right"
+      ],
+      "id": "spatial-01-a-4",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "dig back",
+        "dig right"
+      ]
+    },
+    {
+      "ablated": [
+        "move right",
+        "move front"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "move right",
+        "move front"
+      ],
+      "held": [
+        "move right",
+        "move front"
+      ],
+      "id": "spatial-02-a-1",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "move right",
+        "move front"
+      ]
+    },
+    {
+      "ablated": [
+        "move right",
+        "move front"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "move right",
+        "move front"
+      ],
+      "held": [
+        "move right",
+        "move front"
+      ],
+      "id": "spatial-02-a-2",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "move front",
+        "move right"
+      ]
+    },
+    {
+      "ablated": [
+        "move left",
+        "move back"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "move left",
+        "move back"
+      ],
+      "held": [
+        "move left",
+        "move back"
+      ],
+      "id": "spatial-02-a-3",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "move back",
+        "move left"
+      ]
+    },
+    {
+      "ablated": [
+        "move left",
+        "move back"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "move left",
+        "move back"
+      ],
+      "held": [
+        "move left",
+        "move back"
+      ],
+      "id": "spatial-02-a-4",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "move left",
+        "move back"
+      ]
+    },
+    {
+      "ablated": [
+        "bricks above",
+        "bricks right"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "bricks above",
+        "bricks right"
+      ],
+      "held": [
+        "bricks above",
+        "bricks right"
+      ],
+      "id": "spatial-03-a-1",
+      "stream": [
+        "comma",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "bricks above",
+        "bricks right"
+      ]
+    },
+    {
+      "ablated": [
+        "bricks right",
+        "bricks above"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "bricks right",
+        "bricks above"
+      ],
+      "held": [
+        "bricks right",
+        "bricks above"
+      ],
+      "id": "spatial-03-a-2",
+      "stream": [
+        "comma",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "bricks above",
+        "bricks right"
+      ]
+    },
+    {
+      "ablated": [
+        "bricks right",
+        "bricks above"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "bricks right",
+        "bricks above"
+      ],
+      "held": [
+        "bricks right",
+        "bricks above"
+      ],
+      "id": "spatial-03-a-3",
+      "stream": [
+        "comma",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "bricks right",
+        "bricks above"
+      ]
+    },
+    {
+      "ablated": [
+        "bricks above",
+        "bricks right"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "bricks above",
+        "bricks right"
+      ],
+      "held": [
+        "bricks above",
+        "bricks right"
+      ],
+      "id": "spatial-03-a-4",
+      "stream": [
+        "comma",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "bricks right",
+        "bricks above"
+      ]
+    },
+    {
+      "ablated": [
+        "glass front",
+        "glass back"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "glass front",
+        "glass back"
+      ],
+      "held": [
+        "glass front",
+        "glass back"
+      ],
+      "id": "spatial-06-a-1",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.if",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "glass front",
+        "glass back"
+      ]
+    },
+    {
+      "ablated": [
+        "bricks back",
+        "bricks front"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "bricks back",
+        "bricks front"
+      ],
+      "held": [
+        "bricks back",
+        "bricks front"
+      ],
+      "id": "spatial-06-a-2",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.if",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "bricks front",
+        "bricks back"
+      ]
+    },
+    {
+      "ablated": [
+        "glass front",
+        "glass back"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "glass front",
+        "glass back"
+      ],
+      "held": [
+        "glass front",
+        "glass back"
+      ],
+      "id": "spatial-06-a-3",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.if",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "glass back",
+        "glass front"
+      ]
+    },
+    {
+      "ablated": [
+        "bricks back",
+        "bricks front"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "bricks back",
+        "bricks front"
+      ],
+      "held": [
+        "bricks back",
+        "bricks front"
+      ],
+      "id": "spatial-06-a-4",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.if",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "bricks back",
+        "bricks front"
+      ]
+    },
+    {
+      "ablated": [
+        "move left",
+        "move right"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "move left",
+        "move right"
+      ],
+      "held": [
+        "move left",
+        "move right"
+      ],
+      "id": "spatial-08-a-1",
+      "stream": [
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "move left",
+        "move right"
+      ]
+    },
+    {
+      "ablated": [
+        "move back",
+        "move front"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "move back",
+        "move front"
+      ],
+      "held": [
+        "move back",
+        "move front"
+      ],
+      "id": "spatial-08-a-2",
+      "stream": [
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "move front",
+        "move back"
+      ]
+    },
+    {
+      "ablated": [
+        "move left",
+        "move right"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "move left",
+        "move right"
+      ],
+      "held": [
+        "move left",
+        "move right"
+      ],
+      "id": "spatial-08-a-3",
+      "stream": [
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "move right",
+        "move left"
+      ]
+    },
+    {
+      "ablated": [
+        "move back",
+        "move front"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "move back",
+        "move front"
+      ],
+      "held": [
+        "move back",
+        "move front"
+      ],
+      "id": "spatial-08-a-4",
+      "stream": [
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "move back",
+        "move front"
+      ]
+    },
+    {
+      "ablated": [
+        "move back",
+        "move right"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "move back",
+        "move right"
+      ],
+      "held": [
+        "move back",
+        "move right"
+      ],
+      "id": "spatial-09-a-1",
+      "stream": [
+        "comma",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "move right",
+        "move back"
+      ]
+    },
+    {
+      "ablated": [
+        "move back",
+        "move right"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "move back",
+        "move right"
+      ],
+      "held": [
+        "move back",
+        "move right"
+      ],
+      "id": "spatial-09-a-2",
+      "stream": [
+        "comma",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "move back",
+        "move right"
+      ]
+    },
+    {
+      "ablated": [
+        "move front",
+        "move left"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "move front",
+        "move left"
+      ],
+      "held": [
+        "move front",
+        "move left"
+      ],
+      "id": "spatial-09-a-3",
+      "stream": [
+        "comma",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "move front",
+        "move left"
+      ]
+    },
+    {
+      "ablated": [
+        "move front",
+        "move left"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "move front",
+        "move left"
+      ],
+      "held": [
+        "move front",
+        "move left"
+      ],
+      "id": "spatial-09-a-4",
+      "stream": [
+        "comma",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "move left",
+        "move front"
+      ]
+    },
+    {
+      "ablated": [
+        "bricks left",
+        "glass front"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "bricks left",
+        "glass front"
+      ],
+      "held": [
+        "bricks left",
+        "glass front"
+      ],
+      "id": "spatial-10-a-1",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "bricks left",
+        "glass front"
+      ]
+    },
+    {
+      "ablated": [
+        "glass front",
+        "bricks left"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "glass front",
+        "bricks left"
+      ],
+      "held": [
+        "glass front",
+        "bricks left"
+      ],
+      "id": "spatial-10-a-2",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "bricks left",
+        "glass front"
+      ]
+    },
+    {
+      "ablated": [
+        "glass front",
+        "bricks left"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "glass front",
+        "bricks left"
+      ],
+      "held": [
+        "glass front",
+        "bricks left"
+      ],
+      "id": "spatial-10-a-3",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.if",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "glass front",
+        "bricks left"
+      ]
+    },
+    {
+      "ablated": [
+        "bricks left",
+        "glass front"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "bricks left",
+        "glass front"
+      ],
+      "held": [
+        "bricks left",
+        "glass front"
+      ],
+      "id": "spatial-10-a-4",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.if",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "glass front",
+        "bricks left"
+      ]
+    },
+    {
+      "ablated": [
+        "dig right",
+        "dig above"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "dig right",
+        "dig above"
+      ],
+      "held": [
+        "dig right",
+        "dig above"
+      ],
+      "id": "spatial-11-a-1",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "dig right",
+        "dig above"
+      ]
+    },
+    {
+      "ablated": [
+        "dig right",
+        "dig above"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "dig right",
+        "dig above"
+      ],
+      "held": [
+        "dig right",
+        "dig above"
+      ],
+      "id": "spatial-11-a-2",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "dig above",
+        "dig right"
+      ]
+    },
+    {
+      "ablated": [
+        "dig left",
+        "dig front"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "dig left",
+        "dig front"
+      ],
+      "held": [
+        "dig left",
+        "dig front"
+      ],
+      "id": "spatial-11-a-3",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "dig front",
+        "dig left"
+      ]
+    },
+    {
+      "ablated": [
+        "dig left",
+        "dig front"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "dig left",
+        "dig front"
+      ],
+      "held": [
+        "dig left",
+        "dig front"
+      ],
+      "id": "spatial-11-a-4",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "dig left",
+        "dig front"
+      ]
+    },
+    {
+      "ablated": [
+        "move right",
+        "move back"
+      ],
+      "after": true,
+      "before": false,
+      "expected": [
+        "move right",
+        "move back"
+      ],
+      "held": [
+        "move back",
+        "move right"
+      ],
+      "id": "spatial-12-a-1",
+      "stream": [
+        "comma",
+        "c.if",
+        "test",
+        "stop",
+        "action",
+        "c.if",
+        "c.no",
+        "stop",
+        "action",
+        "c.if",
+        "c.yes",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "move back",
+        "move right"
+      ]
+    },
+    {
+      "ablated": [
+        "move back",
+        "move right"
+      ],
+      "after": true,
+      "before": false,
+      "expected": [
+        "move back",
+        "move right"
+      ],
+      "held": [
+        "move right",
+        "move back"
+      ],
+      "id": "spatial-12-a-2",
+      "stream": [
+        "comma",
+        "c.if",
+        "test",
+        "stop",
+        "action",
+        "c.if",
+        "c.no",
+        "stop",
+        "action",
+        "c.if",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "move right",
+        "move back"
+      ]
+    },
+    {
+      "ablated": [
+        "move right",
+        "move back"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "move right",
+        "move back"
+      ],
+      "held": [
+        "move right",
+        "move back"
+      ],
+      "id": "spatial-12-a-3",
+      "stream": [
+        "comma",
+        "c.if",
+        "test",
+        "stop",
+        "action",
+        "c.if",
+        "c.yes",
+        "stop",
+        "action",
+        "c.if",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "move right",
+        "move back"
+      ]
+    },
+    {
+      "ablated": [
+        "move back",
+        "move right"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "move back",
+        "move right"
+      ],
+      "held": [
+        "move back",
+        "move right"
+      ],
+      "id": "spatial-12-a-4",
+      "stream": [
+        "comma",
+        "c.if",
+        "test",
+        "stop",
+        "action",
+        "c.if",
+        "c.yes",
+        "stop",
+        "action",
+        "c.if",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "move back",
+        "move right"
+      ]
+    },
+    {
+      "ablated": [
+        "bricks left",
+        "glass right"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "bricks left",
+        "glass right"
+      ],
+      "held": [
+        "bricks left",
+        "glass right"
+      ],
+      "id": "spatial-13-a-1",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "bricks left",
+        "glass right"
+      ]
+    },
+    {
+      "ablated": [
+        "glass above",
+        "glass left"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "glass above",
+        "glass left"
+      ],
+      "held": [
+        "glass above",
+        "glass left"
+      ],
+      "id": "spatial-13-a-2",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "glass left",
+        "glass above"
+      ]
+    },
+    {
+      "ablated": [
+        "bricks left",
+        "glass right"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "bricks left",
+        "glass right"
+      ],
+      "held": [
+        "bricks left",
+        "glass right"
+      ],
+      "id": "spatial-13-a-3",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "glass right",
+        "bricks left"
+      ]
+    },
+    {
+      "ablated": [
+        "glass above",
+        "glass left"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "glass above",
+        "glass left"
+      ],
+      "held": [
+        "glass above",
+        "glass left"
+      ],
+      "id": "spatial-13-a-4",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "glass above",
+        "glass left"
+      ]
+    },
+    {
+      "ablated": [
+        "dig front",
+        "dig left"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "dig front",
+        "dig left"
+      ],
+      "held": [
+        "dig front",
+        "dig left"
+      ],
+      "id": "spatial-14-a-1",
+      "stream": [
+        "comma",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "dig left",
+        "dig front"
+      ]
+    },
+    {
+      "ablated": [
+        "dig front",
+        "dig left"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "dig front",
+        "dig left"
+      ],
+      "held": [
+        "dig front",
+        "dig left"
+      ],
+      "id": "spatial-14-a-2",
+      "stream": [
+        "comma",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "dig front",
+        "dig left"
+      ]
+    },
+    {
+      "ablated": [
+        "dig left",
+        "dig front"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "dig left",
+        "dig front"
+      ],
+      "held": [
+        "dig left",
+        "dig front"
+      ],
+      "id": "spatial-14-a-3",
+      "stream": [
+        "comma",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "dig front",
+        "dig left"
+      ]
+    },
+    {
+      "ablated": [
+        "dig left",
+        "dig front"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "dig left",
+        "dig front"
+      ],
+      "held": [
+        "dig left",
+        "dig front"
+      ],
+      "id": "spatial-14-a-4",
+      "stream": [
+        "comma",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "dig left",
+        "dig front"
+      ]
+    },
+    {
+      "ablated": [
+        "move front",
+        "move back"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "move front",
+        "move back"
+      ],
+      "held": [
+        "move front",
+        "move back"
+      ],
+      "id": "spatial-15-a-1",
+      "stream": [
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "move front",
+        "move back"
+      ]
+    },
+    {
+      "ablated": [
+        "move right",
+        "move left"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "move right",
+        "move left"
+      ],
+      "held": [
+        "move right",
+        "move left"
+      ],
+      "id": "spatial-15-a-2",
+      "stream": [
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "move right",
+        "move left"
+      ]
+    },
+    {
+      "ablated": [
+        "move front",
+        "move back"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "move front",
+        "move back"
+      ],
+      "held": [
+        "move front",
+        "move back"
+      ],
+      "id": "spatial-15-a-3",
+      "stream": [
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "move back",
+        "move front"
+      ]
+    },
+    {
+      "ablated": [
+        "move right",
+        "move left"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "move right",
+        "move left"
+      ],
+      "held": [
+        "move right",
+        "move left"
+      ],
+      "id": "spatial-15-a-4",
+      "stream": [
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "move left",
+        "move right"
+      ]
+    },
+    {
+      "ablated": [
+        "glass right",
+        "bricks above"
+      ],
+      "after": true,
+      "before": false,
+      "expected": [
+        "glass right",
+        "bricks above"
+      ],
+      "held": [
+        "bricks above",
+        "glass right"
+      ],
+      "id": "spatial-17-a-1",
+      "stream": [
+        "comma",
+        "c.if",
+        "test",
+        "stop",
+        "action",
+        "c.if",
+        "c.yes",
+        "stop",
+        "action",
+        "c.if",
+        "c.no",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "glass right",
+        "bricks above"
+      ]
+    },
+    {
+      "ablated": [
+        "glass right",
+        "bricks above"
+      ],
+      "after": true,
+      "before": false,
+      "expected": [
+        "glass right",
+        "bricks above"
+      ],
+      "held": [
+        "bricks above",
+        "glass right"
+      ],
+      "id": "spatial-17-a-3",
+      "stream": [
+        "comma",
+        "c.if",
+        "test",
+        "stop",
+        "action",
+        "c.if",
+        "c.no",
+        "stop",
+        "action",
+        "c.if",
+        "c.yes",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "bricks above",
+        "glass right"
+      ]
+    },
+    {
+      "ablated": [
+        "dig below",
+        "dig front"
+      ],
+      "after": true,
+      "before": false,
+      "expected": [
+        "dig below",
+        "dig front"
+      ],
+      "held": [
+        "dig front",
+        "dig below"
+      ],
+      "id": "spatial-18-a-1",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "action",
+        "c.if",
+        "c.no",
+        "stop",
+        "action",
+        "c.if",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "dig front",
+        "dig below"
+      ]
+    },
+    {
+      "ablated": [
+        "dig below",
+        "dig front"
+      ],
+      "after": true,
+      "before": false,
+      "expected": [
+        "dig below",
+        "dig front"
+      ],
+      "held": [
+        "dig front",
+        "dig below"
+      ],
+      "id": "spatial-18-a-2",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "action",
+        "c.if",
+        "c.yes",
+        "stop",
+        "action",
+        "c.if",
+        "c.no",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "dig below",
+        "dig front"
+      ]
+    },
+    {
+      "ablated": [
+        "dig right",
+        "dig back"
+      ],
+      "after": true,
+      "before": false,
+      "expected": [
+        "dig right",
+        "dig back"
+      ],
+      "held": [
+        "dig back",
+        "dig right"
+      ],
+      "id": "spatial-18-a-3",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "action",
+        "c.if",
+        "c.no",
+        "stop",
+        "action",
+        "c.if",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "dig back",
+        "dig right"
+      ]
+    },
+    {
+      "ablated": [
+        "dig right",
+        "dig back"
+      ],
+      "after": true,
+      "before": false,
+      "expected": [
+        "dig right",
+        "dig back"
+      ],
+      "held": [
+        "dig back",
+        "dig right"
+      ],
+      "id": "spatial-18-a-4",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "action",
+        "c.if",
+        "stop",
+        "action",
+        "c.if",
+        "c.no",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "dig right",
+        "dig back"
+      ]
+    },
+    {
+      "ablated": [
+        "move front",
+        "move back"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "move front",
+        "move back"
+      ],
+      "held": [
+        "move front",
+        "move back"
+      ],
+      "id": "spatial-19-a-1",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "move front",
+        "move back"
+      ]
+    },
+    {
+      "ablated": [
+        "move front",
+        "move back"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "move front",
+        "move back"
+      ],
+      "held": [
+        "move front",
+        "move back"
+      ],
+      "id": "spatial-19-a-2",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "move back",
+        "move front"
+      ]
+    },
+    {
+      "ablated": [
+        "move back",
+        "move front"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "move back",
+        "move front"
+      ],
+      "held": [
+        "move back",
+        "move front"
+      ],
+      "id": "spatial-19-a-3",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "move front",
+        "move back"
+      ]
+    },
+    {
+      "ablated": [
+        "move back",
+        "move front"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "move back",
+        "move front"
+      ],
+      "held": [
+        "move back",
+        "move front"
+      ],
+      "id": "spatial-19-a-4",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "move back",
+        "move front"
+      ]
+    },
+    {
+      "ablated": [
+        "bricks above",
+        "bricks left"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "bricks above",
+        "bricks left"
+      ],
+      "held": [
+        "bricks above",
+        "bricks left"
+      ],
+      "id": "spatial-20-a-1",
+      "stream": [
+        "comma",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "bricks left",
+        "bricks above"
+      ]
+    },
+    {
+      "ablated": [
+        "bricks front",
+        "glass above"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "bricks front",
+        "glass above"
+      ],
+      "held": [
+        "bricks front",
+        "glass above"
+      ],
+      "id": "spatial-20-a-2",
+      "stream": [
+        "comma",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "bricks front",
+        "glass above"
+      ]
+    },
+    {
+      "ablated": [
+        "bricks above",
+        "bricks left"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "bricks above",
+        "bricks left"
+      ],
+      "held": [
+        "bricks above",
+        "bricks left"
+      ],
+      "id": "spatial-20-a-3",
+      "stream": [
+        "comma",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "bricks above",
+        "bricks left"
+      ]
+    },
+    {
+      "ablated": [
+        "bricks front",
+        "glass above"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "bricks front",
+        "glass above"
+      ],
+      "held": [
+        "bricks front",
+        "glass above"
+      ],
+      "id": "spatial-20-a-4",
+      "stream": [
+        "comma",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "glass above",
+        "bricks front"
+      ]
+    },
+    {
+      "ablated": [
+        "dig right",
+        "dig below"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "dig right",
+        "dig below"
+      ],
+      "held": [
+        "dig right",
+        "dig below"
+      ],
+      "id": "spatial-21-a-1",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "dig right",
+        "dig below"
+      ]
+    },
+    {
+      "ablated": [
+        "dig right",
+        "dig below"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "dig right",
+        "dig below"
+      ],
+      "held": [
+        "dig right",
+        "dig below"
+      ],
+      "id": "spatial-21-a-2",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.if",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "dig below",
+        "dig right"
+      ]
+    },
+    {
+      "ablated": [
+        "dig below",
+        "dig right"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "dig below",
+        "dig right"
+      ],
+      "held": [
+        "dig below",
+        "dig right"
+      ],
+      "id": "spatial-21-a-3",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "dig right",
+        "dig below"
+      ]
+    },
+    {
+      "ablated": [
+        "dig below",
+        "dig right"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "dig below",
+        "dig right"
+      ],
+      "held": [
+        "dig below",
+        "dig right"
+      ],
+      "id": "spatial-21-a-4",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.if",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "dig below",
+        "dig right"
+      ]
+    },
+    {
+      "ablated": [
+        "move left",
+        "move right"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "move left",
+        "move right"
+      ],
+      "held": [
+        "move left",
+        "move right"
+      ],
+      "id": "spatial-22-a-1",
+      "stream": [
+        "comma",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "move left",
+        "move right"
+      ]
+    },
+    {
+      "ablated": [
+        "move front",
+        "move back"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "move front",
+        "move back"
+      ],
+      "held": [
+        "move front",
+        "move back"
+      ],
+      "id": "spatial-22-a-2",
+      "stream": [
+        "comma",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "move front",
+        "move back"
+      ]
+    },
+    {
+      "ablated": [
+        "move front",
+        "move back"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "move front",
+        "move back"
+      ],
+      "held": [
+        "move front",
+        "move back"
+      ],
+      "id": "spatial-22-a-3",
+      "stream": [
+        "comma",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "move back",
+        "move front"
+      ]
+    },
+    {
+      "ablated": [
+        "move left",
+        "move right"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "move left",
+        "move right"
+      ],
+      "held": [
+        "move left",
+        "move right"
+      ],
+      "id": "spatial-22-a-4",
+      "stream": [
+        "comma",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "move right",
+        "move left"
+      ]
+    },
+    {
+      "ablated": [
+        "dig right",
+        "dig below"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "dig right",
+        "dig below"
+      ],
+      "held": [
+        "dig right",
+        "dig below"
+      ],
+      "id": "spatial-24-a-1",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "dig right",
+        "dig below"
+      ]
+    },
+    {
+      "ablated": [
+        "dig above",
+        "dig left"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "dig above",
+        "dig left"
+      ],
+      "held": [
+        "dig above",
+        "dig left"
+      ],
+      "id": "spatial-24-a-2",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "dig above",
+        "dig left"
+      ]
+    },
+    {
+      "ablated": [
+        "dig above",
+        "dig left"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "dig above",
+        "dig left"
+      ],
+      "held": [
+        "dig above",
+        "dig left"
+      ],
+      "id": "spatial-24-a-3",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "dig left",
+        "dig above"
+      ]
+    },
+    {
+      "ablated": [
+        "dig right",
+        "dig below"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "dig right",
+        "dig below"
+      ],
+      "held": [
+        "dig right",
+        "dig below"
+      ],
+      "id": "spatial-24-a-4",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "dig below",
+        "dig right"
+      ]
+    },
+    {
+      "ablated": [
+        "bricks below",
+        "bricks left"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "bricks below",
+        "bricks left"
+      ],
+      "held": [
+        "bricks below",
+        "bricks left"
+      ],
+      "id": "spatial-27-a-1",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "bricks left",
+        "bricks below"
+      ]
+    },
+    {
+      "ablated": [
+        "glass right",
+        "bricks back"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "glass right",
+        "bricks back"
+      ],
+      "held": [
+        "glass right",
+        "bricks back"
+      ],
+      "id": "spatial-27-a-2",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "glass right",
+        "bricks back"
+      ]
+    },
+    {
+      "ablated": [
+        "bricks below",
+        "bricks left"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "bricks below",
+        "bricks left"
+      ],
+      "held": [
+        "bricks below",
+        "bricks left"
+      ],
+      "id": "spatial-27-a-3",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "bricks below",
+        "bricks left"
+      ]
+    },
+    {
+      "ablated": [
+        "glass right",
+        "bricks back"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "glass right",
+        "bricks back"
+      ],
+      "held": [
+        "glass right",
+        "bricks back"
+      ],
+      "id": "spatial-27-a-4",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "bricks back",
+        "glass right"
+      ]
+    },
+    {
+      "ablated": [
+        "dig left",
+        "dig right"
+      ],
+      "after": true,
+      "before": false,
+      "expected": [
+        "dig left",
+        "dig right"
+      ],
+      "held": [
+        "dig right",
+        "dig left"
+      ],
+      "id": "spatial-28-a-1",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "action",
+        "c.if",
+        "stop",
+        "action",
+        "c.if",
+        "c.no",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "dig left",
+        "dig right"
+      ]
+    },
+    {
+      "ablated": [
+        "dig right",
+        "dig left"
+      ],
+      "after": true,
+      "before": false,
+      "expected": [
+        "dig right",
+        "dig left"
+      ],
+      "held": [
+        "dig left",
+        "dig right"
+      ],
+      "id": "spatial-28-a-2",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "action",
+        "c.if",
+        "c.yes",
+        "stop",
+        "action",
+        "c.if",
+        "c.no",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "dig right",
+        "dig left"
+      ]
+    },
+    {
+      "ablated": [
+        "dig right",
+        "dig left"
+      ],
+      "after": true,
+      "before": false,
+      "expected": [
+        "dig right",
+        "dig left"
+      ],
+      "held": [
+        "dig left",
+        "dig right"
+      ],
+      "id": "spatial-28-a-3",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "action",
+        "c.if",
+        "c.no",
+        "stop",
+        "action",
+        "c.if",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "dig left",
+        "dig right"
+      ]
+    },
+    {
+      "ablated": [
+        "dig left",
+        "dig right"
+      ],
+      "after": true,
+      "before": false,
+      "expected": [
+        "dig left",
+        "dig right"
+      ],
+      "held": [
+        "dig right",
+        "dig left"
+      ],
+      "id": "spatial-28-a-4",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "action",
+        "c.if",
+        "c.no",
+        "stop",
+        "action",
+        "c.if",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "dig right",
+        "dig left"
+      ]
+    },
+    {
+      "ablated": [
+        "glass front",
+        "bricks front"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "glass front",
+        "bricks front"
+      ],
+      "held": [
+        "glass front",
+        "bricks front"
+      ],
+      "id": "spatial-30-a-1",
+      "stream": [
+        "comma",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "glass front",
+        "bricks front"
+      ]
+    },
+    {
+      "ablated": [
+        "bricks front",
+        "glass front"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "bricks front",
+        "glass front"
+      ],
+      "held": [
+        "bricks front",
+        "glass front"
+      ],
+      "id": "spatial-30-a-2",
+      "stream": [
+        "comma",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "glass front",
+        "bricks front"
+      ]
+    },
+    {
+      "ablated": [
+        "bricks front",
+        "glass front"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "bricks front",
+        "glass front"
+      ],
+      "held": [
+        "bricks front",
+        "glass front"
+      ],
+      "id": "spatial-30-a-3",
+      "stream": [
+        "comma",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "bricks front",
+        "glass front"
+      ]
+    },
+    {
+      "ablated": [
+        "glass front",
+        "bricks front"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "glass front",
+        "bricks front"
+      ],
+      "held": [
+        "glass front",
+        "bricks front"
+      ],
+      "id": "spatial-30-a-4",
+      "stream": [
+        "comma",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "bricks front",
+        "glass front"
+      ]
+    },
+    {
+      "ablated": [
+        "move back",
+        "move left"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "move back",
+        "move left"
+      ],
+      "held": [
+        "move back",
+        "move left"
+      ],
+      "id": "spatial-32-a-1",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "move back",
+        "move left"
+      ]
+    },
+    {
+      "ablated": [
+        "move back",
+        "move left"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "move back",
+        "move left"
+      ],
+      "held": [
+        "move back",
+        "move left"
+      ],
+      "id": "spatial-32-a-2",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "move left",
+        "move back"
+      ]
+    },
+    {
+      "ablated": [
+        "move left",
+        "move back"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "move left",
+        "move back"
+      ],
+      "held": [
+        "move left",
+        "move back"
+      ],
+      "id": "spatial-32-a-3",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "move left",
+        "move back"
+      ]
+    },
+    {
+      "ablated": [
+        "move left",
+        "move back"
+      ],
+      "after": true,
+      "before": true,
+      "expected": [
+        "move left",
+        "move back"
+      ],
+      "held": [
+        "move left",
+        "move back"
+      ],
+      "id": "spatial-32-a-4",
+      "stream": [
+        "stop",
+        "test",
+        "stop",
+        "c.no",
+        "comma",
+        "action",
+        "stop",
+        "c.yes",
+        "comma",
+        "action",
+        "stop",
+        "stop"
+      ],
+      "surface": [
+        "move back",
+        "move left"
+      ]
+    }
+  ],
+  "v10_train": {
+    "after_action": 0,
+    "after_action_with_if": 0,
+    "valid": 29730
+  },
+  "v9_train": {
+    "after_action": 6596,
+    "after_action_with_if": 0,
+    "valid": 21910
+  }
+}

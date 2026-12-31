@@ -1,0 +1,1 @@
+If the count of gold blocks in the middle column of the closest row is greater than zero, mine the ore directly ahead. Otherwise dig the ore above. Leave all other blocks alone.

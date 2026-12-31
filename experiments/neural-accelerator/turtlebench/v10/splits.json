@@ -1,0 +1,83 @@
+{
+  "blind": {
+    "episodes": 96,
+    "overlaps": {
+      "dev_geometry": 0,
+      "dev_prompts": 0,
+      "dev_vectors": 0,
+      "training_prompts": 0
+    },
+    "unique_prompts": 48
+  },
+  "contrast": {
+    "episodes": 480,
+    "overlaps": {
+      "dev_geometry": 0,
+      "dev_prompts": 0,
+      "dev_vectors": 0,
+      "training_prompts": 0
+    },
+    "unique_prompts": 480
+  },
+  "order": {
+    "episodes": 256,
+    "overlaps": {
+      "dev_geometry": 0,
+      "dev_prompts": 0,
+      "dev_vectors": 0,
+      "training_prompts": 0
+    },
+    "unique_prompts": 128
+  },
+  "original": {
+    "episodes": 319,
+    "overlaps": {
+      "dev_geometry": 0,
+      "dev_prompts": 0,
+      "dev_vectors": 0,
+      "training_prompts": 0
+    },
+    "unique_prompts": 88
+  },
+  "rules": {
+    "episodes": 160,
+    "overlaps": {
+      "dev_geometry": 0,
+      "dev_prompts": 0,
+      "dev_vectors": 0,
+      "training_prompts": 0
+    },
+    "unique_prompts": 160
+  },
+  "sealed": {
+    "episodes": 120,
+    "overlaps": {
+      "dev_geometry": 0,
+      "dev_prompts": 0,
+      "dev_vectors": 0,
+      "training_prompts": 0
+    },
+    "unique_prompts": 120
+  },
+  "spatial": {
+    "episodes": 256,
+    "overlaps": {
+      "dev_geometry": 0,
+      "dev_panels": 0,
+      "dev_prompts": 0,
+      "dev_vectors": 0,
+      "training_prompts": 0
+    },
+    "unique_prompts": 128
+  },
+  "transfer": {
+    "episodes": 128,
+    "overlaps": {
+      "dev_geometry": 0,
+      "dev_prompts": 0,
+      "dev_vectors": 0,
+      "training_prompts": 0
+    },
+    "unique_prompts": 64
+  }
+}

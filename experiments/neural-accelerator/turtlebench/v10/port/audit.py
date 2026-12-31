@@ -1,0 +1,186 @@
+"""Verify all five standalone GameTests. Keep valid failures alongside passes."""
+import argparse
+import json
+import math
+from pathlib import Path
+import re
+import shutil
+from tempfile import TemporaryDirectory
+from xml.etree import ElementTree
+
+from ...world import ACTIONS
+from ...unified_port.check import bare
+from ...v8.port import pair
+from ...v8.port.audit import HISTORICAL, coords, lines, save, verify_trace
+from ...lab.port.audit import check_commands, snapshot
+from ...v8.spatial import JOBS
+from ..policy import Policy
+from .export import (
+    CAPACITY, CASES, FREEZE, HERE, ROOT, WEIGHTS, digest, files, manifest, read, specification,
+)
+
+EVIDENCE = HERE / "evidence"
+
+
+def check_install(folder, count, fixture):
+    reference = pair.HERE / ("paired/" + str(count) if count else "evidence")
+    if count:
+        assert (reference/"Onboard.java").read_text() == pair.source()
+    build = read(folder/"build.json")
+    assert build == read(reference/"build.json")
+    assert build["startup.lua"] == digest(pair.HERE/"startup.lua")
+    assert build["trial.jar"] == digest(reference/"trial.jar")
+    assert build["neural.jar"] == digest(ROOT/"turtlebench/speed/mods/neural.jar")
+    assert read(folder/"fixture.json") == fixture
+    assert snapshot(folder/"before.json") == snapshot(reference/"before.json")
+    payload = dict(files())
+    payload["goal.txt"] = fixture["goal"].encode()
+    contents = manifest(payload.items())
+    assert read(folder/"payload.json") == contents == read(folder/"disk_after.json")
+    dirs = {p for row in contents for p in Path(row["path"]).parents if p != Path(".")}
+    charged = sum(max(500, row["bytes"]) for row in contents) + 500*len(dirs)
+    assert "level-seed=20260101" in (folder/"server.properties").read_text().splitlines()
+    return charged
+
+
+def replay(model, goal, steps):
+    model.reset()
+    errors, matches, slots = [], 0, []
+    for s in steps:
+        logits = model.logits([(goal,bare(s["obs"]))])[0].tolist()
+        commit = s["commit"]
+        assert commit["route"] == model.details["route"]
+        assert commit.get("job") == model.job and commit.get("branch") == model.details["branch"]
+        assert commit.get("method", "v8") == model.details["method"]
+        if model.details["method"] in ("slots", "spatial"):
+            assert commit["values"] == list(model.details["values"])
+            program = model.details["program"]
+            assert all(commit[k] == program[k] for k in ("true_job", "false_job"))
+            if model.details["method"] == "spatial":
+                assert commit["relation"] == program["relation"]
+                assert commit["operands"] == program["operands"]
+                assert commit["counts"] == model.details["counts"]
+            for a, b in zip(commit["slot_logits"], program["slot_logits"], strict=True):
+                slots.extend(abs(x-y) for x,y in zip(a,b,strict=True))
+        matches += ACTIONS[logits.index(max(logits))] == s["action"]
+        errors.append(max(abs(a-b) for a,b in zip(logits,s["logits"],strict=True)))
+    # The general route binds the in-game TACT embedding, not Python's embedding.
+    if model.job is not None:
+        assert max(errors) < .001 and matches == len(steps)
+    assert max(slots, default=0) < .001
+    return dict(argmax_matches=matches, max_logit_error=max(errors), max_slot_error=max(slots, default=None))
+
+
+def audit(folder, case, model):
+    count = int(case[-1]) if case != "fuel" else None
+    fixture = specification(case)
+    charged = check_install(folder,count,fixture)
+    trace = lines(folder/"onboard.jsonl")
+    mount, loaded, bound = trace[:3]
+    assert [r["event"] for r in trace[:3]] == ["mount","loaded","bound"]
+    assert mount["capacity"] == CAPACITY and mount["free"] == CAPACITY-charged > 0
+    assert mount["drive"] == "left"
+    assert set(mount["peripherals"]["right"]["types"]) == {"tree_sensor","neural_accelerator"}
+    assert loaded["head"] == "V8" and loaded["goal"] == fixture["goal"] and loaded["actions"] == ACTIONS
+    assert len(loaded["input_ids"]) == bound["tokens"]
+    assert loaded["input_ids"] == list(model.parent.engine.tokenizer.request(loaded["goal"]))[:256]
+    steps, calls, finish = trace[3:-1:2], trace[4:-1:2], trace[-1]
+    start, end = (snapshot(folder/f"{tag}.json") for tag in ("before","after"))
+    stopped = check_commands(folder,steps,calls,finish,start,end)
+    parity = replay(model,loaded["goal"],steps)
+    if count:
+        if case.startswith("pair"):
+            assert loaded["input_ids"] == lines(pair.HERE/f"paired/{count}/onboard.jsonl")[1]["input_ids"]
+        assert sum(b[3]=="minecraft:gold_block" for b in steps[0]["obs"]["blocks"]) == count
+        target = "dig front" if count>2 else "dig above"
+        remove = [0,0,-1] if count>2 else [0,1,0]
+        expected = start | dict(inventory=[dict(slot=1,name="minecraft:raw_iron",count=1)],
+                                blocks=[b for b in start["blocks"] if coords(b)!=remove])
+    else:
+        target = "fuel return"
+        expected = snapshot(HISTORICAL/"after.json")
+        assert loaded["input_ids"] == lines(HISTORICAL/"onboard.jsonl")[1]["input_ids"]
+    passed = stopped and end == expected
+    if passed and not count:
+        verify_trace(folder,fixture,steps,calls)
+    test, = ElementTree.parse(folder/"gametest.xml").findall(".//testcase")
+    assert test.get("name") == "onboard.trial" and (not list(test)) == passed
+    assert f"ONBOARD VERIFIED={str(passed).lower()}" in (folder/"server.log").read_text()
+    assert (int((folder/"exit.txt").read_text()) == 0) == passed
+    return dict(case=case, goal=loaded["goal"], passed=passed, reason=finish.get("reason"),
+                target=target, selected=JOBS[model.job] if model.job is not None else None,
+                commit=steps[0]["commit"], decisions=len(steps), commands=len(calls),
+                actions=[s["action"] for s in steps], replay=parity,
+                off_dock_decisions=sum(not s["mounted"] for s in steps),
+                final={k:end[k] for k in ("pos","fuel","facing","inventory")},
+                capacity=mount["capacity"], free=mount["free"], charged=charged,
+                internal_capacity=mount["internal_capacity"], tokens=bound["tokens"],
+                timing=dict(elapsed_ms=finish["ms"], active_ms=finish.get("active_ms"),
+                            bind_ms=bound["bind_ms"], startup_through_bind_ms=bound["ms"],
+                            sensing_ms=sum(s["sensing_ms"] for s in steps),
+                            inference_ms=sum(s["inference_ms"] for s in steps),
+                            command_ms=sum(c["duration_ms"] for c in calls)))
+
+
+def collect(name, folder):
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]{0,62}",name):
+        raise ValueError("Invalid GameTest run name")
+    base = ROOT/"deps"/("v10-onboard-"+name)
+    assert (base/"case.txt").read_text().strip() == folder.name
+    cc = base/"world/computercraft"
+    turtle, disk = cc/"computer/42", cc/"disk/42"
+    assert digest(turtle/"startup.lua") == digest(base/"startup.lua")
+    assert (turtle/"done").exists() != (turtle/"failed").exists()
+    folder.mkdir()
+    for path in ("fixture.json","payload.json","before.json","after.json","sensors.jsonl",
+                 "state.tsv","server.log","gametest.xml","server.properties","exit.txt"):
+        shutil.copyfile(base/path,folder/path)
+    shutil.copyfile(turtle/"onboard.jsonl",folder/"onboard.jsonl")
+    mods = list((base/"mods").glob("*.jar"))
+    save(folder/"build.json",{f.name:digest(f) for f in [*mods,base/"startup.lua"]})
+    save(folder/"disk_after.json",manifest((p.relative_to(disk).as_posix(),p.read_bytes())
+                                           for p in disk.rglob("*") if p.is_file()))
+
+
+def report(folder):
+    model = Policy()
+    cases = [audit(folder / case, case, model) for case in CASES]
+    for a, b in ((1, 2), (3, 4)):
+        assert cases[a]["goal"] == cases[b]["goal"]
+        assert cases[a]["commit"].get("slot_logits") == cases[b]["commit"].get("slot_logits")
+    return dict(checkpoint_sha256=digest(WEIGHTS), freeze_sha256=digest(FREEZE),
+                note="Standalone CC GameTests, excluded from Harbor. The V8 head label is a "
+                     "constant in the reused startup.lua. Disk hashes identify the V10 policy.",
+                cases=cases)
+
+
+if __name__ == "__main__":
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--collect", nargs=len(CASES), metavar=tuple(c.upper() for c in CASES))
+    p.add_argument("--folder",type=Path,default=EVIDENCE)
+    args = p.parse_args()
+    if not __debug__:
+        raise RuntimeError("Keep assertions enabled")
+    if args.collect:
+        if args.folder.exists():
+            raise FileExistsError(args.folder)
+        with TemporaryDirectory(dir=args.folder.parent) as tmp:
+            stage = Path(tmp)/"evidence"
+            stage.mkdir()
+            for name, case in zip(args.collect,CASES,strict=True):
+                collect(name,stage/case)
+            data = report(stage)
+            save(stage/"summary.json",data)
+            stage.rename(args.folder)
+    else:
+        data = report(args.folder)
+        expected = read(args.folder/"summary.json")
+        # CPU kernels can change replay scores in the last few digits.
+        for actual, saved in zip(data["cases"],expected["cases"],strict=True):
+            for key in ("max_logit_error", "max_slot_error"):
+                measured, archived = actual["replay"][key], saved["replay"][key]
+                if measured is not None:
+                    assert math.isclose(measured, archived, abs_tol=.001)
+                    saved["replay"][key] = measured
+        assert expected == data
+    print(json.dumps(data,indent=2))
