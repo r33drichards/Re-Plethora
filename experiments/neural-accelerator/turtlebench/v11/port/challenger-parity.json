@@ -1,0 +1,50 @@
+{
+  "actions_matched": 160,
+  "arithmetic": 20,
+  "bound_decisions": {
+    "grammar_opening": 16,
+    "onboard_opening": 2,
+    "order_opening": 8,
+    "spatial_opening": 24,
+    "v10_development": 36
+  },
+  "checkpoint_sha256": "c7d4955236b4a8c8e500940648b7d0257fbfaa79bb4383b95ac6191d107cd04e",
+  "comparisons": {
+    "eq": 12,
+    "gt": 82
+  },
+  "compound": 8,
+  "decisions": {
+    "conditional": 136,
+    "direct": 4,
+    "general": 20
+  },
+  "episodes": {
+    "archived": 4,
+    "development": 4,
+    "grammar_opening": 32,
+    "onboard_opening": 4,
+    "order_opening": 32,
+    "spatial_opening": 32,
+    "v10_development": 16,
+    "v8live": 4
+  },
+  "max_branch_error": 3.280153014761922e-07,
+  "max_confidence_error": 1.621609844182359e-07,
+  "max_logit_error": 9.139179688588683e-06,
+  "max_slot_error": 1.0497921190122383e-06,
+  "method": "Cobalt and PyTorch use identical observations and pooled Python TACT vectors. Routes, methods, both slots, predicate arguments, jobs, branches, spatial operators, signed terms, counts and actions must agree. Probabilities, action and slot logits use absolute tolerance 0.001. Openings include the first layout pair in every Grammar, Spatial and Order group. Offline reader layers reuse a matrix product only for a bit-identical input. First hits are checked against fresh computations. GameTests run uncached.",
+  "methods": {
+    "bound": 86,
+    "slots": 10,
+    "spatial": 8,
+    "v8": 56
+  },
+  "spatial_decisions": {
+    "grammar_opening": 16,
+    "onboard_opening": 2,
+    "order_opening": 8,
+    "spatial_opening": 32,
+    "v10_development": 36
+  }
+}

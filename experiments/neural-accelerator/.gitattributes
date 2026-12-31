@@ -51,3 +51,9 @@ turtlebench/v10/results/** linguist-generated
 turtlebench/v10/port/evidence/** linguist-generated
 turtlebench/v10/sealed/benchmark.json linguist-generated
 turtlebench/v10/*.json linguist-generated
+turtlebench/v11/*.html linguist-generated
+turtlebench/v11/results/** linguist-generated
+turtlebench/v11/port/evidence/** linguist-generated
+turtlebench/v11/port/challenger-evidence/** linguist-generated
+turtlebench/v11/sealed/benchmark.json linguist-generated
+turtlebench/v11/*.json linguist-generated

@@ -28,10 +28,10 @@ def main():
         project['neural-accelerator/'+str(f.relative_to(ROOT))]=f
     for file,expected in json.loads((TB/'engine-check.json').read_text())['sha256'].items():
         assert sha256((ROOT/file).read_bytes()).hexdigest()==expected,file
-    project['neural-accelerator/START-HERE.md']=b'# TurtleBench\n\nOpen [the review notebook](index.html), [inspect V10 spatial reasoning](turtlebench/v10/index.html), [inspect V9 on both clause orders](turtlebench/v9/index.html), [inspect the TurtleLab experiments](turtlebench/lab/index.html), [compare V8 with V6 and V7 on five suites](turtlebench/v8/index.html), [compare V6 and V7 on unseen rules](turtlebench/v7/index.html), [compare V6 in Minecraft](turtlebench/v6/index.html), [explore the paper references](turtlebench/v6/citations.html), [review V5](turtlebench/v5/index.html), [explore four goals per site](turtlebench/contrast/index.html), [compare the three checkpoints in Minecraft](turtlebench/generalization/full/index.html), [inspect the held-out curves](turtlebench/generalization/index.html), read [the held-out study](turtlebench/generalization/README.md) or read the [V4 Minecraft report](turtlebench/UNIFIED.md) or [explore V4 decisions](turtlebench/unified_review/index.html). For historical comparisons, open [the interactive run explorer](turtlebench/results/view.html) or read the [results](turtlebench/REPORT.md). The [setup guide](turtlebench/README.md) covers training, Harbor and real Minecraft. Earlier mangrove experiments are documented separately in the project root.\n'
+    project['neural-accelerator/START-HERE.md']=b'# TurtleBench\n\nOpen [the review notebook](index.html), [compare V11 through V16](turtlebench/v11/index.html), [inspect V10 spatial reasoning](turtlebench/v10/index.html), [inspect V9 on both clause orders](turtlebench/v9/index.html), [inspect the TurtleLab experiments](turtlebench/lab/index.html), [compare V8 with V6 and V7 on five suites](turtlebench/v8/index.html), [compare V6 and V7 on unseen rules](turtlebench/v7/index.html), [compare V6 in Minecraft](turtlebench/v6/index.html), [explore the paper references](turtlebench/v6/citations.html), [review V5](turtlebench/v5/index.html), [explore four goals per site](turtlebench/contrast/index.html), [compare the three checkpoints in Minecraft](turtlebench/generalization/full/index.html), [inspect the held-out curves](turtlebench/generalization/index.html), read [the held-out study](turtlebench/generalization/README.md) or read the [V4 Minecraft report](turtlebench/UNIFIED.md) or [explore V4 decisions](turtlebench/unified_review/index.html). For historical comparisons, open [the interactive run explorer](turtlebench/results/view.html) or read the [results](turtlebench/REPORT.md). The [setup guide](turtlebench/README.md) covers training, Harbor and real Minecraft. Earlier mangrove experiments are documented separately in the project root.\n'
     checksums=write(OUTPUT/'TACT-TurtleBench.zip',project)
     review={f.removeprefix('neural-accelerator/'):v for f,v in project.items() if f.endswith('.html')}
-    assert len(review) == 22 and 'index.html' in review
+    assert len(review) == 23 and 'index.html' in review
     checksums+=write(OUTPUT/'TACT-Review.zip',review)
     disk={f'model/{p.name}':p for p in (ROOT/'floppy/model').iterdir() if p.is_file()}
     folder=TB/'portable'
@@ -69,6 +69,12 @@ def main():
     assert charged(current) < CAPACITY
     assert manifest(current.items()) == json.loads((TB/'v10/port/evidence/fuel/payload.json').read_text())
     checksums+=write(OUTPUT/'TurtleBench-V10-floppy.zip',current)
+    from turtlebench.v11.port.export import files as v11_files, verify_disk
+    from turtlebench.v11.jobs import CHALLENGER
+    for flag, model in ((False,'v11'),(True,CHALLENGER)):
+        current = dict(v11_files(challenger=flag))
+        verify_disk(current,challenger=flag)
+        checksums+=write(OUTPUT/f'TurtleBench-{model.upper()}-floppy.zip',current)
     (OUTPUT/'TACT-TurtleBench-SHA256.txt').write_text(checksums)
     print(checksums,end='')
 if __name__=='__main__':main()

@@ -1,0 +1,1625 @@
+{
+  "suites": {
+    "grammar": {
+      "v11": {
+        "full": {
+          "changes": [],
+          "complete": 28,
+          "correct": 160,
+          "native": 120
+        },
+        "old_slot_head": {
+          "changes": [
+            {
+              "full": "bricks above",
+              "id": "grammar-06-a-1",
+              "variant": "glass left"
+            },
+            {
+              "full": "glass back",
+              "id": "grammar-06-a-2",
+              "variant": "glass below"
+            },
+            {
+              "full": "glass back",
+              "id": "grammar-06-a-3",
+              "variant": "glass below"
+            },
+            {
+              "full": "bricks above",
+              "id": "grammar-06-a-4",
+              "variant": "glass left"
+            },
+            {
+              "full": "glass left",
+              "id": "grammar-06-b-1",
+              "variant": "bricks above"
+            },
+            {
+              "full": "glass below",
+              "id": "grammar-06-b-2",
+              "variant": "glass back"
+            },
+            {
+              "full": "glass below",
+              "id": "grammar-06-b-3",
+              "variant": "glass back"
+            },
+            {
+              "full": "glass left",
+              "id": "grammar-06-b-4",
+              "variant": "bricks above"
+            },
+            {
+              "full": "move front",
+              "id": "grammar-12-a-1",
+              "variant": "move right"
+            },
+            {
+              "full": "move right",
+              "id": "grammar-12-a-2",
+              "variant": "move front"
+            },
+            {
+              "full": "move front",
+              "id": "grammar-12-a-3",
+              "variant": "move right"
+            },
+            {
+              "full": "move right",
+              "id": "grammar-12-a-4",
+              "variant": "move front"
+            },
+            {
+              "full": "move right",
+              "id": "grammar-12-b-1",
+              "variant": "move front"
+            },
+            {
+              "full": "move front",
+              "id": "grammar-12-b-2",
+              "variant": "move right"
+            },
+            {
+              "full": "move right",
+              "id": "grammar-12-b-3",
+              "variant": "move front"
+            },
+            {
+              "full": "move front",
+              "id": "grammar-12-b-4",
+              "variant": "move right"
+            },
+            {
+              "full": "move left",
+              "id": "grammar-22-a-1",
+              "variant": "move front"
+            },
+            {
+              "full": "move left",
+              "id": "grammar-22-a-2",
+              "variant": "move front"
+            },
+            {
+              "full": "move back",
+              "id": "grammar-22-a-3",
+              "variant": "move right"
+            },
+            {
+              "full": "move back",
+              "id": "grammar-22-a-4",
+              "variant": "move right"
+            },
+            {
+              "full": "move front",
+              "id": "grammar-22-b-1",
+              "variant": "move left"
+            },
+            {
+              "full": "move front",
+              "id": "grammar-22-b-2",
+              "variant": "move left"
+            },
+            {
+              "full": "move right",
+              "id": "grammar-22-b-3",
+              "variant": "move back"
+            },
+            {
+              "full": "move right",
+              "id": "grammar-22-b-4",
+              "variant": "move back"
+            }
+          ],
+          "complete": 22,
+          "correct": 136,
+          "native": 120
+        },
+        "without_role_repair": {
+          "changes": [
+            {
+              "full": "dig right",
+              "id": "grammar-14-a-1",
+              "variant": "dig left"
+            },
+            {
+              "full": "dig left",
+              "id": "grammar-14-a-2",
+              "variant": "dig right"
+            },
+            {
+              "full": "bricks back",
+              "id": "grammar-20-b-1",
+              "variant": "glass right"
+            },
+            {
+              "full": "glass below",
+              "id": "grammar-20-b-2",
+              "variant": "bricks left"
+            },
+            {
+              "full": "bricks back",
+              "id": "grammar-20-b-3",
+              "variant": "glass right"
+            },
+            {
+              "full": "glass below",
+              "id": "grammar-20-b-4",
+              "variant": "bricks left"
+            }
+          ],
+          "complete": 24,
+          "correct": 154,
+          "native": 104
+        },
+        "without_scope_repair": {
+          "changes": [
+            {
+              "full": "dig right",
+              "id": "grammar-14-a-1",
+              "variant": "dig left"
+            },
+            {
+              "full": "dig left",
+              "id": "grammar-14-a-2",
+              "variant": "dig right"
+            },
+            {
+              "full": "bricks back",
+              "id": "grammar-20-b-1",
+              "variant": "glass right"
+            },
+            {
+              "full": "glass below",
+              "id": "grammar-20-b-2",
+              "variant": "bricks left"
+            },
+            {
+              "full": "bricks back",
+              "id": "grammar-20-b-3",
+              "variant": "glass right"
+            },
+            {
+              "full": "glass below",
+              "id": "grammar-20-b-4",
+              "variant": "bricks left"
+            }
+          ],
+          "complete": 24,
+          "correct": 154,
+          "native": 104
+        }
+      },
+      "v14": {
+        "full": {
+          "changes": [],
+          "complete": 32,
+          "correct": 170,
+          "native": 148
+        },
+        "old_slot_head": {
+          "changes": [
+            {
+              "full": "bricks above",
+              "id": "grammar-06-a-1",
+              "variant": "glass left"
+            },
+            {
+              "full": "glass back",
+              "id": "grammar-06-a-2",
+              "variant": "glass below"
+            },
+            {
+              "full": "glass back",
+              "id": "grammar-06-a-3",
+              "variant": "glass below"
+            },
+            {
+              "full": "bricks above",
+              "id": "grammar-06-a-4",
+              "variant": "glass left"
+            },
+            {
+              "full": "glass left",
+              "id": "grammar-06-b-1",
+              "variant": "bricks above"
+            },
+            {
+              "full": "glass below",
+              "id": "grammar-06-b-2",
+              "variant": "glass back"
+            },
+            {
+              "full": "glass below",
+              "id": "grammar-06-b-3",
+              "variant": "glass back"
+            },
+            {
+              "full": "glass left",
+              "id": "grammar-06-b-4",
+              "variant": "bricks above"
+            },
+            {
+              "full": "dig right",
+              "id": "grammar-07-a-3",
+              "variant": "dig front"
+            },
+            {
+              "full": "dig front",
+              "id": "grammar-07-a-4",
+              "variant": "dig right"
+            },
+            {
+              "full": "dig right",
+              "id": "grammar-07-b-3",
+              "variant": "dig front"
+            },
+            {
+              "full": "dig front",
+              "id": "grammar-07-b-4",
+              "variant": "dig right"
+            },
+            {
+              "full": "move left",
+              "id": "grammar-09-a-1",
+              "variant": "move front"
+            },
+            {
+              "full": "move right",
+              "id": "grammar-09-a-2",
+              "variant": "move back"
+            },
+            {
+              "full": "move left",
+              "id": "grammar-09-a-3",
+              "variant": "move front"
+            },
+            {
+              "full": "move right",
+              "id": "grammar-09-a-4",
+              "variant": "move back"
+            },
+            {
+              "full": "move left",
+              "id": "grammar-09-b-1",
+              "variant": "move front"
+            },
+            {
+              "full": "move right",
+              "id": "grammar-09-b-2",
+              "variant": "move back"
+            },
+            {
+              "full": "move left",
+              "id": "grammar-09-b-3",
+              "variant": "move front"
+            },
+            {
+              "full": "move right",
+              "id": "grammar-09-b-4",
+              "variant": "move back"
+            },
+            {
+              "full": "move front",
+              "id": "grammar-12-a-1",
+              "variant": "move right"
+            },
+            {
+              "full": "move right",
+              "id": "grammar-12-a-2",
+              "variant": "move front"
+            },
+            {
+              "full": "move front",
+              "id": "grammar-12-a-3",
+              "variant": "move right"
+            },
+            {
+              "full": "move right",
+              "id": "grammar-12-a-4",
+              "variant": "move front"
+            },
+            {
+              "full": "move right",
+              "id": "grammar-12-b-1",
+              "variant": "move front"
+            },
+            {
+              "full": "move front",
+              "id": "grammar-12-b-2",
+              "variant": "move right"
+            },
+            {
+              "full": "move right",
+              "id": "grammar-12-b-3",
+              "variant": "move front"
+            },
+            {
+              "full": "move front",
+              "id": "grammar-12-b-4",
+              "variant": "move right"
+            },
+            {
+              "full": "move left",
+              "id": "grammar-22-a-1",
+              "variant": "move front"
+            },
+            {
+              "full": "move left",
+              "id": "grammar-22-a-2",
+              "variant": "move front"
+            },
+            {
+              "full": "move back",
+              "id": "grammar-22-a-3",
+              "variant": "move right"
+            },
+            {
+              "full": "move back",
+              "id": "grammar-22-a-4",
+              "variant": "move right"
+            },
+            {
+              "full": "move front",
+              "id": "grammar-22-b-1",
+              "variant": "move left"
+            },
+            {
+              "full": "move front",
+              "id": "grammar-22-b-2",
+              "variant": "move left"
+            },
+            {
+              "full": "move right",
+              "id": "grammar-22-b-3",
+              "variant": "move back"
+            },
+            {
+              "full": "move right",
+              "id": "grammar-22-b-4",
+              "variant": "move back"
+            },
+            {
+              "full": "dig above",
+              "id": "grammar-24-a-1",
+              "variant": "dig right"
+            },
+            {
+              "full": "dig back",
+              "id": "grammar-24-a-2",
+              "variant": "dig below"
+            },
+            {
+              "full": "dig back",
+              "id": "grammar-24-a-3",
+              "variant": "dig below"
+            },
+            {
+              "full": "dig above",
+              "id": "grammar-24-a-4",
+              "variant": "dig right"
+            },
+            {
+              "full": "dig right",
+              "id": "grammar-24-b-1",
+              "variant": "dig above"
+            },
+            {
+              "full": "dig below",
+              "id": "grammar-24-b-2",
+              "variant": "dig back"
+            },
+            {
+              "full": "dig below",
+              "id": "grammar-24-b-3",
+              "variant": "dig back"
+            },
+            {
+              "full": "dig right",
+              "id": "grammar-24-b-4",
+              "variant": "dig above"
+            }
+          ],
+          "complete": 24,
+          "correct": 138,
+          "native": 148
+        },
+        "without_role_repair": {
+          "changes": [
+            {
+              "full": "dig right",
+              "id": "grammar-01-a-1",
+              "variant": "dig front"
+            },
+            {
+              "full": "dig front",
+              "id": "grammar-01-a-4",
+              "variant": "dig right"
+            },
+            {
+              "full": "dig right",
+              "id": "grammar-01-b-2",
+              "variant": "dig front"
+            },
+            {
+              "full": "dig front",
+              "id": "grammar-01-b-3",
+              "variant": "dig right"
+            },
+            {
+              "full": "bricks right",
+              "id": "grammar-10-a-3",
+              "variant": "bricks below"
+            },
+            {
+              "full": "bricks below",
+              "id": "grammar-10-a-4",
+              "variant": "bricks right"
+            },
+            {
+              "full": "dig right",
+              "id": "grammar-14-a-1",
+              "variant": "dig left"
+            },
+            {
+              "full": "dig left",
+              "id": "grammar-14-a-2",
+              "variant": "dig right"
+            },
+            {
+              "full": "bricks back",
+              "id": "grammar-20-b-1",
+              "variant": "glass right"
+            },
+            {
+              "full": "glass below",
+              "id": "grammar-20-b-2",
+              "variant": "bricks left"
+            },
+            {
+              "full": "bricks back",
+              "id": "grammar-20-b-3",
+              "variant": "glass right"
+            },
+            {
+              "full": "glass below",
+              "id": "grammar-20-b-4",
+              "variant": "bricks left"
+            }
+          ],
+          "complete": 24,
+          "correct": 158,
+          "native": 120
+        },
+        "without_scope_repair": {
+          "changes": [
+            {
+              "full": "dig right",
+              "id": "grammar-01-a-1",
+              "variant": "dig front"
+            },
+            {
+              "full": "dig front",
+              "id": "grammar-01-a-4",
+              "variant": "dig right"
+            },
+            {
+              "full": "dig right",
+              "id": "grammar-01-b-2",
+              "variant": "dig front"
+            },
+            {
+              "full": "dig front",
+              "id": "grammar-01-b-3",
+              "variant": "dig right"
+            },
+            {
+              "full": "bricks right",
+              "id": "grammar-10-a-3",
+              "variant": "bricks below"
+            },
+            {
+              "full": "bricks below",
+              "id": "grammar-10-a-4",
+              "variant": "bricks right"
+            },
+            {
+              "full": "dig right",
+              "id": "grammar-14-a-1",
+              "variant": "dig left"
+            },
+            {
+              "full": "dig left",
+              "id": "grammar-14-a-2",
+              "variant": "dig right"
+            },
+            {
+              "full": "bricks back",
+              "id": "grammar-20-b-1",
+              "variant": "glass right"
+            },
+            {
+              "full": "glass below",
+              "id": "grammar-20-b-2",
+              "variant": "bricks left"
+            },
+            {
+              "full": "bricks back",
+              "id": "grammar-20-b-3",
+              "variant": "glass right"
+            },
+            {
+              "full": "glass below",
+              "id": "grammar-20-b-4",
+              "variant": "bricks left"
+            }
+          ],
+          "complete": 24,
+          "correct": 158,
+          "native": 120
+        }
+      }
+    },
+    "spatial": {
+      "v11": {
+        "full": {
+          "changes": [],
+          "complete": 44,
+          "correct": 212,
+          "native": 176
+        },
+        "old_slot_head": {
+          "changes": [
+            {
+              "full": "move right",
+              "id": "spatial-12-a-1",
+              "variant": "move back"
+            },
+            {
+              "full": "move back",
+              "id": "spatial-12-a-2",
+              "variant": "move right"
+            },
+            {
+              "full": "move right",
+              "id": "spatial-12-a-3",
+              "variant": "move back"
+            },
+            {
+              "full": "move back",
+              "id": "spatial-12-a-4",
+              "variant": "move right"
+            },
+            {
+              "full": "move back",
+              "id": "spatial-12-b-1",
+              "variant": "move right"
+            },
+            {
+              "full": "move right",
+              "id": "spatial-12-b-2",
+              "variant": "move back"
+            },
+            {
+              "full": "move back",
+              "id": "spatial-12-b-3",
+              "variant": "move right"
+            },
+            {
+              "full": "move right",
+              "id": "spatial-12-b-4",
+              "variant": "move back"
+            },
+            {
+              "full": "bricks above",
+              "id": "spatial-17-a-1",
+              "variant": "glass right"
+            },
+            {
+              "full": "glass right",
+              "id": "spatial-17-a-2",
+              "variant": "bricks above"
+            },
+            {
+              "full": "bricks above",
+              "id": "spatial-17-a-3",
+              "variant": "glass right"
+            },
+            {
+              "full": "glass right",
+              "id": "spatial-17-a-4",
+              "variant": "bricks above"
+            },
+            {
+              "full": "glass right",
+              "id": "spatial-17-b-1",
+              "variant": "bricks above"
+            },
+            {
+              "full": "bricks above",
+              "id": "spatial-17-b-2",
+              "variant": "glass right"
+            },
+            {
+              "full": "glass right",
+              "id": "spatial-17-b-3",
+              "variant": "bricks above"
+            },
+            {
+              "full": "bricks above",
+              "id": "spatial-17-b-4",
+              "variant": "glass right"
+            },
+            {
+              "full": "dig below",
+              "id": "spatial-18-a-1",
+              "variant": "dig front"
+            },
+            {
+              "full": "dig below",
+              "id": "spatial-18-a-2",
+              "variant": "dig front"
+            },
+            {
+              "full": "dig right",
+              "id": "spatial-18-a-3",
+              "variant": "dig back"
+            },
+            {
+              "full": "dig right",
+              "id": "spatial-18-a-4",
+              "variant": "dig back"
+            },
+            {
+              "full": "dig front",
+              "id": "spatial-18-b-1",
+              "variant": "dig below"
+            },
+            {
+              "full": "dig front",
+              "id": "spatial-18-b-2",
+              "variant": "dig below"
+            },
+            {
+              "full": "dig back",
+              "id": "spatial-18-b-3",
+              "variant": "dig right"
+            },
+            {
+              "full": "dig back",
+              "id": "spatial-18-b-4",
+              "variant": "dig right"
+            },
+            {
+              "full": "dig right",
+              "id": "spatial-28-a-1",
+              "variant": "dig left"
+            },
+            {
+              "full": "dig left",
+              "id": "spatial-28-a-2",
+              "variant": "dig right"
+            },
+            {
+              "full": "dig left",
+              "id": "spatial-28-a-3",
+              "variant": "dig right"
+            },
+            {
+              "full": "dig right",
+              "id": "spatial-28-a-4",
+              "variant": "dig left"
+            },
+            {
+              "full": "dig left",
+              "id": "spatial-28-b-1",
+              "variant": "dig right"
+            },
+            {
+              "full": "dig right",
+              "id": "spatial-28-b-2",
+              "variant": "dig left"
+            },
+            {
+              "full": "dig right",
+              "id": "spatial-28-b-3",
+              "variant": "dig left"
+            },
+            {
+              "full": "dig left",
+              "id": "spatial-28-b-4",
+              "variant": "dig right"
+            }
+          ],
+          "complete": 36,
+          "correct": 180,
+          "native": 176
+        },
+        "without_role_repair": {
+          "changes": [
+            {
+              "full": "bricks right",
+              "id": "spatial-03-a-3",
+              "variant": "bricks above"
+            },
+            {
+              "full": "bricks above",
+              "id": "spatial-03-a-4",
+              "variant": "bricks right"
+            },
+            {
+              "full": "move back",
+              "id": "spatial-05-a-1",
+              "variant": "move left"
+            },
+            {
+              "full": "move left",
+              "id": "spatial-05-a-3",
+              "variant": "move back"
+            },
+            {
+              "full": "move left",
+              "id": "spatial-05-b-2",
+              "variant": "move back"
+            },
+            {
+              "full": "move back",
+              "id": "spatial-05-b-4",
+              "variant": "move left"
+            },
+            {
+              "full": "bricks left",
+              "id": "spatial-10-a-1",
+              "variant": "glass front"
+            },
+            {
+              "full": "glass front",
+              "id": "spatial-10-a-2",
+              "variant": "bricks left"
+            },
+            {
+              "full": "glass front",
+              "id": "spatial-10-a-3",
+              "variant": "bricks left"
+            },
+            {
+              "full": "bricks left",
+              "id": "spatial-10-a-4",
+              "variant": "glass front"
+            },
+            {
+              "full": "glass right",
+              "id": "spatial-13-a-1",
+              "variant": "bricks left"
+            },
+            {
+              "full": "glass left",
+              "id": "spatial-13-a-2",
+              "variant": "glass above"
+            },
+            {
+              "full": "glass left",
+              "id": "spatial-13-a-4",
+              "variant": "glass above"
+            },
+            {
+              "full": "dig right",
+              "id": "spatial-21-a-1",
+              "variant": "dig below"
+            },
+            {
+              "full": "dig right",
+              "id": "spatial-21-a-2",
+              "variant": "dig below"
+            },
+            {
+              "full": "dig below",
+              "id": "spatial-21-a-3",
+              "variant": "dig right"
+            },
+            {
+              "full": "dig below",
+              "id": "spatial-21-a-4",
+              "variant": "dig right"
+            },
+            {
+              "full": "move right",
+              "id": "spatial-22-a-1",
+              "variant": "move left"
+            },
+            {
+              "full": "move back",
+              "id": "spatial-22-a-2",
+              "variant": "move front"
+            },
+            {
+              "full": "move back",
+              "id": "spatial-22-a-3",
+              "variant": "move front"
+            },
+            {
+              "full": "move right",
+              "id": "spatial-22-a-4",
+              "variant": "move left"
+            },
+            {
+              "full": "move back",
+              "id": "spatial-26-a-1",
+              "variant": "move front"
+            },
+            {
+              "full": "move front",
+              "id": "spatial-26-a-2",
+              "variant": "move back"
+            },
+            {
+              "full": "move back",
+              "id": "spatial-26-a-3",
+              "variant": "move front"
+            },
+            {
+              "full": "move front",
+              "id": "spatial-26-a-4",
+              "variant": "move back"
+            }
+          ],
+          "complete": 32,
+          "correct": 191,
+          "native": 146
+        },
+        "without_scope_repair": {
+          "changes": [
+            {
+              "full": "bricks right",
+              "id": "spatial-03-a-3",
+              "variant": "bricks above"
+            },
+            {
+              "full": "bricks above",
+              "id": "spatial-03-a-4",
+              "variant": "bricks right"
+            },
+            {
+              "full": "move back",
+              "id": "spatial-05-a-1",
+              "variant": "move left"
+            },
+            {
+              "full": "move left",
+              "id": "spatial-05-a-3",
+              "variant": "move back"
+            },
+            {
+              "full": "move left",
+              "id": "spatial-05-b-2",
+              "variant": "move back"
+            },
+            {
+              "full": "move back",
+              "id": "spatial-05-b-4",
+              "variant": "move left"
+            },
+            {
+              "full": "bricks left",
+              "id": "spatial-10-a-1",
+              "variant": "glass front"
+            },
+            {
+              "full": "glass front",
+              "id": "spatial-10-a-2",
+              "variant": "bricks left"
+            },
+            {
+              "full": "glass front",
+              "id": "spatial-10-a-3",
+              "variant": "bricks left"
+            },
+            {
+              "full": "bricks left",
+              "id": "spatial-10-a-4",
+              "variant": "glass front"
+            },
+            {
+              "full": "glass right",
+              "id": "spatial-13-a-1",
+              "variant": "bricks left"
+            },
+            {
+              "full": "glass left",
+              "id": "spatial-13-a-2",
+              "variant": "glass above"
+            },
+            {
+              "full": "glass left",
+              "id": "spatial-13-a-4",
+              "variant": "glass above"
+            },
+            {
+              "full": "dig right",
+              "id": "spatial-21-a-1",
+              "variant": "dig below"
+            },
+            {
+              "full": "dig right",
+              "id": "spatial-21-a-2",
+              "variant": "dig below"
+            },
+            {
+              "full": "dig below",
+              "id": "spatial-21-a-3",
+              "variant": "dig right"
+            },
+            {
+              "full": "dig below",
+              "id": "spatial-21-a-4",
+              "variant": "dig right"
+            },
+            {
+              "full": "move right",
+              "id": "spatial-22-a-1",
+              "variant": "move left"
+            },
+            {
+              "full": "move back",
+              "id": "spatial-22-a-2",
+              "variant": "move front"
+            },
+            {
+              "full": "move back",
+              "id": "spatial-22-a-3",
+              "variant": "move front"
+            },
+            {
+              "full": "move right",
+              "id": "spatial-22-a-4",
+              "variant": "move left"
+            },
+            {
+              "full": "move back",
+              "id": "spatial-26-a-1",
+              "variant": "move front"
+            },
+            {
+              "full": "move front",
+              "id": "spatial-26-a-2",
+              "variant": "move back"
+            },
+            {
+              "full": "move back",
+              "id": "spatial-26-a-3",
+              "variant": "move front"
+            },
+            {
+              "full": "move front",
+              "id": "spatial-26-a-4",
+              "variant": "move back"
+            }
+          ],
+          "complete": 32,
+          "correct": 191,
+          "native": 146
+        }
+      },
+      "v14": {
+        "full": {
+          "changes": [],
+          "complete": 52,
+          "correct": 232,
+          "native": 224
+        },
+        "old_slot_head": {
+          "changes": [
+            {
+              "full": "dig front",
+              "id": "spatial-04-a-1",
+              "variant": "dig back"
+            },
+            {
+              "full": "dig below",
+              "id": "spatial-04-a-2",
+              "variant": "dig right"
+            },
+            {
+              "full": "dig below",
+              "id": "spatial-04-a-3",
+              "variant": "dig right"
+            },
+            {
+              "full": "dig front",
+              "id": "spatial-04-a-4",
+              "variant": "dig back"
+            },
+            {
+              "full": "dig back",
+              "id": "spatial-04-b-1",
+              "variant": "dig front"
+            },
+            {
+              "full": "dig right",
+              "id": "spatial-04-b-2",
+              "variant": "dig below"
+            },
+            {
+              "full": "dig right",
+              "id": "spatial-04-b-3",
+              "variant": "dig below"
+            },
+            {
+              "full": "dig back",
+              "id": "spatial-04-b-4",
+              "variant": "dig front"
+            },
+            {
+              "full": "dig right",
+              "id": "spatial-07-a-1",
+              "variant": "dig front"
+            },
+            {
+              "full": "dig front",
+              "id": "spatial-07-a-2",
+              "variant": "dig right"
+            },
+            {
+              "full": "dig right",
+              "id": "spatial-07-a-3",
+              "variant": "dig front"
+            },
+            {
+              "full": "dig front",
+              "id": "spatial-07-a-4",
+              "variant": "dig right"
+            },
+            {
+              "full": "dig front",
+              "id": "spatial-07-b-1",
+              "variant": "dig right"
+            },
+            {
+              "full": "dig right",
+              "id": "spatial-07-b-2",
+              "variant": "dig front"
+            },
+            {
+              "full": "dig front",
+              "id": "spatial-07-b-3",
+              "variant": "dig right"
+            },
+            {
+              "full": "dig right",
+              "id": "spatial-07-b-4",
+              "variant": "dig front"
+            },
+            {
+              "full": "move right",
+              "id": "spatial-12-a-1",
+              "variant": "move back"
+            },
+            {
+              "full": "move back",
+              "id": "spatial-12-a-2",
+              "variant": "move right"
+            },
+            {
+              "full": "move right",
+              "id": "spatial-12-a-3",
+              "variant": "move back"
+            },
+            {
+              "full": "move back",
+              "id": "spatial-12-a-4",
+              "variant": "move right"
+            },
+            {
+              "full": "move back",
+              "id": "spatial-12-b-1",
+              "variant": "move right"
+            },
+            {
+              "full": "move right",
+              "id": "spatial-12-b-2",
+              "variant": "move back"
+            },
+            {
+              "full": "move back",
+              "id": "spatial-12-b-3",
+              "variant": "move right"
+            },
+            {
+              "full": "move right",
+              "id": "spatial-12-b-4",
+              "variant": "move back"
+            },
+            {
+              "full": "bricks back",
+              "id": "spatial-16-a-1",
+              "variant": "bricks right"
+            },
+            {
+              "full": "bricks back",
+              "id": "spatial-16-a-2",
+              "variant": "bricks right"
+            },
+            {
+              "full": "bricks right",
+              "id": "spatial-16-a-3",
+              "variant": "bricks back"
+            },
+            {
+              "full": "bricks right",
+              "id": "spatial-16-a-4",
+              "variant": "bricks back"
+            },
+            {
+              "full": "bricks right",
+              "id": "spatial-16-b-1",
+              "variant": "bricks back"
+            },
+            {
+              "full": "bricks right",
+              "id": "spatial-16-b-2",
+              "variant": "bricks back"
+            },
+            {
+              "full": "bricks back",
+              "id": "spatial-16-b-3",
+              "variant": "bricks right"
+            },
+            {
+              "full": "bricks back",
+              "id": "spatial-16-b-4",
+              "variant": "bricks right"
+            },
+            {
+              "full": "bricks above",
+              "id": "spatial-17-a-1",
+              "variant": "glass right"
+            },
+            {
+              "full": "glass right",
+              "id": "spatial-17-a-2",
+              "variant": "bricks above"
+            },
+            {
+              "full": "bricks above",
+              "id": "spatial-17-a-3",
+              "variant": "glass right"
+            },
+            {
+              "full": "glass right",
+              "id": "spatial-17-a-4",
+              "variant": "bricks above"
+            },
+            {
+              "full": "glass right",
+              "id": "spatial-17-b-1",
+              "variant": "bricks above"
+            },
+            {
+              "full": "bricks above",
+              "id": "spatial-17-b-2",
+              "variant": "glass right"
+            },
+            {
+              "full": "glass right",
+              "id": "spatial-17-b-3",
+              "variant": "bricks above"
+            },
+            {
+              "full": "bricks above",
+              "id": "spatial-17-b-4",
+              "variant": "glass right"
+            },
+            {
+              "full": "dig below",
+              "id": "spatial-18-a-1",
+              "variant": "dig front"
+            },
+            {
+              "full": "dig below",
+              "id": "spatial-18-a-2",
+              "variant": "dig front"
+            },
+            {
+              "full": "dig right",
+              "id": "spatial-18-a-3",
+              "variant": "dig back"
+            },
+            {
+              "full": "dig right",
+              "id": "spatial-18-a-4",
+              "variant": "dig back"
+            },
+            {
+              "full": "dig front",
+              "id": "spatial-18-b-1",
+              "variant": "dig below"
+            },
+            {
+              "full": "dig front",
+              "id": "spatial-18-b-2",
+              "variant": "dig below"
+            },
+            {
+              "full": "dig back",
+              "id": "spatial-18-b-3",
+              "variant": "dig right"
+            },
+            {
+              "full": "dig back",
+              "id": "spatial-18-b-4",
+              "variant": "dig right"
+            },
+            {
+              "full": "dig left",
+              "id": "spatial-25-a-1",
+              "variant": "dig above"
+            },
+            {
+              "full": "dig front",
+              "id": "spatial-25-a-2",
+              "variant": "dig back"
+            },
+            {
+              "full": "dig left",
+              "id": "spatial-25-a-3",
+              "variant": "dig above"
+            },
+            {
+              "full": "dig front",
+              "id": "spatial-25-a-4",
+              "variant": "dig back"
+            },
+            {
+              "full": "dig above",
+              "id": "spatial-25-b-1",
+              "variant": "dig left"
+            },
+            {
+              "full": "dig back",
+              "id": "spatial-25-b-2",
+              "variant": "dig front"
+            },
+            {
+              "full": "dig above",
+              "id": "spatial-25-b-3",
+              "variant": "dig left"
+            },
+            {
+              "full": "dig back",
+              "id": "spatial-25-b-4",
+              "variant": "dig front"
+            },
+            {
+              "full": "dig right",
+              "id": "spatial-28-a-1",
+              "variant": "dig left"
+            },
+            {
+              "full": "dig left",
+              "id": "spatial-28-a-2",
+              "variant": "dig right"
+            },
+            {
+              "full": "dig left",
+              "id": "spatial-28-a-3",
+              "variant": "dig right"
+            },
+            {
+              "full": "dig right",
+              "id": "spatial-28-a-4",
+              "variant": "dig left"
+            },
+            {
+              "full": "dig left",
+              "id": "spatial-28-b-1",
+              "variant": "dig right"
+            },
+            {
+              "full": "dig right",
+              "id": "spatial-28-b-2",
+              "variant": "dig left"
+            },
+            {
+              "full": "dig right",
+              "id": "spatial-28-b-3",
+              "variant": "dig left"
+            },
+            {
+              "full": "dig left",
+              "id": "spatial-28-b-4",
+              "variant": "dig right"
+            }
+          ],
+          "complete": 36,
+          "correct": 168,
+          "native": 224
+        },
+        "without_role_repair": {
+          "changes": [
+            {
+              "full": "move back",
+              "id": "spatial-05-a-1",
+              "variant": "move left"
+            },
+            {
+              "full": "move left",
+              "id": "spatial-05-a-3",
+              "variant": "move back"
+            },
+            {
+              "full": "move left",
+              "id": "spatial-05-b-2",
+              "variant": "move back"
+            },
+            {
+              "full": "move back",
+              "id": "spatial-05-b-4",
+              "variant": "move left"
+            },
+            {
+              "full": "bricks left",
+              "id": "spatial-10-a-1",
+              "variant": "glass front"
+            },
+            {
+              "full": "glass front",
+              "id": "spatial-10-a-2",
+              "variant": "bricks left"
+            },
+            {
+              "full": "glass front",
+              "id": "spatial-10-a-3",
+              "variant": "bricks left"
+            },
+            {
+              "full": "bricks left",
+              "id": "spatial-10-a-4",
+              "variant": "glass front"
+            },
+            {
+              "full": "glass right",
+              "id": "spatial-13-a-1",
+              "variant": "bricks left"
+            },
+            {
+              "full": "glass left",
+              "id": "spatial-13-a-2",
+              "variant": "glass above"
+            },
+            {
+              "full": "glass right",
+              "id": "spatial-13-a-3",
+              "variant": "bricks left"
+            },
+            {
+              "full": "glass left",
+              "id": "spatial-13-a-4",
+              "variant": "glass above"
+            },
+            {
+              "full": "dig right",
+              "id": "spatial-21-a-1",
+              "variant": "dig below"
+            },
+            {
+              "full": "dig right",
+              "id": "spatial-21-a-2",
+              "variant": "dig below"
+            },
+            {
+              "full": "dig below",
+              "id": "spatial-21-a-3",
+              "variant": "dig right"
+            },
+            {
+              "full": "dig below",
+              "id": "spatial-21-a-4",
+              "variant": "dig right"
+            },
+            {
+              "full": "move right",
+              "id": "spatial-22-a-1",
+              "variant": "move left"
+            },
+            {
+              "full": "move back",
+              "id": "spatial-22-a-2",
+              "variant": "move front"
+            },
+            {
+              "full": "move back",
+              "id": "spatial-22-a-3",
+              "variant": "move front"
+            },
+            {
+              "full": "move right",
+              "id": "spatial-22-a-4",
+              "variant": "move left"
+            },
+            {
+              "full": "move back",
+              "id": "spatial-26-a-1",
+              "variant": "move front"
+            },
+            {
+              "full": "move front",
+              "id": "spatial-26-a-2",
+              "variant": "move back"
+            },
+            {
+              "full": "move back",
+              "id": "spatial-26-a-3",
+              "variant": "move front"
+            },
+            {
+              "full": "move front",
+              "id": "spatial-26-a-4",
+              "variant": "move back"
+            },
+            {
+              "full": "dig left",
+              "id": "spatial-31-b-3",
+              "variant": "dig front"
+            }
+          ],
+          "complete": 40,
+          "correct": 207,
+          "native": 206
+        },
+        "without_scope_repair": {
+          "changes": [
+            {
+              "full": "move back",
+              "id": "spatial-05-a-1",
+              "variant": "move left"
+            },
+            {
+              "full": "move left",
+              "id": "spatial-05-a-3",
+              "variant": "move back"
+            },
+            {
+              "full": "move left",
+              "id": "spatial-05-b-2",
+              "variant": "move back"
+            },
+            {
+              "full": "move back",
+              "id": "spatial-05-b-4",
+              "variant": "move left"
+            },
+            {
+              "full": "bricks left",
+              "id": "spatial-10-a-1",
+              "variant": "glass front"
+            },
+            {
+              "full": "glass front",
+              "id": "spatial-10-a-2",
+              "variant": "bricks left"
+            },
+            {
+              "full": "glass front",
+              "id": "spatial-10-a-3",
+              "variant": "bricks left"
+            },
+            {
+              "full": "bricks left",
+              "id": "spatial-10-a-4",
+              "variant": "glass front"
+            },
+            {
+              "full": "glass right",
+              "id": "spatial-13-a-1",
+              "variant": "bricks left"
+            },
+            {
+              "full": "glass left",
+              "id": "spatial-13-a-2",
+              "variant": "glass above"
+            },
+            {
+              "full": "glass right",
+              "id": "spatial-13-a-3",
+              "variant": "bricks left"
+            },
+            {
+              "full": "glass left",
+              "id": "spatial-13-a-4",
+              "variant": "glass above"
+            },
+            {
+              "full": "dig right",
+              "id": "spatial-21-a-1",
+              "variant": "dig below"
+            },
+            {
+              "full": "dig right",
+              "id": "spatial-21-a-2",
+              "variant": "dig below"
+            },
+            {
+              "full": "dig below",
+              "id": "spatial-21-a-3",
+              "variant": "dig right"
+            },
+            {
+              "full": "dig below",
+              "id": "spatial-21-a-4",
+              "variant": "dig right"
+            },
+            {
+              "full": "move right",
+              "id": "spatial-22-a-1",
+              "variant": "move left"
+            },
+            {
+              "full": "move back",
+              "id": "spatial-22-a-2",
+              "variant": "move front"
+            },
+            {
+              "full": "move back",
+              "id": "spatial-22-a-3",
+              "variant": "move front"
+            },
+            {
+              "full": "move right",
+              "id": "spatial-22-a-4",
+              "variant": "move left"
+            },
+            {
+              "full": "move back",
+              "id": "spatial-26-a-1",
+              "variant": "move front"
+            },
+            {
+              "full": "move front",
+              "id": "spatial-26-a-2",
+              "variant": "move back"
+            },
+            {
+              "full": "move back",
+              "id": "spatial-26-a-3",
+              "variant": "move front"
+            },
+            {
+              "full": "move front",
+              "id": "spatial-26-a-4",
+              "variant": "move back"
+            },
+            {
+              "full": "dig left",
+              "id": "spatial-31-b-3",
+              "variant": "dig front"
+            }
+          ],
+          "complete": 40,
+          "correct": 207,
+          "native": 206
+        }
+      }
+    }
+  },
+  "unit": "Correct opening job only, without executing new commands. Four per assignment."
+}
