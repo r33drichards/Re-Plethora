@@ -1,0 +1,140 @@
+{
+  "contrast": "97a5677e6ad6467e810eeff7a090542bc83f794154343595d52344b8902f7557",
+  "discarded_sites": {
+    "layout": 76,
+    "train": 6
+  },
+  "files": {
+    "layout.jsonl": "fae2662bd8253d90c9a68efb176aa7e72483acf43fc9ccceb25e2a2682bdf109",
+    "rule.jsonl": "1e422dcd2ed2625494b38c801b89aa94f63252c7622c061367a7faad1df79783",
+    "train.jsonl": "3212cc7c5e8c6ec57608aac32524036031935218d78a9efe340dc38c72353c56"
+  },
+  "generator": "993c2735cc33aacbce6c3c3674cb66bd58ce972b2a92ff709877f568ee34ba64",
+  "inherited_intersections": {
+    "contrast": [
+      0,
+      0,
+      0
+    ],
+    "rules": [
+      0,
+      0,
+      0
+    ],
+    "sealed": [
+      0,
+      0,
+      0
+    ]
+  },
+  "new_intersections": {
+    "contrast": [
+      0,
+      0,
+      0
+    ],
+    "rules": [
+      0,
+      0,
+      0
+    ],
+    "sealed": [
+      0,
+      0,
+      0
+    ]
+  },
+  "overlap_fields": [
+    "geometry",
+    "initial_197_bits",
+    "normalized_request"
+  ],
+  "parent": "edf983a90e07084f49c907d1ee63954b934970f69cb9f4b54c307822cd0d5a47",
+  "replay": "58410bd1bc538d19f9ad4da79566bef4f7dfa59b2df2f0e5ed7d43033f8ca021",
+  "rules": "7ab9357db2715064efe70b62ba0a3ec834f1a4341ff837ccccbb7fedd92d2a39",
+  "seal_manifest": "9af74a3fcdd7831962c5aa5dd074cffc35d6d0f5d4076f6583d788a4f8d04bce",
+  "sealed": "c805ee763896145bf2e322fa3a602e1d49d88f44dc708e183b4a299dd896ff5b",
+  "source": "1b244095d852d8f1148d11239ef8313962661e65b812d03268b8a4634e03f3f9",
+  "splits": {
+    "layout": {
+      "choices_per_site": {
+        "5": 164
+      },
+      "decisions": 3876,
+      "goals": 820,
+      "normalized_requests": 837,
+      "per_rule": {
+        "align": 46,
+        "basket": 22,
+        "cap": 37,
+        "clear": 46,
+        "consign": 24,
+        "dispatch": 24,
+        "edge": 35,
+        "equip": 35,
+        "first": 44,
+        "haul": 48,
+        "leave": 37,
+        "panel": 70,
+        "range": 92,
+        "ripe": 22,
+        "sample": 74,
+        "seam": 37,
+        "sow": 22,
+        "span": 35,
+        "steer": 46,
+        "supply": 24
+      },
+      "sites": 164,
+      "vectors": 163
+    },
+    "rule": {
+      "choices_per_site": {
+        "4": 200
+      },
+      "decisions": 4215,
+      "goals": 800,
+      "normalized_requests": 322,
+      "per_rule": {
+        "midpoint": 200,
+        "reserve": 200,
+        "skip": 200,
+        "vacancies": 200
+      },
+      "sites": 200,
+      "vectors": 187
+    },
+    "train": {
+      "choices_per_site": {
+        "5": 1794
+      },
+      "decisions": 43555,
+      "goals": 8970,
+      "normalized_requests": 1393,
+      "per_rule": {
+        "align": 360,
+        "basket": 355,
+        "cap": 360,
+        "clear": 360,
+        "consign": 360,
+        "dispatch": 360,
+        "edge": 359,
+        "equip": 359,
+        "first": 710,
+        "haul": 720,
+        "leave": 360,
+        "panel": 718,
+        "range": 720,
+        "ripe": 355,
+        "sample": 720,
+        "seam": 360,
+        "sow": 355,
+        "span": 359,
+        "steer": 360,
+        "supply": 360
+      },
+      "sites": 1794,
+      "vectors": 1589
+    }
+  }
+}

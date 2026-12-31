@@ -1,0 +1,341 @@
+{
+  "actions": [
+    "forward",
+    "back",
+    "up",
+    "down",
+    "turnLeft",
+    "turnRight",
+    "dig",
+    "digUp",
+    "digDown",
+    "place",
+    "placeUp",
+    "placeDown",
+    "suck",
+    "suckDown",
+    "drop",
+    "dropDown",
+    "select1",
+    "select2",
+    "refuel",
+    "stop"
+  ],
+  "seeds": [
+    {
+      "by_rule": {
+        "align": {
+          "pass": 511,
+          "wrong_stop": 1
+        },
+        "basket": {
+          "pass": 396,
+          "wrong_stop": 52
+        },
+        "cap": {
+          "pass": 533,
+          "wrong_stop": 43
+        },
+        "clear": {
+          "invalid": 4,
+          "pass": 394,
+          "wrong_stop": 18
+        },
+        "consign": {
+          "invalid": 1,
+          "pass": 427,
+          "wrong_stop": 4
+        },
+        "dispatch": {
+          "pass": 528
+        },
+        "edge": {
+          "pass": 497,
+          "wrong_stop": 31
+        },
+        "equip": {
+          "pass": 360,
+          "wrong_stop": 120
+        },
+        "first": {
+          "pass": 893,
+          "wrong_stop": 3
+        },
+        "haul": {
+          "pass": 800
+        },
+        "leave": {
+          "invalid": 4,
+          "pass": 412,
+          "wrong_stop": 32
+        },
+        "panel": {
+          "invalid": 2,
+          "pass": 952,
+          "wrong_stop": 326
+        },
+        "range": {
+          "invalid": 28,
+          "pass": 944,
+          "wrong_stop": 100
+        },
+        "ripe": {
+          "pass": 446,
+          "wrong_stop": 2
+        },
+        "sample": {
+          "invalid": 1,
+          "pass": 886,
+          "wrong_stop": 73
+        },
+        "seam": {
+          "invalid": 2,
+          "pass": 187,
+          "wrong_stop": 211
+        },
+        "sow": {
+          "invalid": 3,
+          "pass": 330,
+          "wrong_stop": 19
+        },
+        "span": {
+          "pass": 395,
+          "wrong_stop": 325
+        },
+        "steer": {
+          "invalid": 1,
+          "pass": 474,
+          "wrong_stop": 5
+        },
+        "supply": {
+          "invalid": 1,
+          "pass": 470,
+          "wrong_stop": 41
+        }
+      },
+      "commands": 57436,
+      "groups": 768,
+      "mixed": 311,
+      "outcomes": {
+        "invalid": 47,
+        "pass": 10835,
+        "wrong_stop": 1406
+      },
+      "seed": 7101,
+      "trajectories": 12288
+    },
+    {
+      "by_rule": {
+        "align": {
+          "pass": 511,
+          "wrong_stop": 1
+        },
+        "basket": {
+          "pass": 516,
+          "wrong_stop": 60
+        },
+        "cap": {
+          "invalid": 1,
+          "pass": 341,
+          "wrong_stop": 90
+        },
+        "clear": {
+          "pass": 475,
+          "wrong_stop": 5
+        },
+        "consign": {
+          "invalid": 2,
+          "pass": 518,
+          "wrong_stop": 8
+        },
+        "dispatch": {
+          "pass": 335,
+          "wrong_stop": 1
+        },
+        "edge": {
+          "invalid": 3,
+          "pass": 295,
+          "wrong_stop": 22
+        },
+        "equip": {
+          "pass": 421,
+          "wrong_stop": 155
+        },
+        "first": {
+          "pass": 1056
+        },
+        "haul": {
+          "invalid": 2,
+          "pass": 893,
+          "wrong_stop": 1
+        },
+        "leave": {
+          "invalid": 4,
+          "pass": 433,
+          "wrong_stop": 27
+        },
+        "panel": {
+          "pass": 811,
+          "wrong_stop": 309
+        },
+        "range": {
+          "invalid": 16,
+          "pass": 954,
+          "wrong_stop": 118
+        },
+        "ripe": {
+          "pass": 457,
+          "wrong_stop": 7
+        },
+        "sample": {
+          "invalid": 2,
+          "pass": 815,
+          "wrong_stop": 159
+        },
+        "seam": {
+          "invalid": 3,
+          "pass": 385,
+          "wrong_stop": 172
+        },
+        "sow": {
+          "pass": 522,
+          "wrong_stop": 22
+        },
+        "span": {
+          "pass": 275,
+          "wrong_stop": 221
+        },
+        "steer": {
+          "invalid": 2,
+          "pass": 363,
+          "wrong_stop": 3
+        },
+        "supply": {
+          "pass": 475,
+          "wrong_stop": 21
+        }
+      },
+      "commands": 59049,
+      "groups": 768,
+      "mixed": 314,
+      "outcomes": {
+        "invalid": 35,
+        "pass": 10851,
+        "wrong_stop": 1402
+      },
+      "seed": 7102,
+      "trajectories": 12288
+    },
+    {
+      "by_rule": {
+        "align": {
+          "pass": 605,
+          "wrong_stop": 3
+        },
+        "basket": {
+          "pass": 416,
+          "wrong_stop": 64
+        },
+        "cap": {
+          "invalid": 2,
+          "pass": 303,
+          "wrong_stop": 111
+        },
+        "clear": {
+          "pass": 443,
+          "wrong_stop": 5
+        },
+        "consign": {
+          "invalid": 4,
+          "pass": 390,
+          "wrong_stop": 6
+        },
+        "dispatch": {
+          "pass": 400
+        },
+        "edge": {
+          "pass": 320,
+          "wrong_stop": 32
+        },
+        "equip": {
+          "pass": 465,
+          "wrong_stop": 143
+        },
+        "first": {
+          "invalid": 1,
+          "pass": 886,
+          "wrong_stop": 9
+        },
+        "haul": {
+          "invalid": 2,
+          "pass": 843,
+          "wrong_stop": 3
+        },
+        "leave": {
+          "invalid": 5,
+          "pass": 455,
+          "wrong_stop": 20
+        },
+        "panel": {
+          "invalid": 2,
+          "pass": 715,
+          "wrong_stop": 371
+        },
+        "range": {
+          "invalid": 24,
+          "pass": 1020,
+          "wrong_stop": 108
+        },
+        "ripe": {
+          "invalid": 1,
+          "pass": 709,
+          "wrong_stop": 10
+        },
+        "sample": {
+          "pass": 924,
+          "wrong_stop": 148
+        },
+        "seam": {
+          "invalid": 1,
+          "pass": 299,
+          "wrong_stop": 196
+        },
+        "sow": {
+          "invalid": 1,
+          "pass": 464,
+          "wrong_stop": 15
+        },
+        "span": {
+          "invalid": 1,
+          "pass": 301,
+          "wrong_stop": 194
+        },
+        "steer": {
+          "pass": 511,
+          "wrong_stop": 1
+        },
+        "supply": {
+          "pass": 301,
+          "wrong_stop": 35
+        }
+      },
+      "commands": 59854,
+      "groups": 768,
+      "mixed": 313,
+      "outcomes": {
+        "invalid": 44,
+        "pass": 10770,
+        "wrong_stop": 1474
+      },
+      "seed": 7103,
+      "trajectories": 12288
+    }
+  ],
+  "synthetic_training": true,
+  "total": {
+    "commands": 176339,
+    "groups": 2304,
+    "mixed": 938,
+    "trajectories": 36864
+  }
+}

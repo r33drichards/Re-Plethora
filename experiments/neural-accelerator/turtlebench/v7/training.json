@@ -1,0 +1,4132 @@
+{
+  "checkpoint_sha256": "712ad82f35b7c345130d83ab6b308f781e2e5dd8afb9858f712af7648c935380",
+  "data": {
+    "contrast": "97a5677e6ad6467e810eeff7a090542bc83f794154343595d52344b8902f7557",
+    "discarded_sites": {
+      "layout": 76,
+      "train": 6
+    },
+    "files": {
+      "layout.jsonl": "fae2662bd8253d90c9a68efb176aa7e72483acf43fc9ccceb25e2a2682bdf109",
+      "rule.jsonl": "1e422dcd2ed2625494b38c801b89aa94f63252c7622c061367a7faad1df79783",
+      "train.jsonl": "3212cc7c5e8c6ec57608aac32524036031935218d78a9efe340dc38c72353c56"
+    },
+    "generator": "993c2735cc33aacbce6c3c3674cb66bd58ce972b2a92ff709877f568ee34ba64",
+    "inherited_intersections": {
+      "contrast": [
+        0,
+        0,
+        0
+      ],
+      "rules": [
+        0,
+        0,
+        0
+      ],
+      "sealed": [
+        0,
+        0,
+        0
+      ]
+    },
+    "new_intersections": {
+      "contrast": [
+        0,
+        0,
+        0
+      ],
+      "rules": [
+        0,
+        0,
+        0
+      ],
+      "sealed": [
+        0,
+        0,
+        0
+      ]
+    },
+    "overlap_fields": [
+      "geometry",
+      "initial_197_bits",
+      "normalized_request"
+    ],
+    "parent": "edf983a90e07084f49c907d1ee63954b934970f69cb9f4b54c307822cd0d5a47",
+    "replay": "58410bd1bc538d19f9ad4da79566bef4f7dfa59b2df2f0e5ed7d43033f8ca021",
+    "rules": "7ab9357db2715064efe70b62ba0a3ec834f1a4341ff837ccccbb7fedd92d2a39",
+    "seal_manifest": "9af74a3fcdd7831962c5aa5dd074cffc35d6d0f5d4076f6583d788a4f8d04bce",
+    "sealed": "c805ee763896145bf2e322fa3a602e1d49d88f44dc708e183b4a299dd896ff5b",
+    "source": "1b244095d852d8f1148d11239ef8313962661e65b812d03268b8a4634e03f3f9",
+    "splits": {
+      "layout": {
+        "choices_per_site": {
+          "5": 164
+        },
+        "decisions": 3876,
+        "goals": 820,
+        "normalized_requests": 837,
+        "per_rule": {
+          "align": 46,
+          "basket": 22,
+          "cap": 37,
+          "clear": 46,
+          "consign": 24,
+          "dispatch": 24,
+          "edge": 35,
+          "equip": 35,
+          "first": 44,
+          "haul": 48,
+          "leave": 37,
+          "panel": 70,
+          "range": 92,
+          "ripe": 22,
+          "sample": 74,
+          "seam": 37,
+          "sow": 22,
+          "span": 35,
+          "steer": 46,
+          "supply": 24
+        },
+        "sites": 164,
+        "vectors": 163
+      },
+      "rule": {
+        "choices_per_site": {
+          "4": 200
+        },
+        "decisions": 4215,
+        "goals": 800,
+        "normalized_requests": 322,
+        "per_rule": {
+          "midpoint": 200,
+          "reserve": 200,
+          "skip": 200,
+          "vacancies": 200
+        },
+        "sites": 200,
+        "vectors": 187
+      },
+      "train": {
+        "choices_per_site": {
+          "5": 1794
+        },
+        "decisions": 43555,
+        "goals": 8970,
+        "normalized_requests": 1393,
+        "per_rule": {
+          "align": 360,
+          "basket": 355,
+          "cap": 360,
+          "clear": 360,
+          "consign": 360,
+          "dispatch": 360,
+          "edge": 359,
+          "equip": 359,
+          "first": 710,
+          "haul": 720,
+          "leave": 360,
+          "panel": 718,
+          "range": 720,
+          "ripe": 355,
+          "sample": 720,
+          "seam": 360,
+          "sow": 355,
+          "span": 359,
+          "steer": 360,
+          "supply": 360
+        },
+        "sites": 1794,
+        "vectors": 1589
+      }
+    }
+  },
+  "eligible": [
+    7101,
+    7102,
+    7103
+  ],
+  "frozen": 103596,
+  "grpo": {
+    "anchor": 0.2,
+    "clip": 0.2,
+    "draws": 16,
+    "groups": 16,
+    "lr": 0.00016,
+    "passes": 2,
+    "temperature": 1.25,
+    "updates": 48
+  },
+  "parent": "edf983a90e07084f49c907d1ee63954b934970f69cb9f4b54c307822cd0d5a47",
+  "screen": [
+    {
+      "by_rule": {
+        "align": {
+          "n": 46,
+          "passed": 1,
+          "status": {
+            "pass": 1,
+            "wrong_stop": 45
+          }
+        },
+        "basket": {
+          "n": 22,
+          "passed": 0,
+          "status": {
+            "invalid": 5,
+            "wrong_stop": 17
+          }
+        },
+        "cap": {
+          "n": 37,
+          "passed": 6,
+          "status": {
+            "invalid": 1,
+            "pass": 6,
+            "wrong_stop": 30
+          }
+        },
+        "clear": {
+          "n": 46,
+          "passed": 9,
+          "status": {
+            "invalid": 1,
+            "pass": 9,
+            "wrong_stop": 36
+          }
+        },
+        "consign": {
+          "n": 24,
+          "passed": 0,
+          "status": {
+            "cycle": 1,
+            "invalid": 7,
+            "wrong_stop": 16
+          }
+        },
+        "dispatch": {
+          "n": 24,
+          "passed": 12,
+          "status": {
+            "invalid": 2,
+            "pass": 12,
+            "wrong_stop": 10
+          }
+        },
+        "edge": {
+          "n": 35,
+          "passed": 4,
+          "status": {
+            "pass": 4,
+            "wrong_stop": 31
+          }
+        },
+        "equip": {
+          "n": 35,
+          "passed": 5,
+          "status": {
+            "pass": 5,
+            "wrong_stop": 30
+          }
+        },
+        "first": {
+          "n": 44,
+          "passed": 17,
+          "status": {
+            "invalid": 5,
+            "pass": 17,
+            "wrong_stop": 22
+          }
+        },
+        "haul": {
+          "n": 48,
+          "passed": 8,
+          "status": {
+            "cycle": 2,
+            "invalid": 11,
+            "pass": 8,
+            "wrong_stop": 27
+          }
+        },
+        "leave": {
+          "n": 37,
+          "passed": 0,
+          "status": {
+            "budget": 1,
+            "invalid": 9,
+            "wrong_stop": 27
+          }
+        },
+        "midpoint": {
+          "n": 200,
+          "passed": 8,
+          "status": {
+            "budget": 10,
+            "invalid": 3,
+            "pass": 8,
+            "wrong_stop": 179
+          }
+        },
+        "panel": {
+          "n": 70,
+          "passed": 4,
+          "status": {
+            "invalid": 1,
+            "pass": 4,
+            "wrong_stop": 65
+          }
+        },
+        "range": {
+          "n": 92,
+          "passed": 0,
+          "status": {
+            "invalid": 10,
+            "wrong_stop": 82
+          }
+        },
+        "reserve": {
+          "n": 200,
+          "passed": 2,
+          "status": {
+            "invalid": 7,
+            "pass": 2,
+            "wrong_stop": 191
+          }
+        },
+        "ripe": {
+          "n": 22,
+          "passed": 0,
+          "status": {
+            "invalid": 3,
+            "wrong_stop": 19
+          }
+        },
+        "sample": {
+          "n": 74,
+          "passed": 32,
+          "status": {
+            "pass": 32,
+            "wrong_stop": 42
+          }
+        },
+        "seam": {
+          "n": 37,
+          "passed": 0,
+          "status": {
+            "budget": 1,
+            "invalid": 5,
+            "wrong_stop": 31
+          }
+        },
+        "skip": {
+          "n": 200,
+          "passed": 0,
+          "status": {
+            "invalid": 48,
+            "wrong_stop": 152
+          }
+        },
+        "sow": {
+          "n": 22,
+          "passed": 0,
+          "status": {
+            "invalid": 2,
+            "wrong_stop": 20
+          }
+        },
+        "span": {
+          "n": 35,
+          "passed": 3,
+          "status": {
+            "invalid": 2,
+            "pass": 3,
+            "wrong_stop": 30
+          }
+        },
+        "steer": {
+          "n": 46,
+          "passed": 0,
+          "status": {
+            "wrong_stop": 46
+          }
+        },
+        "supply": {
+          "n": 24,
+          "passed": 6,
+          "status": {
+            "invalid": 8,
+            "pass": 6,
+            "wrong_stop": 10
+          }
+        },
+        "vacancies": {
+          "n": 200,
+          "passed": 3,
+          "status": {
+            "cycle": 2,
+            "invalid": 139,
+            "pass": 3,
+            "wrong_stop": 56
+          }
+        }
+      },
+      "development": {
+        "layout": {
+          "n": 820,
+          "passed": 107,
+          "status": {
+            "budget": 2,
+            "cycle": 3,
+            "invalid": 72,
+            "pass": 107,
+            "wrong_stop": 636
+          }
+        },
+        "legacy": {
+          "n": 1584,
+          "passed": 1258,
+          "status": {
+            "budget": 1,
+            "cycle": 22,
+            "invalid": 35,
+            "pass": 1258,
+            "wrong_stop": 268
+          }
+        },
+        "retention": {
+          "n": 1238,
+          "passed": 1121,
+          "status": {
+            "invalid": 69,
+            "pass": 1121,
+            "wrong_stop": 48
+          }
+        },
+        "rule": {
+          "n": 800,
+          "passed": 13,
+          "status": {
+            "budget": 10,
+            "cycle": 2,
+            "invalid": 197,
+            "pass": 13,
+            "wrong_stop": 578
+          }
+        }
+      },
+      "retained": 1121,
+      "score": 0.313643241356656,
+      "seed": null,
+      "selection_code": "19b17382c6b4081c26feac9a0f4ceb0bf72c41a29c5a0ac04b978d4c0902b18d",
+      "sha256": "edf983a90e07084f49c907d1ee63954b934970f69cb9f4b54c307822cd0d5a47",
+      "stage": "v6"
+    },
+    {
+      "by_rule": {
+        "align": {
+          "n": 46,
+          "passed": 46,
+          "status": {
+            "pass": 46
+          }
+        },
+        "basket": {
+          "n": 22,
+          "passed": 22,
+          "status": {
+            "pass": 22
+          }
+        },
+        "cap": {
+          "n": 37,
+          "passed": 35,
+          "status": {
+            "pass": 35,
+            "wrong_stop": 2
+          }
+        },
+        "clear": {
+          "n": 46,
+          "passed": 45,
+          "status": {
+            "pass": 45,
+            "wrong_stop": 1
+          }
+        },
+        "consign": {
+          "n": 24,
+          "passed": 24,
+          "status": {
+            "pass": 24
+          }
+        },
+        "dispatch": {
+          "n": 24,
+          "passed": 24,
+          "status": {
+            "pass": 24
+          }
+        },
+        "edge": {
+          "n": 35,
+          "passed": 35,
+          "status": {
+            "pass": 35
+          }
+        },
+        "equip": {
+          "n": 35,
+          "passed": 28,
+          "status": {
+            "pass": 28,
+            "wrong_stop": 7
+          }
+        },
+        "first": {
+          "n": 44,
+          "passed": 44,
+          "status": {
+            "pass": 44
+          }
+        },
+        "haul": {
+          "n": 48,
+          "passed": 48,
+          "status": {
+            "pass": 48
+          }
+        },
+        "leave": {
+          "n": 37,
+          "passed": 37,
+          "status": {
+            "pass": 37
+          }
+        },
+        "midpoint": {
+          "n": 200,
+          "passed": 8,
+          "status": {
+            "invalid": 27,
+            "pass": 8,
+            "wrong_stop": 165
+          }
+        },
+        "panel": {
+          "n": 70,
+          "passed": 59,
+          "status": {
+            "pass": 59,
+            "wrong_stop": 11
+          }
+        },
+        "range": {
+          "n": 92,
+          "passed": 91,
+          "status": {
+            "pass": 91,
+            "wrong_stop": 1
+          }
+        },
+        "reserve": {
+          "n": 200,
+          "passed": 1,
+          "status": {
+            "invalid": 30,
+            "pass": 1,
+            "wrong_stop": 169
+          }
+        },
+        "ripe": {
+          "n": 22,
+          "passed": 22,
+          "status": {
+            "pass": 22
+          }
+        },
+        "sample": {
+          "n": 74,
+          "passed": 70,
+          "status": {
+            "pass": 70,
+            "wrong_stop": 4
+          }
+        },
+        "seam": {
+          "n": 37,
+          "passed": 25,
+          "status": {
+            "pass": 25,
+            "wrong_stop": 12
+          }
+        },
+        "skip": {
+          "n": 200,
+          "passed": 1,
+          "status": {
+            "invalid": 145,
+            "pass": 1,
+            "wrong_stop": 54
+          }
+        },
+        "sow": {
+          "n": 22,
+          "passed": 22,
+          "status": {
+            "pass": 22
+          }
+        },
+        "span": {
+          "n": 35,
+          "passed": 23,
+          "status": {
+            "pass": 23,
+            "wrong_stop": 12
+          }
+        },
+        "steer": {
+          "n": 46,
+          "passed": 46,
+          "status": {
+            "pass": 46
+          }
+        },
+        "supply": {
+          "n": 24,
+          "passed": 23,
+          "status": {
+            "pass": 23,
+            "wrong_stop": 1
+          }
+        },
+        "vacancies": {
+          "n": 200,
+          "passed": 4,
+          "status": {
+            "invalid": 152,
+            "pass": 4,
+            "wrong_stop": 44
+          }
+        }
+      },
+      "curve": [
+        {
+          "epoch": 1,
+          "loss": 0.4257149149974187,
+          "training_action": 0.9065538194444445
+        },
+        {
+          "epoch": 2,
+          "loss": 0.1453136812067694,
+          "training_action": 0.9608796296296296
+        },
+        {
+          "epoch": 3,
+          "loss": 0.10851292098285975,
+          "training_action": 0.9707465277777778
+        },
+        {
+          "epoch": 4,
+          "loss": 0.08836429345387,
+          "training_action": 0.9764467592592593
+        },
+        {
+          "epoch": 5,
+          "loss": 0.07824377950142931,
+          "training_action": 0.9809606481481481
+        },
+        {
+          "epoch": 6,
+          "loss": 0.06701911175278602,
+          "training_action": 0.9833912037037037
+        },
+        {
+          "epoch": 7,
+          "loss": 0.05920167505327198,
+          "training_action": 0.9864149305555555
+        },
+        {
+          "epoch": 8,
+          "loss": 0.055741276816223505,
+          "training_action": 0.9872251157407408
+        },
+        {
+          "epoch": 9,
+          "loss": 0.05374331342884236,
+          "training_action": 0.9889322916666666
+        },
+        {
+          "epoch": 10,
+          "loss": 0.053072233899944914,
+          "training_action": 0.9901765046296296
+        }
+      ],
+      "development": {
+        "layout": {
+          "n": 820,
+          "passed": 769,
+          "status": {
+            "pass": 769,
+            "wrong_stop": 51
+          }
+        },
+        "legacy": {
+          "n": 1584,
+          "passed": 1267,
+          "status": {
+            "cycle": 1,
+            "invalid": 51,
+            "pass": 1267,
+            "wrong_stop": 265
+          }
+        },
+        "retention": {
+          "n": 1238,
+          "passed": 1190,
+          "status": {
+            "invalid": 5,
+            "pass": 1190,
+            "wrong_stop": 43
+          }
+        },
+        "rule": {
+          "n": 800,
+          "passed": 14,
+          "status": {
+            "invalid": 354,
+            "pass": 14,
+            "wrong_stop": 432
+          }
+        }
+      },
+      "retained": 1190,
+      "score": 0.5850595384741726,
+      "seed": 7101,
+      "selection_code": "19b17382c6b4081c26feac9a0f4ceb0bf72c41a29c5a0ac04b978d4c0902b18d",
+      "sha256": "37e9f71c73d60d2847e7a5c4bc99874fbee110a7db19ba3471f6475bddbcb322",
+      "source": {
+        "PROTOCOL.md": "e26041ac9715043c92a18ba36cd7a7194e1685c7e4e2df6c4d6408747105d946",
+        "common.py": "51a3e0bedfcd57ffecfc6239fbbda7e5574bd880e62f873555c27b8ecbcf9f5c",
+        "data/manifest.json": "ee2d2e89c653ad9e1099f47ae857b269c85a7c91a3046abb6f751b04bb7feb13",
+        "policy.py": "0f821dab2f77989349f2c036c0ae007c53602f29cb4f70f540ec9146f7e4f491",
+        "prepare.py": "3a203bc530f7dbfff0e380fe91350d04ba25ad83196dfd12e87cf49e2df10c1c",
+        "rules.py": "993c2735cc33aacbce6c3c3674cb66bd58ce972b2a92ff709877f568ee34ba64",
+        "train.py": "3cdfa213ee612713f925952c61f7b41d6a6ef4445c6d6ac8762dcdec6407c009"
+      },
+      "stage": "sft",
+      "table": {
+        "legacy.json": "f834f3be20a91557f916f73c6d940ebae13a9c7a4d560a61dd0b4568fdb84207",
+        "legacy.npz": "61e4bfaf37fbf798b2878de3222d7c4dd7c3d1b64d290850bbac7ab455f58043",
+        "rules.json": "c6625ff0e691595d091cbf5b1c2193ca8e72b232174c5437cef5b041af07805b",
+        "rules.npz": "202d083198b05061476513de9a85fb12634b0c542fce6a130e9f4d4585ec9ac5",
+        "vocab.npz": "0315c4e1dd39ad91d08a0eeb15a3253306d2b476a452a313ac5167e7a004c845"
+      }
+    },
+    {
+      "by_rule": {
+        "align": {
+          "n": 46,
+          "passed": 46,
+          "status": {
+            "pass": 46
+          }
+        },
+        "basket": {
+          "n": 22,
+          "passed": 21,
+          "status": {
+            "pass": 21,
+            "wrong_stop": 1
+          }
+        },
+        "cap": {
+          "n": 37,
+          "passed": 34,
+          "status": {
+            "pass": 34,
+            "wrong_stop": 3
+          }
+        },
+        "clear": {
+          "n": 46,
+          "passed": 44,
+          "status": {
+            "pass": 44,
+            "wrong_stop": 2
+          }
+        },
+        "consign": {
+          "n": 24,
+          "passed": 24,
+          "status": {
+            "pass": 24
+          }
+        },
+        "dispatch": {
+          "n": 24,
+          "passed": 24,
+          "status": {
+            "pass": 24
+          }
+        },
+        "edge": {
+          "n": 35,
+          "passed": 35,
+          "status": {
+            "pass": 35
+          }
+        },
+        "equip": {
+          "n": 35,
+          "passed": 24,
+          "status": {
+            "pass": 24,
+            "wrong_stop": 11
+          }
+        },
+        "first": {
+          "n": 44,
+          "passed": 44,
+          "status": {
+            "pass": 44
+          }
+        },
+        "haul": {
+          "n": 48,
+          "passed": 48,
+          "status": {
+            "pass": 48
+          }
+        },
+        "leave": {
+          "n": 37,
+          "passed": 37,
+          "status": {
+            "pass": 37
+          }
+        },
+        "midpoint": {
+          "n": 200,
+          "passed": 10,
+          "status": {
+            "invalid": 8,
+            "pass": 10,
+            "wrong_stop": 182
+          }
+        },
+        "panel": {
+          "n": 70,
+          "passed": 56,
+          "status": {
+            "pass": 56,
+            "wrong_stop": 14
+          }
+        },
+        "range": {
+          "n": 92,
+          "passed": 88,
+          "status": {
+            "pass": 88,
+            "wrong_stop": 4
+          }
+        },
+        "reserve": {
+          "n": 200,
+          "passed": 2,
+          "status": {
+            "invalid": 58,
+            "pass": 2,
+            "wrong_stop": 140
+          }
+        },
+        "ripe": {
+          "n": 22,
+          "passed": 22,
+          "status": {
+            "pass": 22
+          }
+        },
+        "sample": {
+          "n": 74,
+          "passed": 68,
+          "status": {
+            "pass": 68,
+            "wrong_stop": 6
+          }
+        },
+        "seam": {
+          "n": 37,
+          "passed": 28,
+          "status": {
+            "pass": 28,
+            "wrong_stop": 9
+          }
+        },
+        "skip": {
+          "n": 200,
+          "passed": 1,
+          "status": {
+            "invalid": 131,
+            "pass": 1,
+            "wrong_stop": 68
+          }
+        },
+        "sow": {
+          "n": 22,
+          "passed": 22,
+          "status": {
+            "pass": 22
+          }
+        },
+        "span": {
+          "n": 35,
+          "passed": 22,
+          "status": {
+            "pass": 22,
+            "wrong_stop": 13
+          }
+        },
+        "steer": {
+          "n": 46,
+          "passed": 46,
+          "status": {
+            "pass": 46
+          }
+        },
+        "supply": {
+          "n": 24,
+          "passed": 24,
+          "status": {
+            "pass": 24
+          }
+        },
+        "vacancies": {
+          "n": 200,
+          "passed": 4,
+          "status": {
+            "invalid": 167,
+            "pass": 4,
+            "wrong_stop": 29
+          }
+        }
+      },
+      "curve": [
+        {
+          "epoch": 1,
+          "loss": 0.4036822066538864,
+          "training_action": 0.9086516203703704
+        },
+        {
+          "epoch": 2,
+          "loss": 0.13546275030131694,
+          "training_action": 0.9628472222222222
+        },
+        {
+          "epoch": 3,
+          "loss": 0.10993941414549395,
+          "training_action": 0.9700376157407408
+        },
+        {
+          "epoch": 4,
+          "loss": 0.09046951067392472,
+          "training_action": 0.9768952546296297
+        },
+        {
+          "epoch": 5,
+          "loss": 0.07608705869427433,
+          "training_action": 0.9800347222222222
+        },
+        {
+          "epoch": 6,
+          "loss": 0.07036943159376581,
+          "training_action": 0.9830295138888889
+        },
+        {
+          "epoch": 7,
+          "loss": 0.06540003303369438,
+          "training_action": 0.9852719907407408
+        },
+        {
+          "epoch": 8,
+          "loss": 0.05395587859675288,
+          "training_action": 0.9872540509259259
+        },
+        {
+          "epoch": 9,
+          "loss": 0.052767316465852435,
+          "training_action": 0.9886863425925926
+        },
+        {
+          "epoch": 10,
+          "loss": 0.0489339053078934,
+          "training_action": 0.9898148148148148
+        }
+      ],
+      "development": {
+        "layout": {
+          "n": 820,
+          "passed": 757,
+          "status": {
+            "pass": 757,
+            "wrong_stop": 63
+          }
+        },
+        "legacy": {
+          "n": 1584,
+          "passed": 1247,
+          "status": {
+            "cycle": 3,
+            "invalid": 33,
+            "pass": 1247,
+            "wrong_stop": 301
+          }
+        },
+        "retention": {
+          "n": 1238,
+          "passed": 1132,
+          "status": {
+            "invalid": 58,
+            "pass": 1132,
+            "wrong_stop": 48
+          }
+        },
+        "rule": {
+          "n": 800,
+          "passed": 17,
+          "status": {
+            "invalid": 364,
+            "pass": 17,
+            "wrong_stop": 419
+          }
+        }
+      },
+      "retained": 1132,
+      "score": 0.5772227354849306,
+      "seed": 7102,
+      "selection_code": "19b17382c6b4081c26feac9a0f4ceb0bf72c41a29c5a0ac04b978d4c0902b18d",
+      "sha256": "af375393e8a0a982ec0a4734c248ef8eb98c1de802f3f130afa7018e482ad582",
+      "source": {
+        "PROTOCOL.md": "e26041ac9715043c92a18ba36cd7a7194e1685c7e4e2df6c4d6408747105d946",
+        "common.py": "51a3e0bedfcd57ffecfc6239fbbda7e5574bd880e62f873555c27b8ecbcf9f5c",
+        "data/manifest.json": "ee2d2e89c653ad9e1099f47ae857b269c85a7c91a3046abb6f751b04bb7feb13",
+        "policy.py": "0f821dab2f77989349f2c036c0ae007c53602f29cb4f70f540ec9146f7e4f491",
+        "prepare.py": "3a203bc530f7dbfff0e380fe91350d04ba25ad83196dfd12e87cf49e2df10c1c",
+        "rules.py": "993c2735cc33aacbce6c3c3674cb66bd58ce972b2a92ff709877f568ee34ba64",
+        "train.py": "3cdfa213ee612713f925952c61f7b41d6a6ef4445c6d6ac8762dcdec6407c009"
+      },
+      "stage": "sft",
+      "table": {
+        "legacy.json": "f834f3be20a91557f916f73c6d940ebae13a9c7a4d560a61dd0b4568fdb84207",
+        "legacy.npz": "61e4bfaf37fbf798b2878de3222d7c4dd7c3d1b64d290850bbac7ab455f58043",
+        "rules.json": "c6625ff0e691595d091cbf5b1c2193ca8e72b232174c5437cef5b041af07805b",
+        "rules.npz": "202d083198b05061476513de9a85fb12634b0c542fce6a130e9f4d4585ec9ac5",
+        "vocab.npz": "0315c4e1dd39ad91d08a0eeb15a3253306d2b476a452a313ac5167e7a004c845"
+      }
+    },
+    {
+      "by_rule": {
+        "align": {
+          "n": 46,
+          "passed": 46,
+          "status": {
+            "pass": 46
+          }
+        },
+        "basket": {
+          "n": 22,
+          "passed": 22,
+          "status": {
+            "pass": 22
+          }
+        },
+        "cap": {
+          "n": 37,
+          "passed": 37,
+          "status": {
+            "pass": 37
+          }
+        },
+        "clear": {
+          "n": 46,
+          "passed": 45,
+          "status": {
+            "pass": 45,
+            "wrong_stop": 1
+          }
+        },
+        "consign": {
+          "n": 24,
+          "passed": 24,
+          "status": {
+            "pass": 24
+          }
+        },
+        "dispatch": {
+          "n": 24,
+          "passed": 24,
+          "status": {
+            "pass": 24
+          }
+        },
+        "edge": {
+          "n": 35,
+          "passed": 35,
+          "status": {
+            "pass": 35
+          }
+        },
+        "equip": {
+          "n": 35,
+          "passed": 26,
+          "status": {
+            "pass": 26,
+            "wrong_stop": 9
+          }
+        },
+        "first": {
+          "n": 44,
+          "passed": 44,
+          "status": {
+            "pass": 44
+          }
+        },
+        "haul": {
+          "n": 48,
+          "passed": 48,
+          "status": {
+            "pass": 48
+          }
+        },
+        "leave": {
+          "n": 37,
+          "passed": 37,
+          "status": {
+            "pass": 37
+          }
+        },
+        "midpoint": {
+          "n": 200,
+          "passed": 8,
+          "status": {
+            "invalid": 12,
+            "pass": 8,
+            "wrong_stop": 180
+          }
+        },
+        "panel": {
+          "n": 70,
+          "passed": 56,
+          "status": {
+            "pass": 56,
+            "wrong_stop": 14
+          }
+        },
+        "range": {
+          "n": 92,
+          "passed": 89,
+          "status": {
+            "pass": 89,
+            "wrong_stop": 3
+          }
+        },
+        "reserve": {
+          "n": 200,
+          "passed": 3,
+          "status": {
+            "invalid": 39,
+            "pass": 3,
+            "wrong_stop": 158
+          }
+        },
+        "ripe": {
+          "n": 22,
+          "passed": 22,
+          "status": {
+            "pass": 22
+          }
+        },
+        "sample": {
+          "n": 74,
+          "passed": 67,
+          "status": {
+            "pass": 67,
+            "wrong_stop": 7
+          }
+        },
+        "seam": {
+          "n": 37,
+          "passed": 27,
+          "status": {
+            "pass": 27,
+            "wrong_stop": 10
+          }
+        },
+        "skip": {
+          "n": 200,
+          "passed": 0,
+          "status": {
+            "invalid": 138,
+            "wrong_stop": 62
+          }
+        },
+        "sow": {
+          "n": 22,
+          "passed": 22,
+          "status": {
+            "pass": 22
+          }
+        },
+        "span": {
+          "n": 35,
+          "passed": 24,
+          "status": {
+            "pass": 24,
+            "wrong_stop": 11
+          }
+        },
+        "steer": {
+          "n": 46,
+          "passed": 46,
+          "status": {
+            "pass": 46
+          }
+        },
+        "supply": {
+          "n": 24,
+          "passed": 24,
+          "status": {
+            "pass": 24
+          }
+        },
+        "vacancies": {
+          "n": 200,
+          "passed": 2,
+          "status": {
+            "invalid": 175,
+            "pass": 2,
+            "wrong_stop": 23
+          }
+        }
+      },
+      "curve": [
+        {
+          "epoch": 1,
+          "loss": 0.4160924692534738,
+          "training_action": 0.9073929398148148
+        },
+        {
+          "epoch": 2,
+          "loss": 0.13897698096655034,
+          "training_action": 0.961400462962963
+        },
+        {
+          "epoch": 3,
+          "loss": 0.11277449948506223,
+          "training_action": 0.9712962962962963
+        },
+        {
+          "epoch": 4,
+          "loss": 0.10029972810298204,
+          "training_action": 0.9745225694444445
+        },
+        {
+          "epoch": 5,
+          "loss": 0.08800633362045994,
+          "training_action": 0.9798755787037037
+        },
+        {
+          "epoch": 6,
+          "loss": 0.06976600679465467,
+          "training_action": 0.9829282407407407
+        },
+        {
+          "epoch": 7,
+          "loss": 0.06401646192427035,
+          "training_action": 0.9851417824074075
+        },
+        {
+          "epoch": 8,
+          "loss": 0.052825189764714904,
+          "training_action": 0.9871238425925926
+        },
+        {
+          "epoch": 9,
+          "loss": 0.05447647744720733,
+          "training_action": 0.9889322916666666
+        },
+        {
+          "epoch": 10,
+          "loss": 0.04974148003384471,
+          "training_action": 0.9898003472222222
+        }
+      ],
+      "development": {
+        "layout": {
+          "n": 820,
+          "passed": 765,
+          "status": {
+            "pass": 765,
+            "wrong_stop": 55
+          }
+        },
+        "legacy": {
+          "n": 1584,
+          "passed": 1264,
+          "status": {
+            "cycle": 2,
+            "invalid": 50,
+            "pass": 1264,
+            "wrong_stop": 268
+          }
+        },
+        "retention": {
+          "n": 1238,
+          "passed": 1132,
+          "status": {
+            "invalid": 76,
+            "pass": 1132,
+            "wrong_stop": 30
+          }
+        },
+        "rule": {
+          "n": 800,
+          "passed": 13,
+          "status": {
+            "invalid": 364,
+            "pass": 13,
+            "wrong_stop": 423
+          }
+        }
+      },
+      "retained": 1132,
+      "score": 0.5823855424160302,
+      "seed": 7103,
+      "selection_code": "19b17382c6b4081c26feac9a0f4ceb0bf72c41a29c5a0ac04b978d4c0902b18d",
+      "sha256": "0dee7feaa6492dbdd5a60420f2b385fabc339e248f7fbbc2fb1169da42c647a1",
+      "source": {
+        "PROTOCOL.md": "e26041ac9715043c92a18ba36cd7a7194e1685c7e4e2df6c4d6408747105d946",
+        "common.py": "51a3e0bedfcd57ffecfc6239fbbda7e5574bd880e62f873555c27b8ecbcf9f5c",
+        "data/manifest.json": "ee2d2e89c653ad9e1099f47ae857b269c85a7c91a3046abb6f751b04bb7feb13",
+        "policy.py": "0f821dab2f77989349f2c036c0ae007c53602f29cb4f70f540ec9146f7e4f491",
+        "prepare.py": "3a203bc530f7dbfff0e380fe91350d04ba25ad83196dfd12e87cf49e2df10c1c",
+        "rules.py": "993c2735cc33aacbce6c3c3674cb66bd58ce972b2a92ff709877f568ee34ba64",
+        "train.py": "3cdfa213ee612713f925952c61f7b41d6a6ef4445c6d6ac8762dcdec6407c009"
+      },
+      "stage": "sft",
+      "table": {
+        "legacy.json": "f834f3be20a91557f916f73c6d940ebae13a9c7a4d560a61dd0b4568fdb84207",
+        "legacy.npz": "61e4bfaf37fbf798b2878de3222d7c4dd7c3d1b64d290850bbac7ab455f58043",
+        "rules.json": "c6625ff0e691595d091cbf5b1c2193ca8e72b232174c5437cef5b041af07805b",
+        "rules.npz": "202d083198b05061476513de9a85fb12634b0c542fce6a130e9f4d4585ec9ac5",
+        "vocab.npz": "0315c4e1dd39ad91d08a0eeb15a3253306d2b476a452a313ac5167e7a004c845"
+      }
+    },
+    {
+      "by_rule": {
+        "align": {
+          "n": 46,
+          "passed": 46,
+          "status": {
+            "pass": 46
+          }
+        },
+        "basket": {
+          "n": 22,
+          "passed": 22,
+          "status": {
+            "pass": 22
+          }
+        },
+        "cap": {
+          "n": 37,
+          "passed": 31,
+          "status": {
+            "pass": 31,
+            "wrong_stop": 6
+          }
+        },
+        "clear": {
+          "n": 46,
+          "passed": 45,
+          "status": {
+            "pass": 45,
+            "wrong_stop": 1
+          }
+        },
+        "consign": {
+          "n": 24,
+          "passed": 24,
+          "status": {
+            "pass": 24
+          }
+        },
+        "dispatch": {
+          "n": 24,
+          "passed": 24,
+          "status": {
+            "pass": 24
+          }
+        },
+        "edge": {
+          "n": 35,
+          "passed": 33,
+          "status": {
+            "pass": 33,
+            "wrong_stop": 2
+          }
+        },
+        "equip": {
+          "n": 35,
+          "passed": 28,
+          "status": {
+            "pass": 28,
+            "wrong_stop": 7
+          }
+        },
+        "first": {
+          "n": 44,
+          "passed": 44,
+          "status": {
+            "pass": 44
+          }
+        },
+        "haul": {
+          "n": 48,
+          "passed": 48,
+          "status": {
+            "pass": 48
+          }
+        },
+        "leave": {
+          "n": 37,
+          "passed": 36,
+          "status": {
+            "pass": 36,
+            "wrong_stop": 1
+          }
+        },
+        "midpoint": {
+          "n": 200,
+          "passed": 8,
+          "status": {
+            "invalid": 22,
+            "pass": 8,
+            "wrong_stop": 170
+          }
+        },
+        "panel": {
+          "n": 70,
+          "passed": 51,
+          "status": {
+            "pass": 51,
+            "wrong_stop": 19
+          }
+        },
+        "range": {
+          "n": 92,
+          "passed": 92,
+          "status": {
+            "pass": 92
+          }
+        },
+        "reserve": {
+          "n": 200,
+          "passed": 1,
+          "status": {
+            "invalid": 26,
+            "pass": 1,
+            "wrong_stop": 173
+          }
+        },
+        "ripe": {
+          "n": 22,
+          "passed": 22,
+          "status": {
+            "pass": 22
+          }
+        },
+        "sample": {
+          "n": 74,
+          "passed": 66,
+          "status": {
+            "pass": 66,
+            "wrong_stop": 8
+          }
+        },
+        "seam": {
+          "n": 37,
+          "passed": 24,
+          "status": {
+            "pass": 24,
+            "wrong_stop": 13
+          }
+        },
+        "skip": {
+          "n": 200,
+          "passed": 1,
+          "status": {
+            "invalid": 132,
+            "pass": 1,
+            "wrong_stop": 67
+          }
+        },
+        "sow": {
+          "n": 22,
+          "passed": 22,
+          "status": {
+            "pass": 22
+          }
+        },
+        "span": {
+          "n": 35,
+          "passed": 20,
+          "status": {
+            "pass": 20,
+            "wrong_stop": 15
+          }
+        },
+        "steer": {
+          "n": 46,
+          "passed": 46,
+          "status": {
+            "pass": 46
+          }
+        },
+        "supply": {
+          "n": 24,
+          "passed": 23,
+          "status": {
+            "pass": 23,
+            "wrong_stop": 1
+          }
+        },
+        "vacancies": {
+          "n": 200,
+          "passed": 4,
+          "status": {
+            "cycle": 1,
+            "invalid": 152,
+            "pass": 4,
+            "wrong_stop": 43
+          }
+        }
+      },
+      "curve": [
+        {
+          "counts": {
+            "invalid": 1,
+            "pass": 248,
+            "wrong_stop": 7
+          },
+          "mixed": 4,
+          "policy_loss": [
+            -3.259629011154175e-09,
+            -0.0035060206428170204
+          ],
+          "reward": 0.96875,
+          "sampled_commands_including_stop": 1601,
+          "update": 0
+        },
+        {
+          "counts": {
+            "pass": 235,
+            "wrong_stop": 21
+          },
+          "mixed": 6,
+          "policy_loss": [
+            1.3969838619232178e-09,
+            -0.012425677850842476
+          ],
+          "reward": 0.91796875,
+          "sampled_commands_including_stop": 1139,
+          "update": 1
+        },
+        {
+          "counts": {
+            "invalid": 1,
+            "pass": 230,
+            "wrong_stop": 25
+          },
+          "mixed": 7,
+          "policy_loss": [
+            4.190951585769653e-09,
+            -0.010223119519650936
+          ],
+          "reward": 0.8984375,
+          "sampled_commands_including_stop": 1027,
+          "update": 2
+        },
+        {
+          "counts": {
+            "invalid": 2,
+            "pass": 231,
+            "wrong_stop": 23
+          },
+          "mixed": 10,
+          "policy_loss": [
+            4.656612873077393e-10,
+            -0.009599000215530396
+          ],
+          "reward": 0.90234375,
+          "sampled_commands_including_stop": 1306,
+          "update": 3
+        },
+        {
+          "counts": {
+            "invalid": 2,
+            "pass": 217,
+            "wrong_stop": 37
+          },
+          "mixed": 8,
+          "policy_loss": [
+            -4.6566128730773926e-09,
+            -0.0035906387493014336
+          ],
+          "reward": 0.84765625,
+          "sampled_commands_including_stop": 1021,
+          "update": 4
+        },
+        {
+          "counts": {
+            "pass": 230,
+            "wrong_stop": 26
+          },
+          "mixed": 7,
+          "policy_loss": [
+            -5.122274160385132e-09,
+            -0.0037229023873806
+          ],
+          "reward": 0.8984375,
+          "sampled_commands_including_stop": 1360,
+          "update": 5
+        },
+        {
+          "counts": {
+            "invalid": 3,
+            "pass": 249,
+            "wrong_stop": 4
+          },
+          "mixed": 3,
+          "policy_loss": [
+            -4.6566128730773926e-09,
+            -0.004061952233314514
+          ],
+          "reward": 0.97265625,
+          "sampled_commands_including_stop": 998,
+          "update": 6
+        },
+        {
+          "counts": {
+            "invalid": 4,
+            "pass": 207,
+            "wrong_stop": 45
+          },
+          "mixed": 11,
+          "policy_loss": [
+            -5.587935447692871e-09,
+            -0.011243080720305443
+          ],
+          "reward": 0.80859375,
+          "sampled_commands_including_stop": 1345,
+          "update": 7
+        },
+        {
+          "counts": {
+            "pass": 230,
+            "wrong_stop": 26
+          },
+          "mixed": 6,
+          "policy_loss": [
+            -2.9103830456733704e-09,
+            -0.004480171483010054
+          ],
+          "reward": 0.8984375,
+          "sampled_commands_including_stop": 918,
+          "update": 8
+        },
+        {
+          "counts": {
+            "pass": 237,
+            "wrong_stop": 19
+          },
+          "mixed": 6,
+          "policy_loss": [
+            -2.3283064365386963e-09,
+            -0.0011463449336588383
+          ],
+          "reward": 0.92578125,
+          "sampled_commands_including_stop": 1293,
+          "update": 9
+        },
+        {
+          "counts": {
+            "pass": 224,
+            "wrong_stop": 32
+          },
+          "mixed": 5,
+          "policy_loss": [
+            -9.313225746154785e-10,
+            -0.0003628539852797985
+          ],
+          "reward": 0.875,
+          "sampled_commands_including_stop": 1259,
+          "update": 10
+        },
+        {
+          "counts": {
+            "pass": 241,
+            "wrong_stop": 15
+          },
+          "mixed": 4,
+          "policy_loss": [
+            -4.190951585769653e-09,
+            -0.010838895104825497
+          ],
+          "reward": 0.94140625,
+          "sampled_commands_including_stop": 892,
+          "update": 11
+        },
+        {
+          "counts": {
+            "invalid": 2,
+            "pass": 231,
+            "wrong_stop": 23
+          },
+          "mixed": 7,
+          "policy_loss": [
+            -5.587935447692871e-09,
+            -0.003190799616277218
+          ],
+          "reward": 0.90234375,
+          "sampled_commands_including_stop": 984,
+          "update": 12
+        },
+        {
+          "counts": {
+            "pass": 229,
+            "wrong_stop": 27
+          },
+          "mixed": 9,
+          "policy_loss": [
+            -2.7939677238464355e-09,
+            -0.006171135697513819
+          ],
+          "reward": 0.89453125,
+          "sampled_commands_including_stop": 1358,
+          "update": 13
+        },
+        {
+          "counts": {
+            "pass": 225,
+            "wrong_stop": 31
+          },
+          "mixed": 8,
+          "policy_loss": [
+            -9.313225746154785e-10,
+            -0.0013689454644918442
+          ],
+          "reward": 0.87890625,
+          "sampled_commands_including_stop": 1407,
+          "update": 14
+        },
+        {
+          "counts": {
+            "invalid": 2,
+            "pass": 235,
+            "wrong_stop": 19
+          },
+          "mixed": 5,
+          "policy_loss": [
+            -3.725290298461914e-09,
+            -0.0038406383246183395
+          ],
+          "reward": 0.91796875,
+          "sampled_commands_including_stop": 1447,
+          "update": 15
+        },
+        {
+          "counts": {
+            "pass": 244,
+            "wrong_stop": 12
+          },
+          "mixed": 7,
+          "policy_loss": [
+            1.3969838619232178e-09,
+            -0.0036361990496516228
+          ],
+          "reward": 0.953125,
+          "sampled_commands_including_stop": 940,
+          "update": 16
+        },
+        {
+          "counts": {
+            "pass": 219,
+            "wrong_stop": 37
+          },
+          "mixed": 5,
+          "policy_loss": [
+            9.313225746154785e-10,
+            -0.0022500772029161453
+          ],
+          "reward": 0.85546875,
+          "sampled_commands_including_stop": 1173,
+          "update": 17
+        },
+        {
+          "counts": {
+            "pass": 230,
+            "wrong_stop": 26
+          },
+          "mixed": 7,
+          "policy_loss": [
+            -3.259629011154175e-09,
+            -0.005527653265744448
+          ],
+          "reward": 0.8984375,
+          "sampled_commands_including_stop": 1237,
+          "update": 18
+        },
+        {
+          "counts": {
+            "pass": 228,
+            "wrong_stop": 28
+          },
+          "mixed": 5,
+          "policy_loss": [
+            1.862645149230957e-09,
+            -0.005758896470069885
+          ],
+          "reward": 0.890625,
+          "sampled_commands_including_stop": 1028,
+          "update": 19
+        },
+        {
+          "counts": {
+            "pass": 245,
+            "wrong_stop": 11
+          },
+          "mixed": 2,
+          "policy_loss": [
+            9.313225746154785e-10,
+            -0.001238735392689705
+          ],
+          "reward": 0.95703125,
+          "sampled_commands_including_stop": 936,
+          "update": 20
+        },
+        {
+          "counts": {
+            "invalid": 1,
+            "pass": 221,
+            "wrong_stop": 34
+          },
+          "mixed": 7,
+          "policy_loss": [
+            -2.7939677238464355e-09,
+            -0.0091871228069067
+          ],
+          "reward": 0.86328125,
+          "sampled_commands_including_stop": 1392,
+          "update": 21
+        },
+        {
+          "counts": {
+            "pass": 234,
+            "wrong_stop": 22
+          },
+          "mixed": 5,
+          "policy_loss": [
+            1.6298145055770874e-09,
+            -0.008677912876009941
+          ],
+          "reward": 0.9140625,
+          "sampled_commands_including_stop": 1053,
+          "update": 22
+        },
+        {
+          "counts": {
+            "invalid": 2,
+            "pass": 222,
+            "wrong_stop": 32
+          },
+          "mixed": 6,
+          "policy_loss": [
+            -9.313225746154785e-10,
+            -0.0010980023071169853
+          ],
+          "reward": 0.8671875,
+          "sampled_commands_including_stop": 1437,
+          "update": 23
+        },
+        {
+          "counts": {
+            "pass": 223,
+            "wrong_stop": 33
+          },
+          "mixed": 6,
+          "policy_loss": [
+            2.7939677238464355e-09,
+            -0.006672904826700687
+          ],
+          "reward": 0.87109375,
+          "sampled_commands_including_stop": 814,
+          "update": 24
+        },
+        {
+          "counts": {
+            "invalid": 1,
+            "pass": 216,
+            "wrong_stop": 39
+          },
+          "mixed": 6,
+          "policy_loss": [
+            2.3283064365386963e-09,
+            -0.00390639528632164
+          ],
+          "reward": 0.84375,
+          "sampled_commands_including_stop": 975,
+          "update": 25
+        },
+        {
+          "counts": {
+            "pass": 214,
+            "wrong_stop": 42
+          },
+          "mixed": 7,
+          "policy_loss": [
+            4.656612873077393e-10,
+            -0.005918232258409262
+          ],
+          "reward": 0.8359375,
+          "sampled_commands_including_stop": 1008,
+          "update": 26
+        },
+        {
+          "counts": {
+            "pass": 249,
+            "wrong_stop": 7
+          },
+          "mixed": 3,
+          "policy_loss": [
+            3.725290298461914e-09,
+            -0.007046446204185486
+          ],
+          "reward": 0.97265625,
+          "sampled_commands_including_stop": 1281,
+          "update": 27
+        },
+        {
+          "counts": {
+            "invalid": 3,
+            "pass": 217,
+            "wrong_stop": 36
+          },
+          "mixed": 8,
+          "policy_loss": [
+            2.3283064365386963e-10,
+            -0.0043629747815430164
+          ],
+          "reward": 0.84765625,
+          "sampled_commands_including_stop": 1450,
+          "update": 28
+        },
+        {
+          "counts": {
+            "invalid": 1,
+            "pass": 202,
+            "wrong_stop": 53
+          },
+          "mixed": 8,
+          "policy_loss": [
+            1.862645149230957e-09,
+            -0.003227262757718563
+          ],
+          "reward": 0.7890625,
+          "sampled_commands_including_stop": 1438,
+          "update": 29
+        },
+        {
+          "counts": {
+            "pass": 224,
+            "wrong_stop": 32
+          },
+          "mixed": 5,
+          "policy_loss": [
+            4.656612873077393e-10,
+            -0.0029891072772443295
+          ],
+          "reward": 0.875,
+          "sampled_commands_including_stop": 1390,
+          "update": 30
+        },
+        {
+          "counts": {
+            "pass": 221,
+            "wrong_stop": 35
+          },
+          "mixed": 7,
+          "policy_loss": [
+            -3.725290298461914e-09,
+            -0.004391429014503956
+          ],
+          "reward": 0.86328125,
+          "sampled_commands_including_stop": 1033,
+          "update": 31
+        },
+        {
+          "counts": {
+            "invalid": 1,
+            "pass": 224,
+            "wrong_stop": 31
+          },
+          "mixed": 9,
+          "policy_loss": [
+            6.05359673500061e-09,
+            -0.0026509102899581194
+          ],
+          "reward": 0.875,
+          "sampled_commands_including_stop": 1140,
+          "update": 32
+        },
+        {
+          "counts": {
+            "pass": 227,
+            "wrong_stop": 29
+          },
+          "mixed": 6,
+          "policy_loss": [
+            -4.190951585769653e-09,
+            -0.001982919406145811
+          ],
+          "reward": 0.88671875,
+          "sampled_commands_including_stop": 1178,
+          "update": 33
+        },
+        {
+          "counts": {
+            "invalid": 1,
+            "pass": 202,
+            "wrong_stop": 53
+          },
+          "mixed": 11,
+          "policy_loss": [
+            -3.725290298461914e-09,
+            -0.0065284352749586105
+          ],
+          "reward": 0.7890625,
+          "sampled_commands_including_stop": 1217,
+          "update": 34
+        },
+        {
+          "counts": {
+            "pass": 221,
+            "wrong_stop": 35
+          },
+          "mixed": 7,
+          "policy_loss": [
+            3.725290298461914e-09,
+            -0.004190389066934586
+          ],
+          "reward": 0.86328125,
+          "sampled_commands_including_stop": 1486,
+          "update": 35
+        },
+        {
+          "counts": {
+            "invalid": 5,
+            "pass": 235,
+            "wrong_stop": 16
+          },
+          "mixed": 5,
+          "policy_loss": [
+            -1.862645149230957e-09,
+            -0.004701357334852219
+          ],
+          "reward": 0.91796875,
+          "sampled_commands_including_stop": 1245,
+          "update": 36
+        },
+        {
+          "counts": {
+            "invalid": 4,
+            "pass": 209,
+            "wrong_stop": 43
+          },
+          "mixed": 8,
+          "policy_loss": [
+            5.587935447692871e-09,
+            -0.008051836863160133
+          ],
+          "reward": 0.81640625,
+          "sampled_commands_including_stop": 1330,
+          "update": 37
+        },
+        {
+          "counts": {
+            "invalid": 1,
+            "pass": 217,
+            "wrong_stop": 38
+          },
+          "mixed": 8,
+          "policy_loss": [
+            -4.6566128730773926e-09,
+            -0.003638646099716425
+          ],
+          "reward": 0.84765625,
+          "sampled_commands_including_stop": 1233,
+          "update": 38
+        },
+        {
+          "counts": {
+            "pass": 235,
+            "wrong_stop": 21
+          },
+          "mixed": 6,
+          "policy_loss": [
+            -0.0,
+            -0.005551465321332216
+          ],
+          "reward": 0.91796875,
+          "sampled_commands_including_stop": 969,
+          "update": 39
+        },
+        {
+          "counts": {
+            "invalid": 4,
+            "pass": 210,
+            "wrong_stop": 42
+          },
+          "mixed": 8,
+          "policy_loss": [
+            -4.190951585769653e-09,
+            0.0001282007433474064
+          ],
+          "reward": 0.8203125,
+          "sampled_commands_including_stop": 1891,
+          "update": 40
+        },
+        {
+          "counts": {
+            "pass": 246,
+            "wrong_stop": 10
+          },
+          "mixed": 2,
+          "policy_loss": [
+            1.1641532182693481e-09,
+            -0.0006836424581706524
+          ],
+          "reward": 0.9609375,
+          "sampled_commands_including_stop": 887,
+          "update": 41
+        },
+        {
+          "counts": {
+            "pass": 211,
+            "wrong_stop": 45
+          },
+          "mixed": 6,
+          "policy_loss": [
+            -6.51925802230835e-09,
+            -0.004226810298860073
+          ],
+          "reward": 0.82421875,
+          "sampled_commands_including_stop": 859,
+          "update": 42
+        },
+        {
+          "counts": {
+            "invalid": 2,
+            "pass": 211,
+            "wrong_stop": 43
+          },
+          "mixed": 9,
+          "policy_loss": [
+            -0.0,
+            -0.004486833233386278
+          ],
+          "reward": 0.82421875,
+          "sampled_commands_including_stop": 1399,
+          "update": 43
+        },
+        {
+          "counts": {
+            "pass": 224,
+            "wrong_stop": 32
+          },
+          "mixed": 6,
+          "policy_loss": [
+            -0.0,
+            -0.005911621265113354
+          ],
+          "reward": 0.875,
+          "sampled_commands_including_stop": 1103,
+          "update": 44
+        },
+        {
+          "counts": {
+            "invalid": 4,
+            "pass": 234,
+            "wrong_stop": 18
+          },
+          "mixed": 9,
+          "policy_loss": [
+            1.862645149230957e-09,
+            -0.011189853772521019
+          ],
+          "reward": 0.9140625,
+          "sampled_commands_including_stop": 978,
+          "update": 45
+        },
+        {
+          "counts": {
+            "pass": 218,
+            "wrong_stop": 38
+          },
+          "mixed": 7,
+          "policy_loss": [
+            -2.3283064365386963e-09,
+            -0.006184081546962261
+          ],
+          "reward": 0.8515625,
+          "sampled_commands_including_stop": 1633,
+          "update": 46
+        },
+        {
+          "counts": {
+            "pass": 203,
+            "wrong_stop": 53
+          },
+          "mixed": 4,
+          "policy_loss": [
+            -1.862645149230957e-09,
+            -0.0004886509850621223
+          ],
+          "reward": 0.79296875,
+          "sampled_commands_including_stop": 948,
+          "update": 47
+        }
+      ],
+      "development": {
+        "layout": {
+          "n": 820,
+          "passed": 747,
+          "status": {
+            "pass": 747,
+            "wrong_stop": 73
+          }
+        },
+        "legacy": {
+          "n": 1584,
+          "passed": 1267,
+          "status": {
+            "budget": 1,
+            "invalid": 48,
+            "pass": 1267,
+            "wrong_stop": 268
+          }
+        },
+        "retention": {
+          "n": 1238,
+          "passed": 1190,
+          "status": {
+            "pass": 1190,
+            "wrong_stop": 48
+          }
+        },
+        "rule": {
+          "n": 800,
+          "passed": 14,
+          "status": {
+            "cycle": 1,
+            "invalid": 332,
+            "pass": 14,
+            "wrong_stop": 453
+          }
+        }
+      },
+      "retained": 1190,
+      "rollouts_sha256": "aad32baa77f5d308b260338a3ba7143b8d80db6a44a433d03ab2ce5ecee95f25",
+      "score": 0.5761164490432783,
+      "seed": 7101,
+      "selection_code": "19b17382c6b4081c26feac9a0f4ceb0bf72c41a29c5a0ac04b978d4c0902b18d",
+      "sft": "37e9f71c73d60d2847e7a5c4bc99874fbee110a7db19ba3471f6475bddbcb322",
+      "sha256": "712ad82f35b7c345130d83ab6b308f781e2e5dd8afb9858f712af7648c935380",
+      "source": "c33e896d738ee7efd586fb5ae9a0ab7a500c8dc404cf2f3b4543665bb4f00bbc",
+      "stage": "grpo"
+    },
+    {
+      "by_rule": {
+        "align": {
+          "n": 46,
+          "passed": 46,
+          "status": {
+            "pass": 46
+          }
+        },
+        "basket": {
+          "n": 22,
+          "passed": 21,
+          "status": {
+            "pass": 21,
+            "wrong_stop": 1
+          }
+        },
+        "cap": {
+          "n": 37,
+          "passed": 32,
+          "status": {
+            "pass": 32,
+            "wrong_stop": 5
+          }
+        },
+        "clear": {
+          "n": 46,
+          "passed": 44,
+          "status": {
+            "pass": 44,
+            "wrong_stop": 2
+          }
+        },
+        "consign": {
+          "n": 24,
+          "passed": 24,
+          "status": {
+            "pass": 24
+          }
+        },
+        "dispatch": {
+          "n": 24,
+          "passed": 24,
+          "status": {
+            "pass": 24
+          }
+        },
+        "edge": {
+          "n": 35,
+          "passed": 35,
+          "status": {
+            "pass": 35
+          }
+        },
+        "equip": {
+          "n": 35,
+          "passed": 26,
+          "status": {
+            "pass": 26,
+            "wrong_stop": 9
+          }
+        },
+        "first": {
+          "n": 44,
+          "passed": 44,
+          "status": {
+            "pass": 44
+          }
+        },
+        "haul": {
+          "n": 48,
+          "passed": 48,
+          "status": {
+            "pass": 48
+          }
+        },
+        "leave": {
+          "n": 37,
+          "passed": 36,
+          "status": {
+            "pass": 36,
+            "wrong_stop": 1
+          }
+        },
+        "midpoint": {
+          "n": 200,
+          "passed": 9,
+          "status": {
+            "invalid": 17,
+            "pass": 9,
+            "wrong_stop": 174
+          }
+        },
+        "panel": {
+          "n": 70,
+          "passed": 54,
+          "status": {
+            "pass": 54,
+            "wrong_stop": 16
+          }
+        },
+        "range": {
+          "n": 92,
+          "passed": 86,
+          "status": {
+            "pass": 86,
+            "wrong_stop": 6
+          }
+        },
+        "reserve": {
+          "n": 200,
+          "passed": 3,
+          "status": {
+            "invalid": 58,
+            "pass": 3,
+            "wrong_stop": 139
+          }
+        },
+        "ripe": {
+          "n": 22,
+          "passed": 22,
+          "status": {
+            "pass": 22
+          }
+        },
+        "sample": {
+          "n": 74,
+          "passed": 69,
+          "status": {
+            "pass": 69,
+            "wrong_stop": 5
+          }
+        },
+        "seam": {
+          "n": 37,
+          "passed": 27,
+          "status": {
+            "pass": 27,
+            "wrong_stop": 10
+          }
+        },
+        "skip": {
+          "n": 200,
+          "passed": 1,
+          "status": {
+            "invalid": 133,
+            "pass": 1,
+            "wrong_stop": 66
+          }
+        },
+        "sow": {
+          "n": 22,
+          "passed": 22,
+          "status": {
+            "pass": 22
+          }
+        },
+        "span": {
+          "n": 35,
+          "passed": 20,
+          "status": {
+            "pass": 20,
+            "wrong_stop": 15
+          }
+        },
+        "steer": {
+          "n": 46,
+          "passed": 46,
+          "status": {
+            "pass": 46
+          }
+        },
+        "supply": {
+          "n": 24,
+          "passed": 24,
+          "status": {
+            "pass": 24
+          }
+        },
+        "vacancies": {
+          "n": 200,
+          "passed": 5,
+          "status": {
+            "invalid": 165,
+            "pass": 5,
+            "wrong_stop": 30
+          }
+        }
+      },
+      "curve": [
+        {
+          "counts": {
+            "pass": 221,
+            "wrong_stop": 35
+          },
+          "mixed": 6,
+          "policy_loss": [
+            -1.862645149230957e-09,
+            -0.008939800783991814
+          ],
+          "reward": 0.86328125,
+          "sampled_commands_including_stop": 1442,
+          "update": 0
+        },
+        {
+          "counts": {
+            "pass": 234,
+            "wrong_stop": 22
+          },
+          "mixed": 5,
+          "policy_loss": [
+            -2.3283064365386963e-09,
+            -0.006743914447724819
+          ],
+          "reward": 0.9140625,
+          "sampled_commands_including_stop": 1717,
+          "update": 1
+        },
+        {
+          "counts": {
+            "invalid": 1,
+            "pass": 218,
+            "wrong_stop": 37
+          },
+          "mixed": 8,
+          "policy_loss": [
+            7.450580596923828e-09,
+            -0.013183207251131535
+          ],
+          "reward": 0.8515625,
+          "sampled_commands_including_stop": 980,
+          "update": 2
+        },
+        {
+          "counts": {
+            "pass": 227,
+            "wrong_stop": 29
+          },
+          "mixed": 7,
+          "policy_loss": [
+            6.51925802230835e-09,
+            -0.003360364120453596
+          ],
+          "reward": 0.88671875,
+          "sampled_commands_including_stop": 1305,
+          "update": 3
+        },
+        {
+          "counts": {
+            "pass": 226,
+            "wrong_stop": 30
+          },
+          "mixed": 4,
+          "policy_loss": [
+            -9.313225746154785e-10,
+            -0.00147524056956172
+          ],
+          "reward": 0.8828125,
+          "sampled_commands_including_stop": 1248,
+          "update": 4
+        },
+        {
+          "counts": {
+            "pass": 205,
+            "wrong_stop": 51
+          },
+          "mixed": 7,
+          "policy_loss": [
+            1.3969838619232178e-09,
+            -0.009341360069811344
+          ],
+          "reward": 0.80078125,
+          "sampled_commands_including_stop": 853,
+          "update": 5
+        },
+        {
+          "counts": {
+            "invalid": 2,
+            "pass": 238,
+            "wrong_stop": 16
+          },
+          "mixed": 6,
+          "policy_loss": [
+            -2.3283064365386963e-09,
+            -0.0009135857690125704
+          ],
+          "reward": 0.9296875,
+          "sampled_commands_including_stop": 1429,
+          "update": 6
+        },
+        {
+          "counts": {
+            "pass": 219,
+            "wrong_stop": 37
+          },
+          "mixed": 3,
+          "policy_loss": [
+            -9.313225746154785e-10,
+            -0.004582123830914497
+          ],
+          "reward": 0.85546875,
+          "sampled_commands_including_stop": 1253,
+          "update": 7
+        },
+        {
+          "counts": {
+            "pass": 245,
+            "wrong_stop": 11
+          },
+          "mixed": 6,
+          "policy_loss": [
+            -3.3178366720676422e-09,
+            -0.0049291434697806835
+          ],
+          "reward": 0.95703125,
+          "sampled_commands_including_stop": 1122,
+          "update": 8
+        },
+        {
+          "counts": {
+            "pass": 221,
+            "wrong_stop": 35
+          },
+          "mixed": 8,
+          "policy_loss": [
+            1.862645149230957e-09,
+            -0.004533808678388596
+          ],
+          "reward": 0.86328125,
+          "sampled_commands_including_stop": 1759,
+          "update": 9
+        },
+        {
+          "counts": {
+            "pass": 221,
+            "wrong_stop": 35
+          },
+          "mixed": 7,
+          "policy_loss": [
+            5.820766091346741e-09,
+            -0.005813694559037685
+          ],
+          "reward": 0.86328125,
+          "sampled_commands_including_stop": 1354,
+          "update": 10
+        },
+        {
+          "counts": {
+            "pass": 220,
+            "wrong_stop": 36
+          },
+          "mixed": 5,
+          "policy_loss": [
+            3.259629011154175e-09,
+            -0.005244940519332886
+          ],
+          "reward": 0.859375,
+          "sampled_commands_including_stop": 1132,
+          "update": 11
+        },
+        {
+          "counts": {
+            "pass": 233,
+            "wrong_stop": 23
+          },
+          "mixed": 6,
+          "policy_loss": [
+            -4.656612873077393e-10,
+            -0.0019311429932713509
+          ],
+          "reward": 0.91015625,
+          "sampled_commands_including_stop": 1372,
+          "update": 12
+        },
+        {
+          "counts": {
+            "invalid": 1,
+            "pass": 239,
+            "wrong_stop": 16
+          },
+          "mixed": 5,
+          "policy_loss": [
+            -0.0,
+            -0.002464938908815384
+          ],
+          "reward": 0.93359375,
+          "sampled_commands_including_stop": 845,
+          "update": 13
+        },
+        {
+          "counts": {
+            "invalid": 2,
+            "pass": 241,
+            "wrong_stop": 13
+          },
+          "mixed": 6,
+          "policy_loss": [
+            -4.190951585769653e-09,
+            -0.0027613360434770584
+          ],
+          "reward": 0.94140625,
+          "sampled_commands_including_stop": 1583,
+          "update": 14
+        },
+        {
+          "counts": {
+            "invalid": 1,
+            "pass": 239,
+            "wrong_stop": 16
+          },
+          "mixed": 6,
+          "policy_loss": [
+            -3.725290298461914e-09,
+            -0.006630844436585903
+          ],
+          "reward": 0.93359375,
+          "sampled_commands_including_stop": 925,
+          "update": 15
+        },
+        {
+          "counts": {
+            "invalid": 1,
+            "pass": 215,
+            "wrong_stop": 40
+          },
+          "mixed": 8,
+          "policy_loss": [
+            7.450580596923828e-09,
+            -0.003785467706620693
+          ],
+          "reward": 0.83984375,
+          "sampled_commands_including_stop": 1337,
+          "update": 16
+        },
+        {
+          "counts": {
+            "invalid": 1,
+            "pass": 230,
+            "wrong_stop": 25
+          },
+          "mixed": 6,
+          "policy_loss": [
+            -3.725290298461914e-09,
+            -0.0039916448295116425
+          ],
+          "reward": 0.8984375,
+          "sampled_commands_including_stop": 1406,
+          "update": 17
+        },
+        {
+          "counts": {
+            "invalid": 4,
+            "pass": 211,
+            "wrong_stop": 41
+          },
+          "mixed": 8,
+          "policy_loss": [
+            -1.6298145055770874e-09,
+            -0.004799642600119114
+          ],
+          "reward": 0.82421875,
+          "sampled_commands_including_stop": 1383,
+          "update": 18
+        },
+        {
+          "counts": {
+            "pass": 219,
+            "wrong_stop": 37
+          },
+          "mixed": 5,
+          "policy_loss": [
+            -3.725290298461914e-09,
+            -0.010111122392117977
+          ],
+          "reward": 0.85546875,
+          "sampled_commands_including_stop": 1163,
+          "update": 19
+        },
+        {
+          "counts": {
+            "pass": 205,
+            "wrong_stop": 51
+          },
+          "mixed": 4,
+          "policy_loss": [
+            -1.862645149230957e-09,
+            -0.00333312526345253
+          ],
+          "reward": 0.80078125,
+          "sampled_commands_including_stop": 811,
+          "update": 20
+        },
+        {
+          "counts": {
+            "pass": 207,
+            "wrong_stop": 49
+          },
+          "mixed": 9,
+          "policy_loss": [
+            -0.0,
+            -0.005990561097860336
+          ],
+          "reward": 0.80859375,
+          "sampled_commands_including_stop": 1330,
+          "update": 21
+        },
+        {
+          "counts": {
+            "pass": 235,
+            "wrong_stop": 21
+          },
+          "mixed": 4,
+          "policy_loss": [
+            5.122274160385132e-09,
+            -0.0028154635801911354
+          ],
+          "reward": 0.91796875,
+          "sampled_commands_including_stop": 1328,
+          "update": 22
+        },
+        {
+          "counts": {
+            "invalid": 2,
+            "pass": 217,
+            "wrong_stop": 37
+          },
+          "mixed": 9,
+          "policy_loss": [
+            1.3969838619232178e-09,
+            -0.013268891721963882
+          ],
+          "reward": 0.84765625,
+          "sampled_commands_including_stop": 1909,
+          "update": 23
+        },
+        {
+          "counts": {
+            "invalid": 1,
+            "pass": 236,
+            "wrong_stop": 19
+          },
+          "mixed": 8,
+          "policy_loss": [
+            -0.0,
+            -0.003923830576241016
+          ],
+          "reward": 0.921875,
+          "sampled_commands_including_stop": 1125,
+          "update": 24
+        },
+        {
+          "counts": {
+            "pass": 227,
+            "wrong_stop": 29
+          },
+          "mixed": 6,
+          "policy_loss": [
+            2.3283064365386963e-09,
+            -0.005862856283783913
+          ],
+          "reward": 0.88671875,
+          "sampled_commands_including_stop": 867,
+          "update": 25
+        },
+        {
+          "counts": {
+            "pass": 243,
+            "wrong_stop": 13
+          },
+          "mixed": 4,
+          "policy_loss": [
+            -6.28642737865448e-09,
+            0.0008905583526939154
+          ],
+          "reward": 0.94921875,
+          "sampled_commands_including_stop": 891,
+          "update": 26
+        },
+        {
+          "counts": {
+            "pass": 231,
+            "wrong_stop": 25
+          },
+          "mixed": 7,
+          "policy_loss": [
+            -3.4924596548080444e-09,
+            -0.0028863507322967052
+          ],
+          "reward": 0.90234375,
+          "sampled_commands_including_stop": 1272,
+          "update": 27
+        },
+        {
+          "counts": {
+            "invalid": 3,
+            "pass": 214,
+            "wrong_stop": 39
+          },
+          "mixed": 4,
+          "policy_loss": [
+            4.6566128730773926e-09,
+            -0.004313318990170956
+          ],
+          "reward": 0.8359375,
+          "sampled_commands_including_stop": 1168,
+          "update": 28
+        },
+        {
+          "counts": {
+            "invalid": 1,
+            "pass": 236,
+            "wrong_stop": 19
+          },
+          "mixed": 6,
+          "policy_loss": [
+            -4.6566128730773926e-09,
+            -0.004601484630256891
+          ],
+          "reward": 0.921875,
+          "sampled_commands_including_stop": 1202,
+          "update": 29
+        },
+        {
+          "counts": {
+            "invalid": 1,
+            "pass": 212,
+            "wrong_stop": 43
+          },
+          "mixed": 11,
+          "policy_loss": [
+            8.149072527885437e-09,
+            -0.0042442018166184425
+          ],
+          "reward": 0.828125,
+          "sampled_commands_including_stop": 1338,
+          "update": 30
+        },
+        {
+          "counts": {
+            "pass": 230,
+            "wrong_stop": 26
+          },
+          "mixed": 11,
+          "policy_loss": [
+            -3.725290298461914e-09,
+            -0.0022363420575857162
+          ],
+          "reward": 0.8984375,
+          "sampled_commands_including_stop": 1478,
+          "update": 31
+        },
+        {
+          "counts": {
+            "pass": 237,
+            "wrong_stop": 19
+          },
+          "mixed": 5,
+          "policy_loss": [
+            3.725290298461914e-09,
+            -0.0058279638178646564
+          ],
+          "reward": 0.92578125,
+          "sampled_commands_including_stop": 925,
+          "update": 32
+        },
+        {
+          "counts": {
+            "pass": 220,
+            "wrong_stop": 36
+          },
+          "mixed": 8,
+          "policy_loss": [
+            -0.0,
+            -0.004113201983273029
+          ],
+          "reward": 0.859375,
+          "sampled_commands_including_stop": 1546,
+          "update": 33
+        },
+        {
+          "counts": {
+            "pass": 234,
+            "wrong_stop": 22
+          },
+          "mixed": 7,
+          "policy_loss": [
+            2.3283064365386963e-09,
+            -0.0032993098720908165
+          ],
+          "reward": 0.9140625,
+          "sampled_commands_including_stop": 1488,
+          "update": 34
+        },
+        {
+          "counts": {
+            "pass": 221,
+            "wrong_stop": 35
+          },
+          "mixed": 5,
+          "policy_loss": [
+            3.725290298461914e-09,
+            -0.002081073820590973
+          ],
+          "reward": 0.86328125,
+          "sampled_commands_including_stop": 1054,
+          "update": 35
+        },
+        {
+          "counts": {
+            "invalid": 3,
+            "pass": 234,
+            "wrong_stop": 19
+          },
+          "mixed": 7,
+          "policy_loss": [
+            -1.3969838619232178e-09,
+            -0.005749000236392021
+          ],
+          "reward": 0.9140625,
+          "sampled_commands_including_stop": 1208,
+          "update": 36
+        },
+        {
+          "counts": {
+            "pass": 232,
+            "wrong_stop": 24
+          },
+          "mixed": 6,
+          "policy_loss": [
+            -4.190951585769653e-09,
+            -0.002706640399992466
+          ],
+          "reward": 0.90625,
+          "sampled_commands_including_stop": 1193,
+          "update": 37
+        },
+        {
+          "counts": {
+            "invalid": 2,
+            "pass": 246,
+            "wrong_stop": 8
+          },
+          "mixed": 8,
+          "policy_loss": [
+            -6.28642737865448e-09,
+            -0.003429490840062499
+          ],
+          "reward": 0.9609375,
+          "sampled_commands_including_stop": 1545,
+          "update": 38
+        },
+        {
+          "counts": {
+            "invalid": 1,
+            "pass": 228,
+            "wrong_stop": 27
+          },
+          "mixed": 5,
+          "policy_loss": [
+            4.656612873077393e-10,
+            -0.0027061779983341694
+          ],
+          "reward": 0.890625,
+          "sampled_commands_including_stop": 1360,
+          "update": 39
+        },
+        {
+          "counts": {
+            "pass": 244,
+            "wrong_stop": 12
+          },
+          "mixed": 7,
+          "policy_loss": [
+            2.3283064365386963e-10,
+            -0.003979905508458614
+          ],
+          "reward": 0.953125,
+          "sampled_commands_including_stop": 812,
+          "update": 40
+        },
+        {
+          "counts": {
+            "pass": 212,
+            "wrong_stop": 44
+          },
+          "mixed": 6,
+          "policy_loss": [
+            -0.0,
+            0.0010545961558818817
+          ],
+          "reward": 0.828125,
+          "sampled_commands_including_stop": 1387,
+          "update": 41
+        },
+        {
+          "counts": {
+            "pass": 213,
+            "wrong_stop": 43
+          },
+          "mixed": 6,
+          "policy_loss": [
+            -0.0,
+            -0.005380397196859121
+          ],
+          "reward": 0.83203125,
+          "sampled_commands_including_stop": 1048,
+          "update": 42
+        },
+        {
+          "counts": {
+            "pass": 219,
+            "wrong_stop": 37
+          },
+          "mixed": 6,
+          "policy_loss": [
+            3.4924596548080444e-09,
+            -0.003172427648678422
+          ],
+          "reward": 0.85546875,
+          "sampled_commands_including_stop": 943,
+          "update": 43
+        },
+        {
+          "counts": {
+            "invalid": 1,
+            "pass": 218,
+            "wrong_stop": 37
+          },
+          "mixed": 9,
+          "policy_loss": [
+            -3.725290298461914e-09,
+            -0.00743522122502327
+          ],
+          "reward": 0.8515625,
+          "sampled_commands_including_stop": 1113,
+          "update": 44
+        },
+        {
+          "counts": {
+            "invalid": 7,
+            "pass": 230,
+            "wrong_stop": 19
+          },
+          "mixed": 9,
+          "policy_loss": [
+            -6.984919309616089e-10,
+            -0.0066116442903876305
+          ],
+          "reward": 0.8984375,
+          "sampled_commands_including_stop": 1203,
+          "update": 45
+        },
+        {
+          "counts": {
+            "pass": 221,
+            "wrong_stop": 35
+          },
+          "mixed": 6,
+          "policy_loss": [
+            9.313225746154785e-10,
+            -0.0028784004971385
+          ],
+          "reward": 0.86328125,
+          "sampled_commands_including_stop": 893,
+          "update": 46
+        },
+        {
+          "counts": {
+            "pass": 227,
+            "wrong_stop": 29
+          },
+          "mixed": 9,
+          "policy_loss": [
+            7.450580596923828e-09,
+            -0.0025184848345816135
+          ],
+          "reward": 0.88671875,
+          "sampled_commands_including_stop": 1004,
+          "update": 47
+        }
+      ],
+      "development": {
+        "layout": {
+          "n": 820,
+          "passed": 750,
+          "status": {
+            "pass": 750,
+            "wrong_stop": 70
+          }
+        },
+        "legacy": {
+          "n": 1584,
+          "passed": 1246,
+          "status": {
+            "cycle": 1,
+            "invalid": 43,
+            "pass": 1246,
+            "wrong_stop": 294
+          }
+        },
+        "retention": {
+          "n": 1238,
+          "passed": 1132,
+          "status": {
+            "invalid": 58,
+            "pass": 1132,
+            "wrong_stop": 48
+          }
+        },
+        "rule": {
+          "n": 800,
+          "passed": 18,
+          "status": {
+            "invalid": 373,
+            "pass": 18,
+            "wrong_stop": 409
+          }
+        }
+      },
+      "retained": 1132,
+      "rollouts_sha256": "0edcabd502ace7cfbb95562ae7b3b7ff4aecface5f7a5e5751496cfb789c1c31",
+      "score": 0.574583435985875,
+      "seed": 7102,
+      "selection_code": "19b17382c6b4081c26feac9a0f4ceb0bf72c41a29c5a0ac04b978d4c0902b18d",
+      "sft": "af375393e8a0a982ec0a4734c248ef8eb98c1de802f3f130afa7018e482ad582",
+      "sha256": "af6fc220268f603f9529758e6a56d5aa2f4802d135d3867fd2628a0d5ffd2b52",
+      "source": "c33e896d738ee7efd586fb5ae9a0ab7a500c8dc404cf2f3b4543665bb4f00bbc",
+      "stage": "grpo"
+    },
+    {
+      "by_rule": {
+        "align": {
+          "n": 46,
+          "passed": 46,
+          "status": {
+            "pass": 46
+          }
+        },
+        "basket": {
+          "n": 22,
+          "passed": 21,
+          "status": {
+            "pass": 21,
+            "wrong_stop": 1
+          }
+        },
+        "cap": {
+          "n": 37,
+          "passed": 35,
+          "status": {
+            "pass": 35,
+            "wrong_stop": 2
+          }
+        },
+        "clear": {
+          "n": 46,
+          "passed": 45,
+          "status": {
+            "pass": 45,
+            "wrong_stop": 1
+          }
+        },
+        "consign": {
+          "n": 24,
+          "passed": 24,
+          "status": {
+            "pass": 24
+          }
+        },
+        "dispatch": {
+          "n": 24,
+          "passed": 24,
+          "status": {
+            "pass": 24
+          }
+        },
+        "edge": {
+          "n": 35,
+          "passed": 35,
+          "status": {
+            "pass": 35
+          }
+        },
+        "equip": {
+          "n": 35,
+          "passed": 23,
+          "status": {
+            "pass": 23,
+            "wrong_stop": 12
+          }
+        },
+        "first": {
+          "n": 44,
+          "passed": 44,
+          "status": {
+            "pass": 44
+          }
+        },
+        "haul": {
+          "n": 48,
+          "passed": 48,
+          "status": {
+            "pass": 48
+          }
+        },
+        "leave": {
+          "n": 37,
+          "passed": 37,
+          "status": {
+            "pass": 37
+          }
+        },
+        "midpoint": {
+          "n": 200,
+          "passed": 8,
+          "status": {
+            "invalid": 13,
+            "pass": 8,
+            "wrong_stop": 179
+          }
+        },
+        "panel": {
+          "n": 70,
+          "passed": 50,
+          "status": {
+            "pass": 50,
+            "wrong_stop": 20
+          }
+        },
+        "range": {
+          "n": 92,
+          "passed": 86,
+          "status": {
+            "pass": 86,
+            "wrong_stop": 6
+          }
+        },
+        "reserve": {
+          "n": 200,
+          "passed": 4,
+          "status": {
+            "invalid": 54,
+            "pass": 4,
+            "wrong_stop": 142
+          }
+        },
+        "ripe": {
+          "n": 22,
+          "passed": 22,
+          "status": {
+            "pass": 22
+          }
+        },
+        "sample": {
+          "n": 74,
+          "passed": 66,
+          "status": {
+            "pass": 66,
+            "wrong_stop": 8
+          }
+        },
+        "seam": {
+          "n": 37,
+          "passed": 29,
+          "status": {
+            "pass": 29,
+            "wrong_stop": 8
+          }
+        },
+        "skip": {
+          "n": 200,
+          "passed": 0,
+          "status": {
+            "invalid": 126,
+            "wrong_stop": 74
+          }
+        },
+        "sow": {
+          "n": 22,
+          "passed": 22,
+          "status": {
+            "pass": 22
+          }
+        },
+        "span": {
+          "n": 35,
+          "passed": 22,
+          "status": {
+            "pass": 22,
+            "wrong_stop": 13
+          }
+        },
+        "steer": {
+          "n": 46,
+          "passed": 46,
+          "status": {
+            "pass": 46
+          }
+        },
+        "supply": {
+          "n": 24,
+          "passed": 24,
+          "status": {
+            "pass": 24
+          }
+        },
+        "vacancies": {
+          "n": 200,
+          "passed": 3,
+          "status": {
+            "invalid": 166,
+            "pass": 3,
+            "wrong_stop": 31
+          }
+        }
+      },
+      "curve": [
+        {
+          "counts": {
+            "pass": 226,
+            "wrong_stop": 30
+          },
+          "mixed": 9,
+          "policy_loss": [
+            2.7939677238464355e-09,
+            -0.018028730526566505
+          ],
+          "reward": 0.8828125,
+          "sampled_commands_including_stop": 1494,
+          "update": 0
+        },
+        {
+          "counts": {
+            "invalid": 1,
+            "pass": 240,
+            "wrong_stop": 15
+          },
+          "mixed": 7,
+          "policy_loss": [
+            3.725290298461914e-09,
+            -0.00672738254070282
+          ],
+          "reward": 0.9375,
+          "sampled_commands_including_stop": 1440,
+          "update": 1
+        },
+        {
+          "counts": {
+            "pass": 224,
+            "wrong_stop": 32
+          },
+          "mixed": 7,
+          "policy_loss": [
+            -3.259629011154175e-09,
+            -0.01171603612601757
+          ],
+          "reward": 0.875,
+          "sampled_commands_including_stop": 1224,
+          "update": 2
+        },
+        {
+          "counts": {
+            "invalid": 6,
+            "pass": 239,
+            "wrong_stop": 11
+          },
+          "mixed": 7,
+          "policy_loss": [
+            2.3283064365386963e-09,
+            -0.0044862269423902035
+          ],
+          "reward": 0.93359375,
+          "sampled_commands_including_stop": 1287,
+          "update": 3
+        },
+        {
+          "counts": {
+            "pass": 214,
+            "wrong_stop": 42
+          },
+          "mixed": 8,
+          "policy_loss": [
+            9.313225746154785e-10,
+            -0.00886002741754055
+          ],
+          "reward": 0.8359375,
+          "sampled_commands_including_stop": 1248,
+          "update": 4
+        },
+        {
+          "counts": {
+            "pass": 218,
+            "wrong_stop": 38
+          },
+          "mixed": 7,
+          "policy_loss": [
+            3.259629011154175e-09,
+            -0.0036785700358450413
+          ],
+          "reward": 0.8515625,
+          "sampled_commands_including_stop": 1178,
+          "update": 5
+        },
+        {
+          "counts": {
+            "invalid": 2,
+            "pass": 248,
+            "wrong_stop": 6
+          },
+          "mixed": 6,
+          "policy_loss": [
+            3.725290298461914e-09,
+            -0.00810489896684885
+          ],
+          "reward": 0.96875,
+          "sampled_commands_including_stop": 1121,
+          "update": 6
+        },
+        {
+          "counts": {
+            "pass": 233,
+            "wrong_stop": 23
+          },
+          "mixed": 5,
+          "policy_loss": [
+            4.656612873077393e-10,
+            -0.0076987482607364655
+          ],
+          "reward": 0.91015625,
+          "sampled_commands_including_stop": 1461,
+          "update": 7
+        },
+        {
+          "counts": {
+            "invalid": 1,
+            "pass": 193,
+            "wrong_stop": 62
+          },
+          "mixed": 10,
+          "policy_loss": [
+            5.587935447692871e-09,
+            -0.004278531298041344
+          ],
+          "reward": 0.75390625,
+          "sampled_commands_including_stop": 1412,
+          "update": 8
+        },
+        {
+          "counts": {
+            "invalid": 1,
+            "pass": 217,
+            "wrong_stop": 38
+          },
+          "mixed": 9,
+          "policy_loss": [
+            2.3283064365386963e-09,
+            -0.001413591206073761
+          ],
+          "reward": 0.84765625,
+          "sampled_commands_including_stop": 1155,
+          "update": 9
+        },
+        {
+          "counts": {
+            "pass": 212,
+            "wrong_stop": 44
+          },
+          "mixed": 8,
+          "policy_loss": [
+            -2.7939677238464355e-09,
+            -0.002644004300236702
+          ],
+          "reward": 0.828125,
+          "sampled_commands_including_stop": 1011,
+          "update": 10
+        },
+        {
+          "counts": {
+            "pass": 239,
+            "wrong_stop": 17
+          },
+          "mixed": 4,
+          "policy_loss": [
+            2.9685907065868378e-09,
+            -0.0021113096736371517
+          ],
+          "reward": 0.93359375,
+          "sampled_commands_including_stop": 1448,
+          "update": 11
+        },
+        {
+          "counts": {
+            "invalid": 2,
+            "pass": 220,
+            "wrong_stop": 34
+          },
+          "mixed": 7,
+          "policy_loss": [
+            -9.313225746154785e-10,
+            -0.0017417166382074356
+          ],
+          "reward": 0.859375,
+          "sampled_commands_including_stop": 1392,
+          "update": 12
+        },
+        {
+          "counts": {
+            "pass": 188,
+            "wrong_stop": 68
+          },
+          "mixed": 9,
+          "policy_loss": [
+            1.862645149230957e-09,
+            -0.003891260363161564
+          ],
+          "reward": 0.734375,
+          "sampled_commands_including_stop": 1344,
+          "update": 13
+        },
+        {
+          "counts": {
+            "pass": 202,
+            "wrong_stop": 54
+          },
+          "mixed": 10,
+          "policy_loss": [
+            5.122274160385132e-09,
+            -0.005228073336184025
+          ],
+          "reward": 0.7890625,
+          "sampled_commands_including_stop": 1267,
+          "update": 14
+        },
+        {
+          "counts": {
+            "pass": 245,
+            "wrong_stop": 11
+          },
+          "mixed": 6,
+          "policy_loss": [
+            -4.656612873077393e-10,
+            -0.004586602561175823
+          ],
+          "reward": 0.95703125,
+          "sampled_commands_including_stop": 859,
+          "update": 15
+        },
+        {
+          "counts": {
+            "invalid": 1,
+            "pass": 223,
+            "wrong_stop": 32
+          },
+          "mixed": 6,
+          "policy_loss": [
+            -2.7939677238464355e-09,
+            -0.005364806856960058
+          ],
+          "reward": 0.87109375,
+          "sampled_commands_including_stop": 1144,
+          "update": 16
+        },
+        {
+          "counts": {
+            "pass": 239,
+            "wrong_stop": 17
+          },
+          "mixed": 4,
+          "policy_loss": [
+            -4.190951585769653e-09,
+            -0.005726421717554331
+          ],
+          "reward": 0.93359375,
+          "sampled_commands_including_stop": 1097,
+          "update": 17
+        },
+        {
+          "counts": {
+            "invalid": 1,
+            "pass": 217,
+            "wrong_stop": 38
+          },
+          "mixed": 5,
+          "policy_loss": [
+            -2.3283064365386963e-09,
+            -0.0019119009375572205
+          ],
+          "reward": 0.84765625,
+          "sampled_commands_including_stop": 895,
+          "update": 18
+        },
+        {
+          "counts": {
+            "invalid": 2,
+            "pass": 232,
+            "wrong_stop": 22
+          },
+          "mixed": 4,
+          "policy_loss": [
+            2.7939677238464355e-09,
+            -0.005110500380396843
+          ],
+          "reward": 0.90625,
+          "sampled_commands_including_stop": 1158,
+          "update": 19
+        },
+        {
+          "counts": {
+            "pass": 219,
+            "wrong_stop": 37
+          },
+          "mixed": 6,
+          "policy_loss": [
+            -4.190951585769653e-09,
+            -0.0037476103752851486
+          ],
+          "reward": 0.85546875,
+          "sampled_commands_including_stop": 1007,
+          "update": 20
+        },
+        {
+          "counts": {
+            "pass": 232,
+            "wrong_stop": 24
+          },
+          "mixed": 5,
+          "policy_loss": [
+            -3.259629011154175e-09,
+            -0.003545965999364853
+          ],
+          "reward": 0.90625,
+          "sampled_commands_including_stop": 1747,
+          "update": 21
+        },
+        {
+          "counts": {
+            "invalid": 1,
+            "pass": 209,
+            "wrong_stop": 46
+          },
+          "mixed": 8,
+          "policy_loss": [
+            -0.0,
+            -0.007525433786213398
+          ],
+          "reward": 0.81640625,
+          "sampled_commands_including_stop": 1072,
+          "update": 22
+        },
+        {
+          "counts": {
+            "pass": 216,
+            "wrong_stop": 40
+          },
+          "mixed": 8,
+          "policy_loss": [
+            4.190951585769653e-09,
+            -0.00606571976095438
+          ],
+          "reward": 0.84375,
+          "sampled_commands_including_stop": 1297,
+          "update": 23
+        },
+        {
+          "counts": {
+            "invalid": 1,
+            "pass": 216,
+            "wrong_stop": 39
+          },
+          "mixed": 8,
+          "policy_loss": [
+            1.3969838619232178e-09,
+            -0.006182899698615074
+          ],
+          "reward": 0.84375,
+          "sampled_commands_including_stop": 1470,
+          "update": 24
+        },
+        {
+          "counts": {
+            "pass": 235,
+            "wrong_stop": 21
+          },
+          "mixed": 4,
+          "policy_loss": [
+            -1.1641532182693481e-09,
+            -0.001683053094893694
+          ],
+          "reward": 0.91796875,
+          "sampled_commands_including_stop": 1336,
+          "update": 25
+        },
+        {
+          "counts": {
+            "invalid": 1,
+            "pass": 216,
+            "wrong_stop": 39
+          },
+          "mixed": 8,
+          "policy_loss": [
+            7.450580596923828e-09,
+            -0.00551329180598259
+          ],
+          "reward": 0.84375,
+          "sampled_commands_including_stop": 1107,
+          "update": 26
+        },
+        {
+          "counts": {
+            "pass": 225,
+            "wrong_stop": 31
+          },
+          "mixed": 5,
+          "policy_loss": [
+            1.862645149230957e-09,
+            -0.0031250501051545143
+          ],
+          "reward": 0.87890625,
+          "sampled_commands_including_stop": 1414,
+          "update": 27
+        },
+        {
+          "counts": {
+            "invalid": 2,
+            "pass": 249,
+            "wrong_stop": 5
+          },
+          "mixed": 4,
+          "policy_loss": [
+            -9.313225746154785e-10,
+            -0.004396882373839617
+          ],
+          "reward": 0.97265625,
+          "sampled_commands_including_stop": 850,
+          "update": 28
+        },
+        {
+          "counts": {
+            "pass": 216,
+            "wrong_stop": 40
+          },
+          "mixed": 9,
+          "policy_loss": [
+            -0.0,
+            -0.002435872331261635
+          ],
+          "reward": 0.84375,
+          "sampled_commands_including_stop": 1614,
+          "update": 29
+        },
+        {
+          "counts": {
+            "invalid": 1,
+            "pass": 238,
+            "wrong_stop": 17
+          },
+          "mixed": 6,
+          "policy_loss": [
+            -2.3283064365386963e-09,
+            -0.0035073254257440567
+          ],
+          "reward": 0.9296875,
+          "sampled_commands_including_stop": 1271,
+          "update": 30
+        },
+        {
+          "counts": {
+            "invalid": 1,
+            "pass": 241,
+            "wrong_stop": 14
+          },
+          "mixed": 6,
+          "policy_loss": [
+            1.862645149230957e-09,
+            -0.001886710524559021
+          ],
+          "reward": 0.94140625,
+          "sampled_commands_including_stop": 979,
+          "update": 31
+        },
+        {
+          "counts": {
+            "invalid": 2,
+            "pass": 228,
+            "wrong_stop": 26
+          },
+          "mixed": 8,
+          "policy_loss": [
+            6.51925802230835e-09,
+            -0.0035448307171463966
+          ],
+          "reward": 0.890625,
+          "sampled_commands_including_stop": 1131,
+          "update": 32
+        },
+        {
+          "counts": {
+            "invalid": 2,
+            "pass": 227,
+            "wrong_stop": 27
+          },
+          "mixed": 4,
+          "policy_loss": [
+            -9.313225746154785e-10,
+            -0.0016543013043701649
+          ],
+          "reward": 0.88671875,
+          "sampled_commands_including_stop": 1377,
+          "update": 33
+        },
+        {
+          "counts": {
+            "pass": 205,
+            "wrong_stop": 51
+          },
+          "mixed": 6,
+          "policy_loss": [
+            -0.0,
+            -0.004090330563485622
+          ],
+          "reward": 0.80078125,
+          "sampled_commands_including_stop": 1509,
+          "update": 34
+        },
+        {
+          "counts": {
+            "invalid": 1,
+            "pass": 240,
+            "wrong_stop": 15
+          },
+          "mixed": 7,
+          "policy_loss": [
+            -7.450580596923828e-09,
+            -0.008418216370046139
+          ],
+          "reward": 0.9375,
+          "sampled_commands_including_stop": 1054,
+          "update": 35
+        },
+        {
+          "counts": {
+            "invalid": 1,
+            "pass": 245,
+            "wrong_stop": 10
+          },
+          "mixed": 5,
+          "policy_loss": [
+            -1.862645149230957e-09,
+            -0.0012812964851036668
+          ],
+          "reward": 0.95703125,
+          "sampled_commands_including_stop": 1251,
+          "update": 36
+        },
+        {
+          "counts": {
+            "pass": 222,
+            "wrong_stop": 34
+          },
+          "mixed": 5,
+          "policy_loss": [
+            -2.3283064365386963e-09,
+            -0.004230871796607971
+          ],
+          "reward": 0.8671875,
+          "sampled_commands_including_stop": 1087,
+          "update": 37
+        },
+        {
+          "counts": {
+            "pass": 231,
+            "wrong_stop": 25
+          },
+          "mixed": 5,
+          "policy_loss": [
+            -2.3283064365386963e-09,
+            -0.00660461001098156
+          ],
+          "reward": 0.90234375,
+          "sampled_commands_including_stop": 1503,
+          "update": 38
+        },
+        {
+          "counts": {
+            "pass": 237,
+            "wrong_stop": 19
+          },
+          "mixed": 6,
+          "policy_loss": [
+            -0.0,
+            -0.004695593379437923
+          ],
+          "reward": 0.92578125,
+          "sampled_commands_including_stop": 973,
+          "update": 39
+        },
+        {
+          "counts": {
+            "pass": 188,
+            "wrong_stop": 68
+          },
+          "mixed": 8,
+          "policy_loss": [
+            -5.587935447692871e-09,
+            -0.008889352902770042
+          ],
+          "reward": 0.734375,
+          "sampled_commands_including_stop": 834,
+          "update": 40
+        },
+        {
+          "counts": {
+            "pass": 247,
+            "wrong_stop": 9
+          },
+          "mixed": 4,
+          "policy_loss": [
+            -0.0,
+            -0.0035772821865975857
+          ],
+          "reward": 0.96484375,
+          "sampled_commands_including_stop": 1390,
+          "update": 41
+        },
+        {
+          "counts": {
+            "invalid": 3,
+            "pass": 239,
+            "wrong_stop": 14
+          },
+          "mixed": 5,
+          "policy_loss": [
+            3.725290298461914e-09,
+            -0.004669203422963619
+          ],
+          "reward": 0.93359375,
+          "sampled_commands_including_stop": 1003,
+          "update": 42
+        },
+        {
+          "counts": {
+            "invalid": 3,
+            "pass": 208,
+            "wrong_stop": 45
+          },
+          "mixed": 9,
+          "policy_loss": [
+            1.862645149230957e-09,
+            -0.0036452566273510456
+          ],
+          "reward": 0.8125,
+          "sampled_commands_including_stop": 1279,
+          "update": 43
+        },
+        {
+          "counts": {
+            "invalid": 4,
+            "pass": 184,
+            "wrong_stop": 68
+          },
+          "mixed": 10,
+          "policy_loss": [
+            3.026798367500305e-09,
+            -0.009372938424348831
+          ],
+          "reward": 0.71875,
+          "sampled_commands_including_stop": 1224,
+          "update": 44
+        },
+        {
+          "counts": {
+            "invalid": 3,
+            "pass": 241,
+            "wrong_stop": 12
+          },
+          "mixed": 4,
+          "policy_loss": [
+            -3.725290298461914e-09,
+            -0.003716043196618557
+          ],
+          "reward": 0.94140625,
+          "sampled_commands_including_stop": 1668,
+          "update": 45
+        },
+        {
+          "counts": {
+            "invalid": 1,
+            "pass": 220,
+            "wrong_stop": 35
+          },
+          "mixed": 5,
+          "policy_loss": [
+            -0.0,
+            -0.004504663869738579
+          ],
+          "reward": 0.859375,
+          "sampled_commands_including_stop": 1425,
+          "update": 46
+        },
+        {
+          "counts": {
+            "pass": 227,
+            "wrong_stop": 29
+          },
+          "mixed": 7,
+          "policy_loss": [
+            -4.6566128730773926e-09,
+            -0.0023078029043972492
+          ],
+          "reward": 0.88671875,
+          "sampled_commands_including_stop": 1347,
+          "update": 47
+        }
+      ],
+      "development": {
+        "layout": {
+          "n": 820,
+          "passed": 749,
+          "status": {
+            "pass": 749,
+            "wrong_stop": 71
+          }
+        },
+        "legacy": {
+          "n": 1584,
+          "passed": 1258,
+          "status": {
+            "cycle": 1,
+            "invalid": 48,
+            "pass": 1258,
+            "wrong_stop": 277
+          }
+        },
+        "retention": {
+          "n": 1238,
+          "passed": 1132,
+          "status": {
+            "invalid": 76,
+            "pass": 1132,
+            "wrong_stop": 30
+          }
+        },
+        "rule": {
+          "n": 800,
+          "passed": 15,
+          "status": {
+            "invalid": 359,
+            "pass": 15,
+            "wrong_stop": 426
+          }
+        }
+      },
+      "retained": 1132,
+      "rollouts_sha256": "5431ad8a07320ae1eb7e6a6dfa6baef8bca5bb081ba3ed5bcf3ac4abb4e5fcfb",
+      "score": 0.5754521844460869,
+      "seed": 7103,
+      "selection_code": "19b17382c6b4081c26feac9a0f4ceb0bf72c41a29c5a0ac04b978d4c0902b18d",
+      "sft": "0dee7feaa6492dbdd5a60420f2b385fabc339e248f7fbbc2fb1169da42c647a1",
+      "sha256": "f411a187dd7305d98794e9dedfaa294ab0caf0ba9f113c73be41b8d452eb6248",
+      "source": "c33e896d738ee7efd586fb5ae9a0ab7a500c8dc404cf2f3b4543665bb4f00bbc",
+      "stage": "grpo"
+    }
+  ],
+  "seeds": [
+    7101,
+    7102,
+    7103
+  ],
+  "selected_seed": 7101,
+  "sft": {
+    "batch": 640,
+    "epochs": 10,
+    "lr": 0.00125,
+    "updates_per_epoch": 108
+  },
+  "trainable": 301151
+}

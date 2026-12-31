@@ -24,3 +24,9 @@ turtlebench/v6/results/** linguist-generated
 turtlebench/v6/sealed/benchmark.json linguist-generated
 turtlebench/v6/training.json linguist-generated
 turtlebench/v6/controls.json linguist-generated
+turtlebench/v7/*.html linguist-generated
+turtlebench/v7/results/** linguist-generated
+turtlebench/v7/data/*.jsonl linguist-generated
+turtlebench/v7/sealed/benchmark.json linguist-generated
+turtlebench/v7/training.json linguist-generated
+turtlebench/v7/rewards.json linguist-generated

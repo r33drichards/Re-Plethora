@@ -1,0 +1,364 @@
+{
+  "benchmark_sha256": "7ab9357db2715064efe70b62ba0a3ec834f1a4341ff837ccccbb7fedd92d2a39",
+  "method": "Offline sensitivity of the first action only. Each matched request contributes two comparisons per intervention. Fixed text swaps the live opening observation while keeping each wording. Fixed observation swaps the wording while keeping each reading. Changed bits counts comparisons where any encoded sensor bit differed. An action change alone does not establish rule compliance. No new game trials.",
+  "models": {
+    "v6": {
+      "by_rule": {
+        "equal-halves": {
+          "fixed_observation": {
+            "changed_action": 1,
+            "changed_bits": 0,
+            "changed_raw": 0,
+            "n": 16
+          },
+          "fixed_text": {
+            "changed_action": 1,
+            "changed_bits": 8,
+            "changed_raw": 16,
+            "n": 16
+          },
+          "matched_requests": 8,
+          "originals_verified": 16
+        },
+        "exclusive-or": {
+          "fixed_observation": {
+            "changed_action": 4,
+            "changed_bits": 0,
+            "changed_raw": 0,
+            "n": 16
+          },
+          "fixed_text": {
+            "changed_action": 0,
+            "changed_bits": 0,
+            "changed_raw": 16,
+            "n": 16
+          },
+          "matched_requests": 8,
+          "originals_verified": 16
+        },
+        "lever": {
+          "fixed_observation": {
+            "changed_action": 2,
+            "changed_bits": 0,
+            "changed_raw": 0,
+            "n": 16
+          },
+          "fixed_text": {
+            "changed_action": 0,
+            "changed_bits": 0,
+            "changed_raw": 16,
+            "n": 16
+          },
+          "matched_requests": 8,
+          "originals_verified": 16
+        },
+        "longest-run": {
+          "fixed_observation": {
+            "changed_action": 0,
+            "changed_bits": 0,
+            "changed_raw": 0,
+            "n": 16
+          },
+          "fixed_text": {
+            "changed_action": 0,
+            "changed_bits": 0,
+            "changed_raw": 16,
+            "n": 16
+          },
+          "matched_requests": 8,
+          "originals_verified": 16
+        },
+        "majority": {
+          "fixed_observation": {
+            "changed_action": 5,
+            "changed_bits": 0,
+            "changed_raw": 0,
+            "n": 16
+          },
+          "fixed_text": {
+            "changed_action": 5,
+            "changed_bits": 8,
+            "changed_raw": 16,
+            "n": 16
+          },
+          "matched_requests": 8,
+          "originals_verified": 16
+        },
+        "mirror": {
+          "fixed_observation": {
+            "changed_action": 4,
+            "changed_bits": 0,
+            "changed_raw": 0,
+            "n": 16
+          },
+          "fixed_text": {
+            "changed_action": 0,
+            "changed_bits": 0,
+            "changed_raw": 16,
+            "n": 16
+          },
+          "matched_requests": 8,
+          "originals_verified": 16
+        },
+        "palette": {
+          "fixed_observation": {
+            "changed_action": 0,
+            "changed_bits": 0,
+            "changed_raw": 0,
+            "n": 16
+          },
+          "fixed_text": {
+            "changed_action": 0,
+            "changed_bits": 0,
+            "changed_raw": 16,
+            "n": 16
+          },
+          "matched_requests": 8,
+          "originals_verified": 16
+        },
+        "path": {
+          "fixed_observation": {
+            "changed_action": 7,
+            "changed_bits": 0,
+            "changed_raw": 0,
+            "n": 16
+          },
+          "fixed_text": {
+            "changed_action": 3,
+            "changed_bits": 8,
+            "changed_raw": 16,
+            "n": 16
+          },
+          "matched_requests": 8,
+          "originals_verified": 16
+        },
+        "ring-alternation": {
+          "fixed_observation": {
+            "changed_action": 0,
+            "changed_bits": 0,
+            "changed_raw": 0,
+            "n": 16
+          },
+          "fixed_text": {
+            "changed_action": 0,
+            "changed_bits": 8,
+            "changed_raw": 16,
+            "n": 16
+          },
+          "matched_requests": 8,
+          "originals_verified": 16
+        },
+        "whole-batches": {
+          "fixed_observation": {
+            "changed_action": 5,
+            "changed_bits": 0,
+            "changed_raw": 0,
+            "n": 16
+          },
+          "fixed_text": {
+            "changed_action": 1,
+            "changed_bits": 16,
+            "changed_raw": 16,
+            "n": 16
+          },
+          "matched_requests": 8,
+          "originals_verified": 16
+        }
+      },
+      "checkpoint_sha256": "edf983a90e07084f49c907d1ee63954b934970f69cb9f4b54c307822cd0d5a47",
+      "fixed_observation": {
+        "changed_action": 28,
+        "changed_bits": 0,
+        "changed_raw": 0,
+        "n": 160
+      },
+      "fixed_text": {
+        "changed_action": 10,
+        "changed_bits": 48,
+        "changed_raw": 160,
+        "n": 160
+      },
+      "matched_requests": 80,
+      "originals_verified": 160
+    },
+    "v7": {
+      "by_rule": {
+        "equal-halves": {
+          "fixed_observation": {
+            "changed_action": 2,
+            "changed_bits": 0,
+            "changed_raw": 0,
+            "n": 16
+          },
+          "fixed_text": {
+            "changed_action": 0,
+            "changed_bits": 8,
+            "changed_raw": 16,
+            "n": 16
+          },
+          "matched_requests": 8,
+          "originals_verified": 16
+        },
+        "exclusive-or": {
+          "fixed_observation": {
+            "changed_action": 0,
+            "changed_bits": 0,
+            "changed_raw": 0,
+            "n": 16
+          },
+          "fixed_text": {
+            "changed_action": 0,
+            "changed_bits": 0,
+            "changed_raw": 16,
+            "n": 16
+          },
+          "matched_requests": 8,
+          "originals_verified": 16
+        },
+        "lever": {
+          "fixed_observation": {
+            "changed_action": 4,
+            "changed_bits": 0,
+            "changed_raw": 0,
+            "n": 16
+          },
+          "fixed_text": {
+            "changed_action": 0,
+            "changed_bits": 0,
+            "changed_raw": 16,
+            "n": 16
+          },
+          "matched_requests": 8,
+          "originals_verified": 16
+        },
+        "longest-run": {
+          "fixed_observation": {
+            "changed_action": 0,
+            "changed_bits": 0,
+            "changed_raw": 0,
+            "n": 16
+          },
+          "fixed_text": {
+            "changed_action": 0,
+            "changed_bits": 0,
+            "changed_raw": 16,
+            "n": 16
+          },
+          "matched_requests": 8,
+          "originals_verified": 16
+        },
+        "majority": {
+          "fixed_observation": {
+            "changed_action": 0,
+            "changed_bits": 0,
+            "changed_raw": 0,
+            "n": 16
+          },
+          "fixed_text": {
+            "changed_action": 0,
+            "changed_bits": 8,
+            "changed_raw": 16,
+            "n": 16
+          },
+          "matched_requests": 8,
+          "originals_verified": 16
+        },
+        "mirror": {
+          "fixed_observation": {
+            "changed_action": 2,
+            "changed_bits": 0,
+            "changed_raw": 0,
+            "n": 16
+          },
+          "fixed_text": {
+            "changed_action": 0,
+            "changed_bits": 0,
+            "changed_raw": 16,
+            "n": 16
+          },
+          "matched_requests": 8,
+          "originals_verified": 16
+        },
+        "palette": {
+          "fixed_observation": {
+            "changed_action": 4,
+            "changed_bits": 0,
+            "changed_raw": 0,
+            "n": 16
+          },
+          "fixed_text": {
+            "changed_action": 0,
+            "changed_bits": 0,
+            "changed_raw": 16,
+            "n": 16
+          },
+          "matched_requests": 8,
+          "originals_verified": 16
+        },
+        "path": {
+          "fixed_observation": {
+            "changed_action": 6,
+            "changed_bits": 0,
+            "changed_raw": 0,
+            "n": 16
+          },
+          "fixed_text": {
+            "changed_action": 4,
+            "changed_bits": 8,
+            "changed_raw": 16,
+            "n": 16
+          },
+          "matched_requests": 8,
+          "originals_verified": 16
+        },
+        "ring-alternation": {
+          "fixed_observation": {
+            "changed_action": 0,
+            "changed_bits": 0,
+            "changed_raw": 0,
+            "n": 16
+          },
+          "fixed_text": {
+            "changed_action": 0,
+            "changed_bits": 8,
+            "changed_raw": 16,
+            "n": 16
+          },
+          "matched_requests": 8,
+          "originals_verified": 16
+        },
+        "whole-batches": {
+          "fixed_observation": {
+            "changed_action": 2,
+            "changed_bits": 0,
+            "changed_raw": 0,
+            "n": 16
+          },
+          "fixed_text": {
+            "changed_action": 2,
+            "changed_bits": 16,
+            "changed_raw": 16,
+            "n": 16
+          },
+          "matched_requests": 8,
+          "originals_verified": 16
+        }
+      },
+      "checkpoint_sha256": "712ad82f35b7c345130d83ab6b308f781e2e5dd8afb9858f712af7648c935380",
+      "fixed_observation": {
+        "changed_action": 20,
+        "changed_bits": 0,
+        "changed_raw": 0,
+        "n": 160
+      },
+      "fixed_text": {
+        "changed_action": 6,
+        "changed_bits": 48,
+        "changed_raw": 160,
+        "n": 160
+      },
+      "matched_requests": 80,
+      "originals_verified": 160
+    }
+  }
+}
