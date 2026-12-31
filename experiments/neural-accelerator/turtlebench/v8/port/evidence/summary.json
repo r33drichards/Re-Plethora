@@ -1,0 +1,49 @@
+{
+  "capacity": 7000000,
+  "charged": 3933898,
+  "checkpoint_sha256": "f8e13febf308bf703f54303fdf7de9c2a2e4f7d2ea08a773d96b65a6c7513de0",
+  "counts": {
+    "back": 9,
+    "dig": 12,
+    "forward": 21,
+    "refuel": 1,
+    "select1": 1,
+    "select2": 1,
+    "suckDown": 1
+  },
+  "decisions": 47,
+  "executed": 46,
+  "final": {
+    "facing": "north",
+    "fuel": 61,
+    "inventory": [
+      [
+        1,
+        "minecraft:raw_iron",
+        12
+      ]
+    ],
+    "pos": [
+      0,
+      0,
+      -12
+    ]
+  },
+  "free": 3066102,
+  "goal": "Mine the ore straight ahead to bedrock. Stop in the last cleared block. There is a fuel chest behind you.",
+  "internal_capacity": 1000000,
+  "off_dock_decisions": 43,
+  "passed": true,
+  "route": "general",
+  "test": "onboard.trial",
+  "timing": {
+    "active_ms": 22181,
+    "bind_ms": 1150,
+    "command_ms": 14780,
+    "elapsed_ms": 23728,
+    "inference_ms": 791,
+    "sensing_ms": 6479,
+    "startup_through_bind_ms": 1547
+  },
+  "tokens": 45
+}

@@ -1,0 +1,12 @@
+{
+  "autonomous": 243,
+  "checkpoint_sha256": "f8e13febf308bf703f54303fdf7de9c2a2e4f7d2ea08a773d96b65a6c7513de0",
+  "correct_tag": 478,
+  "direct": 234,
+  "general": 246,
+  "given_job_passed": 480,
+  "highest_route_direct": 363,
+  "method": "Synthetic development requests after checkpoint selection. The tag-only audit assumes a direct request, asks the span model for one job and executes it. The given-job audit supplies the correct job. Neither privileged diagnostic changes a checkpoint or counts as a benchmark success.",
+  "tag_only_passed": 478,
+  "tasks": 480
+}

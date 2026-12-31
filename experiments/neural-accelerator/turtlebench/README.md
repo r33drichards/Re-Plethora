@@ -1,6 +1,6 @@
 # TurtleBench
 
-[V7 training and four live suites](v7/README.md) · [V7 decision explorer](v7/index.html) · [V6 training and three live suites](v6/README.md) · [Research references](v6/CITATIONS.md) · [V5 training and both Minecraft suites](v5/README.md) · [Four goals per site](contrast/README.md) · [Full Minecraft comparison](generalization/full/README.md) · [Held-out experiment](generalization/README.md) · [Validation curves](generalization/index.html) · [V4 general model](UNIFIED.md) · [Minecraft decisions](unified_review/index.html) · [Training examples](training.html) · [Run the suite](#run-all-harbor-tasks-in-minecraft)
+[V8 training and five live suites](v8/README.md) · [V8 decision explorer](v8/index.html) · [V8 on a 7 MB disk](v8/port/README.md) · [V7 training and four live suites](v7/README.md) · [V7 decision explorer](v7/index.html) · [V6 training and three live suites](v6/README.md) · [Research references](v6/CITATIONS.md) · [V5 training and both Minecraft suites](v5/README.md) · [Four goals per site](contrast/README.md) · [Full Minecraft comparison](generalization/full/README.md) · [Held-out experiment](generalization/README.md) · [Validation curves](generalization/index.html) · [V4 general model](UNIFIED.md) · [Minecraft decisions](unified_review/index.html) · [Training examples](training.html) · [Run the suite](#run-all-harbor-tasks-in-minecraft)
 
 TurtleBench fits one next-action classifier on top of the frozen TACT instruction encoder. The default V4 evaluation uses the same model for all 319 distinct Harbor tasks, including beacon construction, on CC:Tweaked turtles in disposable Minecraft Java 1.21.1 worlds. Two JSON models face the same tasks. The [comparison](UNIFIED.md) covers the frozen TACT decoder and a supervised JSON head that shares V4’s state.
 
@@ -17,6 +17,7 @@ Keep the test launchers in disposable worlds. They place blocks and use fixed co
 From the project root use Python 3.12. No model, network, Minecraft or Docker is required to audit archived scores. Use a separate working copy for reruns because regenerated results replace files in that copy.
 
 ```sh
+python3 -B -m turtlebench.v8.collect v8live
 python3 -B -m turtlebench.v7.collect v7live
 python3 -B -m turtlebench.v6.collect v6live
 python3 -B -m unittest turtlebench.test_primitive

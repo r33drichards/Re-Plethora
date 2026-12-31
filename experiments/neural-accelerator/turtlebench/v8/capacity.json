@@ -1,0 +1,130 @@
+{
+  "checkpoint_sha256": "f8e13febf308bf703f54303fdf7de9c2a2e4f7d2ea08a773d96b65a6c7513de0",
+  "encoder_bytes": 1586204,
+  "excess_bytes": 2013187,
+  "extension_checkpoint_bytes": 231207,
+  "extension_dense_bytes": 238916,
+  "frozen_checkpoint_bytes": 1075638,
+  "internal_bytes": 1000000,
+  "method": "Retain the current dense float32 controllers, packed V4 support, TACT encoder tensors and tokenizer. Skip the unused pending head. Estimates exclude code, metadata, working memory and filesystem overhead. V8 requires the parent policy and TACT. No native V8 port was run. Development means are over two seeds, using the same examples for each width.",
+  "minimum_full_dynamic_bytes_before_code": 3013187,
+  "ordinary_floppy_bytes": 125000,
+  "widths": {
+    "24": {
+      "additional_dense_bytes": 55476,
+      "development": {
+        "choice": {
+          "mean_fraction": 0.8740234375,
+          "n": 2560,
+          "passed": [
+            2257,
+            2218
+          ]
+        },
+        "conditional": {
+          "mean_fraction": 0.87421875,
+          "n": 2560,
+          "passed": [
+            2257,
+            2219
+          ]
+        },
+        "direct": {
+          "mean_fraction": 0.271875,
+          "n": 480,
+          "passed": [
+            150,
+            111
+          ]
+        },
+        "execution": {
+          "mean_fraction": 1.0,
+          "n": 2560,
+          "passed": [
+            2560,
+            2560
+          ]
+        },
+        "general": {
+          "mean_fraction": 0.9976966690290574,
+          "n": 2822,
+          "passed": [
+            2812,
+            2819
+          ]
+        },
+        "paired": {
+          "mean_fraction": 0.823828125,
+          "n": 1280,
+          "passed": [
+            1047,
+            1062
+          ]
+        }
+      },
+      "parameters": 13869,
+      "seeds": [
+        8101,
+        8102
+      ]
+    },
+    "64": {
+      "additional_dense_bytes": 238916,
+      "development": {
+        "choice": {
+          "mean_fraction": 0.9761718749999999,
+          "n": 2560,
+          "passed": [
+            2487,
+            2511
+          ]
+        },
+        "conditional": {
+          "mean_fraction": 0.9763671875,
+          "n": 2560,
+          "passed": [
+            2488,
+            2511
+          ]
+        },
+        "direct": {
+          "mean_fraction": 0.3927083333333333,
+          "n": 480,
+          "passed": [
+            134,
+            243
+          ]
+        },
+        "execution": {
+          "mean_fraction": 1.0,
+          "n": 2560,
+          "passed": [
+            2560,
+            2560
+          ]
+        },
+        "general": {
+          "mean_fraction": 0.9991141034727143,
+          "n": 2822,
+          "passed": [
+            2820,
+            2819
+          ]
+        },
+        "paired": {
+          "mean_fraction": 0.95859375,
+          "n": 1280,
+          "passed": [
+            1220,
+            1234
+          ]
+        }
+      },
+      "parameters": 59729,
+      "seeds": [
+        8101,
+        8102
+      ]
+    }
+  }
+}

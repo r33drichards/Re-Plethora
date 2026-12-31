@@ -30,3 +30,8 @@ turtlebench/v7/data/*.jsonl linguist-generated
 turtlebench/v7/sealed/benchmark.json linguist-generated
 turtlebench/v7/training.json linguist-generated
 turtlebench/v7/rewards.json linguist-generated
+turtlebench/v8/*.html linguist-generated
+turtlebench/v8/results/** linguist-generated
+turtlebench/v8/data/*.gz linguist-generated
+turtlebench/v8/sealed/benchmark.json linguist-generated
+turtlebench/v8/training.json linguist-generated

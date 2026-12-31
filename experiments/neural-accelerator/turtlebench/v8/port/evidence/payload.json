@@ -1,0 +1,72 @@
+[
+  {
+    "path": "choice.lua",
+    "bytes": 9083,
+    "sha256": "05a333c616438ea0c5bcc319873589e22854449fff846c9205358884e7c7268f"
+  },
+  {
+    "path": "controllers.bin",
+    "bytes": 1400139,
+    "sha256": "fb92cc4e0729a169a6e068c45d2ac953a9a8ba21165cfb9acd19331e8baed97a"
+  },
+  {
+    "path": "features.lua",
+    "bytes": 4318,
+    "sha256": "87f8498a2d9979f10114216590af1e2341ea4f2b8230347edf9a3d616d98047d"
+  },
+  {
+    "path": "general.lua",
+    "bytes": 6210,
+    "sha256": "f32e14cac91d61d053a7e79503037b4d3e31440bc59fb978e67092aca9b6b126"
+  },
+  {
+    "path": "goal.txt",
+    "bytes": 105,
+    "sha256": "444b668478c057a6733285733383d73a2ff1e19eb6644de88ccd166190584494"
+  },
+  {
+    "path": "hash.lua",
+    "bytes": 1654,
+    "sha256": "4e966cdfb74acc13916e02fc79864712a2b26c1f5f413fcd523dbcd8402768e1"
+  },
+  {
+    "path": "layout.lua",
+    "bytes": 6377,
+    "sha256": "927f716a253adf04e0d97820f0656ad76edb1e4a529f0047d2f961b3c64989fa"
+  },
+  {
+    "path": "model/LICENSE",
+    "bytes": 1073,
+    "sha256": "52d6c5a2ca05753e4d1b8b457d48eefcc1558bb74a5fd7268aa01b851e46f589"
+  },
+  {
+    "path": "model/gains.f32",
+    "bytes": 65536,
+    "sha256": "765ca621a8ae3b777688d6ffd73149fa81c7c1b12902f1ea2e86db01d008f9a2"
+  },
+  {
+    "path": "model/manifest.lua",
+    "bytes": 3459,
+    "sha256": "9a501d1c3735613029acb0a1f7a76ec36fe97d06d580314822924dcd9434d5dd"
+  },
+  {
+    "path": "model/tact.safetensors",
+    "bytes": 2397580,
+    "sha256": "7c8503f2db49b1ef489e256bb0e50823e1a540a6ac0f1b8a9160b758ccb70897"
+  },
+  {
+    "path": "model/tokenizer.bin",
+    "bytes": 26844,
+    "sha256": "a2ab9289c5da76e2cac10bdacb9414180e56803dbc5c8434afb846abeb4ebed3"
+  },
+  {
+    "path": "policy.lua",
+    "bytes": 3182,
+    "sha256": "fcac7ab20c1b742d2d11aec9b47d9068e78dc697c272fc00fd0dd8b69d31b745"
+  },
+  {
+    "path": "tact.lua",
+    "bytes": 7443,
+    "sha256": "0269b0a8e4d5fcf393055f615281e071baf7ed21d297ad8257d9ba5ac49f2a98"
+  }
+]

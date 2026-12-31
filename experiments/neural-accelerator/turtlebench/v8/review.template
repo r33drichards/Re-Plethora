@@ -1,0 +1,978 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TurtleBench · V8 · Minecraft instruction following</title>
+<style>
+:root{--ink:#172e2b;--dim:#536960;--line:#d5ded5;--mint:#dff2de;--leaf:#146b55;--red:#ae413c;--lime:#c2f474;--paper:#f5f6ef;--mono:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.17;text-wrap:balance}
+h1{font-size:clamp(32px,4vw,52px);letter-spacing:-.05em;font-weight:670}
+h2{font-size:clamp(22px,2.8vw,28px);letter-spacing:-.035em;font-weight:670}
+h3{font-size:17px;font-weight:670;letter-spacing:-.012em}
+button,select,input{font:inherit;color:inherit;border:1px solid var(--line);background:white;padding:8px 12px;border-radius:7px;min-width:0}
+button,select,summary{cursor:pointer}
+button{font-size:13px;font-weight:620;line-height:1.4}
+button:hover:not(:disabled),select:hover{border-color:#348f79}
+button:disabled{cursor:default;opacity:.45}
+button[aria-pressed=true]{color:white;background:var(--ink);border-color:var(--ink)}
+button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #de971a;outline-offset:1px}
+a{color:inherit}
+main,header>div,footer{width:min(calc(100% - 80px),1250px);margin:auto}
+header{background:var(--ink);color:#fff;padding:24px 0 30px}
+header p{color:#c4d7cc;font-size:15px;max-width:805px;margin-top:10px}
+nav,.flex,.bar,.lab,.filter,.scoreline,.mhead{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+nav,.bar{justify-content:space-between}
+nav{border-bottom:1px solid #ffffff25;padding-bottom:20px;margin-bottom:26px}
+nav a{color:#ecf2ec;text-underline-offset:4px;text-decoration-color:var(--lime);font-size:13px}
+.brand{font-size:18px;font-weight:740;letter-spacing:-.03em}.brand svg{width:31px;height:22px;color:var(--lime)}
+.label,.micro,.num,code,pre,.cmd,.mark,.result-tag{font-family:var(--mono)}
+.label,.micro{font-size:11px;letter-spacing:.085em;text-transform:uppercase;font-weight:600}
+.label{color:var(--lime);font-size:12px}
+.micro{color:var(--dim)}
+small,.small{color:var(--dim);font-size:13px}
+.num{font-size:12px;white-space:nowrap}
+#cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:26px}
+.card{background:#20423a;padding:16px 14px;border:1px solid #3e5d4d;border-radius:12px}
+.card .bar{gap:6px}
+.card h3{font-size:18px}
+.card .num{color:#cce1d5}
+.card .result{min-width:61px;font-weight:650;text-align:right}
+.card .num.count{min-width:28px;text-align:right}
+.card .role{min-width:21px;font-weight:700}
+.card .scoreline:last-child,.card .scoreline:last-child .num{color:var(--lime)}
+.card .go{border:0;background:none;color:#eff6f0;padding:0;text-align:left}
+.card .go:hover{text-decoration:underline;text-underline-offset:4px}
+.scoreline{gap:6px;flex-wrap:nowrap;margin-top:12px;font-size:14px}
+.track{height:8px;background:#17332f;flex:1;display:block;border-radius:2px;overflow:hidden}
+.track i{height:100%;display:block;background:var(--color)}
+section{padding:28px 0;border-bottom:1px solid var(--line)}
+.section-title{margin-bottom:15px}
+.sheet{background:white;border:1px solid var(--line);border-radius:11px;overflow:hidden;min-width:0}
+.roll{overflow:auto}
+table{width:100%;border-collapse:collapse}
+#paired>div th:last-child{text-align:center}
+th,td{font-size:14px;text-align:right;padding:11px 18px;white-space:nowrap}
+th{background:#edf0e8;color:var(--dim);font-size:12px;font-weight:620}
+td{border-top:1px solid #e6ebe4}
+td:first-child,th:first-child{text-align:left}
+.wins,.good{color:var(--leaf)}.losses,.bad{color:var(--red)}
+.tlink{border:0;background:transparent;text-decoration:underline;text-decoration-color:#9fac9f;text-underline-offset:3px;padding:0;font-size:inherit}
+.tlink:disabled{opacity:.82;text-decoration:none}
+.axis{position:relative;min-width:118px;height:24px;background:linear-gradient(to right,#fff 49.6%,#88968d 49.6% 50.4%,#fff 50.4%)}
+.axis i{position:absolute;height:4px;border-radius:2px;top:10px;background:currentColor}
+.axis b{position:absolute;width:11px;height:11px;top:6px;margin-left:-5.5px;border-radius:50%;background:currentColor;box-shadow:0 0 0 2px white}
+.note{margin:10px 0 0;font-size:13px;line-height:1.55;color:var(--dim)}
+summary{font-weight:620;font-size:14px}
+details summary{padding:12px 0}
+details summary:hover{color:var(--leaf)}
+details p{font-size:14px;margin:8px 0}
+#breakout .sheet{margin:12px 0}
+#inspect{scroll-margin-top:14px}
+#inspect h2{margin-bottom:4px}
+.filter{margin:14px 0;font-size:14px}
+.filter select,.filter input{height:40px;max-width:100%}
+.filter input{flex:1;min-width:175px}
+#filters button{height:40px}
+.layout{display:grid;grid-template-columns:285px minmax(0,1fr);gap:17px;align-items:start}
+.pager{padding:12px 14px;border-bottom:1px solid var(--line);background:#edf0e8}
+.pager button{padding:3px 10px;font-size:15px}
+.listitem{display:block;text-align:left;width:100%;border:0;border-bottom:1px solid #e4e9e1;border-radius:0;padding:13px 14px;font-size:13px;font-weight:500}
+.listitem:last-child{border-bottom:0}
+.listitem:hover{background:#f7f9f4}
+.listitem[aria-pressed=true]{color:var(--ink);background:var(--mint);border-color:var(--line);box-shadow:inset 4px 0 var(--leaf)}
+.listitem .flex{gap:4px}
+.listitem .short{margin-top:5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.mark,.result-tag{white-space:nowrap;display:inline-block;border-radius:4px;text-transform:uppercase;font-size:11px;letter-spacing:0;font-weight:650;padding:2px 5px}
+.good.mark,.good.result-tag{background:#e0f5e5}.bad.mark,.bad.result-tag{background:#fde8df}
+.mark{padding:1px 4px}
+#scene{min-width:0}
+#scene .sheet{padding:20px}
+#goal{font-size:clamp(18px,2vw,23px);line-height:1.35;letter-spacing:-.025em;margin:13px 0;font-weight:630}
+#siblings{margin:8px 0 18px;gap:6px}
+#siblings button{padding:4px 11px}
+#siblings .micro{margin-right:4px}
+.edithead{gap:4px;overflow-wrap:anywhere}
+#paths{margin:14px 0;border-block:1px solid var(--line)}
+.path{padding:12px 0;position:relative}
+.path+.path{border-top:1px solid #e4e9e1}
+.mhead{gap:8px}
+.model{border:0;font-size:14px;background:transparent;padding:3px 9px}
+.path small{font-size:12px}
+.route{display:flex;align-items:center;overflow-x:auto;gap:4px;padding:7px 2px 5px}
+.cmd{flex:none;font-weight:500;font-size:12px;white-space:nowrap;padding:6px 8px;border-radius:5px}
+.cmd sup{font-size:10px;opacity:.74;margin-right:6px;vertical-align:baseline}
+.cmd:not([aria-pressed=true]).bad{background:#fff3ee;border-color:#edc3b9}
+.cmd.peer:not([aria-pressed=true]){border-color:#51967e;background:#edf8ed}
+.reason{color:var(--red);font-size:12px}
+#details{min-width:0}
+.focus{background:var(--ink);color:#fff;padding:16px;margin:15px 0;border-radius:9px}
+.focus .label{font-size:11px}
+.focus h3{font:640 22px/1.2 var(--mono);margin-top:5px}
+.focus h3 span{font-size:14px;color:var(--lime)}
+.focus small{color:#cedcd1;font-size:12px}
+.focus button{padding:5px 10px;color:white;background:#ffffff1a;border-color:#ffffff35}
+.walk{gap:5px}
+#range{width:120px;padding:0;accent-color:var(--lime)}
+.facts{display:flex;flex-wrap:wrap;gap:12px 25px;margin:12px 0 18px}
+.fact div:last-child{font-family:var(--mono);font-size:13px;font-weight:580;margin-top:4px}
+.view{display:grid;grid-template-columns:minmax(210px,1fr) minmax(210px,1.1fr);gap:18px;align-items:start}
+.map{background:#edf2e7;border-radius:8px;display:block;width:100%;height:222px;margin:10px 0}
+.leg{gap:6px 13px;font-size:12px;color:var(--dim)}
+.dot{width:9px;height:9px;background:var(--color);display:inline-block;border-radius:2px;margin-right:4px}
+#scene h3.sub{font-size:15px}
+.sensors{min-width:0}
+.sensors .roll{max-height:150px;margin:5px 0 12px;border:1px solid #e2e8e1;border-radius:6px}
+.sensors .micro{margin:0 0 3px}
+.sensors td,.sensors th{padding:4px 8px;font:12px/1.5 var(--mono)}
+.sensors td:last-child{text-align:left;width:100%}
+.sensors tr:first-child td{border:0}
+.empty{padding:8px 0 15px;font-size:13px;color:var(--dim)}
+.terminal{margin:14px 0 0;border-top:1px solid var(--line)}
+pre{margin:8px 0 16px;border-radius:8px;overflow:auto;max-height:450px;font-size:12px;line-height:1.55;background:#152f2b;color:#e0efdb;padding:15px;tab-size:2}
+.rawbar{justify-content:flex-start;gap:6px}
+.rawbar select{font-size:13px}
+#manifest code{font-size:12px;word-break:break-all}
+footer{padding-block:20px 48px;color:var(--dim);font-size:13px}
+.devgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:start}
+.devgrid>div{min-width:0}
+.chart{padding:18px}.chart svg{margin:14px 0 8px}.devtable{margin-top:10px}
+.devtable td,.devtable th{padding:7px 10px;font-size:13px}
+#change{margin:0 0 16px;background:#f0f3e9;padding:13px 14px;border-radius:7px}
+#change .note{margin-top:6px}
+#change .micro{color:var(--leaf)}
+#change button{background:#fcfff8}
+#change p{overflow-wrap:anywhere}
+#change .other{margin-top:9px;font-size:13px}
+#change .result-tag{margin-right:4px}
+#rules .devgrid{margin-top:14px;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr)}
+#rules .sheet h3{padding:15px 15px 10px}
+#rules th,#rules td{padding:8px 12px}
+#rules th{font-size:12px}
+#ruleTable td:not(:first-child),#ruleTable th:not(:first-child){text-align:center}
+#ruleTable tr>*:nth-child(2),#ruleTable tr>*:nth-child(5),#ruleTable .rule-head>*:nth-child(3){border-left:1px solid var(--line)}
+#dev .devgrid{align-items:stretch}
+#dev .chart{display:flex;flex-direction:column}
+#dev .chart p:nth-child(3){margin-top:auto;padding-top:10px}
+#rules .rule-head th{font-weight:700;padding-bottom:2px;color:var(--leaf)}
+#rules .note{margin-top:8px}
+#rules .chart{padding:15px}
+#rules .chart h3{padding:0}
+#rules .chart .devtable{margin:12px 0}
+#rules .chart th,#rules .chart td{padding:7px 6px;font-size:13px}
+#rules .chart tr:last-child td{border-bottom:1px solid var(--line)}
+#rules .chart td:first-child{white-space:normal}
+#rules .tlink{text-align:left}
+#rules .readings{padding:13px 15px;background:#e8eee4;border-radius:8px;margin-top:14px}
+#rules .readings .note{margin:4px 0 0}
+#rules .readings strong{color:var(--ink)}
+#rules .hint{margin:0;padding:13px 15px}
+.featured td{background:var(--mint)}
+.filter{gap:7px}
+.funnel{margin-top:16px}
+.funnel svg{display:block;width:100%;height:auto}
+#gate{font-weight:610;color:var(--ink);font-size:14px}
+#steps{padding:14px 18px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:14px 0}
+#steps strong{display:block;color:var(--leaf);font-size:18px}
+#steps span{font-size:13px;color:var(--dim)}
+#dev .devgrid{margin-top:16px}
+#dev .devtable th,#dev .devtable td{padding:9px 13px}
+details p{line-height:1.55}
+#method p.note{max-width:1000px}
+#downloads{margin-top:14px}.curve{display:block;width:100%;height:auto}#hardware .roll{margin:12px 0}
+#hardware p{color:var(--dim)}
+#hardware td,#hardware th{padding:8px 12px}
+#hardware td:last-child,#hardware th:last-child{text-align:right}
+#cards .card:last-child{border-color:#adcf76;background:#2a4b3c}
+#cards .count{display:inline-block}
+#cards .result{min-width:54px}
+#cards .role{margin-right:2px}
+#rules .devgrid{grid-template-columns:minmax(0,.93fr) minmax(0,1.07fr)}
+#ruleTable td:first-child{white-space:normal;min-width:125px}
+#ruleTable th,#ruleTable td{padding-inline:9px}
+#paired .bar.section-title,#rules .bar.section-title{gap:15px}
+#gate{margin:14px 0 0;padding:14px;background:#e5ecdf;border-left:4px solid var(--leaf)}
+#gate p,#routeBySuite,#hardware p{font-size:14px;font-weight:450;color:#425950}
+#gate p,.routecard p{margin-top:5px}
+.routecard{margin:16px 0;background:#eff3ea;padding:14px;border-radius:8px}
+.routecard .facts{margin:0;gap:10px 23px}
+.routecard .fact{overflow-wrap:anywhere}
+.routecard .note{font-size:13px}
+.routecard .tag{border-radius:4px;background:#dde6d8;color:#415c50;padding:3px 8px;font-size:13px}
+.routecard .tag.chosen{background:var(--leaf);color:white}
+.routecard .flex{margin-top:10px;gap:6px}
+.rank{margin-top:6px;display:flex;gap:6px;flex-wrap:wrap}
+.rank .num{padding:5px 9px;background:#edf2e7;border-radius:5px}
+.rank .num:first-child{color:#fff;background:var(--leaf)}
+#routeBySuite .roll{margin-top:12px}
+#routeBySuite .note{text-align:left}
+#routeBySuite th{text-align:right}
+#routeBySuite th:first-child{text-align:left}
+#choiceHistory,#jobChecks,#speed{margin-top:16px}
+#speed .sheet{margin-top:10px}
+#blueprint{margin-bottom:20px}
+.diagram{display:grid;grid-template-columns:1fr 1.35fr 1fr;gap:14px;align-items:stretch;margin:15px 0 10px}
+.diagram>div{display:flex;flex-direction:column;justify-content:center;gap:9px}
+.diagram .source,.diagram .sink{padding:18px;background:var(--ink);color:white;border-radius:9px}
+.diagram h3{font-size:18px}
+.diagram .note{color:#d8e6dc;margin:0}
+.diagram .sink .num{color:var(--lime);text-transform:none}
+.diagram .step{display:flex;gap:9px;align-items:center;font-size:14px;background:white;padding:11px;border-radius:8px;border:1px solid var(--line)}
+.diagram .step b{display:block;font-size:14px}
+.diagram .step small{display:block;font-size:13px}
+.diagram .step i{font-size:17px;color:var(--leaf);font-style:normal}
+.diagram .step>div{flex:1}
+.diagram .step button{font-size:13px;color:var(--leaf);padding:0;margin-top:3px;line-height:1.2}
+@media(max-width:820px){
+ .diagram{grid-template-columns:1fr;gap:10px}
+ .diagram .step i{transform:rotate(90deg)}
+}
+#jobChecks .roll{margin-top:10px}
+#jobChecks th,#jobChecks td{text-align:center}
+#jobChecks .tlink{font-size:15px}
+#scene h3.sub{margin-top:14px}
+#ranked .roll{max-height:235px}
+#ranked td,#ranked th{font-size:12px;padding:6px 12px}
+#ranked .rankMeter{width:96px;height:5px;display:inline-block;background:#cbd9ce;border-radius:3px;vertical-align:3px;margin-right:7px}
+#ranked .rankMeter i{background:var(--leaf);height:100%;display:block;border-radius:3px}
+#ranked summary{padding:8px 0 0;font-size:13px}
+#ranked .note{font-size:12px}
+.routecard code{font-size:13px;color:var(--ink);overflow-wrap:anywhere}
+#examples{margin-top:15px;background:#e8eee4;padding:3px 16px 5px;border-radius:8px}
+#examples[open]{padding-bottom:16px}
+#examples .micro{margin-bottom:6px}
+#examples h3{line-height:1.4}
+#examples .sheet{padding:14px}
+#examples p code{display:block;overflow-wrap:anywhere;color:var(--leaf)}
+#examples .filter input{flex-basis:140px}
+#examples .flex{margin-top:12px}
+#examples #drawTotal{min-width:85px}
+#examples summary{font-size:15px}
+#examples .filter label{padding:5px 0;display:flex;align-items:center;gap:6px}
+#examples .filter select{font-size:13px;min-width:130px}
+#examples #drawPrompt{flex:1;min-width:130px}
+#examples #exampleGoals{margin-top:10px}
+#examples .draw{padding:8px 11px;background:#f0f5ed;border-radius:6px}
+#examples .draw p{margin-block:0}
+.switch{gap:4px;padding:3px;border-radius:9px;background:#e1e8dc}
+.switch button{border:0;background:transparent}
+.switch button[aria-pressed=true]{background:var(--ink)}
+.ticket{display:inline-block;width:12px;height:12px;background:var(--color);border-radius:3px;vertical-align:-1px;margin-right:5px}
+@media(max-width:1120px){
+ #cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+ #rules .devgrid{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:1040px){
+ main,header>div,footer{width:calc(100% - 40px)}
+ .layout{grid-template-columns:245px minmax(0,1fr);gap:12px}
+ .card{padding:16px}.card .scoreline{gap:4px}
+ .view{grid-template-columns:1fr}.map{height:225px}
+ th,td{padding:11px 12px}
+}
+@media(max-width:820px){
+ #cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .devgrid{grid-template-columns:minmax(0,1fr)}
+ #cards{gap:8px}
+ .card{padding:13px 16px}.card .scoreline{margin-top:5px;gap:10px}
+ .layout{grid-template-columns:minmax(0,1fr)}
+ #list{max-height:240px;overflow-y:auto}.listitem{padding:9px 14px}
+ .view{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .filter{gap:7px}.filter select{flex:1}.filter input{flex:1 0 100%}
+ #scene .sheet{padding:15px}
+}
+@media(max-width:600px){
+ main,header>div,footer{width:calc(100% - 26px)}
+ header{padding:16px 0 19px}nav{padding-bottom:12px;margin-bottom:16px}
+ #cards{grid-template-columns:1fr;margin-top:18px}#steps{grid-template-columns:1fr;gap:10px}#rules .chart td:first-child{min-width:112px}section{padding-block:20px}
+ .filter select{flex:1 0 45%}.filter button{flex:1 0 45%}
+ .view{grid-template-columns:1fr}.focus{padding:12px}
+ .mhead{gap:6px}.card h3{font-size:16px}.card .num{font-size:11px}
+ .filter input{min-width:0}.rawbar select{max-width:100%}
+ #scene .sheet{padding:13px}
+}
+</style>
+</head>
+<body>
+<header id="top"><div>
+<nav>
+<div class="flex brand"><svg aria-hidden="true" viewBox="0 0 40 28"><path fill="currentColor" d="M6 5h4V1h12v4h4v4h3V5h9v11h-9v4H5v-5H1v-4h5zM6 22h7v5H6zm16 0h7v5h-7z"/><path fill="#16352d" d="M33 8h3v3h-3zM12 6h8v3h-8zm-4 5h16v3H8z"/></svg>TurtleBench <span class="label">V8</span></div>
+<div class="flex"><a href="#paired">Paired results</a><a href="#rules">Matched scenes</a><a href="#inspect">Trace explorer</a><a href="#training">Training</a><a href="#capacity">Storage</a><a href="#method">Method</a></div>
+</nav>
+<h1>Same instruction, different world</h1>
+<p>Can the turtle change its plan when only the sensor readings change? V6, V7 and V8 each attempted 1,207 requests in real Minecraft with CC:Tweaked. Transfer is the new blind test. Each matched request uses identical wording across two scenes that require different jobs.</p>
+<div id="cards"></div>
+</div></header>
+<main>
+<section id="paired">
+<div class="bar section-title"><h2 id="compTitle">Paired results</h2><div class="flex switch" id="baseline" role="group" aria-label="Model comparison"></div><button id="summarySave">Download results JSON ↓</button></div>
+<div class="sheet roll"><table><thead><tr><th>Suite</th><th>New passes</th><th>Lost passes</th><th>Both passed</th><th>Both failed</th><th>Change</th><th>95% interval</th><th>← Loss &nbsp; 0 &nbsp; Gain →</th></tr></thead><tbody id="pairs"></tbody></table></div>
+<p class="note" id="interval"></p>
+<div id="siteTests" class="note"></div>
+<p id="gate" class="note"></p>
+<details id="breakout"><summary>Compare groups and all four goals per scene</summary><div id="groups"></div></details>
+</section>
+<section id="rules">
+<div class="bar section-title"><h2>One instruction across two scenes</h2>
+<div class="flex switch" role="group" aria-label="Matched suite" id="matched">
+<button data-pair="transfer" aria-pressed="true">Transfer</button><button data-pair="rules" aria-pressed="false">Rules</button></div></div>
+<p class="note" id="matchInfo"></p>
+<div class="devgrid">
+ <div><div class="sheet chart"><h3>How often did both responses succeed?</h3>
+ <p class="note" id="matchCount"></p>
+ <div id="twins"></div>
+ <p class="note" id="twinNote"></p></div>
+ <div class="readings" id="readings"></div></div>
+ <div class="sheet"><h3>Passes by rule family</h3><div class="roll" id="ruleTable"></div>
+ <p class="note hint">Choose a rule to inspect its requests. The last three columns count matched requests that passed in both scenes. A small number of pairs can make these results sensitive to the particular scenes.</p></div>
+</div>
+<div id="jobChecks"></div>
+<details id="choiceHistory"><summary>Which route did V8 choose?</summary><div id="routeBySuite"></div></details>
+</section>
+<section id="inspect">
+<div class="bar"><div><h2>Trace explorer</h2><p class="small">Choose a task and click any command to inspect its input.</p></div><button id="csv">Download filtered CSV ↓</button></div>
+<div class="filter" id="filters">
+<select id="suite" aria-label="Suite"></select>
+<select id="outcome" aria-label="Outcome"></select>
+<select id="group" aria-label="Group"></select>
+<select id="rule" aria-label="Rule family"></select>
+<select id="route" aria-label="V8 route"></select>
+<input id="find" aria-label="Search tasks" type="search" placeholder="Search goals, blocks or IDs">
+<button id="clear">Reset</button>
+</div>
+<div class="layout">
+<aside class="sheet"><div class="bar pager"><span id="total" class="num" role="status"></span><div class="flex"><button id="prev" aria-label="Previous page">‹</button><button id="next" aria-label="Next page">›</button></div></div><div id="list"></div></aside>
+<article id="scene" aria-live="polite"><div class="sheet">Loading archived sessions…</div></article>
+</div>
+</section>
+<section id="training">
+<div class="bar section-title"><h2>How V8 learned to choose and execute a job</h2><button id="trainSave">Download training JSON ↓</button></div>
+<div id="dev"></div>
+<details id="examples"><summary>Explore training instructions and teacher actions</summary>
+<div id="samples" class="note">Loading embedded demonstrations…</div></details>
+</section>
+<section id="capacity">
+<h2>Model capacity and turtle storage</h2>
+<div id="blueprint"></div>
+<div id="hardware"></div>
+<div id="downloads" class="flex"></div>
+<div id="diskreport"></div>
+</section>
+<section id="method">
+<h2>How to read these results</h2>
+<p class="note">A host ran inference from the goal and turtle observations. V8 also retained the chosen job and command count within the episode. A CC:Tweaked turtle executed one primitive per call in Minecraft. Harbor’s Docker verifier checked the Java server ledger and final world. Each accepted batch includes one run per model per request. Stop is a decision without a turtle call. The percentage beside an action is its softmax probability, separate from task success.</p>
+<p class="note">The block scan, item entities, inventory, fuel and selected slot come from the turtle. Read-only GameTest snapshots supply position and heading, plus crop age and some terrain details. A designated fuel chest offset comes from the fixture. The trace explorer separates the CC sensor reply from the combined observation. The policy receives no rule ID, target state or witness plan.</p>
+<p class="note">Timing covers elapsed action time and excludes setup and settling. Beacon scenes ran at standard speed. Other worlds targeted 5 ms ticks. These times depend on game speed, server load and the number of calls.</p>
+<details id="speed"><summary>Timing and call counts by suite and tick speed</summary><div id="timing"></div></details>
+<p class="note" id="proof"></p>
+<p class="note" id="rejected" hidden>Two starts in the first Transfer batch had broken wheat and loose drops before the first action. All 384 model runs in that batch were discarded. A fresh world repeated the full batch with identical fixtures and frozen weights. The archive preserves the rejected batch separately.</p>
+<p class="note">Original checks familiar tasks. Contrast, Sealed and Rules were excluded from V8 training and selection. Their earlier results were public. Transfer was newly sealed before training and evaluated after checkpoint selection.</p>
+<details><summary>Checkpoint and benchmark fingerprints</summary><div id="manifest"></div></details>
+</section>
+<noscript>Enable JavaScript to display results and explore the embedded Minecraft sensor records.</noscript>
+</main>
+<footer class="bar"><span>TurtleBench &nbsp;·&nbsp; Harbor / Minecraft &nbsp;·&nbsp; Offline archive</span><a href="#top">Back to top ↑</a></footer>
+<script>
+'use strict'
+const D=/*DATA*/;
+
+const $=id=>document.getElementById(id);
+const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const M=['v6','v7','v8'], names={original:'Original',contrast:'Contrast',sealed:'Sealed',rules:'Rules',transfer:'Transfer'};
+const ruleNames={'boundary-count':'Material changes','column-matches':'Matching columns','diagonal-count':'Corners and center','edge-load':'Iron edge count','indexed-gold':'Index into a row','net-stock':'Stock difference','open-window':'Diamond between slots','row-shift':'Cyclic row shift','equal-halves':'Even total','whole-batches':'Divisible counts',mirror:'Mirror symmetry',majority:'Gold majority',lever:'Balanced distances','exclusive-or':'One iron end',path:'Gold path',palette:'Three materials','ring-alternation':'Alternating ring','longest-run':'Longest iron run'};
+const colors={v6:'#96bfc6',v7:'#f7cd86',v8:'#c2f474'}, S=Object.keys(names);
+const job=D.summary, cases=D.cases, percent=x=>(100*x).toFixed(1)+'%', signed=x=>(x>0?'+':'')+x.toFixed(1);
+const label=m=>m==='reference'?'Reference':m.toUpperCase(), num=x=>x.toLocaleString('en-US');
+const button=(key,value,text,classes='',extra='')=>`<button data-${key}="${esc(value)}" class="${classes}" ${extra}>${text}</button>`;
+function save(name,content,type){
+ const a=document.createElement('a');
+ a.href=URL.createObjectURL(new Blob([content],{type}));
+ a.download=name;
+ a.click();
+ setTimeout(()=>URL.revokeObjectURL(a.href),10000);
+}
+const byId=new Map(cases.map(c=>[c.id,c]));
+let page=0, active=null, evidence=null, model='v8', pos=0, picked=[], ticket=0;
+const size=10;
+let pairKey='v8-v6', matched='transfer';
+const pairs=['v8-v6','v8-v7','v7-v6'];
+const pairName=key=>key.split('-').map(label).join(' vs ');
+const pretty=s=>String(s).replaceAll(/[-_]/g,' ');
+const ruleName=r=>ruleNames[r]||pretty(r);
+const routes=['general','direct','conditional'];
+const stages=['direct','simple','mixed'], stageLabels=['Direct jobs','Simple conditions','Mixed conditions'];
+function training(){
+ const t=D.training, a=D.curriculum.manifest, cfg=D.storage;
+ const steps=[
+ 'Mine, harvest, move or build. Some jobs require turns, changing materials or restoring the initial heading and slot.',
+ 'Read a condition, choose between two jobs and carry out the right one. A matched scene keeps the wording fixed but switches the answer.',
+ 'Learn inverted wording and conditions that compare counts in particular areas, such as the nearest row or leftmost column.'
+ ];
+ const stats=stages.map((k,i)=>{
+   const v=a.splits.train.stages[k];
+   return `<div><span class="micro">Stage ${i+1} · ${stageLabels[i]}</span>
+   <strong>${num(v.requests)} requests</strong><span>${steps[i]}</span></div>`;
+ }).join('');
+ $('dev').innerHTML=`<p class="note">Each training group contains four competing goals for one starting scene. Conditional groups also include a second scene for each goal. The router learned from ${num(a.general_prompts)} earlier prompts for general tasks. V6 remained fixed.</p>
+ <div class="sheet" id="steps">${stats}</div>
+ <div class="roll sheet devtable"><table><thead><tr><th>Curriculum</th><th>Training groups</th><th>Distinct texts</th><th>Jobs</th><th>Development requests</th></tr></thead>
+ <tbody>${stages.map((k,i)=>{const v=a.splits.train.stages[k];return `<tr><td>${stageLabels[i]}</td><td>${num(v.groups)}</td><td>${num(v.unique_text)}</td><td>${v.jobs}</td><td>${num(a.splits.dev.stages[k].requests)}</td></tr>`}).join('')}</tbody></table></div>
+ <p class="note">Training and development used the simulator. Counts of distinct texts use normalized wording within each stage. Exclusion checks compared wording, normalized geometry and opening 197-bit sensor readings against all four held-out suites.</p>
+ ${capacityScreen(t)}`;
+ $('trainSave').onclick=()=>save('training.json',JSON.stringify(t,null,2),'application/json');
+ $('downloads').innerHTML=M.map(m=>button('weights',m,'Download '+label(m)+(m==='v8'?' add-on':' weights')+' · NPZ ↓')).join('')+
+ `<button id="storageSave">Storage JSON ↓</button>`;
+ $('storageSave').onclick=()=>save('storage.json',JSON.stringify({...cfg,checkpoint_bytes:D.checkpoint_bytes},null,2),'application/json');
+ const mb=n=>(n/1000000).toFixed(3)+' MB';
+ const parts={
+   general:['General','Send the goal and current readings to the frozen V6 policy.'],
+   direct:['Direct','Predict one operation, material and relative direction from the goal.'],
+   conditional:['Conditional','Identify two jobs. Compare learned quantities and attend to sensed objects to select one.']
+ };
+ $('blueprint').innerHTML=`<div class="diagram" role="group" aria-label="V8 data flow">
+ <div class="source"><span class="label">01 &nbsp; Start of task</span><h3>Read the instruction</h3>
+ <p class="note">The router embeds words in order and selects a route. Direct predictions below 97% confidence fall back to V6.</p>
+ <h3>Encode the scene</h3><p class="note">${D.curriculum.width} features per object represent position, material, slot and count. ${D.curriculum.keys.length} numeric channels include inventory, spatial counts, fuel and constants.</p></div>
+ <div class="flow">${routes.map(k=>{
+   const n=cases.filter(c=>c.route===k).length;
+   return `<div class="step"><i aria-hidden="true">→</i><div><b>${parts[k][0]}</b><small>${parts[k][1]}</small>
+    ${button('allroute',k,'Inspect '+num(n)+' requests','tlink',n?'':'disabled')}</div><i aria-hidden="true">→</i></div>`;
+ }).join('')}</div>
+ <div class="sink"><span class="label">02 &nbsp; Each decision</span><h3>Execute one command</h3>
+ <p class="note">For direct and conditional tasks, a small controller keeps the chosen job and reads the latest pose, local blocks and inventory. V6 handles the general route.</p>
+ <span class="num">${D.actions.length} action scores → highest wins</span>
+ <p class="note">The turtle executes the command in Minecraft, then returns a fresh observation. Stop ends the task without a turtle call.</p></div>
+ </div><p class="note">The host runs all three policies. The condition network works from structured fields. The archive also preserves the exact observations and CC replies for inspection.</p>`;
+ const {fuel,pair,parity}=D.onboard;
+ $('diskreport').innerHTML=`<h3>What fits on a 7 MB floppy?</h3>
+ <div class="sheet"><b>${num(fuel.charged)} bytes used · ${num(fuel.free)} bytes free</b>
+ <p class="note">The turtle reported a custom capacity of ${num(fuel.capacity)} bytes. The measured footprint includes full TACT, both controllers, support data, the Lua policy, a sample goal and filesystem charges. The turtle kept its startup program internally. These three additional GameTests ran inference on the turtle. The five Harbor suites above used host inference.</p>
+ <p>In ${(fuel.timing.elapsed_ms/1000).toFixed(3)} seconds the general route mined 12 raw iron, returning to the chest for fuel midway through the trip. It made ${fuel.off_dock_decisions} of ${fuel.decisions} decisions after losing access to the drive.</p>
+ <p class="note">Two more worlds tested a familiar conditional form with one block changed.</p><blockquote>${esc(pair.goal)}</blockquote>
+ <div class="roll"><table><thead><tr><th>Gold</th><th>Target</th><th>Selected</th><th>Commands</th><th>Outcome</th></tr></thead><tbody>
+ ${pair.cases.map(c=>`<tr><td>${c.gold}</td><td>${esc(c.target)}</td><td>${esc(c.selected)}</td><td>${esc(c.actions.join(' → '))}</td><td>${c.passed?'Passed':esc(c.reason||'Failed')}</td></tr>`).join('')}
+ </tbody></table></div>
+ <p class="note">Python reproduced all four decisions on these two sensor traces. The mining guard rejected the dig after a wrong turn. In a separate offline Cobalt test using the same pooled instruction vectors, ${parity.actions_matched} of ${parity.actions_matched} actions matched PyTorch.</p>
+ <button id="diskSave">Download on-device summaries ↓</button></div>`;
+ $('diskSave').onclick=()=>save('onboard.json',JSON.stringify(D.onboard,null,2),'application/json');
+ $('hardware').innerHTML=`<p>V6 uses a frozen TACT encoder and V4 action head alongside a learned controller. V7 updates the controller and adds ${num(cfg.extra_parameters)} parameters. V8 pairs the original V6 model with a separate neural router, job selector and primitive controller.</p>
+ <div class="roll sheet"><table><thead><tr><th>Model</th><th>Decision parameters</th><th>Compressed NPZ files</th><th>Policy arrays</th><th>With TACT</th></tr></thead><tbody>
+ ${M.map(m=>`<tr><td>${label(m)}${m==='v8'?' incl. V6':''}</td><td>${num(cfg.parameters[m])}</td><td>${mb(D.checkpoint_bytes[m]+(m==='v8'?D.checkpoint_bytes.v6:0))}</td><td>${mb(cfg.minimum[m]-cfg.encoder)}</td><td>${mb(cfg.minimum[m])}</td></tr>`).join('')}</tbody></table></div>
+ <p>The V8 add-on is ${mb(D.checkpoint_bytes.v8)} compressed. Running it requires the V6 weights and TACT. The NPZ downloads contain host checkpoints. The rightmost column estimates dense policy arrays, packed support, the encoder tensors and tokenizer before program code. This exceeds the standard turtle disk of ${mb(cfg.capacity)}. These runs used host inference.</p>
+ <p class="note">Decision parameter counts exclude the encoder and V6’s unused auxiliary head. For V6 and V7, the closer the first 197 sensor bits are to a stored V4 pattern, the more influence the frozen branch has. The trace shows the learned weight recomputed as sigmoid(1.8 × (distance − ${cfg.center})), using the nearest of ${num(cfg.support)} patterns.</p>`;
+}
+function capacityScreen(t){
+ const keys=['direct','conditional','paired','choice','execution','general'];
+ const titles=['Direct','Conditional','Both scenes','Job choice','Given job','V6 route'];
+ const selected=t.screen.find(r=>r.sha256===t.checkpoint_sha256);
+ const score=(r,k)=>r.development[k].passed/r.development[k].n;
+ const percentCell=(r,k)=>`<td title="${r.development[k].passed} / ${r.development[k].n}">${percent(score(r,k))}</td>`;
+ const widthName=r=>`${r.width} · ${r.seed}`;
+ const rows=t.screen.map(r=>`<tr class="${r===selected?'featured':''}"><td>${widthName(r)}${r===selected?' ✓':''}</td>
+ <td>${num(r.parameters)}</td><td>${num(r.bytes)}</td>${keys.map(k=>percentCell(r,k)).join('')}<td>${percent(r.score)}</td></tr>`).join('');
+ const series=t.screen.map(r=>r.curve);
+ const colors=['#245a9a','#ad5634','#1d7b65','#82509b'];
+ const x=(i,n)=>41+490*i/(Math.max(n,2)-1), y=v=>157-140*v;
+ const grid=[0,.25,.5,.75,1].map(v=>`<path stroke="#d7dfd6" d="M41 ${y(v)}H531"/><text x="35" y="${y(v)+4}" text-anchor="end">${100*v}%</text>`).join('');
+ const lines=series.map((curve,j)=>{
+   const path=curve.map((r,i)=>(i&&curve[i-1].stage===r.stage?'L':'M')+x(i,curve.length)+','+y(r.accuracy)).join(' ');
+   return `<g style="color:${colors[j]}"><path d="${path}" stroke="currentColor" stroke-width="${t.screen[j]===selected?2.6:1.6}" fill="none" stroke-linejoin="round"/>
+    ${curve.map((r,i)=>`<circle cx="${x(i,curve.length)}" cy="${y(r.accuracy)}" r="2" fill="currentColor"><title>${widthName(t.screen[j])} · ${esc(r.stage)} · ${r.update} · ${percent(r.accuracy)}</title></circle>`).join('')}</g>`;
+ }).join('');
+ const axis=series[0].map((r,i,a)=>i===0||r.stage!==a[i-1].stage?`<text x="${x(i,a.length)}" y="176">${esc(r.stage)}</text>`:'').join('');
+ return `<div class="devgrid"><div class="sheet chart"><h3>Training accuracy by stage</h3>
+ <p class="note">All four candidates followed the same curriculum. Short and complete measure primitive accuracy. Direct measures direction. Simple and mixed measure conditional branch choice. Points average 40 updates. The selected model has a thicker line.</p>
+ <svg class="curve" role="img" aria-label="Training accuracy by stage and checkpoint" viewBox="0 0 556 185" fill="#536960" font-size="12">${grid}${lines}${axis}</svg>
+ <div class="flex leg">${t.screen.map((r,j)=>`<span><i class="dot" style="--color:${colors[j]}"></i>${widthName(r)}</span>`).join('')}</div></div>
+ <div class="sheet chart"><h3>Selection on development runs</h3>
+ <p class="note">The score averages success on direct requests, success in both conditional scenes and the fraction of general requests routed back to V6. Models sending at least 98% of general requests to V6 take priority. If none qualify, general routing comes first.</p>
+ <p class="note"><strong>Selected width ${t.selected_width} · seed ${t.selected_seed}</strong> with ${num(t.trainable)} new parameters and a development score of ${percent(selected.score)}. Only the selected candidate entered the Minecraft comparison.</p></div></div>
+ <div class="roll sheet devtable"><table><thead><tr><th>Width · Seed</th><th>Parameters</th><th>NPZ bytes</th>${titles.map(k=>`<th>${k}</th>`).join('')}<th>Score</th></tr></thead><tbody>${rows}</tbody></table></div>
+ <p class="note">Direct and conditional success require autonomous execution. “Both scenes” counts matched instructions with two passes. Job choice checks whether the model selected the intended operation and direction. “Given job” tests execution with the correct job supplied in the simulator. The V6 route column measures routing alone.</p>`;
+}
+async function trainingExplorer(){
+ const a=D.curriculum, lines=await inflate(a.files['train.jsonl.gz']).text();
+ const history=lines.trim().split('\n').map(line=>JSON.parse(line));
+ $('samples').innerHTML=`<div class="filter">
+ <select id="drawStage" aria-label="Training stage"></select><select id="drawDomain" aria-label="Training domain"></select>
+ <input id="drawSearch" type="search" aria-label="Search training text" placeholder="Find a phrase">
+ </div>
+ <div class="flex"><button id="drawPrev" aria-label="Previous training group">‹</button>
+ <select id="drawPrompt" aria-label="Training group"></select>
+ <button id="drawNext" aria-label="Next training group">›</button><span class="num" role="status" id="drawTotal"></span></div>
+ <div id="exampleGoals" class="flex"></div><div id="draws"></div>
+ <div id="sampleSave" class="flex"><button id="saveSample">This group JSON ↓</button>
+ <button id="saveSites">Training groups JSONL.gz ↓</button><button id="saveDev">Development groups JSONL.gz ↓</button>
+ <button id="saveGeneral">General prompts JSON.gz ↓</button><button id="saveManifest">Data manifest JSON ↓</button></div>`;
+ options('drawStage',stages.map((s,i)=>[String(i),stageLabels[i]]),'2');
+ options('drawDomain',[['','All domains'],...['build','farm','ore','walk'].map(d=>[d,d])]);
+ let choices=[], slot=0;
+ function refresh(){
+   const query=$('drawSearch').value.toLowerCase().trim(), domain=$('drawDomain').value;
+   choices=history.filter(r=>r.stage===+$('drawStage').value&&(!domain||domain===r.domain)).map(r=>[r,r.choices.findIndex(c=>c.goal.toLowerCase().includes(query))]).filter(([r,i])=>i>=0);
+   options('drawPrompt',choices.map(([r,i],n)=>[String(n),r.site+' · '+r.domain+' · '+r.choices[i].goal]),'0');
+   show(true);
+ }
+ function show(reset){
+   const idx=+$('drawPrompt').value, row=choices[idx]?.[0];
+   $('drawPrev').disabled=!idx;
+   $('drawNext').disabled=idx+1>=choices.length;
+   $('drawPrompt').disabled=$('saveSample').disabled=!row;
+   $('drawTotal').textContent=row?`${num(idx+1)} of ${num(choices.length)}`:'No matches';
+   if(!row){$('exampleGoals').innerHTML='';$('draws').innerHTML='<p>No groups match those filters.</p>';return}
+   if(reset)slot=choices[idx][1];
+   $('exampleGoals').innerHTML=row.choices.map((c,i)=>button('example',i,'Goal '+(i+1),'',`aria-pressed="${i===slot}" title="${esc(c.goal)}"`)).join('');
+   const c=row.choices[slot];
+   const plan=c.plans.map((actions,i)=>{
+     const job=a.jobs[c.options[i^c.inverted]];
+     const condition=c.plans.length===1?'Direct job':i?'Condition false':'Condition true';
+     return `<div class="draw"><div class="micro">${condition} · ${esc(job)}</div><p><code>${esc(actions.join(' → '))}</code></p></div>`;
+   }).join('');
+   $('draws').innerHTML=`<p class="micro">${esc(row.site)} · ${esc(row.domain)} · Teacher demonstration</p>
+   <div class="sheet"><h3>${esc(c.goal)}</h3><div class="flex">${plan}</div></div>
+   <details><summary>Training scenes and labels</summary><pre>${esc(JSON.stringify(row,null,2))}</pre></details>`;
+   $('saveSample').onclick=()=>save(row.site+'.json',JSON.stringify(row,null,2),'application/json');
+ }
+ $('exampleGoals').onclick=e=>{const node=e.target.closest('[data-example]');if(node){slot=+node.dataset.example;show(false)}};
+ $('drawStage').onchange=$('drawDomain').onchange=$('drawSearch').oninput=refresh;
+ $('drawPrompt').onchange=()=>show(true);
+ for(const [key,step] of [['drawPrev',-1],['drawNext',1]])$(key).onclick=()=>{$('drawPrompt').selectedIndex+=step;show(true)};
+ for(const [key,name] of [['saveSites','train.jsonl.gz'],['saveDev','dev.jsonl.gz'],['saveGeneral','general.json.gz']])$(key).onclick=()=>save(name,bytes(a.files[name]),'application/gzip');
+ $('saveManifest').onclick=()=>save('manifest.json',JSON.stringify(a.manifest,null,2),'application/json');
+ refresh();
+}
+$('examples').addEventListener('toggle',async()=>{
+ try{await trainingExplorer()}catch(e){$('samples').textContent='Unable to open training data. '+e.message}
+},{once:true});
+const checks={conditional:'Conditional route',both_options:'Found both jobs',correct_job:'Chose requested job',correct_job_failed:'Right job, failed run',different_job:'Chose another job',no_job:'Used V6',first_effect_matches_target:'First effect matched'};
+function ruleStats(){
+ const a=job[matched], stats=m=>a.models[m].twins, who=M.map(m=>`<th>${label(m)}</th>`).join('');
+ const fields=[['both','Passed both scenes'],['one','Passed one scene'],['neither','Passed neither'],['changed_first','First action changed'],['changed_path','Action sequence changed']];
+ for(const b of $('matched').children)b.setAttribute('aria-pressed',b.dataset.pair===matched);
+ $('matchInfo').textContent=matched==='transfer'?
+  'Transfer keeps the exact instruction fixed and changes the world so the required job switches. Finishing both jobs gives stronger evidence of adapting to the condition than passing just one.':
+  'In Rules the condition and possible jobs stay the same, but both the scene and phrasing change. Either difference could affect the response.';
+ $('matchCount').textContent=`Each of ${a.clusters} scene pairs has four matched requests. ${a.identical_twin_prompts} of ${stats('v8').n} use identical wording. A complete match requires both runs to pass.`;
+ const metric=(m,k)=>{
+   const r=stats(m), val=r[k];
+   const text=`${val} / ${r.n}`;
+   return ['both','one','neither','same_sensor_bits'].includes(k)?button('suite',matched,text,'tlink',`data-outcome="${m}-${k==='same_sensor_bits'?'equal':k}" ${val?'':'disabled'}`):text;
+ };
+ $('twins').innerHTML=`<div class="roll devtable"><table><thead><tr><th>Matched requests</th>${who}</tr></thead><tbody>
+ ${fields.map(([k,n])=>`<tr><td>${n}</td>${M.map(m=>`<td>${metric(m,k)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+ const test=a.paired[pairKey], delta=test.complete;
+ const span=arr=>arr.map(signed).join(' to ')+' pp';
+ $('twinNote').textContent=`${pairName(pairKey)} gained ${delta.wins} complete matches and lost ${delta.losses}, a difference of ${signed(delta.delta_pp)} pp (95% interval ${span(delta.ci95_pp)}). Resampling whole rule families gives ${span(test.family_sensitivity_ci95_pp)} for the difference in individual request success.`;
+ $('readings').innerHTML=`<h3>Could the models see a difference?</h3>
+ <p class="note">V6 had identical first-step sensor bits on ${metric('v6','same_sensor_bits')} matches. V7 had identical bits on ${metric('v7','same_sensor_bits')}. A changed reading can disappear during encoding.</p>
+ <p class="note">V8’s lossless observation records matched on ${metric('v8','same_sensor_bits')}. Its neural networks use structured fields. Preserving a reading in the archive does not show the model used it.</p>`;
+ const swap=D.swaps.suites[matched].swap, route=D.forced.suites[matched];
+ $('readings').insertAdjacentHTML('beforeend',`<h3>Which inputs changed the decision?</h3>
+ <p class="note">In offline replay we kept the words fixed and substituted readings from the other scene, once in each direction. Out of ${a.n} requests, the job changed ${swap.tokens.job_changed} times with object rows alone, ${swap.counts.job_changed} with counts alone and ${swap.both.job_changed} with both.</p>
+ <p class="note">Single-channel swaps can give inconsistent inputs. A change can still be wrong. These checks do not count as Minecraft trials.</p>
+ <p class="note">Forcing the conditional route offline raised correct explicit job choices from ${route.observed.choice_match} to ${route.forced.choice_match} of ${a.n}. Both choices matched the required jobs on ${route.forced.both_states_matched} of ${route.forced.pairs} pairs. This test ignored movement distance and executed no commands.</p>
+ <button id="swapSave">Download replay JSON ↓</button>`);
+ $('swapSave').onclick=()=>save('interventions.json',JSON.stringify({sensors:D.swaps,routing:D.forced},null,2),'application/json');
+ const checksRows=cases.filter(c=>c.suite===matched);
+ $('jobChecks').innerHTML=`<h3>Where did V8 lose requests?</h3>
+ <p class="note">These counts use the ${a.n} requests on ${names[matched]}. They overlap. The grader’s required edit or movement identifies the job. For movement, a matching job means the right direction only. “Found both jobs” ignores order. The first effect is the first accepted move, dig or placement. A pass requires the full distance, correct final state and legal commands.</p>
+ <div class="sheet roll"><table><thead><tr>${Object.values(checks).map(v=>`<th>${v}</th>`).join('')}</tr></thead>
+ <tbody><tr>${Object.keys(checks).map(k=>{
+    const n=checksRows.filter(c=>c.job_check[k]).length;
+    return `<td>${button('suite',matched,n+' / '+a.n,'tlink',`data-outcome="job-${k}" ${n?'':'disabled'}`)}</td>`;
+ }).join('')}</tr></tbody></table></div>`;
+ const families=a.models.v8.by_rule;
+ $('ruleTable').innerHTML=`<table><thead><tr class="rule-head"><th></th><th colspan="3">Passed</th><th colspan="3">Complete</th></tr><tr><th>Rule</th>${who}${who}</tr></thead><tbody>`+
+ Object.keys(families).sort().map(rule=>{
+   const entries=M.map(m=>a.models[m].by_rule[rule]);
+   return `<tr><td>${button('suite',matched,esc(ruleName(rule)),'tlink',`data-rule="${esc(rule)}"`)}</td>${entries.map(r=>`<td title="True ${r.true_passed} · False ${r.false_passed}">${r.passed}/${r.n}</td>`).join('')}${entries.map(r=>`<td>${r.twins.both}/${r.twins.n}</td>`).join('')}</tr>`;
+ }).join('')+'</tbody></table>';
+ $('routeBySuite').innerHTML=`<p class="note">V8 predicts a route once per request. Each cell gives successful tasks over all tasks assigned to that route. Choose a cell to inspect those decisions.</p>
+ <div class="sheet roll"><table><thead><tr><th>Suite</th><th>General · V6</th><th>Direct job</th><th>Conditional job</th></tr></thead><tbody>${S.map(s=>`<tr><td>${names[s]}</td>${routes.map(k=>{
+ const requests=cases.filter(c=>c.suite===s&&c.route===k);
+ return `<td>${requests.length?button('suite',s,requests.filter(c=>c.models.v8.passed).length+' / '+requests.length,'tlink',`data-route="${k}"`):'—'}</td>`;
+ }).join('')}</tr>`).join('')}</tbody></table></div>`;
+}
+function timing(){
+ const median=vs=>{const a=vs.slice().sort((x,y)=>x-y), h=Math.floor(a.length/2);return a.length%2?a[h]:(a[h]+a[h-1])/2};
+ const rows=[];
+ for(const s of S)for(const slow of [false,true]){
+   const tasks=cases.filter(c=>c.suite===s&&c.slow===slow);
+   if(!tasks.length)continue;
+   for(const m of M){
+      const models=tasks.map(c=>c.models[m]), pass=models.filter(c=>c.passed);
+      const total=k=>models.reduce((a,r)=>a+r[k],0);
+      const elapsed=items=>items.length?num(median(items.map(r=>r.elapsed)))+' ms':'—';
+      rows.push(`<tr><td>${names[s]}</td><td>${slow?'Normal':'5 ms'}</td><td>${label(m)}</td><td>${pass.length} / ${models.length}</td><td>${num(total('calls'))}</td><td>${elapsed(models)}</td><td>${elapsed(pass)}</td><td>${(total('inference')/total('decisions')).toFixed(2)} ms</td></tr>`);
+   }
+ }
+ $('timing').innerHTML=`<p class="note">Elapsed medians run from the initial observation to the end of the action loop. The final column averages time spent in the host’s decision function, including feature recording. Faster failures can lower the all-task median. The set of passing tasks can also differ between models.</p>
+ <div class="sheet roll"><table><thead><tr><th>Suite</th><th>Tick target</th><th>Model</th><th>Passed</th><th>Total calls</th><th>All tasks</th><th>Passes only</th><th>Mean decision</th></tr></thead>
+ <tbody>${rows.join('')}</tbody></table></div>`;
+}
+function overview(){
+ timing();
+ $('cards').innerHTML=S.map(s=>{
+   const a=job[s];
+   return `<div class="card"><div class="bar"><h3>${names[s]}</h3>${button('suite',s,`${a.n} tasks ↓`,'go')}</div>`+
+     M.map(m=>{
+       const n=a.models[m].passed;
+       return `<div class="scoreline"><span class="role">${label(m)}</span><span class="track"><i style="width:${percent(n/a.n)};--color:${colors[m]}"></i></span><span class="num count">${n}</span><span class="result">${percent(n/a.n)}</span></div>`;
+     }).join('')+'</div>';
+ }).join('');
+ const cols=M.map(m=>`<th>${label(m)}</th>`).join('');
+ $('groups').innerHTML=`<p>Count each scene once per column. A scene solved under three different instructions appears in the 1+, 2+ and 3+ columns. Different first actions alone do not establish correct goal understanding.</p>
+ <div class="roll sheet"><table><thead><tr><th>Suite</th><th>Model</th><th>Sites</th><th>Changed first action</th><th>1+ goal</th><th>2+ goals</th><th>3+ goals</th><th>All 4</th></tr></thead><tbody>`+
+ S.slice(1).map(s=>{
+   const a=job[s];
+   return M.map(m=>{
+     const result=a.models[m];
+     const cumulative=[1,2,3,4].map(k=>result.site_pass_histogram.slice(k).reduce((x,y)=>x+y,0));
+     return `<tr><td>${names[s]}</td><td>${label(m)}</td><td>${a.sites}</td><td>${result.distinct_first}</td>${cumulative.map(n=>'<td>'+n+'</td>').join('')}</tr>`;
+   }).join('');
+ }).join('')+'</tbody></table></div>'+
+ `<p>Matching initial readings across requests and models, allowing for item order &nbsp; · &nbsp; ${S.slice(1).map(s=>names[s]+' '+job[s].matched_sites+'/'+job[s].sites).join(' &nbsp; · &nbsp; ')} sites</p>`+
+ `<div class="roll sheet"><table><thead><tr><th>Group</th>${cols}</tr></thead><tbody>`+
+ S.map(s=>Object.keys(job[s].models.v6.by_group).map(g=>`<tr><td>${button('suite',s,names[s]+' · '+esc(g),'tlink',`data-group="${esc(g)}"`)}</td>`+
+ M.map(m=>{const r=job[s].models[m].by_group[g];return `<td>${r.passed} / ${r.n} &nbsp; ${percent(r.passed/r.n)}</td>`}).join('')+'</tr>').join('')).join('')+'</tbody></table></div>';
+ const a=job.transfer, ref=a.reference;
+ const v8=s=>job[s].models.v8, gain=s=>job[s].paired['v8-v6'].wins-job[s].paired['v8-v6'].losses;
+ const retention=v8('original').passed, historical=['contrast','sealed','rules'].reduce((n,s)=>n+gain(s),0);
+ const twins=v8('transfer').twins.both-a.models.v6.twins.both;
+ const meets=retention>=301&&gain('transfer')>0&&twins>0&&historical>=0;
+ const delta=n=>(n>0?'+':'')+n;
+ $('gate').innerHTML=`V8 ${meets?'met':'missed'} the predeclared criteria for considering a switch from V6.
+ <p>Original needed at least 301 passes (${retention}). Transfer needed gains in requests (${delta(gain('transfer'))}) and in complete matches (${delta(twins)}). The three earlier holdouts together needed to avoid a net loss (${delta(historical)} passes). These checks use V6 as the baseline.</p>`;
+ $('rejected').hidden=D.run!=='v8live';
+ $('proof').textContent=`Scripted witnesses ran separately on Transfer. They passed ${ref.passed} of ${a.n}. These ${a.n} feasibility checks are excluded from model scores. All requests remain in the model denominators.`;
+ $('summarySave').onclick=()=>save('comparison.json',JSON.stringify({suites:D.summary,method:D.method,sha256:{...D.models,...D.benchmarks},sessions:D.sessions},null,2),'application/json');
+ $('manifest').innerHTML=`<p>Archive <code>${esc(D.run)}</code> · ${D.sessions.toLocaleString('en-US')} Minecraft sessions · SHA-256</p>`+
+  Object.entries({...D.models,...D.benchmarks}).map(([key,digest])=>`<p><b>${esc(names[key]||label(key))}</b> &nbsp; <code>${esc(digest)}</code></p>`).join('');
+ paired();
+}
+function paired(){
+ const pair=s=>job[s].paired[pairKey];
+ const [left,right]=pairKey.split('-').map(label);
+ $('compTitle').textContent=`Where ${left} gained and lost against ${right}`;
+ $('baseline').innerHTML=pairs.map(k=>button('base',k,pairName(k),'',`aria-pressed="${pairKey===k}"`)).join('');
+ const max=Math.max(1,Math.ceil(Math.max(...S.flatMap(s=>pair(s).ci95_pp.map(Math.abs)))));
+ const shift=x=>50+47*x/max;
+ $('siteTests').textContent='Two-sided cluster label swaps, Holm adjusted across 15 comparisons. '+S.map(s=>names[s]+' p '+(pair(s).p_holm<.001?'< 0.001':'= '+pair(s).p_holm.toFixed(3))).join(' · ')+'.';
+ $('pairs').innerHTML=S.map(s=>{
+   const a=pair(s), [lo,hi]=a.ci95_pp, d=a.delta_pp, cls=d>0?'wins':d<0?'losses':'';
+   const pick=k=>button('suite',s,a[k],'tlink '+k,`data-outcome="${pairKey}-${k}" ${a[k]?'':'disabled'}`);
+   return `<tr><td><b>${names[s]}</b></td><td>${pick('wins')}</td><td>${pick('losses')}</td><td>${pick('both')}</td><td>${pick('neither')}</td><td class="${cls}"><b>${signed(d)} pp</b></td><td class="num">${signed(lo)} to ${signed(hi)}</td><td><div class="axis ${cls}" aria-hidden="true"><i style="left:${shift(lo)}%;width:${shift(hi)-shift(lo)}%"></i><b style="left:${shift(d)}%"></b></div></td></tr>`;
+ }).join('');
+ $('interval').textContent=`Change is ${left} minus ${right} in percentage points. Choose a count to see the requests. Intervals use ${num(D.method.draws)} paired resamples of layouts for Original, four-goal sites for Contrast and Sealed, and scene pairs for Rules and Transfer. All except Original resample within domain. Intervals describe variation across those scenes. Each checkpoint ran once per task.`;
+ ruleStats();
+}
+function options(id,entries,selected=''){
+ $(id).innerHTML=entries.map(([k,v])=>`<option value="${esc(k)}">${esc(v)}</option>`).join('');
+ $(id).value=entries.some(([k,v])=>k===selected)?selected:'';
+}
+function outcomes(){
+ const twins=M.flatMap(m=>['both','one','neither','equal'].map((k,i)=>[m+'-'+k,label(m)+' · '+['Passed both scenes','Passed one scene','Failed both scenes','Identical opening sensor features'][i]]));
+ const comparisons=pairs.flatMap(p=>['wins','losses','both','neither'].map((k,i)=>[p+'-'+k,pairName(p)+' · '+['Gained','Lost','Both pass','Both fail'][i]]));
+ options('outcome',[['','All outcomes'],['all','All models pass'],['none','All models fail'],['fail','Turtle command failed'],
+  ['different','Different first actions'],...comparisons,...twins,...Object.entries(checks).map(([k,v])=>['job-'+k,'V8 · '+v]),['ref','Failed witnesses']],$('outcome').value);
+ options('route',[['','All V8 routes'],...routes.map(k=>[k,'V8 · '+k])]);
+}
+function groups(){
+ const suite=$('suite').value;
+ const keys=new Set(cases.filter(c=>!suite||c.suite===suite).map(c=>c.group));
+ options('group',[['','All groups'],...[...keys].sort().map(k=>[k,k])]);
+ const show=!suite||['transfer','rules'].includes(suite);
+ $('rule').hidden=!show;
+ const list=['transfer','rules'].filter(s=>!suite||suite===s).flatMap(s=>Object.keys(job[s].models.v8.by_rule).sort().map(r=>[r,ruleName(r)]));
+ options('rule',[['','All rules'],...list]);
+}
+function include(c){
+ const [m,key,comparison]=$('outcome').value.split('-');
+ if(comparison){
+   const v=c.models[m].passed, b=c.models[key].passed;
+   return {wins:v&&!b,losses:!v&&b,both:v&&b,neither:!v&&!b}[comparison];
+ }
+ if(m==='job')return c.job_check?.[key];
+ if(M.includes(m)){
+   if(!c.twin)return false;
+   if(key==='equal')return m==='v8'?c.same_bytes:c.changed_bits[m]===0;
+   const solved=Number(c.models[m].passed)+Number(byId.get(c.twin).models[m].passed);
+   return solved==={neither:0,one:1,both:2}[key];
+ }
+ return {'':true,all:M.every(m=>c.models[m].passed),none:M.every(m=>!c.models[m].passed),
+  different:new Set(M.map(m=>c.models[m].first)).size>1,fail:M.some(m=>c.models[m].failed),
+  ref:c.models.reference?.passed===false}[m];
+}
+function filter(target){
+ const suite=$('suite').value, group=$('group').value, rule=$('rule').value, route=$('route').value;
+ const words=$('find').value.toLowerCase().trim().split(/\s+/);
+ picked=cases.filter(c=>(!suite||c.suite===suite)&&(!group||c.group===group)&&(!rule||c.rule===rule)&&(!route||c.route===route)&&include(c)&&
+  words.every(w=>[c.id,c.site,c.goal,c.family,c.group,c.pair,c.rule,c.rule&&ruleName(c.rule),c.job,...c.materials].join(' ').toLowerCase().includes(w)));
+ const index=picked.findIndex(c=>c.id===target);
+ page=Math.floor(Math.max(0,index)/size);
+ select(picked[Math.max(0,index)]);
+ $('list').scrollTop=0;
+}
+function choose(s='',out='',group='',target=null,rule='',route=''){
+ $('suite').value=s; $('outcome').value=out; $('find').value='';
+ groups(); $('group').value=group; $('rule').value=rule; $('route').value=route; filter(target);
+}
+function renderList(){
+ const low=page*size, high=Math.min(low+size,picked.length);
+ $('total').textContent=picked.length?`${low+1}–${high} of ${picked.length}`:'No matches';
+ $('prev').disabled=low===0; $('next').disabled=high===picked.length;
+ $('list').innerHTML=picked.slice(low,high).map(c=>{
+   const marks=M.map(m=>`<span class="mark ${c.models[m].passed?'good':'bad'}">${label(m)} ${c.models[m].passed?'✓':'×'}</span>`).join('');
+   return button('id',c.id,`<span class="bar"><span class="micro">${names[c.suite]}</span><span class="flex">${marks}</span></span><span class="short">${esc(c.goal)}</span>`,'listitem',`aria-pressed="${active===c}"`);
+ }).join('');
+ $('csv').disabled=!picked.length;
+}
+function csv(){
+ const fields=['suite','id','site','family','group','rule','pair','slot','truth','twin','goal','route','job','branch','expected','distance'];
+ const rows=[fields.concat(M.flatMap(m=>[m+'_passed',m+'_calls',m+'_first',m+'_elapsed_ms',m+'_inference_ms'])),...picked.map(c=>fields.map(k=>c[k]??'').concat(M.flatMap(m=>[c.models[m].passed,c.models[m].calls,c.models[m].first,c.models[m].elapsed,c.models[m].inference])))];
+ save('turtlebench-v8.csv',rows.map(row=>row.map(x=>'"'+String(x).replaceAll('"','""')+'"').join(',')).join('\r\n'),'text/csv');
+}
+const bytes=data=>Uint8Array.from(atob(data),s=>s.charCodeAt(0));
+function inflate(data){
+ const stream=new Blob([bytes(data)]).stream().pipeThrough(new DecompressionStream('gzip'));
+ return new Response(stream);
+}
+async function unpack(data){return inflate(data).json()}
+function comparison(c){
+ if(!c.twin)return '';
+ const other=byId.get(c.twin), display=arr=>arr===null?'empty':Array.isArray(arr)?arr.join(' × '):String(arr);
+ const state=q=>q.truth?'True':'False';
+ const change=d=>{
+   const where=d.field==='items'?'Inventory slot '+d.key[0]:d.field==='blocks'?'Block at ('+d.key.join(', ')+')':pretty(d.field);
+   return `<p><strong>${esc(where)}</strong> &nbsp; ${esc(display(d.before))} → ${esc(display(d.after))}</p>`;
+ };
+ const expected=q=>q.expected+(q.distance?' × '+q.distance:'');
+ const job=q=>q.job?pretty(q.job):q.route;
+ return `<div id="change"><div class="bar"><span class="micro">${esc(ruleName(c.rule))} · ${state(c)} → ${state(other)}</span>
+ ${button('sibling',other.id,'Open twin scene →','twin')}</div>
+ ${c.delta.map(change).join('')}
+ <p class="note">Changed opening bits &nbsp; V6 ${c.changed_bits.v6} / 330 &nbsp; · &nbsp; V7 ${c.changed_bits.v7} / 530 &nbsp; · &nbsp; V8 raw records ${c.same_bytes?'identical':'different'}</p>
+ <p class="other"><b>Required job</b> &nbsp; ${esc(expected(c))} → ${esc(expected(other))}</p>
+ <p class="other"><b>V8 decision</b> &nbsp; ${esc(job(c))} → ${esc(job(other))}</p>
+ <p class="other">${M.map(m=>`<span class="result-tag ${other.models[m].passed?'good':'bad'}">${label(m)} ${other.models[m].passed?'Pass':'Fail'}</span>`).join('')} <b>Twin request</b> &nbsp; ${other.goal===c.goal?'Identical wording':esc(other.goal)}</p>
+ <p class="note">The condition labels above are for review. ${c.distance?'A movement job predicts a direction. The grader checks distance too. ':''}The model saw its own instruction and readings.</p></div>`;
+}
+async function select(c){
+ const serial=++ticket;
+ active=c; evidence=null; pos=0;
+ renderList();
+ if(!c){$('scene').innerHTML='<div class="sheet">No matching tasks. Try another filter.</div>';return}
+ if(!c.models[model])model='v8';
+ $('scene').innerHTML='<div class="sheet">Opening the Minecraft traces…</div>';
+ try{
+  const trials=await unpack(c.data);
+  if(serial!==ticket)return;
+  evidence=trials;
+  const sibs=c.site?cases.filter(t=>t.site===c.site&&t.suite===c.suite).sort((x,y)=>(x.slot||0)-(y.slot||0)):[];
+  $('scene').innerHTML=`<div class="sheet">
+    <div class="bar edithead"><span class="micro">${names[c.suite]} · ${esc(c.family)}</span><span class="small"><code>${esc(c.id)}</code></span></div>
+    <h3 id="goal">${esc(c.goal)}</h3>
+    ${sibs.length?'<div id="siblings" class="flex"><span class="micro">Same start</span>'+sibs.map((q,i)=>button('sibling',q.id,'Goal '+(i+1),'',`aria-pressed="${q===c}" title="${esc(q.goal)}"`)).join('')+'</div>':''}
+    ${comparison(c)}
+    <div class="bar"><span class="micro">Decisions · ${trials.v6.archive==='world-0'?'Normal ticks':'5 ms tick target'}</span><button id="json">Save case JSON ↓</button></div>
+    <div id="paths"></div>
+    <div id="details"></div>
+    <details class="terminal" id="raw"><summary>Raw sensors, inputs and receipts</summary>
+     <div class="flex rawbar"><select id="rawType" aria-label="Raw data source"></select><button id="rawSave">Save JSON ↓</button></div>
+     <pre id="rawData"></pre>
+    </details></div>`;
+  $('json').onclick=()=>save(c.id+'.json',JSON.stringify(evidence,null,2),'application/json');
+  $('rawType').onchange=raw;
+  $('rawSave').onclick=()=>save(`${c.id}-${model}-${pos+1}-${$('rawType').value}.json`,$('rawData').textContent,'application/json');
+  draw();
+ }catch(e){
+  if(serial===ticket)$('scene').innerHTML=`<div class="sheet bad">This browser could not open the embedded archive. Use a recent browser with gzip decompression support.<p>${esc(e.message)}</p></div>`;
+ }
+}
+function paths(){
+ const order=[...M,...(evidence.reference?['reference']:[])];
+ $('paths').innerHTML=order.map(m=>{
+  const r=evidence[m], status=r.success?'good':'bad';
+  const decisions=r.trace.map((event,i)=>{
+    const title=`Step ${i+1} · ${event.action}${event.confidence===null?'':' · '+percent(event.confidence)}`;
+    return button('step',i,`<sup>${i+1}</sup>${esc(event.action)}`,'cmd '+(event.ok?'':'bad ')+(i===pos?'peer':''),`data-owner="${m}" aria-pressed="${m===model&&i===pos}" title="${esc(title)}"`);
+  }).join('');
+  const ev=r.trace[pos];
+  return `<div class="path"><div class="mhead">${button('model',m,label(m),'model',`aria-pressed="${m===model}"`)}
+   <span class="result-tag ${status}">${r.success?'Pass':'Fail'}</span>
+   <small>${r.calls} ${r.calls===1?'call':'calls'} · ${r.elapsed_ms} ms</small>
+   <small>${ev?`Step ${pos+1} · <b>${esc(ev.action)}</b> ${ev.confidence==null?'':percent(ev.confidence)}`:'Ended earlier'}</small></div>
+   <div class="route">${decisions}</div>
+   ${r.success?'':`<div class="reason">${esc(r.errors.join(' · '))}</div>`}</div>`;
+ }).join('');
+ document.querySelectorAll('.route .peer').forEach(b=>{const strip=b.parentElement; strip.scrollLeft=b.offsetLeft-strip.clientWidth/2+b.clientWidth/2});
+}
+
+const markerColors={iron_block:'#91a5c5',gold_block:'#e8b339',diamond_block:'#36b4ae',stone:'#5d616b'};
+function overhead(r,obs){
+ const path=r.trace.slice(0,pos+1).map(e=>[e.obs.pos[0]-obs.pos[0],e.obs.pos[2]-obs.pos[2]]);
+ const all=obs.blocks.concat(obs.entities).map(([x,y,z])=>[x,z]).concat(path);
+ const xs=all.map(p=>p[0]), zs=all.map(p=>p[1]);
+ const x=Math.min(-2,...xs)-1, z=Math.min(-2,...zs)-1;
+ const w=Math.max(2,...xs)-x+2, h=Math.max(2,...zs)-z+2;
+ let tiles='', items='';
+ for(const [a,b,c,name] of [...obs.blocks].sort((u,v)=>Math.abs(v[1])-Math.abs(u[1]))){
+  const hue=active.rule&&markerColors[name]|| (name==='chest'?'#ce8533':b===0?'#557360':'#a2b7a3');
+  const changed=active.delta?.some(d=>d.field==='blocks'&&d.key.every((n,i)=>n===obs.pos[i]+[a,b,c][i]));
+  const stroke=changed?'stroke="#ae413c" stroke-width=".085"':'';
+  tiles+=`<rect x="${a+.065}" y="${c+.065}" width=".87" height=".87" rx=".08" fill="${hue}" ${stroke}><title>${esc(name)} (${a}, ${b}, ${c})</title></rect>`;
+ }
+ for(const [a,b,c,name,count] of obs.entities){
+  items+=`<circle cx="${a+.5}" cy="${c+.5}" r=".23" fill="#be5bb9" stroke="#fff" stroke-width=".06"><title>${esc(name)} ×${count} (${a}, ${b}, ${c})</title></circle>`;
+ }
+ const rot={north:0,east:90,south:180,west:270}[obs.facing];
+ return `<svg class="map" viewBox="${x} ${z} ${w} ${h}" role="img" aria-label="Top view of sensed blocks, loose items, traveled path and turtle. North is up.">
+  <defs><pattern id="grid" width="1" height="1" patternUnits="userSpaceOnUse"><path d="M0 1V0H1" stroke="#ccd9c8" stroke-width=".035" fill="none"/></pattern></defs>
+  <rect x="${x}" y="${z}" width="${w}" height="${h}" fill="url(#grid)"/>
+  <text x="${x+.24}" y="${z+.57}" font-size=".43" font-weight="650" fill="#496252">N ↑</text>
+  ${tiles}${items}
+  <polyline points="${path.map(([a,b])=>(a+.5)+','+(b+.5)).join(' ')}" stroke="#16729f" stroke-width=".105" stroke-linejoin="round" fill="none"/>
+  <path transform="rotate(${rot} .5 .5)" d="M.5 .05L.93 .92 .5 .72 .07 .92Z" fill="#12352d" stroke="#d6ff86" stroke-width=".075"><title>Turtle</title></path>
+ </svg>`;
+}
+function sensorTable(title,rows,empty){
+ const body=rows.map(([coords,name])=>`<tr><td>${esc(coords)}</td><td>${esc(name)}</td></tr>`).join('');
+ return `<div class="micro">${title} · ${rows.length}</div>`+(rows.length?
+    `<div class="roll"><table aria-label="${title}"><tbody>${body}</tbody></table></div>`:
+    `<div class="empty">${empty}</div>`);
+}
+function condition(r){
+ if(r.route!=='conditional')return '';
+ const opening=evidence.v8.trace[0].obs, facts=evidence.v8.derived_opening.quantities;
+ const arg=k=>/^\d+$/.test(k)?k:k+' ('+facts[k]+')';
+ const [x,y]=r.operands.map(arg), sign={greater:'>',less:'<',equal:'='}[r.relation];
+ const items=rows=>rows.map(([x,y,z,m,n])=>m+(n?' × '+n:'')+' at ('+[x,y,z].join(', ')+')');
+ const names=[...items(opening.blocks),...items(opening.entities),...opening.items.map(([s,m,n])=>m+' × '+n+' in slot '+s),opening.floor+' · floor'];
+ const ranks=r.attention.map((w,i)=>[w,names[i]]).sort(([a],[b])=>b-a);
+ return `<p class="note">Top predicted comparison &nbsp; <code>${r.inverted?'inverted · ':''}${esc(x)} ${esc(sign)} ${esc(y)}</code></p>
+ <details id="ranked"><summary>Opening sensor attention and counts</summary>
+ <p class="note">The comparison shows the highest-scoring fields and their opening values. The network combines weighted counts and object features, so these labels alone cannot reconstruct the decision. Attention weights show the contribution to one pooling step.</p>
+ <div class="roll"><table><thead><tr><th>Opening object</th><th>Attention weight</th></tr></thead><tbody>
+ ${ranks.map(([w,name])=>`<tr><td>${esc(name)}</td><td><span class="rankMeter"><i style="width:${percent(w)}"></i></span>${percent(w)}</td></tr>`).join('')}
+ </tbody></table></div><p class="note">Open the raw data for all normalized object inputs, counts and routing values.</p></details>`;
+}
+function routeCard(event){
+ if(!event.scores)return '';
+ const r=event.routing;
+ const ranked=D.actions.map((name,i)=>[name,event.scores[i]]).sort((a,b)=>b[1]-a[1]);
+ const denominator=ranked.reduce((z,t)=>z+Math.exp(t[1]-ranked[0][1]),0);
+ const scores=`<div class="micro">Three highest action scores · softmax</div><div class="rank">${ranked.slice(0,3).map(([a,v])=>`<span class="num">${esc(a)} · ${percent(Math.exp(v-ranked[0][1])/denominator)}</span>`).join('')}</div>`;
+ if(!r)return scores;
+ const choices=r.route==='conditional'?r.alternatives.map((job,i)=>{
+   const p=i?1-r.probability:r.probability;
+   return `<span class="tag ${i===r.branch?'chosen':''}">${i===r.branch?'✓ ':''}${i+1} · ${esc(pretty(job))} · ${percent(p)}</span>`;
+ }).join(''):'';
+ const facts=[['Opening route',r.route+' · '+percent(r.route_prob)],['Chosen job',r.job?pretty(r.job):'V6 policy'],['Prior calls',r.progress]];
+ return `<div class="routecard">
+ <div class="facts">${facts.map(([k,v])=>`<div class="fact"><div class="micro">${esc(k)}</div><div>${esc(v)}</div></div>`).join('')}</div>
+ ${choices?`<div class="flex"><span class="micro">Alternatives</span>${choices}</div>`:''}
+ ${condition(r)}
+ <p class="note">${r.route==='general'?'The general route delegates this action to V6. V8 also uses this fallback if direct is the top route with less than 97% probability.':'The router and job selector run on the first observation. The controller then predicts one action at a time using that job and the current reading.'}</p></div>
+ ${scores}<p class="note">The full observation occupies ${num(event.features.length)} UTF-8 bytes. ${event.derived_controller?'The motor network reads '+event.derived_controller.length+' values from the chosen job and live state.':'The V6 policy uses 330 sensor bits.'} See raw data below for the decision inputs.</p>`;
+}
+function raw(){
+ const r=evidence[model], e=r.trace[pos], field=$('rawType').value||'obs';
+ const sources={
+  obs:{request:e.request,observation:e.obs},
+  sensor:r.cc[pos],routing:e.routing,controller:e.derived_controller,opening:r.derived_opening&&{...r.derived_opening,
+  object_fields:['block','entity','inventory','floor','x/12','y/6','z/12','forward/12','height/6','right/12','count/16','slot/16','(crop age+1)/8',...D.curriculum.materials,...[0,1,2,3].map(i=>'identifier byte '+i+'/255')]},receipt:e.action==='stop'?null:r.cc[pos+1],
+  policy:{action:e.action,confidence:e.confidence,derived_blend:r.derived_blend?.[pos],routing:e.routing,logits:e.scores&&Object.fromEntries(D.actions.map((a,i)=>[a,e.scores[i]])),features:e.features},
+  verdict:{success:r.success,errors:r.errors,after:r.after},
+  fixture:r.fixture
+ };
+ $('rawData').textContent=JSON.stringify(sources[field],null,2);
+ $('rawData').scrollTop=0;
+}
+function draw(){
+ if(!evidence)return;
+ const r=evidence[model];
+ pos=Math.min(Math.max(pos,0),r.trace.length-1);
+ const t=r.trace[pos], obs=t.obs;
+ paths();
+ const facts=[['Position',obs.pos.join(', ')],['Facing',obs.facing],['Fuel',obs.fuel],['Slot',obs.slot],['Floor',obs.floor],['Previous',obs.previous]];
+ if(t.scores)facts.push(['Host decision',t.inference_ms+' ms']);
+ if(obs.fuel_chest)facts.push(['Fuel chest offset',obs.fuel_chest.join(', ')]);
+ const blend=r.derived_blend?.[pos];
+ const influence=blend?`<p class="note">${t.features.length} sensor bits · ${blend.distance} bits from the nearest stored V4 pattern · learned branch ${percent(blend.learned_weight)} · frozen TACT/V4 branch ${percent(1-blend.learned_weight)}</p>`:'';
+ const rows=arr=>arr.map(([x,y,z,n,count])=>[[x,y,z].join(', '),n+(count?' ×'+count:'')]);
+ const legend=[['#12352d','Turtle'],['#16729f','Path'],['#557360','Level'],['#a2b7a3','Other height'],['#ce8533','Chest'],['#be5bb9','Item']];
+ if(active.rule){
+   for(const [item,hue] of Object.entries(markerColors)){
+     if(obs.blocks.some(b=>b[3]===item))legend.push([hue,item.replace('_block','')]);
+   }
+   if(active.delta.some(d=>d.field==='blocks'))legend.push(['#ae413c','Changed block outline']);
+ }
+ const time=t.action==='stop'?'No turtle call':(t.ok?'Command accepted':'Command failed')+' · '+t.duration_ms+' ms';
+ $('details').innerHTML=`<div class="focus bar"><div><div class="label">${label(model)} · Decision ${pos+1} / ${r.trace.length}</div>
+ <h3>${esc(t.action)} <span>${t.confidence==null?'scripted':percent(t.confidence)}</span></h3><small>${esc(time)}${t.reason?' · '+esc(t.reason):''}</small></div>
+ <div class="flex walk"><button data-move="-1" aria-label="Previous decision" ${pos?'':'disabled'}>‹</button>
+ <input type="range" min="1" max="${r.trace.length}" value="${pos+1}" id="range" aria-label="Decision number">
+ <button data-move="1" aria-label="Next decision" ${pos+1<r.trace.length?'':'disabled'}>›</button></div></div>
+ ${routeCard(t)}
+ <h3 class="sub">Before the action</h3>${influence}
+ <div class="facts">${facts.map(([k,v])=>`<div class="fact"><div class="micro">${k}</div><div>${esc(v)}</div></div>`).join('')}</div>
+ <div class="view">
+ <div><div class="micro">Top view · North up</div>${overhead(r,obs)}
+ <div class="flex leg">${legend.map(([color,type])=>`<span><i class="dot" style="--color:${color}"></i>${type}</span>`).join('')}</div>
+ <p class="note">Path through this decision, projected onto the horizontal plane. The nearest height is shown for stacked blocks.</p></div>
+ <div class="sensors">${sensorTable('Block offsets · x, y, z',rows(obs.blocks),'No blocks reported')}
+ ${sensorTable('Item entities · x, y, z',rows(obs.entities),'No loose items detected')}
+ ${sensorTable('Inventory',obs.items.map(([slot,n,count])=>['Slot '+slot,n+' ×'+count]),'Empty inventory')}</div>
+ </div>
+ <p class="note">Coordinates are relative to the turtle. X increases east, Y up and Z south. The raw view includes the full CC sensor reply and the observation used for this decision.</p>`;
+ $('range').onchange=()=>{pos=+$('range').value-1;draw();$('range').focus({preventScroll:true})};
+ const fields=[['obs','Policy observation'],['sensor','CC sensor reply']];
+ if(t.action!=='stop')fields.push(['receipt','CC command receipt']);
+ if(t.routing)fields.push(['routing','V8 routing decision'],['opening','V8 opening objects and counts']);
+ if(t.derived_controller)fields.push(['controller',`Motor input · ${t.derived_controller.length} values`]);
+ if(t.scores)fields.push(['policy',`Logits and ${num(t.features.length)} ${t.routing?'observation bytes':'input bits'}`]);
+ fields.push(['verdict','Verdict and final state'],['fixture','Starting fixture']);
+ options('rawType',fields,$('rawType').value||'obs');
+ if(!$('rawType').value)$('rawType').value='obs';
+ raw();
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');
+ if(!b||b.disabled)return;
+ const d=b.dataset;
+ if(d.weights){save('turtlebench-'+d.weights+'.npz',bytes(D.weights[d.weights]),'application/octet-stream')}
+ else if(d.allroute){model='v8';choose('','','',null,'',d.allroute);$('inspect').scrollIntoView()}
+ else if(d.base){pairKey=d.base;paired()}
+ else if(d.pair){matched=d.pair;ruleStats()}
+ else if(d.suite){if(d.route||d.outcome?.startsWith('job-'))model='v8'; choose(d.suite,d.outcome,d.group,null,d.rule,d.route);$('inspect').scrollIntoView()}
+ else if(d.id||d.sibling){
+   const id=d.id||d.sibling;
+   if(picked.some(c=>c.id===id))filter(id);else choose(active.suite,'','',id,active.rule);
+   if(window.innerWidth<=820)$('scene').scrollIntoView();
+ }
+ else if(d.model||d.step!==undefined||d.move){
+   model=d.model||d.owner||model;
+   if(d.step!==undefined)pos=+d.step;
+   if(d.move)pos+=+d.move;
+   draw();
+   const key=d.move?`[data-move="${d.move}"]`:d.model?`[data-model="${model}"]`:`[data-owner="${model}"][data-step="${pos}"]`;
+   document.querySelector(key)?.focus({preventScroll:true});
+ }
+});
+$('suite').onchange=()=>{groups();filter()};
+$('route').onchange=$('rule').onchange=$('group').onchange=$('outcome').onchange=$('find').oninput=()=>filter();
+$('clear').onclick=()=>choose();
+$('csv').onclick=csv;
+for(const [key,move] of [['prev',-1],['next',1]]){
+ $(key).onclick=()=>{page+=move;select(picked[page*size]);$('list').scrollTop=0};
+}
+overview();
+training();
+options('suite',[['','All suites'],...S.map(s=>[s,names[s]+' · '+job[s].n])]);
+outcomes();
+choose('transfer');
+</script>
+</body>
+</html>
