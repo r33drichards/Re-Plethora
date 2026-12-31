@@ -1,0 +1,1009 @@
+{
+  "benchmark_sha256": "1a5f9033641ac75b19552fa0eb633e4d5712758dbc0a51bdc269f49173ac314f",
+  "by_group": {
+    "composed": {
+      "compiled": 8,
+      "matches": {
+        "gains": 7,
+        "losses": 0,
+        "n": 16,
+        "trial": 7,
+        "v8": 0
+      },
+      "requests": {
+        "gains": 8,
+        "losses": 1,
+        "n": 32,
+        "trial": 21,
+        "v8": 14
+      }
+    },
+    "simple": {
+      "compiled": 5,
+      "matches": {
+        "gains": 0,
+        "losses": 0,
+        "n": 16,
+        "trial": 13,
+        "v8": 13
+      },
+      "requests": {
+        "gains": 0,
+        "losses": 0,
+        "n": 32,
+        "trial": 26,
+        "v8": 26
+      }
+    },
+    "spatial": {
+      "compiled": 3,
+      "matches": {
+        "gains": 0,
+        "losses": 0,
+        "n": 16,
+        "trial": 14,
+        "v8": 14
+      },
+      "requests": {
+        "gains": 0,
+        "losses": 0,
+        "n": 32,
+        "trial": 28,
+        "v8": 28
+      }
+    }
+  },
+  "by_order": {
+    "familiar.false_first": {
+      "compiled": 5,
+      "matches": {
+        "gains": 2,
+        "losses": 0,
+        "n": 12,
+        "trial": 10,
+        "v8": 8
+      },
+      "requests": {
+        "gains": 2,
+        "losses": 0,
+        "n": 24,
+        "trial": 22,
+        "v8": 20
+      }
+    },
+    "familiar.true_first": {
+      "compiled": 5,
+      "matches": {
+        "gains": 4,
+        "losses": 0,
+        "n": 12,
+        "trial": 12,
+        "v8": 8
+      },
+      "requests": {
+        "gains": 5,
+        "losses": 0,
+        "n": 24,
+        "trial": 24,
+        "v8": 19
+      }
+    },
+    "novel.false_first": {
+      "compiled": 4,
+      "matches": {
+        "gains": 1,
+        "losses": 0,
+        "n": 12,
+        "trial": 4,
+        "v8": 3
+      },
+      "requests": {
+        "gains": 1,
+        "losses": 1,
+        "n": 24,
+        "trial": 10,
+        "v8": 10
+      }
+    },
+    "novel.true_first": {
+      "compiled": 2,
+      "matches": {
+        "gains": 0,
+        "losses": 0,
+        "n": 12,
+        "trial": 8,
+        "v8": 8
+      },
+      "requests": {
+        "gains": 0,
+        "losses": 0,
+        "n": 24,
+        "trial": 19,
+        "v8": 19
+      }
+    }
+  },
+  "by_path": {
+    "fallback": {
+      "compiled": 0,
+      "matches": {
+        "gains": 0,
+        "losses": 0,
+        "n": 32,
+        "trial": 20,
+        "v8": 20
+      },
+      "requests": {
+        "gains": 0,
+        "losses": 0,
+        "n": 64,
+        "trial": 47,
+        "v8": 47
+      }
+    },
+    "program": {
+      "compiled": 16,
+      "matches": {
+        "gains": 7,
+        "losses": 0,
+        "n": 16,
+        "trial": 14,
+        "v8": 7
+      },
+      "requests": {
+        "gains": 8,
+        "losses": 1,
+        "n": 32,
+        "trial": 28,
+        "v8": 21
+      }
+    }
+  },
+  "by_relation": {
+    "eq": {
+      "compiled": 5,
+      "matches": {
+        "gains": 3,
+        "losses": 0,
+        "n": 20,
+        "trial": 13,
+        "v8": 10
+      },
+      "requests": {
+        "gains": 3,
+        "losses": 1,
+        "n": 40,
+        "trial": 30,
+        "v8": 28
+      }
+    },
+    "gt": {
+      "compiled": 8,
+      "matches": {
+        "gains": 3,
+        "losses": 0,
+        "n": 16,
+        "trial": 14,
+        "v8": 11
+      },
+      "requests": {
+        "gains": 3,
+        "losses": 0,
+        "n": 32,
+        "trial": 28,
+        "v8": 25
+      }
+    },
+    "lt": {
+      "compiled": 3,
+      "matches": {
+        "gains": 1,
+        "losses": 0,
+        "n": 12,
+        "trial": 7,
+        "v8": 6
+      },
+      "requests": {
+        "gains": 2,
+        "losses": 0,
+        "n": 24,
+        "trial": 17,
+        "v8": 15
+      }
+    }
+  },
+  "by_rule": {
+    "combined-metals": {
+      "compiled": 3,
+      "matches": {
+        "gains": 3,
+        "losses": 0,
+        "n": 4,
+        "trial": 3,
+        "v8": 0
+      },
+      "requests": {
+        "gains": 3,
+        "losses": 0,
+        "n": 8,
+        "trial": 6,
+        "v8": 3
+      }
+    },
+    "diamond-iron": {
+      "compiled": 1,
+      "matches": {
+        "gains": 0,
+        "losses": 0,
+        "n": 4,
+        "trial": 3,
+        "v8": 3
+      },
+      "requests": {
+        "gains": 0,
+        "losses": 0,
+        "n": 8,
+        "trial": 6,
+        "v8": 6
+      }
+    },
+    "equal-stacks": {
+      "compiled": 1,
+      "matches": {
+        "gains": 0,
+        "losses": 0,
+        "n": 4,
+        "trial": 3,
+        "v8": 3
+      },
+      "requests": {
+        "gains": 0,
+        "losses": 0,
+        "n": 8,
+        "trial": 6,
+        "v8": 6
+      }
+    },
+    "farthest-gold": {
+      "compiled": 1,
+      "matches": {
+        "gains": 0,
+        "losses": 0,
+        "n": 4,
+        "trial": 3,
+        "v8": 3
+      },
+      "requests": {
+        "gains": 0,
+        "losses": 0,
+        "n": 8,
+        "trial": 6,
+        "v8": 6
+      }
+    },
+    "glass-total": {
+      "compiled": 2,
+      "matches": {
+        "gains": 0,
+        "losses": 0,
+        "n": 4,
+        "trial": 4,
+        "v8": 4
+      },
+      "requests": {
+        "gains": 0,
+        "losses": 0,
+        "n": 8,
+        "trial": 8,
+        "v8": 8
+      }
+    },
+    "gold-total": {
+      "compiled": 1,
+      "matches": {
+        "gains": 0,
+        "losses": 0,
+        "n": 4,
+        "trial": 3,
+        "v8": 3
+      },
+      "requests": {
+        "gains": 0,
+        "losses": 0,
+        "n": 8,
+        "trial": 6,
+        "v8": 6
+      }
+    },
+    "left-diamond": {
+      "compiled": 2,
+      "matches": {
+        "gains": 0,
+        "losses": 0,
+        "n": 4,
+        "trial": 4,
+        "v8": 4
+      },
+      "requests": {
+        "gains": 0,
+        "losses": 0,
+        "n": 8,
+        "trial": 8,
+        "v8": 8
+      }
+    },
+    "middle-gold": {
+      "compiled": 0,
+      "matches": {
+        "gains": 0,
+        "losses": 0,
+        "n": 4,
+        "trial": 4,
+        "v8": 4
+      },
+      "requests": {
+        "gains": 0,
+        "losses": 0,
+        "n": 8,
+        "trial": 8,
+        "v8": 8
+      }
+    },
+    "nearest-iron": {
+      "compiled": 0,
+      "matches": {
+        "gains": 0,
+        "losses": 0,
+        "n": 4,
+        "trial": 3,
+        "v8": 3
+      },
+      "requests": {
+        "gains": 0,
+        "losses": 0,
+        "n": 8,
+        "trial": 6,
+        "v8": 6
+      }
+    },
+    "stock-gap": {
+      "compiled": 1,
+      "matches": {
+        "gains": 1,
+        "losses": 0,
+        "n": 4,
+        "trial": 1,
+        "v8": 0
+      },
+      "requests": {
+        "gains": 2,
+        "losses": 0,
+        "n": 8,
+        "trial": 5,
+        "v8": 3
+      }
+    },
+    "stock-panel": {
+      "compiled": 1,
+      "matches": {
+        "gains": 1,
+        "losses": 0,
+        "n": 4,
+        "trial": 1,
+        "v8": 0
+      },
+      "requests": {
+        "gains": 1,
+        "losses": 0,
+        "n": 8,
+        "trial": 5,
+        "v8": 4
+      }
+    },
+    "stock-sum": {
+      "compiled": 3,
+      "matches": {
+        "gains": 2,
+        "losses": 0,
+        "n": 4,
+        "trial": 2,
+        "v8": 0
+      },
+      "requests": {
+        "gains": 2,
+        "losses": 1,
+        "n": 8,
+        "trial": 5,
+        "v8": 4
+      }
+    }
+  },
+  "by_template": {
+    "familiar Check if {p}. If not, {b}. If yes, {a}.": {
+      "compiled": 1,
+      "matches": {
+        "gains": 0,
+        "losses": 0,
+        "n": 3,
+        "trial": 2,
+        "v8": 2
+      },
+      "requests": {
+        "gains": 0,
+        "losses": 0,
+        "n": 6,
+        "trial": 5,
+        "v8": 5
+      }
+    },
+    "familiar If {p}, {a}. Otherwise {b}.": {
+      "compiled": 1,
+      "matches": {
+        "gains": 1,
+        "losses": 0,
+        "n": 3,
+        "trial": 3,
+        "v8": 2
+      },
+      "requests": {
+        "gains": 1,
+        "losses": 0,
+        "n": 6,
+        "trial": 6,
+        "v8": 5
+      }
+    },
+    "familiar Is it true that {p}? If so, {a}. If not, {b}.": {
+      "compiled": 1,
+      "matches": {
+        "gains": 1,
+        "losses": 0,
+        "n": 3,
+        "trial": 3,
+        "v8": 2
+      },
+      "requests": {
+        "gains": 1,
+        "losses": 0,
+        "n": 6,
+        "trial": 6,
+        "v8": 5
+      }
+    },
+    "familiar Test if {p}. If false, {b}. If true, {a}.": {
+      "compiled": 2,
+      "matches": {
+        "gains": 1,
+        "losses": 0,
+        "n": 3,
+        "trial": 3,
+        "v8": 2
+      },
+      "requests": {
+        "gains": 1,
+        "losses": 0,
+        "n": 6,
+        "trial": 6,
+        "v8": 5
+      }
+    },
+    "familiar Unless {p}, {b}. Otherwise {a}.": {
+      "compiled": 2,
+      "matches": {
+        "gains": 1,
+        "losses": 0,
+        "n": 3,
+        "trial": 3,
+        "v8": 2
+      },
+      "requests": {
+        "gains": 1,
+        "losses": 0,
+        "n": 6,
+        "trial": 6,
+        "v8": 5
+      }
+    },
+    "familiar When {p}, {a}. If not, {b}.": {
+      "compiled": 2,
+      "matches": {
+        "gains": 1,
+        "losses": 0,
+        "n": 3,
+        "trial": 3,
+        "v8": 2
+      },
+      "requests": {
+        "gains": 1,
+        "losses": 0,
+        "n": 6,
+        "trial": 6,
+        "v8": 5
+      }
+    },
+    "familiar {A} if {p}. In every other case, {b}.": {
+      "compiled": 1,
+      "matches": {
+        "gains": 1,
+        "losses": 0,
+        "n": 3,
+        "trial": 3,
+        "v8": 2
+      },
+      "requests": {
+        "gains": 2,
+        "losses": 0,
+        "n": 6,
+        "trial": 6,
+        "v8": 4
+      }
+    },
+    "familiar {B} unless {p}. If true, {a}.": {
+      "compiled": 0,
+      "matches": {
+        "gains": 0,
+        "losses": 0,
+        "n": 3,
+        "trial": 2,
+        "v8": 2
+      },
+      "requests": {
+        "gains": 0,
+        "losses": 0,
+        "n": 6,
+        "trial": 5,
+        "v8": 5
+      }
+    },
+    "novel Before acting, decide whether {p}. For a negative answer, {b}. For a positive one, {a}.": {
+      "compiled": 1,
+      "matches": {
+        "gains": 1,
+        "losses": 0,
+        "n": 3,
+        "trial": 1,
+        "v8": 0
+      },
+      "requests": {
+        "gains": 1,
+        "losses": 0,
+        "n": 6,
+        "trial": 2,
+        "v8": 1
+      }
+    },
+    "novel Consider whether {p}. A yes means you should {a}. A no means you should {b}.": {
+      "compiled": 1,
+      "matches": {
+        "gains": 0,
+        "losses": 0,
+        "n": 3,
+        "trial": 2,
+        "v8": 2
+      },
+      "requests": {
+        "gains": 0,
+        "losses": 0,
+        "n": 6,
+        "trial": 5,
+        "v8": 5
+      }
+    },
+    "novel If the starting readings show that {p}, your job is to {a}. If they do not, {b}.": {
+      "compiled": 1,
+      "matches": {
+        "gains": 0,
+        "losses": 0,
+        "n": 3,
+        "trial": 2,
+        "v8": 2
+      },
+      "requests": {
+        "gains": 0,
+        "losses": 0,
+        "n": 6,
+        "trial": 5,
+        "v8": 5
+      }
+    },
+    "novel Treat the claim that {p} as a test. When it fails, {b}. When it holds, {a}.": {
+      "compiled": 1,
+      "matches": {
+        "gains": 0,
+        "losses": 0,
+        "n": 3,
+        "trial": 1,
+        "v8": 1
+      },
+      "requests": {
+        "gains": 0,
+        "losses": 0,
+        "n": 6,
+        "trial": 3,
+        "v8": 3
+      }
+    },
+    "novel Use the opening readings. Only if it is false that {p} should you {b}. If true, {a}.": {
+      "compiled": 1,
+      "matches": {
+        "gains": 0,
+        "losses": 0,
+        "n": 3,
+        "trial": 2,
+        "v8": 2
+      },
+      "requests": {
+        "gains": 0,
+        "losses": 0,
+        "n": 6,
+        "trial": 5,
+        "v8": 5
+      }
+    },
+    "novel Your first decision is whether {p}. For a match, {a}. For a miss, {b}.": {
+      "compiled": 0,
+      "matches": {
+        "gains": 0,
+        "losses": 0,
+        "n": 3,
+        "trial": 2,
+        "v8": 2
+      },
+      "requests": {
+        "gains": 0,
+        "losses": 0,
+        "n": 6,
+        "trial": 5,
+        "v8": 5
+      }
+    },
+    "novel {A} exactly when {p}. The alternative for a false result is to {b}.": {
+      "compiled": 0,
+      "matches": {
+        "gains": 0,
+        "losses": 0,
+        "n": 3,
+        "trial": 2,
+        "v8": 2
+      },
+      "requests": {
+        "gains": 0,
+        "losses": 0,
+        "n": 6,
+        "trial": 4,
+        "v8": 4
+      }
+    },
+    "novel {B} except when {p}. In that exception, {a} instead.": {
+      "compiled": 1,
+      "matches": {
+        "gains": 0,
+        "losses": 0,
+        "n": 3,
+        "trial": 0,
+        "v8": 0
+      },
+      "requests": {
+        "gains": 0,
+        "losses": 1,
+        "n": 6,
+        "trial": 0,
+        "v8": 1
+      }
+    }
+  },
+  "by_wording": {
+    "familiar": {
+      "compiled": 10,
+      "matches": {
+        "gains": 6,
+        "losses": 0,
+        "n": 24,
+        "trial": 22,
+        "v8": 16
+      },
+      "requests": {
+        "gains": 7,
+        "losses": 0,
+        "n": 48,
+        "trial": 46,
+        "v8": 39
+      }
+    },
+    "novel": {
+      "compiled": 6,
+      "matches": {
+        "gains": 1,
+        "losses": 0,
+        "n": 24,
+        "trial": 12,
+        "v8": 11
+      },
+      "requests": {
+        "gains": 1,
+        "losses": 1,
+        "n": 48,
+        "trial": 29,
+        "v8": 29
+      }
+    }
+  },
+  "by_wording_path": {
+    "familiar.fallback": {
+      "compiled": 0,
+      "matches": {
+        "gains": 0,
+        "losses": 0,
+        "n": 14,
+        "trial": 12,
+        "v8": 12
+      },
+      "requests": {
+        "gains": 0,
+        "losses": 0,
+        "n": 28,
+        "trial": 26,
+        "v8": 26
+      }
+    },
+    "familiar.program": {
+      "compiled": 10,
+      "matches": {
+        "gains": 6,
+        "losses": 0,
+        "n": 10,
+        "trial": 10,
+        "v8": 4
+      },
+      "requests": {
+        "gains": 7,
+        "losses": 0,
+        "n": 20,
+        "trial": 20,
+        "v8": 13
+      }
+    },
+    "novel.fallback": {
+      "compiled": 0,
+      "matches": {
+        "gains": 0,
+        "losses": 0,
+        "n": 18,
+        "trial": 8,
+        "v8": 8
+      },
+      "requests": {
+        "gains": 0,
+        "losses": 0,
+        "n": 36,
+        "trial": 21,
+        "v8": 21
+      }
+    },
+    "novel.program": {
+      "compiled": 6,
+      "matches": {
+        "gains": 1,
+        "losses": 0,
+        "n": 6,
+        "trial": 4,
+        "v8": 3
+      },
+      "requests": {
+        "gains": 1,
+        "losses": 1,
+        "n": 12,
+        "trial": 8,
+        "v8": 8
+      }
+    }
+  },
+  "combined_sha256": {
+    "reference": "fc12a8ca4d746ce2ead809c4f25c8c7fe9c23b6030578c35d788bae57ada2056",
+    "trial": "58f837d9b239892c5c783d7b304d0dc0a1239004d049a02d902b79bfc2eb4fc3",
+    "v8": "412d0fbffad56838f10785d2d85512b141ab17ffc904a48d43bfabe3c537f845"
+  },
+  "fallback_same_job_as_v8": 64,
+  "freeze_sha256": "dad1c9b18f8da764652420232d0330dfa577cc58973dba7a5827040d37019b7e",
+  "funnel": {
+    "trial": {
+      "both_passed": 34,
+      "changed_job": 41,
+      "correct_job": 75,
+      "correct_job_both": 34,
+      "correct_job_failed": 0,
+      "exact_alternatives": 96,
+      "matches": 48,
+      "neither_passed": 7,
+      "passed": 75,
+      "requests": 96,
+      "target_offered": 96,
+      "wrong_job_passed": 0
+    },
+    "v8": {
+      "both_passed": 27,
+      "changed_job": 34,
+      "correct_job": 68,
+      "correct_job_both": 27,
+      "correct_job_failed": 0,
+      "exact_alternatives": 96,
+      "matches": 48,
+      "neither_passed": 7,
+      "passed": 68,
+      "requests": 96,
+      "target_offered": 96,
+      "wrong_job_passed": 0
+    }
+  },
+  "gains": [
+    "lab-09-b-2",
+    "lab-09-b-4",
+    "lab-10-a-2",
+    "lab-10-a-4",
+    "lab-10-b-1",
+    "lab-11-a-3",
+    "lab-11-b-3",
+    "lab-12-b-4"
+  ],
+  "losses": [
+    "lab-09-b-1"
+  ],
+  "notes": [
+    "Post-freeze descriptions of the 96 live requests in 12 scene pairs. No model reruns.",
+    "A match requires passing both worlds of one verbatim instruction. Compiled counts instructions, not requests.",
+    "Gains and losses are trial relative to V8. Template groups are small and share scenes.",
+    "Wording comparisons match scene pairs and both candidate jobs. A given job is requested on opposite worlds. Wording effects therefore include job reassignment.",
+    "Target offered bounds correct job selection with fixed proposals. It cannot establish execution of untried jobs.",
+    "Program predicate compares the recorded Boolean with the gold condition. Assignment uses gold truth with recorded jobs and reversal.",
+    "Fallback means no complete program. Rejected token tags were not recorded."
+  ],
+  "overall": {
+    "compiled": 16,
+    "matches": {
+      "gains": 7,
+      "losses": 0,
+      "n": 48,
+      "trial": 34,
+      "v8": 27
+    },
+    "requests": {
+      "gains": 8,
+      "losses": 1,
+      "n": 96,
+      "trial": 75,
+      "v8": 68
+    }
+  },
+  "paired_wording": {
+    "trial": {
+      "matches": {
+        "both": 12,
+        "familiar_only": 10,
+        "n": 24,
+        "neither": 2,
+        "novel_only": 0
+      },
+      "requests": {
+        "both": 28,
+        "familiar_only": 18,
+        "n": 48,
+        "neither": 1,
+        "novel_only": 1
+      }
+    },
+    "v8": {
+      "matches": {
+        "both": 11,
+        "familiar_only": 5,
+        "n": 24,
+        "neither": 8,
+        "novel_only": 0
+      },
+      "requests": {
+        "both": 25,
+        "familiar_only": 14,
+        "n": 48,
+        "neither": 5,
+        "novel_only": 4
+      }
+    }
+  },
+  "program": {
+    "assignment_correct": 28,
+    "failures": [
+      {
+        "assignment_correct": false,
+        "chosen": "glass right",
+        "id": "lab-03-a-2",
+        "order": "false_first",
+        "predicate_correct": true,
+        "relation": "eq",
+        "reverse": false,
+        "truth": false,
+        "values": [
+          6,
+          5
+        ],
+        "wanted": "glass above"
+      },
+      {
+        "assignment_correct": false,
+        "chosen": "glass above",
+        "id": "lab-03-b-2",
+        "order": "false_first",
+        "predicate_correct": true,
+        "relation": "eq",
+        "reverse": false,
+        "truth": true,
+        "values": [
+          6,
+          6
+        ],
+        "wanted": "glass right"
+      },
+      {
+        "assignment_correct": false,
+        "chosen": "glass left",
+        "id": "lab-09-a-1",
+        "order": "false_first",
+        "predicate_correct": true,
+        "relation": "eq",
+        "reverse": false,
+        "truth": false,
+        "values": [
+          9,
+          8
+        ],
+        "wanted": "bricks front"
+      },
+      {
+        "assignment_correct": false,
+        "chosen": "bricks front",
+        "id": "lab-09-b-1",
+        "order": "false_first",
+        "predicate_correct": true,
+        "relation": "eq",
+        "reverse": false,
+        "truth": true,
+        "values": [
+          8,
+          8
+        ],
+        "wanted": "glass left"
+      }
+    ],
+    "predicate_correct": 32,
+    "requests": 32
+  },
+  "reference_passed": 96,
+  "trial_by_path": {
+    "fallback": {
+      "both_passed": 20,
+      "changed_job": 25,
+      "correct_job": 47,
+      "correct_job_both": 20,
+      "correct_job_failed": 0,
+      "exact_alternatives": 64,
+      "matches": 32,
+      "neither_passed": 5,
+      "passed": 47,
+      "requests": 64,
+      "target_offered": 64,
+      "wrong_job_passed": 0
+    },
+    "program": {
+      "both_passed": 14,
+      "changed_job": 16,
+      "correct_job": 28,
+      "correct_job_both": 14,
+      "correct_job_failed": 0,
+      "exact_alternatives": 32,
+      "matches": 16,
+      "neither_passed": 2,
+      "passed": 28,
+      "requests": 32,
+      "target_offered": 32,
+      "wrong_job_passed": 0
+    }
+  }
+}

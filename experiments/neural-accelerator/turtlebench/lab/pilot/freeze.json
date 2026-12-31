@@ -1,0 +1,790 @@
+{
+  "candidates": {
+    "perturbed-9101.json": {
+      "cache": "e723670821b7a0f24898c9383b59040c3cffd66fc0989a5b31def5d19cbeb2a1",
+      "curve": [
+        {
+          "accuracy": 0.6701171875,
+          "loss": 1.1566827969625593,
+          "stage": "short",
+          "update": 40
+        },
+        {
+          "accuracy": 0.998828125,
+          "loss": 0.021058563144470098,
+          "stage": "short",
+          "update": 80
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0005287196538120043,
+          "stage": "short",
+          "update": 120
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0003177770930051338,
+          "stage": "short",
+          "update": 160
+        },
+        {
+          "accuracy": 0.6931640625,
+          "loss": 1.6059621941298245,
+          "stage": "complete",
+          "update": 40
+        },
+        {
+          "accuracy": 0.995703125,
+          "loss": 0.033678420819342136,
+          "stage": "complete",
+          "update": 80
+        },
+        {
+          "accuracy": 0.99990234375,
+          "loss": 0.0023536440101452174,
+          "stage": "complete",
+          "update": 120
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0011375892223441041,
+          "stage": "complete",
+          "update": 160
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0007403189840260894,
+          "stage": "complete",
+          "update": 200
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0005913646695262287,
+          "stage": "complete",
+          "update": 240
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.00046017247441341167,
+          "stage": "complete",
+          "update": 280
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0003610807983932318,
+          "stage": "complete",
+          "update": 320
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0003098531386058312,
+          "stage": "complete",
+          "update": 360
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.00026624610400176606,
+          "stage": "complete",
+          "update": 400
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.00021855998384125996,
+          "stage": "complete",
+          "update": 440
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0001924269468872808,
+          "stage": "complete",
+          "update": 480
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.00018842662975657732,
+          "stage": "complete",
+          "update": 520
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.00017258406332985033,
+          "stage": "complete",
+          "update": 560
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0001757788824761519,
+          "stage": "complete",
+          "update": 600
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.00016845585487317293,
+          "stage": "complete",
+          "update": 640
+        }
+      ],
+      "kind": "perturbed",
+      "modified": 21519,
+      "rows": 23464,
+      "seed": 9101,
+      "sha256": "1b04a937e47fdc56bcfaa24f621341cc82fbaccd36255c22d672a310054cb8ad"
+    },
+    "perturbed-9102.json": {
+      "cache": "e723670821b7a0f24898c9383b59040c3cffd66fc0989a5b31def5d19cbeb2a1",
+      "curve": [
+        {
+          "accuracy": 0.68037109375,
+          "loss": 1.1348809648305178,
+          "stage": "short",
+          "update": 40
+        },
+        {
+          "accuracy": 0.99912109375,
+          "loss": 0.01579035969771212,
+          "stage": "short",
+          "update": 80
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0003501688719552476,
+          "stage": "short",
+          "update": 120
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0002231224800198106,
+          "stage": "short",
+          "update": 160
+        },
+        {
+          "accuracy": 0.6734375,
+          "loss": 1.7589277870953084,
+          "stage": "complete",
+          "update": 40
+        },
+        {
+          "accuracy": 0.99169921875,
+          "loss": 0.04289766919100657,
+          "stage": "complete",
+          "update": 80
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.002550039577181451,
+          "stage": "complete",
+          "update": 120
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0012067857634974644,
+          "stage": "complete",
+          "update": 160
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0007899396659922786,
+          "stage": "complete",
+          "update": 200
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0006094288248277735,
+          "stage": "complete",
+          "update": 240
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0004557189771730918,
+          "stage": "complete",
+          "update": 280
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0003818140845396556,
+          "stage": "complete",
+          "update": 320
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0003145341044728411,
+          "stage": "complete",
+          "update": 360
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0002652607694471953,
+          "stage": "complete",
+          "update": 400
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.00023088591042323968,
+          "stage": "complete",
+          "update": 440
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.00019980170764029027,
+          "stage": "complete",
+          "update": 480
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.00018023639822786208,
+          "stage": "complete",
+          "update": 520
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0001797537122911308,
+          "stage": "complete",
+          "update": 560
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.00018281564953213092,
+          "stage": "complete",
+          "update": 600
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.00016970245487755165,
+          "stage": "complete",
+          "update": 640
+        }
+      ],
+      "kind": "perturbed",
+      "modified": 21527,
+      "rows": 23464,
+      "seed": 9102,
+      "sha256": "1374372a2a0ad1d93a729d3b1021d27dbd904bab0d3042b70ac016e6f0ab6db9"
+    },
+    "plain-9101.json": {
+      "cache": "e723670821b7a0f24898c9383b59040c3cffd66fc0989a5b31def5d19cbeb2a1",
+      "curve": [
+        {
+          "accuracy": 0.6779296875,
+          "loss": 1.0657275358214975,
+          "stage": "short",
+          "update": 40
+        },
+        {
+          "accuracy": 0.99736328125,
+          "loss": 0.025474132745875976,
+          "stage": "short",
+          "update": 80
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.00033638188833720053,
+          "stage": "short",
+          "update": 120
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.00020020939991809427,
+          "stage": "short",
+          "update": 160
+        },
+        {
+          "accuracy": 0.64609375,
+          "loss": 1.700830616056919,
+          "stage": "complete",
+          "update": 40
+        },
+        {
+          "accuracy": 0.9861328125,
+          "loss": 0.062198197073303166,
+          "stage": "complete",
+          "update": 80
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0032027347740950065,
+          "stage": "complete",
+          "update": 120
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0013013553514610976,
+          "stage": "complete",
+          "update": 160
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0008689946174854412,
+          "stage": "complete",
+          "update": 200
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0006472489578300156,
+          "stage": "complete",
+          "update": 240
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0004987959415302612,
+          "stage": "complete",
+          "update": 280
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0003976443033025134,
+          "stage": "complete",
+          "update": 320
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.00032350344663427676,
+          "stage": "complete",
+          "update": 360
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0002880304735299433,
+          "stage": "complete",
+          "update": 400
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.00023300896682485473,
+          "stage": "complete",
+          "update": 440
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.00020544828366837465,
+          "stage": "complete",
+          "update": 480
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.00019424170641286765,
+          "stage": "complete",
+          "update": 520
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0001840110959165031,
+          "stage": "complete",
+          "update": 560
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.00018306317797396333,
+          "stage": "complete",
+          "update": 600
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.00017997327122429852,
+          "stage": "complete",
+          "update": 640
+        }
+      ],
+      "kind": "plain",
+      "modified": 0,
+      "rows": 23464,
+      "seed": 9101,
+      "sha256": "b612667e389e3f88c970326d72d4c425921dedc5f7a2aeb83e163d10bd3a2990"
+    },
+    "plain-9102.json": {
+      "cache": "e723670821b7a0f24898c9383b59040c3cffd66fc0989a5b31def5d19cbeb2a1",
+      "curve": [
+        {
+          "accuracy": 0.71142578125,
+          "loss": 1.0075083451345563,
+          "stage": "short",
+          "update": 40
+        },
+        {
+          "accuracy": 0.99658203125,
+          "loss": 0.01576884179812623,
+          "stage": "short",
+          "update": 80
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.00048358595668105406,
+          "stage": "short",
+          "update": 120
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0002711367895244621,
+          "stage": "short",
+          "update": 160
+        },
+        {
+          "accuracy": 0.680859375,
+          "loss": 1.638301120325923,
+          "stage": "complete",
+          "update": 40
+        },
+        {
+          "accuracy": 0.99111328125,
+          "loss": 0.04504296310478821,
+          "stage": "complete",
+          "update": 80
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.002220956131350249,
+          "stage": "complete",
+          "update": 120
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0011059739030315542,
+          "stage": "complete",
+          "update": 160
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.000766853587992955,
+          "stage": "complete",
+          "update": 200
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0005937436697422526,
+          "stage": "complete",
+          "update": 240
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.00044984365085838364,
+          "stage": "complete",
+          "update": 280
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0003821368416538462,
+          "stage": "complete",
+          "update": 320
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0003192991796822753,
+          "stage": "complete",
+          "update": 360
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.00027213110697630325,
+          "stage": "complete",
+          "update": 400
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.00023793175096216147,
+          "stage": "complete",
+          "update": 440
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.000206166776115424,
+          "stage": "complete",
+          "update": 480
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.00018600100920593832,
+          "stage": "complete",
+          "update": 520
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.00018603606295073405,
+          "stage": "complete",
+          "update": 560
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0001827290550863836,
+          "stage": "complete",
+          "update": 600
+        },
+        {
+          "accuracy": 1.0,
+          "loss": 0.0001700348555459641,
+          "stage": "complete",
+          "update": 640
+        }
+      ],
+      "kind": "plain",
+      "modified": 0,
+      "rows": 23464,
+      "seed": 9102,
+      "sha256": "7bb70d0335b15521556d849dce4dbca851882b0e12fa75b421434c1fa1ae38c4"
+    },
+    "reader-32-9101.json": {
+      "labels": 50,
+      "seed": 9101,
+      "sha256": "bc9fc945e696160c3d7ab808c1e038006d02f1db8f38734b191e4965f2169a0c",
+      "tokens": 402548,
+      "trainable": 7746,
+      "updates": [
+        [
+          100,
+          0.13145248591899872,
+          0.97265625
+        ],
+        [
+          200,
+          0.0180570799857378,
+          0.99609375
+        ],
+        [
+          300,
+          0.023615488782525063,
+          0.9921875
+        ],
+        [
+          400,
+          0.011650361120700836,
+          0.99609375
+        ],
+        [
+          500,
+          0.02268202416598797,
+          0.9921875
+        ],
+        [
+          600,
+          0.008975228294730186,
+          0.998046875
+        ],
+        [
+          700,
+          0.006525291129946709,
+          0.998046875
+        ],
+        [
+          800,
+          0.0017561189597472548,
+          1.0
+        ],
+        [
+          900,
+          0.006338996812701225,
+          0.998046875
+        ],
+        [
+          1000,
+          0.008734569884836674,
+          0.998046875
+        ]
+      ],
+      "vocab": 217,
+      "width": 32
+    },
+    "reader-32-9102.json": {
+      "labels": 50,
+      "seed": 9102,
+      "sha256": "47dfd07c45350c1a46fd108516dda7535127729eb28a88e45a0593a7b118db99",
+      "tokens": 402548,
+      "trainable": 7746,
+      "updates": [
+        [
+          100,
+          0.12978915870189667,
+          0.962890625
+        ],
+        [
+          200,
+          0.018030308187007904,
+          1.0
+        ],
+        [
+          300,
+          0.013634110800921917,
+          0.998046875
+        ],
+        [
+          400,
+          0.02067459002137184,
+          0.994140625
+        ],
+        [
+          500,
+          0.004250850062817335,
+          1.0
+        ],
+        [
+          600,
+          0.0064456043764948845,
+          0.998046875
+        ],
+        [
+          700,
+          0.011023673228919506,
+          0.994140625
+        ],
+        [
+          800,
+          0.011106043122708797,
+          0.9921875
+        ],
+        [
+          900,
+          0.0024900406133383512,
+          1.0
+        ],
+        [
+          1000,
+          0.002299793530255556,
+          1.0
+        ]
+      ],
+      "vocab": 217,
+      "width": 32
+    },
+    "reader-96-9101.json": {
+      "labels": 50,
+      "seed": 9101,
+      "sha256": "b85bcf5609c498dd885b41f6e77073bc9fa6412603f2fa1bd23fb7c43b358bcb",
+      "tokens": 402548,
+      "trainable": 38498,
+      "updates": [
+        [
+          100,
+          0.038586702197790146,
+          0.986328125
+        ],
+        [
+          200,
+          0.010310362093150616,
+          0.99609375
+        ],
+        [
+          300,
+          0.015731848776340485,
+          0.994140625
+        ],
+        [
+          400,
+          0.00495576998218894,
+          1.0
+        ],
+        [
+          500,
+          0.015017672441899776,
+          0.99609375
+        ],
+        [
+          600,
+          0.002175479894503951,
+          1.0
+        ],
+        [
+          700,
+          0.0073867677710950375,
+          0.99609375
+        ],
+        [
+          800,
+          0.009010381996631622,
+          0.99609375
+        ],
+        [
+          900,
+          0.005384122021496296,
+          0.998046875
+        ],
+        [
+          1000,
+          0.008470797911286354,
+          0.998046875
+        ]
+      ],
+      "vocab": 217,
+      "width": 96
+    },
+    "reader-96-9102.json": {
+      "labels": 50,
+      "seed": 9102,
+      "sha256": "4d6c4481c1ed1cc6891dc4b61b8c0171c07564ed5ad023330fcf3dbed947de0f",
+      "tokens": 402548,
+      "trainable": 38498,
+      "updates": [
+        [
+          100,
+          0.007814999669790268,
+          0.998046875
+        ],
+        [
+          200,
+          0.00408625602722168,
+          1.0
+        ],
+        [
+          300,
+          0.006081558298319578,
+          0.99609375
+        ],
+        [
+          400,
+          0.009808496572077274,
+          0.99609375
+        ],
+        [
+          500,
+          0.0010772268287837505,
+          1.0
+        ],
+        [
+          600,
+          0.0008865830604918301,
+          1.0
+        ],
+        [
+          700,
+          0.006250250153243542,
+          0.994140625
+        ],
+        [
+          800,
+          0.007067201193422079,
+          0.998046875
+        ],
+        [
+          900,
+          0.0020004892721772194,
+          1.0
+        ],
+        [
+          1000,
+          0.0010992063907906413,
+          1.0
+        ]
+      ],
+      "vocab": 217,
+      "width": 96
+    }
+  },
+  "cases": 960,
+  "checkpoint_sha256": "7e7ffb0c4ef4460d4ac32af7ea7a9b122d90c853af3042ce71181f8204a75500",
+  "retention_n": 2822,
+  "selection": "Highest eligible complete-pair count, then fewer bytes, then earliest.",
+  "sha256": {
+    "../v6/policy.npz": "edf983a90e07084f49c907d1ee63954b934970f69cb9f4b54c307822cd0d5a47",
+    "../v8/policy.npz": "f8e13febf308bf703f54303fdf7de9c2a2e4f7d2ea08a773d96b65a6c7513de0",
+    "PROTOCOL.md": "4cded8076b29d2b8af4d71b1b5b941c9bea4227aef5882b41eb2a08fa207ccda",
+    "blind/manifest.json": "7b337d27e418fc69fec0d6228f1853c715a32f0652db8785c88007cd32f80497",
+    "decisions.json.gz": "71c898b343de0450a28a74c2617a48316e36869ee35624464a0a826489e95c51",
+    "development.py": "470a67d49561c272bdb1d6db79d1e4caf11ea193606e8ba2b3037e25d2b04f63",
+    "expressions.jsonl.gz": "25cc8a94e121093b56e786158abfcaa48f642a004ce47f45f1ad83f5120e25d1",
+    "language.py": "bbbedfb0a03db72e9cb33b156523163f14d78dcd19ea2b817abf206c2759008a",
+    "ledger.json": "b1b5df4eac23a3e524eabaa50e5772166e49c6afd419bfd15df63181df2e5e19",
+    "motor.py": "bf92034ebcb8d4e41fd44e6028be640e3e36422844ba90fdcf451eae640c3483",
+    "policy.py": "74049c74b5424a3da2e50e216662bbe84773b6388d912e0d40ec2b55731a225a",
+    "reader.py": "3deb3df1135e2a8358e3faaaa894a0d46e50b5162900ca7af61c12ce22474ea1",
+    "screen.jsonl.gz": "b241b0989862ba9d601e11621297212d115b1d210116da093e18d30ef6efc0d6",
+    "search.py": "f7e549215a3ebb92e743232cf8f6b8731d7a6cd13502550ed316d7e3f5fe0cb9"
+  },
+  "storage": "Measured V8 disk plus dense extra reader tensors and 100,000 bytes of reserve.",
+  "winner": "perturbed-9101"
+}

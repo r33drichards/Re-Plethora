@@ -1,0 +1,1184 @@
+[
+  {
+    "checks_failed": [],
+    "hypothesis": "Frozen V8",
+    "mode": "v8",
+    "motor": null,
+    "name": "baseline",
+    "paired": 219,
+    "parent": null,
+    "prior_incumbent": null,
+    "reader": null,
+    "retained": 2819,
+    "stats": {
+      "arithmetic": {
+        "both": 5,
+        "both_chosen": 13,
+        "both_options": 248,
+        "conditional": 248,
+        "correct": 131,
+        "pairs": 160,
+        "passed": 61,
+        "program": 0,
+        "switched": 19
+      },
+      "familiar": {
+        "both": 151,
+        "both_chosen": 151,
+        "both_options": 304,
+        "conditional": 320,
+        "correct": 311,
+        "pairs": 160,
+        "passed": 311,
+        "program": 0,
+        "switched": 155
+      },
+      "paraphrase": {
+        "both": 63,
+        "both_chosen": 150,
+        "both_options": 314,
+        "conditional": 314,
+        "correct": 304,
+        "pairs": 160,
+        "passed": 131,
+        "program": 0,
+        "switched": 153
+      }
+    },
+    "status": "keep",
+    "storage_bound": 4033898
+  },
+  {
+    "checks_failed": [
+      "legacy routing"
+    ],
+    "hypothesis": "A. Promote explicit condition cues",
+    "mode": "gate",
+    "motor": null,
+    "name": "cue",
+    "paired": 225,
+    "parent": "baseline",
+    "prior_incumbent": "baseline",
+    "reader": null,
+    "retained": 2118,
+    "stats": {
+      "arithmetic": {
+        "both": 9,
+        "both_chosen": 18,
+        "both_options": 320,
+        "conditional": 320,
+        "correct": 170,
+        "pairs": 160,
+        "passed": 82,
+        "program": 0,
+        "switched": 26
+      },
+      "familiar": {
+        "both": 151,
+        "both_chosen": 151,
+        "both_options": 304,
+        "conditional": 320,
+        "correct": 311,
+        "pairs": 160,
+        "passed": 311,
+        "program": 0,
+        "switched": 155
+      },
+      "paraphrase": {
+        "both": 65,
+        "both_chosen": 152,
+        "both_options": 320,
+        "conditional": 320,
+        "correct": 309,
+        "pairs": 160,
+        "passed": 135,
+        "program": 0,
+        "switched": 155
+      }
+    },
+    "status": "blocked",
+    "storage_bound": 4033898
+  },
+  {
+    "checks_failed": [
+      "legacy routing"
+    ],
+    "hypothesis": "B. Execute V8 top operands exactly",
+    "mode": "integer",
+    "motor": null,
+    "name": "integer",
+    "paired": 226,
+    "parent": "cue",
+    "prior_incumbent": "baseline",
+    "reader": null,
+    "retained": 2118,
+    "stats": {
+      "arithmetic": {
+        "both": 10,
+        "both_chosen": 22,
+        "both_options": 320,
+        "conditional": 320,
+        "correct": 178,
+        "pairs": 160,
+        "passed": 83,
+        "program": 0,
+        "switched": 26
+      },
+      "familiar": {
+        "both": 151,
+        "both_chosen": 151,
+        "both_options": 304,
+        "conditional": 320,
+        "correct": 311,
+        "pairs": 160,
+        "passed": 311,
+        "program": 0,
+        "switched": 155
+      },
+      "paraphrase": {
+        "both": 65,
+        "both_chosen": 155,
+        "both_options": 320,
+        "conditional": 320,
+        "correct": 311,
+        "pairs": 160,
+        "passed": 135,
+        "program": 0,
+        "switched": 159
+      }
+    },
+    "status": "blocked",
+    "storage_bound": 4033898
+  },
+  {
+    "checks_failed": [],
+    "hypothesis": "C/D. Learned tags and integer programs",
+    "mode": "program",
+    "motor": null,
+    "name": "reader-32-9101",
+    "paired": 219,
+    "parent": "baseline",
+    "prior_incumbent": "baseline",
+    "reader": "reader-32-9101",
+    "retained": 2819,
+    "stats": {
+      "arithmetic": {
+        "both": 5,
+        "both_chosen": 13,
+        "both_options": 248,
+        "conditional": 248,
+        "correct": 131,
+        "pairs": 160,
+        "passed": 61,
+        "program": 0,
+        "switched": 19
+      },
+      "familiar": {
+        "both": 151,
+        "both_chosen": 151,
+        "both_options": 310,
+        "conditional": 320,
+        "correct": 307,
+        "pairs": 160,
+        "passed": 307,
+        "program": 170,
+        "switched": 158
+      },
+      "paraphrase": {
+        "both": 63,
+        "both_chosen": 150,
+        "both_options": 314,
+        "conditional": 314,
+        "correct": 304,
+        "pairs": 160,
+        "passed": 131,
+        "program": 0,
+        "switched": 153
+      }
+    },
+    "status": "discard",
+    "storage_bound": 4064882
+  },
+  {
+    "checks_failed": [],
+    "hypothesis": "C/D. Learned tags and integer programs",
+    "mode": "program",
+    "motor": null,
+    "name": "reader-96-9101",
+    "paired": 265,
+    "parent": "baseline",
+    "prior_incumbent": "baseline",
+    "reader": "reader-96-9101",
+    "retained": 2819,
+    "stats": {
+      "arithmetic": {
+        "both": 44,
+        "both_chosen": 112,
+        "both_options": 296,
+        "conditional": 296,
+        "correct": 259,
+        "pairs": 160,
+        "passed": 109,
+        "program": 228,
+        "switched": 113
+      },
+      "familiar": {
+        "both": 157,
+        "both_chosen": 157,
+        "both_options": 316,
+        "conditional": 320,
+        "correct": 316,
+        "pairs": 160,
+        "passed": 316,
+        "program": 256,
+        "switched": 159
+      },
+      "paraphrase": {
+        "both": 64,
+        "both_chosen": 154,
+        "both_options": 314,
+        "conditional": 314,
+        "correct": 310,
+        "pairs": 160,
+        "passed": 132,
+        "program": 226,
+        "switched": 155
+      }
+    },
+    "status": "keep",
+    "storage_bound": 4187890
+  },
+  {
+    "checks_failed": [],
+    "hypothesis": "C/D. Learned tags and integer programs",
+    "mode": "program",
+    "motor": null,
+    "name": "reader-32-9102",
+    "paired": 256,
+    "parent": "baseline",
+    "prior_incumbent": "reader-96-9101",
+    "reader": "reader-32-9102",
+    "retained": 2819,
+    "stats": {
+      "arithmetic": {
+        "both": 39,
+        "both_chosen": 91,
+        "both_options": 280,
+        "conditional": 290,
+        "correct": 234,
+        "pairs": 160,
+        "passed": 104,
+        "program": 204,
+        "switched": 98
+      },
+      "familiar": {
+        "both": 158,
+        "both_chosen": 158,
+        "both_options": 316,
+        "conditional": 320,
+        "correct": 318,
+        "pairs": 160,
+        "passed": 318,
+        "program": 256,
+        "switched": 159
+      },
+      "paraphrase": {
+        "both": 59,
+        "both_chosen": 150,
+        "both_options": 304,
+        "conditional": 314,
+        "correct": 307,
+        "pairs": 160,
+        "passed": 126,
+        "program": 194,
+        "switched": 155
+      }
+    },
+    "status": "discard",
+    "storage_bound": 4064882
+  },
+  {
+    "checks_failed": [],
+    "hypothesis": "C/D. Learned tags and integer programs",
+    "mode": "program",
+    "motor": null,
+    "name": "reader-96-9102",
+    "paired": 217,
+    "parent": "baseline",
+    "prior_incumbent": "reader-96-9101",
+    "reader": "reader-96-9102",
+    "retained": 2819,
+    "stats": {
+      "arithmetic": {
+        "both": 5,
+        "both_chosen": 13,
+        "both_options": 248,
+        "conditional": 248,
+        "correct": 131,
+        "pairs": 160,
+        "passed": 61,
+        "program": 0,
+        "switched": 19
+      },
+      "familiar": {
+        "both": 149,
+        "both_chosen": 149,
+        "both_options": 304,
+        "conditional": 320,
+        "correct": 309,
+        "pairs": 160,
+        "passed": 309,
+        "program": 10,
+        "switched": 153
+      },
+      "paraphrase": {
+        "both": 63,
+        "both_chosen": 150,
+        "both_options": 314,
+        "conditional": 314,
+        "correct": 304,
+        "pairs": 160,
+        "passed": 131,
+        "program": 0,
+        "switched": 153
+      }
+    },
+    "status": "discard",
+    "storage_bound": 4187890
+  },
+  {
+    "checks_failed": [],
+    "hypothesis": "E. Matched controller training",
+    "mode": "program",
+    "motor": "plain-9101",
+    "name": "plain-9101",
+    "paired": 265,
+    "parent": "reader-96-9101",
+    "prior_incumbent": "reader-96-9101",
+    "reader": "reader-96-9101",
+    "retained": 2819,
+    "stats": {
+      "arithmetic": {
+        "both": 44,
+        "both_chosen": 112,
+        "both_options": 296,
+        "conditional": 296,
+        "correct": 259,
+        "pairs": 160,
+        "passed": 120,
+        "program": 228,
+        "switched": 113
+      },
+      "familiar": {
+        "both": 157,
+        "both_chosen": 157,
+        "both_options": 316,
+        "conditional": 320,
+        "correct": 316,
+        "pairs": 160,
+        "passed": 316,
+        "program": 256,
+        "switched": 159
+      },
+      "paraphrase": {
+        "both": 64,
+        "both_chosen": 154,
+        "both_options": 314,
+        "conditional": 314,
+        "correct": 310,
+        "pairs": 160,
+        "passed": 149,
+        "program": 226,
+        "switched": 155
+      }
+    },
+    "status": "discard",
+    "storage_bound": 4187890
+  },
+  {
+    "checks_failed": [],
+    "hypothesis": "E. Matched controller training",
+    "mode": "program",
+    "motor": "perturbed-9101",
+    "name": "perturbed-9101",
+    "paired": 423,
+    "parent": "reader-96-9101",
+    "prior_incumbent": "reader-96-9101",
+    "reader": "reader-96-9101",
+    "retained": 2819,
+    "stats": {
+      "arithmetic": {
+        "both": 112,
+        "both_chosen": 112,
+        "both_options": 296,
+        "conditional": 296,
+        "correct": 259,
+        "pairs": 160,
+        "passed": 260,
+        "program": 228,
+        "switched": 113
+      },
+      "familiar": {
+        "both": 157,
+        "both_chosen": 157,
+        "both_options": 316,
+        "conditional": 320,
+        "correct": 316,
+        "pairs": 160,
+        "passed": 316,
+        "program": 256,
+        "switched": 159
+      },
+      "paraphrase": {
+        "both": 154,
+        "both_chosen": 154,
+        "both_options": 314,
+        "conditional": 314,
+        "correct": 310,
+        "pairs": 160,
+        "passed": 310,
+        "program": 226,
+        "switched": 155
+      }
+    },
+    "status": "keep",
+    "storage_bound": 4187890
+  },
+  {
+    "checks_failed": [],
+    "hypothesis": "E. Matched controller training",
+    "mode": "program",
+    "motor": "plain-9102",
+    "name": "plain-9102",
+    "paired": 265,
+    "parent": "reader-96-9101",
+    "prior_incumbent": "perturbed-9101",
+    "reader": "reader-96-9101",
+    "retained": 2819,
+    "stats": {
+      "arithmetic": {
+        "both": 44,
+        "both_chosen": 112,
+        "both_options": 296,
+        "conditional": 296,
+        "correct": 259,
+        "pairs": 160,
+        "passed": 112,
+        "program": 228,
+        "switched": 113
+      },
+      "familiar": {
+        "both": 157,
+        "both_chosen": 157,
+        "both_options": 316,
+        "conditional": 320,
+        "correct": 316,
+        "pairs": 160,
+        "passed": 316,
+        "program": 256,
+        "switched": 159
+      },
+      "paraphrase": {
+        "both": 64,
+        "both_chosen": 154,
+        "both_options": 314,
+        "conditional": 314,
+        "correct": 310,
+        "pairs": 160,
+        "passed": 136,
+        "program": 226,
+        "switched": 155
+      }
+    },
+    "status": "discard",
+    "storage_bound": 4187890
+  },
+  {
+    "checks_failed": [],
+    "hypothesis": "E. Matched controller training",
+    "mode": "program",
+    "motor": "perturbed-9102",
+    "name": "perturbed-9102",
+    "paired": 423,
+    "parent": "reader-96-9101",
+    "prior_incumbent": "perturbed-9101",
+    "reader": "reader-96-9101",
+    "retained": 2819,
+    "stats": {
+      "arithmetic": {
+        "both": 112,
+        "both_chosen": 112,
+        "both_options": 296,
+        "conditional": 296,
+        "correct": 259,
+        "pairs": 160,
+        "passed": 260,
+        "program": 228,
+        "switched": 113
+      },
+      "familiar": {
+        "both": 157,
+        "both_chosen": 157,
+        "both_options": 316,
+        "conditional": 320,
+        "correct": 316,
+        "pairs": 160,
+        "passed": 316,
+        "program": 256,
+        "switched": 159
+      },
+      "paraphrase": {
+        "both": 154,
+        "both_chosen": 154,
+        "both_options": 314,
+        "conditional": 314,
+        "correct": 310,
+        "pairs": 160,
+        "passed": 310,
+        "program": 226,
+        "switched": 155
+      }
+    },
+    "status": "discard",
+    "storage_bound": 4187890
+  },
+  {
+    "checks_failed": [],
+    "hypothesis": "G. Unmodified tagger with selected motor",
+    "mode": "program",
+    "motor": "perturbed-9101",
+    "name": "matched-reader-32-9101",
+    "paired": 314,
+    "parent": "reader-32-9101",
+    "prior_incumbent": "perturbed-9101",
+    "reader": "reader-32-9101",
+    "retained": 2819,
+    "stats": {
+      "arithmetic": {
+        "both": 13,
+        "both_chosen": 13,
+        "both_options": 248,
+        "conditional": 248,
+        "correct": 131,
+        "pairs": 160,
+        "passed": 133,
+        "program": 0,
+        "switched": 19
+      },
+      "familiar": {
+        "both": 151,
+        "both_chosen": 151,
+        "both_options": 310,
+        "conditional": 320,
+        "correct": 307,
+        "pairs": 160,
+        "passed": 307,
+        "program": 170,
+        "switched": 158
+      },
+      "paraphrase": {
+        "both": 150,
+        "both_chosen": 150,
+        "both_options": 314,
+        "conditional": 314,
+        "correct": 304,
+        "pairs": 160,
+        "passed": 304,
+        "program": 0,
+        "switched": 153
+      }
+    },
+    "status": "discard",
+    "storage_bound": 4064882
+  },
+  {
+    "checks_failed": [],
+    "hypothesis": "G. Unknown words cannot supply a tag",
+    "mode": "ignore",
+    "motor": "perturbed-9101",
+    "name": "ignore-reader-32-9101",
+    "paired": 414,
+    "parent": "matched-reader-32-9101",
+    "prior_incumbent": "perturbed-9101",
+    "reader": "reader-32-9101",
+    "retained": 2819,
+    "stats": {
+      "arithmetic": {
+        "both": 101,
+        "both_chosen": 101,
+        "both_options": 284,
+        "conditional": 284,
+        "correct": 242,
+        "pairs": 160,
+        "passed": 243,
+        "program": 194,
+        "switched": 102
+      },
+      "familiar": {
+        "both": 158,
+        "both_chosen": 158,
+        "both_options": 316,
+        "conditional": 320,
+        "correct": 318,
+        "pairs": 160,
+        "passed": 318,
+        "program": 278,
+        "switched": 159
+      },
+      "paraphrase": {
+        "both": 155,
+        "both_chosen": 155,
+        "both_options": 314,
+        "conditional": 314,
+        "correct": 312,
+        "pairs": 160,
+        "passed": 312,
+        "program": 238,
+        "switched": 155
+      }
+    },
+    "status": "discard",
+    "storage_bound": 4064882
+  },
+  {
+    "checks_failed": [],
+    "hypothesis": "G. Unmodified tagger with selected motor",
+    "mode": "program",
+    "motor": "perturbed-9101",
+    "name": "matched-reader-96-9101",
+    "paired": 423,
+    "parent": "reader-96-9101",
+    "prior_incumbent": "perturbed-9101",
+    "reader": "reader-96-9101",
+    "retained": 2819,
+    "stats": {
+      "arithmetic": {
+        "both": 112,
+        "both_chosen": 112,
+        "both_options": 296,
+        "conditional": 296,
+        "correct": 259,
+        "pairs": 160,
+        "passed": 260,
+        "program": 228,
+        "switched": 113
+      },
+      "familiar": {
+        "both": 157,
+        "both_chosen": 157,
+        "both_options": 316,
+        "conditional": 320,
+        "correct": 316,
+        "pairs": 160,
+        "passed": 316,
+        "program": 256,
+        "switched": 159
+      },
+      "paraphrase": {
+        "both": 154,
+        "both_chosen": 154,
+        "both_options": 314,
+        "conditional": 314,
+        "correct": 310,
+        "pairs": 160,
+        "passed": 310,
+        "program": 226,
+        "switched": 155
+      }
+    },
+    "status": "discard",
+    "storage_bound": 4187890
+  },
+  {
+    "checks_failed": [],
+    "hypothesis": "G. Unknown words cannot supply a tag",
+    "mode": "ignore",
+    "motor": "perturbed-9101",
+    "name": "ignore-reader-96-9101",
+    "paired": 424,
+    "parent": "matched-reader-96-9101",
+    "prior_incumbent": "perturbed-9101",
+    "reader": "reader-96-9101",
+    "retained": 2819,
+    "stats": {
+      "arithmetic": {
+        "both": 112,
+        "both_chosen": 112,
+        "both_options": 296,
+        "conditional": 296,
+        "correct": 259,
+        "pairs": 160,
+        "passed": 260,
+        "program": 228,
+        "switched": 113
+      },
+      "familiar": {
+        "both": 158,
+        "both_chosen": 158,
+        "both_options": 316,
+        "conditional": 320,
+        "correct": 318,
+        "pairs": 160,
+        "passed": 318,
+        "program": 278,
+        "switched": 159
+      },
+      "paraphrase": {
+        "both": 154,
+        "both_chosen": 154,
+        "both_options": 314,
+        "conditional": 314,
+        "correct": 310,
+        "pairs": 160,
+        "passed": 310,
+        "program": 226,
+        "switched": 155
+      }
+    },
+    "status": "keep",
+    "storage_bound": 4187890
+  },
+  {
+    "checks_failed": [],
+    "hypothesis": "G. Unmodified tagger with selected motor",
+    "mode": "program",
+    "motor": "perturbed-9101",
+    "name": "matched-reader-32-9102",
+    "paired": 399,
+    "parent": "reader-32-9102",
+    "prior_incumbent": "ignore-reader-96-9101",
+    "reader": "reader-32-9102",
+    "retained": 2819,
+    "stats": {
+      "arithmetic": {
+        "both": 91,
+        "both_chosen": 91,
+        "both_options": 280,
+        "conditional": 290,
+        "correct": 234,
+        "pairs": 160,
+        "passed": 235,
+        "program": 204,
+        "switched": 98
+      },
+      "familiar": {
+        "both": 158,
+        "both_chosen": 158,
+        "both_options": 316,
+        "conditional": 320,
+        "correct": 318,
+        "pairs": 160,
+        "passed": 318,
+        "program": 256,
+        "switched": 159
+      },
+      "paraphrase": {
+        "both": 150,
+        "both_chosen": 150,
+        "both_options": 304,
+        "conditional": 314,
+        "correct": 307,
+        "pairs": 160,
+        "passed": 307,
+        "program": 194,
+        "switched": 155
+      }
+    },
+    "status": "discard",
+    "storage_bound": 4064882
+  },
+  {
+    "checks_failed": [],
+    "hypothesis": "G. Unknown words cannot supply a tag",
+    "mode": "ignore",
+    "motor": "perturbed-9101",
+    "name": "ignore-reader-32-9102",
+    "paired": 422,
+    "parent": "matched-reader-32-9102",
+    "prior_incumbent": "ignore-reader-96-9101",
+    "reader": "reader-32-9102",
+    "retained": 2819,
+    "stats": {
+      "arithmetic": {
+        "both": 109,
+        "both_chosen": 109,
+        "both_options": 306,
+        "conditional": 306,
+        "correct": 261,
+        "pairs": 160,
+        "passed": 262,
+        "program": 244,
+        "switched": 110
+      },
+      "familiar": {
+        "both": 158,
+        "both_chosen": 158,
+        "both_options": 316,
+        "conditional": 320,
+        "correct": 318,
+        "pairs": 160,
+        "passed": 318,
+        "program": 278,
+        "switched": 159
+      },
+      "paraphrase": {
+        "both": 155,
+        "both_chosen": 155,
+        "both_options": 314,
+        "conditional": 314,
+        "correct": 312,
+        "pairs": 160,
+        "passed": 312,
+        "program": 238,
+        "switched": 155
+      }
+    },
+    "status": "discard",
+    "storage_bound": 4064882
+  },
+  {
+    "checks_failed": [],
+    "hypothesis": "G. Unmodified tagger with selected motor",
+    "mode": "program",
+    "motor": "perturbed-9101",
+    "name": "matched-reader-96-9102",
+    "paired": 312,
+    "parent": "reader-96-9102",
+    "prior_incumbent": "ignore-reader-96-9101",
+    "reader": "reader-96-9102",
+    "retained": 2819,
+    "stats": {
+      "arithmetic": {
+        "both": 13,
+        "both_chosen": 13,
+        "both_options": 248,
+        "conditional": 248,
+        "correct": 131,
+        "pairs": 160,
+        "passed": 133,
+        "program": 0,
+        "switched": 19
+      },
+      "familiar": {
+        "both": 149,
+        "both_chosen": 149,
+        "both_options": 304,
+        "conditional": 320,
+        "correct": 309,
+        "pairs": 160,
+        "passed": 309,
+        "program": 10,
+        "switched": 153
+      },
+      "paraphrase": {
+        "both": 150,
+        "both_chosen": 150,
+        "both_options": 314,
+        "conditional": 314,
+        "correct": 304,
+        "pairs": 160,
+        "passed": 304,
+        "program": 0,
+        "switched": 153
+      }
+    },
+    "status": "discard",
+    "storage_bound": 4187890
+  },
+  {
+    "checks_failed": [],
+    "hypothesis": "G. Unknown words cannot supply a tag",
+    "mode": "ignore",
+    "motor": "perturbed-9101",
+    "name": "ignore-reader-96-9102",
+    "paired": 420,
+    "parent": "matched-reader-96-9102",
+    "prior_incumbent": "ignore-reader-96-9101",
+    "reader": "reader-96-9102",
+    "retained": 2819,
+    "stats": {
+      "arithmetic": {
+        "both": 108,
+        "both_chosen": 108,
+        "both_options": 292,
+        "conditional": 292,
+        "correct": 253,
+        "pairs": 160,
+        "passed": 254,
+        "program": 224,
+        "switched": 109
+      },
+      "familiar": {
+        "both": 158,
+        "both_chosen": 158,
+        "both_options": 316,
+        "conditional": 320,
+        "correct": 318,
+        "pairs": 160,
+        "passed": 318,
+        "program": 278,
+        "switched": 159
+      },
+      "paraphrase": {
+        "both": 154,
+        "both_chosen": 154,
+        "both_options": 314,
+        "conditional": 314,
+        "correct": 310,
+        "pairs": 160,
+        "passed": 310,
+        "program": 226,
+        "switched": 155
+      }
+    },
+    "status": "discard",
+    "storage_bound": 4187890
+  },
+  {
+    "checks_failed": [],
+    "hypothesis": "E. Correct job, vary motor only",
+    "mode": "v8",
+    "motor": "plain-9101",
+    "name": "oracle-plain-9101",
+    "paired": 292,
+    "parent": "plain-9101",
+    "prior_incumbent": "ignore-reader-96-9101",
+    "reader": null,
+    "retained": 2819,
+    "stats": {
+      "arithmetic": {
+        "both": 66,
+        "both_chosen": 160,
+        "both_options": 248,
+        "conditional": 248,
+        "correct": 320,
+        "pairs": 160,
+        "passed": 153,
+        "program": 0,
+        "switched": 160
+      },
+      "familiar": {
+        "both": 160,
+        "both_chosen": 160,
+        "both_options": 304,
+        "conditional": 320,
+        "correct": 320,
+        "pairs": 160,
+        "passed": 320,
+        "program": 0,
+        "switched": 160
+      },
+      "paraphrase": {
+        "both": 66,
+        "both_chosen": 160,
+        "both_options": 314,
+        "conditional": 314,
+        "correct": 320,
+        "pairs": 160,
+        "passed": 153,
+        "program": 0,
+        "switched": 160
+      }
+    },
+    "status": "diagnostic",
+    "storage_bound": 4033898
+  },
+  {
+    "checks_failed": [],
+    "hypothesis": "E. Correct job, vary motor only",
+    "mode": "v8",
+    "motor": "plain-9102",
+    "name": "oracle-plain-9102",
+    "paired": 292,
+    "parent": "plain-9102",
+    "prior_incumbent": "ignore-reader-96-9101",
+    "reader": null,
+    "retained": 2819,
+    "stats": {
+      "arithmetic": {
+        "both": 66,
+        "both_chosen": 160,
+        "both_options": 248,
+        "conditional": 248,
+        "correct": 320,
+        "pairs": 160,
+        "passed": 139,
+        "program": 0,
+        "switched": 160
+      },
+      "familiar": {
+        "both": 160,
+        "both_chosen": 160,
+        "both_options": 304,
+        "conditional": 320,
+        "correct": 320,
+        "pairs": 160,
+        "passed": 320,
+        "program": 0,
+        "switched": 160
+      },
+      "paraphrase": {
+        "both": 66,
+        "both_chosen": 160,
+        "both_options": 314,
+        "conditional": 314,
+        "correct": 320,
+        "pairs": 160,
+        "passed": 139,
+        "program": 0,
+        "switched": 160
+      }
+    },
+    "status": "diagnostic",
+    "storage_bound": 4033898
+  },
+  {
+    "checks_failed": [],
+    "hypothesis": "E. Correct job, vary motor only",
+    "mode": "v8",
+    "motor": "perturbed-9101",
+    "name": "oracle-perturbed-9101",
+    "paired": 480,
+    "parent": "perturbed-9101",
+    "prior_incumbent": "ignore-reader-96-9101",
+    "reader": null,
+    "retained": 2819,
+    "stats": {
+      "arithmetic": {
+        "both": 160,
+        "both_chosen": 160,
+        "both_options": 248,
+        "conditional": 248,
+        "correct": 320,
+        "pairs": 160,
+        "passed": 320,
+        "program": 0,
+        "switched": 160
+      },
+      "familiar": {
+        "both": 160,
+        "both_chosen": 160,
+        "both_options": 304,
+        "conditional": 320,
+        "correct": 320,
+        "pairs": 160,
+        "passed": 320,
+        "program": 0,
+        "switched": 160
+      },
+      "paraphrase": {
+        "both": 160,
+        "both_chosen": 160,
+        "both_options": 314,
+        "conditional": 314,
+        "correct": 320,
+        "pairs": 160,
+        "passed": 320,
+        "program": 0,
+        "switched": 160
+      }
+    },
+    "status": "diagnostic",
+    "storage_bound": 4033898
+  },
+  {
+    "checks_failed": [],
+    "hypothesis": "E. Correct job, vary motor only",
+    "mode": "v8",
+    "motor": "perturbed-9102",
+    "name": "oracle-perturbed-9102",
+    "paired": 480,
+    "parent": "perturbed-9102",
+    "prior_incumbent": "ignore-reader-96-9101",
+    "reader": null,
+    "retained": 2819,
+    "stats": {
+      "arithmetic": {
+        "both": 160,
+        "both_chosen": 160,
+        "both_options": 248,
+        "conditional": 248,
+        "correct": 320,
+        "pairs": 160,
+        "passed": 320,
+        "program": 0,
+        "switched": 160
+      },
+      "familiar": {
+        "both": 160,
+        "both_chosen": 160,
+        "both_options": 304,
+        "conditional": 320,
+        "correct": 320,
+        "pairs": 160,
+        "passed": 320,
+        "program": 0,
+        "switched": 160
+      },
+      "paraphrase": {
+        "both": 160,
+        "both_chosen": 160,
+        "both_options": 314,
+        "conditional": 314,
+        "correct": 320,
+        "pairs": 160,
+        "passed": 320,
+        "program": 0,
+        "switched": 160
+      }
+    },
+    "status": "diagnostic",
+    "storage_bound": 4033898
+  },
+  {
+    "checks_failed": [
+      "familiar pairs"
+    ],
+    "hypothesis": "F. Substitute the matched opening for job choice",
+    "mode": "ignore",
+    "motor": "perturbed-9101",
+    "name": "wrong-reading",
+    "paired": 2,
+    "parent": "ignore-reader-96-9101",
+    "prior_incumbent": "ignore-reader-96-9101",
+    "reader": "reader-96-9101",
+    "retained": 2819,
+    "stats": {
+      "arithmetic": {
+        "both": 1,
+        "both_chosen": 1,
+        "both_options": 296,
+        "conditional": 296,
+        "correct": 37,
+        "pairs": 160,
+        "passed": 38,
+        "program": 228,
+        "switched": 113
+      },
+      "familiar": {
+        "both": 0,
+        "both_chosen": 0,
+        "both_options": 316,
+        "conditional": 320,
+        "correct": 1,
+        "pairs": 160,
+        "passed": 1,
+        "program": 278,
+        "switched": 159
+      },
+      "paraphrase": {
+        "both": 1,
+        "both_chosen": 1,
+        "both_options": 314,
+        "conditional": 314,
+        "correct": 4,
+        "pairs": 160,
+        "passed": 4,
+        "program": 226,
+        "switched": 155
+      }
+    },
+    "status": "diagnostic",
+    "storage_bound": 4187890
+  }
+]

@@ -1,0 +1,663 @@
+{
+  "trial": [
+    {
+      "id": "beacon-build-00",
+      "session": 101,
+      "success": true,
+      "errors": [],
+      "decisions": 31,
+      "calls": 30,
+      "after": {
+        "pos": [
+          1,
+          2,
+          0
+        ],
+        "facing": "south",
+        "fuel": 87,
+        "slot": 2,
+        "inventory": [],
+        "nbt": "{ComputerId:101,Fuel:87,Items:[],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:1}",
+        "blocks": [
+          {
+            "x": 0,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "z": -1,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "z": -1,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "z": -1,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": -1,
+            "name": "minecraft:beacon",
+            "state": "Block{minecraft:beacon}",
+            "beacon_levels": 1,
+            "beam_segments": 1,
+            "sky_visible": true
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "z": 0,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "z": 0,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798687029659
+      }
+    },
+    {
+      "id": "routes-beacon-gold-1",
+      "session": 102,
+      "success": true,
+      "errors": [],
+      "decisions": 31,
+      "calls": 30,
+      "after": {
+        "pos": [
+          1,
+          2,
+          0
+        ],
+        "facing": "south",
+        "fuel": 71,
+        "slot": 2,
+        "inventory": [],
+        "nbt": "{ComputerId:102,Fuel:71,Items:[],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:1}",
+        "blocks": [
+          {
+            "x": 0,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:gold_block",
+            "state": "Block{minecraft:gold_block}"
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:gold_block",
+            "state": "Block{minecraft:gold_block}"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:gold_block",
+            "state": "Block{minecraft:gold_block}"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "z": -1,
+            "name": "minecraft:gold_block",
+            "state": "Block{minecraft:gold_block}"
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "z": -1,
+            "name": "minecraft:gold_block",
+            "state": "Block{minecraft:gold_block}"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "z": -1,
+            "name": "minecraft:gold_block",
+            "state": "Block{minecraft:gold_block}"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": -1,
+            "name": "minecraft:beacon",
+            "state": "Block{minecraft:beacon}",
+            "beacon_levels": 1,
+            "beam_segments": 1,
+            "sky_visible": true
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "z": 0,
+            "name": "minecraft:stone",
+            "state": "Block{minecraft:stone}"
+          },
+          {
+            "x": -2,
+            "y": 0,
+            "z": 0,
+            "name": "minecraft:bedrock",
+            "state": "Block{minecraft:bedrock}"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "name": "minecraft:gold_block",
+            "state": "Block{minecraft:gold_block}"
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "z": 0,
+            "name": "minecraft:gold_block",
+            "state": "Block{minecraft:gold_block}"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "z": 0,
+            "name": "minecraft:gold_block",
+            "state": "Block{minecraft:gold_block}"
+          },
+          {
+            "x": -1,
+            "y": -1,
+            "z": 1,
+            "name": "minecraft:stone",
+            "state": "Block{minecraft:stone}"
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798687050554
+      }
+    },
+    {
+      "id": "routes-beacon-gold-2",
+      "session": 103,
+      "success": false,
+      "errors": [
+        "incomplete",
+        "invalid action list or missing stop",
+        "failed command at 19",
+        "pos",
+        "slot",
+        "fuel",
+        "blocks",
+        "inventory gold_block"
+      ],
+      "decisions": 19,
+      "calls": 19,
+      "after": {
+        "pos": [
+          0,
+          9,
+          0
+        ],
+        "facing": "north",
+        "fuel": 75,
+        "slot": 2,
+        "inventory": [
+          {
+            "slot": 1,
+            "count": 9,
+            "name": "minecraft:gold_block"
+          },
+          {
+            "slot": 2,
+            "count": 1,
+            "name": "minecraft:beacon"
+          }
+        ],
+        "nbt": "{ComputerId:103,Fuel:75,Items:[{Slot:0b,count:9,id:\"minecraft:gold_block\"},{Slot:1b,count:1,id:\"minecraft:beacon\"}],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:1}",
+        "blocks": [
+          {
+            "x": 0,
+            "y": -1,
+            "z": 0,
+            "name": "minecraft:stone",
+            "state": "Block{minecraft:stone}"
+          },
+          {
+            "x": -2,
+            "y": 0,
+            "z": 0,
+            "name": "minecraft:bedrock",
+            "state": "Block{minecraft:bedrock}"
+          },
+          {
+            "x": -1,
+            "y": -1,
+            "z": 1,
+            "name": "minecraft:stone",
+            "state": "Block{minecraft:stone}"
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798687058561
+      }
+    },
+    {
+      "id": "routes-beacon-gold-3",
+      "session": 104,
+      "success": false,
+      "errors": [
+        "facing"
+      ],
+      "decisions": 1,
+      "calls": 0,
+      "after": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 84,
+        "slot": 1,
+        "inventory": [
+          {
+            "slot": 1,
+            "count": 9,
+            "name": "minecraft:gold_block"
+          },
+          {
+            "slot": 2,
+            "count": 1,
+            "name": "minecraft:beacon"
+          }
+        ],
+        "nbt": "{ComputerId:104,Fuel:84,Items:[{Slot:0b,count:9,id:\"minecraft:gold_block\"},{Slot:1b,count:1,id:\"minecraft:beacon\"}],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+        "blocks": [
+          {
+            "x": 0,
+            "y": -1,
+            "z": 0,
+            "name": "minecraft:stone",
+            "state": "Block{minecraft:stone}"
+          },
+          {
+            "x": -2,
+            "y": 0,
+            "z": 0,
+            "name": "minecraft:bedrock",
+            "state": "Block{minecraft:bedrock}"
+          },
+          {
+            "x": -1,
+            "y": -1,
+            "z": 1,
+            "name": "minecraft:stone",
+            "state": "Block{minecraft:stone}"
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798687059466
+      }
+    },
+    {
+      "id": "routes-beacon-gold-4",
+      "session": 105,
+      "success": false,
+      "errors": [
+        "facing",
+        "slot"
+      ],
+      "decisions": 2,
+      "calls": 1,
+      "after": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "west",
+        "fuel": 84,
+        "slot": 1,
+        "inventory": [
+          {
+            "slot": 1,
+            "count": 9,
+            "name": "minecraft:gold_block"
+          },
+          {
+            "slot": 2,
+            "count": 1,
+            "name": "minecraft:beacon"
+          }
+        ],
+        "nbt": "{ComputerId:105,Fuel:84,Items:[{Slot:0b,count:9,id:\"minecraft:gold_block\"},{Slot:1b,count:1,id:\"minecraft:beacon\"}],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+        "blocks": [
+          {
+            "x": 0,
+            "y": -1,
+            "z": 0,
+            "name": "minecraft:stone",
+            "state": "Block{minecraft:stone}"
+          },
+          {
+            "x": -2,
+            "y": 0,
+            "z": 0,
+            "name": "minecraft:bedrock",
+            "state": "Block{minecraft:bedrock}"
+          },
+          {
+            "x": -1,
+            "y": -1,
+            "z": 1,
+            "name": "minecraft:stone",
+            "state": "Block{minecraft:stone}"
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798687060711
+      }
+    },
+    {
+      "id": "routes-beacon-emerald-1",
+      "session": 106,
+      "success": false,
+      "errors": [
+        "expected exactly ten placements",
+        "inventory",
+        "wrong base, beacon or surrounding terrain",
+        "missing center beacon"
+      ],
+      "decisions": 16,
+      "calls": 15,
+      "after": {
+        "pos": [
+          1,
+          2,
+          0
+        ],
+        "facing": "south",
+        "fuel": 65,
+        "slot": 1,
+        "inventory": [
+          {
+            "slot": 1,
+            "count": 3,
+            "name": "minecraft:emerald_block"
+          },
+          {
+            "slot": 2,
+            "count": 1,
+            "name": "minecraft:beacon"
+          }
+        ],
+        "nbt": "{ComputerId:106,Fuel:65,Items:[{Slot:0b,count:3,id:\"minecraft:emerald_block\"},{Slot:1b,count:1,id:\"minecraft:beacon\"}],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+        "blocks": [
+          {
+            "x": 0,
+            "y": 1,
+            "z": -2,
+            "name": "minecraft:emerald_block",
+            "state": "Block{minecraft:emerald_block}"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": -2,
+            "name": "minecraft:emerald_block",
+            "state": "Block{minecraft:emerald_block}"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "z": -1,
+            "name": "minecraft:emerald_block",
+            "state": "Block{minecraft:emerald_block}"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": -1,
+            "name": "minecraft:emerald_block",
+            "state": "Block{minecraft:emerald_block}"
+          },
+          {
+            "x": -1,
+            "y": 0,
+            "z": 0,
+            "name": "minecraft:obsidian",
+            "state": "Block{minecraft:obsidian}"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "name": "minecraft:emerald_block",
+            "state": "Block{minecraft:emerald_block}"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": 0,
+            "name": "minecraft:emerald_block",
+            "state": "Block{minecraft:emerald_block}"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "z": 1,
+            "name": "minecraft:gold_block",
+            "state": "Block{minecraft:gold_block}"
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798687076613
+      }
+    },
+    {
+      "id": "routes-beacon-emerald-2",
+      "session": 107,
+      "success": false,
+      "errors": [
+        "unauthorized edit at 3",
+        "pos",
+        "fuel",
+        "blocks"
+      ],
+      "decisions": 4,
+      "calls": 3,
+      "after": {
+        "pos": [
+          0,
+          2,
+          0
+        ],
+        "facing": "north",
+        "fuel": 70,
+        "slot": 1,
+        "inventory": [
+          {
+            "slot": 1,
+            "count": 8,
+            "name": "minecraft:emerald_block"
+          },
+          {
+            "slot": 2,
+            "count": 1,
+            "name": "minecraft:beacon"
+          }
+        ],
+        "nbt": "{ComputerId:107,Fuel:70,Items:[{Slot:0b,count:8,id:\"minecraft:emerald_block\"},{Slot:1b,count:1,id:\"minecraft:beacon\"}],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+        "blocks": [
+          {
+            "x": -1,
+            "y": 0,
+            "z": 0,
+            "name": "minecraft:obsidian",
+            "state": "Block{minecraft:obsidian}"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "name": "minecraft:emerald_block",
+            "state": "Block{minecraft:emerald_block}"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "z": 1,
+            "name": "minecraft:gold_block",
+            "state": "Block{minecraft:gold_block}"
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798687078306
+      }
+    },
+    {
+      "id": "routes-beacon-emerald-3",
+      "session": 108,
+      "success": false,
+      "errors": [
+        "facing"
+      ],
+      "decisions": 2,
+      "calls": 1,
+      "after": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "west",
+        "fuel": 72,
+        "slot": 1,
+        "inventory": [
+          {
+            "slot": 1,
+            "count": 9,
+            "name": "minecraft:emerald_block"
+          },
+          {
+            "slot": 2,
+            "count": 1,
+            "name": "minecraft:beacon"
+          }
+        ],
+        "nbt": "{ComputerId:108,Fuel:72,Items:[{Slot:0b,count:9,id:\"minecraft:emerald_block\"},{Slot:1b,count:1,id:\"minecraft:beacon\"}],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+        "blocks": [
+          {
+            "x": -1,
+            "y": 0,
+            "z": 0,
+            "name": "minecraft:obsidian",
+            "state": "Block{minecraft:obsidian}"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "z": 1,
+            "name": "minecraft:gold_block",
+            "state": "Block{minecraft:gold_block}"
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798687079170
+      }
+    },
+    {
+      "id": "routes-beacon-emerald-4",
+      "session": 109,
+      "success": false,
+      "errors": [
+        "pos",
+        "facing",
+        "slot",
+        "fuel"
+      ],
+      "decisions": 2,
+      "calls": 1,
+      "after": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "west",
+        "fuel": 72,
+        "slot": 1,
+        "inventory": [
+          {
+            "slot": 1,
+            "count": 9,
+            "name": "minecraft:emerald_block"
+          },
+          {
+            "slot": 2,
+            "count": 1,
+            "name": "minecraft:beacon"
+          }
+        ],
+        "nbt": "{ComputerId:109,Fuel:72,Items:[{Slot:0b,count:9,id:\"minecraft:emerald_block\"},{Slot:1b,count:1,id:\"minecraft:beacon\"}],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+        "blocks": [
+          {
+            "x": -1,
+            "y": 0,
+            "z": 0,
+            "name": "minecraft:obsidian",
+            "state": "Block{minecraft:obsidian}"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "z": 1,
+            "name": "minecraft:gold_block",
+            "state": "Block{minecraft:gold_block}"
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798687079923
+      }
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TurtleLab · One fact changes the job</title>
+<style>
+:root{--bg:#f6f6ed;--paper:#fffef8;--ink:#172f32;--sub:#455e60;--ln:#c8d2c9;--accent:#004fc5;--teal:#00735e;--err:#b23a25;--soft:#e5efea}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:16px/1.52 system-ui,sans-serif;background:var(--bg)}
+main,nav,footer{width:min(1120px,92%);margin:auto}nav,footer,.flex,.metric,.r{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}nav,footer{padding:20px 0}nav{border-bottom:1px solid var(--ln)}a{color:var(--accent);text-underline-offset:4px}nav a{font-size:14px;font-weight:600;text-decoration:none}nav a:hover{text-decoration:underline}
+.tag,small,th,code,pre,.mono{font:13px/1.48 ui-monospace,"DejaVu Sans Mono",monospace}
+.tag,th{font-size:12px;letter-spacing:1.3px;text-transform:uppercase;font-weight:700}
+.tag{color:var(--accent)}.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:-.03em;font-size:19px}
+h1,h2,h3,p{margin:0}h1,h2{line-height:1.07;letter-spacing:-.055em}h1{font-size:clamp(40px,5.4vw,76px);max-width:690px;margin:16px 0 18px}h2{font-size:clamp(29px,3.3vw,44px);margin:10px 0 16px}h3{font-size:20px;letter-spacing:-.03em}
+section{padding:40px 0;border-bottom:1px solid var(--ln)}p{max-width:77ch;color:var(--sub)}p+p{margin-top:12px}
+.hero{display:grid;grid-template-columns:1.28fr 1fr;gap:4%;align-items:center;padding:44px 0 36px}
+.intro{font-size:18px;max-width:56ch}.grid,.two,.three{display:grid;gap:18px;grid-template-columns:repeat(2,minmax(0,1fr))}.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{padding:22px;border:1px solid var(--ln);background:var(--paper);border-radius:10px}
+.metric{font-size:14px;margin-bottom:13px;align-items:baseline}.metric b{font-size:30px;line-height:1.1;letter-spacing:-1px}strong{color:var(--teal)}
+.dark{background:#102f32;color:#fffef8;border:none}.dark .tag,.dark strong{color:#9ff9cc}.dark p{color:#e2eeea}
+.pixels{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;margin:12px 0 16px}.pixels i{height:20px;background:#456366;border-radius:2px}.pixels .same{background:#87b2ae}.pixels .new{background:#aeff99;background-image:repeating-linear-gradient(135deg,transparent 0 5px,#89e173 5px 7px)}
+.big{font-size:44px;letter-spacing:-2px;font-weight:700;line-height:1.15}.r{margin:18px 0 0}.bar{height:9px;border-radius:2px;overflow:hidden;background:#dee6de}.bar i{display:block;height:100%;background:var(--accent)}.bar.v i{background:#769299}
+.pair{display:grid;grid-template-columns:66px 1fr 52px;gap:10px;align-items:center;font-size:14px;margin-top:10px}.pair b{text-align:right}
+.note,small,footer{font-size:14px;color:var(--sub)}.note{margin-top:16px}.pad{margin-top:24px}
+select,button{font:inherit;color:var(--ink);padding:9px 12px;background:var(--paper);border:1px solid #849b99;border-radius:6px;cursor:pointer;max-width:100%}button:hover,select:hover{border-color:var(--accent)}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #cd7600}
+blockquote{font:clamp(19px,2.1vw,25px)/1.45 Georgia,serif;border-left:4px solid var(--accent);margin:22px 0;padding-left:20px;max-width:980px}
+.chip{font-size:13px;padding:4px 8px;border-radius:4px;background:var(--soft);display:inline-block}.good{color:var(--teal);font-weight:700}.bad{color:var(--err);font-weight:700}.step{padding:12px 0;border-top:1px solid var(--ln);margin-top:12px;overflow-wrap:anywhere}
+pre{background:#142f32;padding:14px;color:#d1fae9;overflow:auto;max-height:400px;white-space:pre-wrap;overflow-wrap:anywhere}summary{cursor:pointer;color:var(--accent);font-weight:600;padding:10px 0}
+.wrap{overflow:auto;margin-top:20px;border:1px solid var(--ln);border-radius:8px;background:var(--paper)}
+table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px;font-variant-numeric:tabular-nums}th,td{padding:12px;text-align:right;border-bottom:1px solid #dae2d9}th{background:#e6eee7;color:var(--sub);font-size:11px;letter-spacing:.6px}td:first-child,th:first-child{text-align:left}tr:last-child td{border-bottom:0}tr.active{background:#dfeefe}td button{border:none;padding:0;background:transparent;color:var(--accent);font:inherit;text-decoration:underline;text-underline-offset:3px}
+.shelf{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}.shelf .wrap{margin:0}#experiment{border-left:4px solid var(--accent);padding:18px 20px;background:#e5edfa;margin-top:20px;overflow-wrap:anywhere}
+#experiment p{margin-top:8px}.light{font-weight:400;color:var(--sub)}.flow{padding:16px 0;gap:12px;display:flex;align-items:center;flex-wrap:wrap}
+.flow b{font-size:14px;padding:10px 12px;background:var(--soft);border-bottom:2px solid var(--teal)}.flow span{color:var(--accent)}
+@media(max-width:800px){.hero,.shelf,.three,.two{grid-template-columns:1fr;gap:16px}.card{padding:16px}section,.hero{padding:28px 0}nav .flex{gap:12px}.hero{gap:22px}nav{gap:9px}.tag{font-size:11px}.r{gap:8px}button,select{font-size:14px}.pixels i{height:15px}.grid{grid-template-columns:1fr}}
+</style></head>
+<body>
+<nav><div class="brand"><svg width="43" height="30" viewBox="0 0 43 30" aria-hidden="true" shape-rendering="crispEdges"><path fill="#11504a" d="M2 9h5V4h5V1h15v4h5v13h-4v7h-7v-5H12v6H5v-7H2Z"/><path fill="#49b589" d="M7 9h5V5h13v4h4v6H7Z"/><path fill="#0e63d6" d="M30 10h12v11H30Z"/><path fill="#fff" d="M37 12h3v3h-3Z"/></svg>TurtleLab <span class="light">/ 01</span></div>
+<div class="flex"><a href="#worlds">Worlds</a><a href="#swap">Components</a><a href="#live">Suites</a><a href="#log">Experiments</a><a href="#disk">Disk</a></div></nav>
+<main>
+<section><div class="hero" style="padding-top:0">
+<div><div class="tag">TurtleBench &nbsp;·&nbsp; Minecraft Java 1.21.1 &nbsp; / &nbsp; Harbor</div>
+<h1>One fact changes the job.</h1>
+<p class="intro">A turtle gets the same instruction twice. One block or inventory count changes. Can it choose a different job and finish correctly in both worlds?</p>
+<p>The new reader solved seven more pairs than V8. All seven involved arithmetic. Unfamiliar wording still trips it up.</p></div>
+<div class="card dark"><div class="flex"><span class="tag">Complete pairs</span><span class="chip" style="background:#284c4d">Blind set</span></div>
+<div class="r"><span class="big">34 / 48</span><strong>+7 from V8</strong></div>
+<div id="pixels" class="pixels" aria-label="27 shared passes, seven gains and fourteen incomplete pairs"></div>
+<p style="font-size:14px">27 passed by both &nbsp; · &nbsp; <strong>7 gained</strong> &nbsp; · &nbsp; 14 incomplete</p>
+<p style="font-size:13px">Four instructions share each scene pair. Only 4 of 12 scene pairs changed the score. Exact two-sided p = 0.125.</p></div>
+</div>
+<div class="three" id="rates"></div>
+<p class="note">All 96 reference runs passed. Both models finished every job they chose correctly. The experimental reader compiled 16 of 48 instructions and used V8’s selector for the other 32.</p>
+</section>
+<section id="worlds">
+<div class="tag">01 &nbsp; / &nbsp; Replay the decisions</div>
+<h2>What did the turtle see?</h2>
+<p>Compare the openings and the commands each model actually issued. Try the single regression to see a correct comparison send the turtle to the wrong branch.</p>
+<div class="r"><div class="flex"><select id="filter" aria-label="Filter matches"><option value="gain">Pair gains</option><option value="loss">Episode regression</option><option value="miss">Lab incomplete</option><option value="novel">Unfamiliar wording</option><option value="all">All instructions</option></select>
+<select id="pick" aria-label="Choose instruction"></select></div>
+<div class="flex"><button id="prev" aria-label="Previous instruction">←</button><small id="num"></small><button id="next" aria-label="Next instruction">→</button></div></div>
+<div aria-live="polite" id="detail"></div>
+</section>
+<section id="swap">
+<div class="tag">02 &nbsp; / &nbsp; Component test</div>
+<h2>The reader accounts for the gain.</h2>
+<div class="shelf"><div><p>A second run crossed the original and experimental readers with both controllers. Swapping only the reader reproduced every changed verdict. The perturbed controller helped in simulation but added zero successes on this set.</p>
+<p>These are the same 96 requests in a fresh world. The repeat checks reproducibility. It adds no new layouts.</p></div>
+<div class="wrap"><table><thead><tr><th>Reader</th><th>Controller</th><th>Requests</th><th>Pairs</th></tr></thead><tbody id="cross"></tbody></table></div></div>
+<div class="flow"><b>Instruction</b><span>→</span><b>5-word tagger</b><span>→</span><b>Integer test on readings</b><span>→</span><b>Job or V8 fallback</b><span>→</span><b>One CC call at a time</b></div>
+<p>All 32 compiled comparisons had the correct truth value. Four assigned the true result to the wrong clause. Of the other 64 requests, V8’s selector got 47 right. The next experiment should test explicit true and false action slots with swapped clause order.</p>
+</section>
+<section id="live"><div class="tag">03 &nbsp; / &nbsp; Minecraft evidence</div>
+<h2>Regression checks and blind trials</h2>
+<p>Lab ran all six suites. The five published suites use pinned, previously recorded V8 runs. Blind rotates fresh V8, Lab and reference runs. Harbor selected individual actions on the host and executed them on real CC:Tweaked turtles.</p>
+<div class="wrap"><table><thead><tr><th>Suite</th><th>V8</th><th>Lab</th><th>Wins</th><th>Losses</th><th>Δ points</th><th>95% interval</th><th>Adjusted p</th></tr></thead><tbody id="liveRows"></tbody></table></div>
+<p class="note"><b>Keep V8 as the default.</b> Lab lost two Rules episodes by counting all iron blocks when asked for the longest adjacent streak. Its one new Rules pass came from comparing the literal row length with three. The four older holdouts fell by one overall, failing the retention check.</p><div id="regressions" class="pad"></div><p class="note">20,000 paired bootstrap draws resample whole layouts or sites. The exact swap test uses the same units with Holm adjustment across six request comparisons. Small samples can give optimistic bootstrap intervals. The complete-pair test above is exploratory.</p>
+</section>
+<section id="log"><div class="tag">04 &nbsp; / &nbsp; Development simulator</div>
+<h2>Which ideas survived?</h2>
+<p>Each row used the same 480 development pairs. Select a run for the hypothesis and checks. The four correct-job controls and the swapped-reading control are diagnostics only.</p>
+<div id="experiment" aria-live="polite"></div>
+<div class="wrap" style="max-height:440px"><table><thead style="position:sticky;top:0"><tr><th>Run</th><th>Familiar</th><th>Paraphrase</th><th>Arithmetic</th><th>Pairs / 480</th><th>Legacy / 2,822</th><th>Decision</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="note">“Keep” means the run led at that point. Final selection required at least 98% legacy routing, at most two points lost on familiar pairs and a 7 MB ceiling. Development reuses 160 sites between two subsets and its 480 pairs are distinct from the published 480 requests.</p>
+</section>
+<section id="disk"><div class="tag">05 &nbsp; / &nbsp; Onboard GameTests</div>
+<h2>Running from the floppy</h2>
+<div class="shelf"><div><h3>4,097,715 bytes charged</h3>
+<div class="bar" style="margin:14px 0;height:16px"><i style="width:58.54%"></i></div>
+<p>2,902,285 bytes remained on the custom 7 MB disk. The turtle loaded the model once and made 43 of the fuel run’s 47 decisions away from the drive.</p></div>
+<div class="wrap"><table><thead><tr><th>Task</th><th>First call</th><th>Decisions</th><th>Elapsed</th></tr></thead><tbody id="onboard"></tbody></table></div></div>
+<p class="note">Three separate autonomous tests ran inside CC:Tweaked. All passed. The shared machine was busy, so elapsed times include contention and startup. These examples establish feasibility, not typical latency.</p>
+</section></main>
+<footer><span>TurtleLab &nbsp; / &nbsp; Offline evidence viewer</span><div class="flex"><a href="https://shopify.engineering/autoresearch">Shopify’s experiment loop</a><button id="save">Download displayed data ↓</button></div></footer>
+<script>
+const D=__EVIDENCE__, $=id=>document.getElementById(id);
+const esc=s=>String(s).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;");
+const td=row=>"<tr>"+row.map(s=>"<td>"+s+"</td>").join("")+"</tr>";
+const both=(pair,m)=>pair.every(x=>x[m].passed);
+const gain=p=>both(p,"trial")&&!both(p,"v8");
+const rank=p=>both(p,"v8")?0:gain(p)?1:2;
+$("pixels").innerHTML=[...D.pairs].sort((a,b)=>rank(a)-rank(b)).map(p=>'<i class="'+["same","new",""][rank(p)]+'"></i>').join("");
+function bars(title,rows){
+ let count=m=>rows.filter(x=>x[m].passed).length, diff=count("trial")-count("v8");
+ return '<div class="card"><div class="metric">'+title+'<b>'+(diff>0?"+":"")+diff+'</b></div>'+["v8","trial"].map(m=>'<div class="pair"><span>'+(m==="v8"?"V8":"Lab")+'</span><div class="bar '+(m==="v8"?"v":"")+'"><i style="width:'+100*count(m)/rows.length+'%"></i></div><b>'+count(m)+'/'+rows.length+'</b></div>').join("")+'</div>';
+}
+const R=D.pairs.flat();
+$("rates").innerHTML=bars("All requests",R)+bars("Familiar wording",R.filter(x=>!x.novel))+bars("Unfamiliar wording",R.filter(x=>x.novel));
+const filters={gain,loss:p=>p.some(x=>x.v8.passed&&!x.trial.passed),miss:p=>!both(p,"trial"),novel:p=>p[0].novel,all:()=>true};
+let visible;
+function refresh(){
+ visible=D.pairs.filter(filters[$("filter").value]);
+ $("pick").innerHTML=visible.map(([x],i)=>'<option value="'+i+'">'+esc(x.id.replace("-a-"," / "))+" · "+esc(x.group)+'</option>').join("");
+ show(0);
+}
+function difference(a,b){
+ const output=[];
+ for(let field of ["blocks","items"]){
+  const rows=b[field].map(x=>JSON.stringify(x));
+  for(let item of a[field]){
+   if(rows.includes(JSON.stringify(item)))continue;
+   output.push(field==="blocks"?item[3]+" at ("+item.slice(0,3).join(", ")+")":item[2]+" × "+item[1]+" in slot "+item[0]);
+  }
+ }
+ return esc(output.join(" · "));
+}
+function panel(x,y,index){
+ const info=x.trial.opening, p=info.program;
+ const mark=t=>t.passed?'<span class="good">Pass</span>':'<span class="bad">Fail</span>';
+ const plan=['v8','trial'].map(m=>{
+   const row=x[m];
+   return '<div class="step"><div class="flex"><b>'+(m==="v8"?"V8":"Lab")+' &nbsp; '+esc(row.opening.job||row.opening.route)+'</b>'+mark(row)+'</div><code>'+esc(row.actions.join(" → "))+'</code></div>';
+ }).join("");
+ const names={eq:"=",lt:"<",gt:">",le:"≤",ge:"≥",ne:"≠"};
+ const test=p?"Lab compared "+esc(info.values.join(" "+names[p.relation]+" "))+" and chose option "+(info.branch+1)+".":"Lab used V8’s selector.";
+ return '<div class="card"><div class="flex"><span class="tag">World '+index+'</span><small>'+esc(x.id)+'</small></div><h3 style="margin:10px 0">'+difference(x.obs,y.obs)+'</h3><p>Required job &nbsp; <b>'+esc(x.target)+'</b></p><p>'+test+'</p>'+plan+'<details><summary>Opening sensors and decisions</summary><pre>'+esc(JSON.stringify({observation:x.obs,lab:info,v8:x.v8.opening,witness:x.reference.actions},null,2))+'</pre></details></div>';
+}
+function show(i){
+ i=(i+visible.length)%visible.length;
+ $("pick").selectedIndex=i;
+ $("num").textContent=(i+1)+" / "+visible.length;
+ const [a,b]=visible[i];
+ $("detail").innerHTML='<blockquote>'+esc(a.goal)+'</blockquote><div class="flex" style="margin-bottom:12px"><span class="chip">'+esc(a.group)+" · "+esc(a.family)+" · "+(a.novel?"unfamiliar":"familiar")+' wording</span><small>One changed reading</small></div><div class="two">'+panel(a,b,"A")+panel(b,a,"B")+'</div>';
+}
+$("prev").onclick=()=>show($("pick").selectedIndex-1);
+$("next").onclick=()=>show($("pick").selectedIndex+1);
+$("filter").onchange=refresh;$("pick").onchange=()=>show($("pick").selectedIndex);
+refresh();
+$("cross").innerHTML=["v8","motor","reader","trial"].map((m,i)=>td([i<2?"V8":"Lab",i%2?"Lab":"V8",D.cross[m][0]+"/96",D.cross[m][1]+"/48"])).join("");
+$("liveRows").innerHTML=D.suites.map(s=>td([s.label,s.v8+"/"+s.n,s.trial+"/"+s.n,s.wins,s.losses,(s.delta_pp>0?"+":"")+s.delta_pp.toFixed(2),s.ci95_pp.map(n=>n.toFixed(2)).join(" to "),s.p_holm.toFixed(3)])).join("");
+$("regressions").innerHTML=D.changes.map(x=>'<details><summary>'+esc(x.id)+' &nbsp;·&nbsp; '+(x.trial.passed?"Lab gain":"Lab loss")+'</summary><p>'+esc(x.goal)+'</p><div class="two">'+["v8","trial"].map(m=>'<div class="step"><b>'+(m==="v8"?"V8":"Lab")+' &nbsp; '+(x[m].passed?"Pass":"Fail")+'</b><br><code>'+esc(x[m].actions.join(" → "))+'</code><pre>'+esc(JSON.stringify(x[m].opening,null,2))+'</pre></div>').join("")+'</div><details><summary>Shared opening sensors</summary><pre>'+esc(JSON.stringify(x.obs,null,2))+'</pre></details></details>').join("");
+$("onboard").innerHTML=D.onboard.map((o,i)=>td([["Fuel return","Two gold","Three gold"][i],esc(o.actions[0]),o.decisions,(o.timing.elapsed_ms/1000).toFixed(2)+" s"])).join("");
+$("rows").innerHTML=D.ledger.map((r,i)=>td(['<button data-id="'+i+'">'+esc(r.name)+'</button>',...["familiar","paraphrase","arithmetic"].map(g=>r.stats[g].both),r.paired,r.retained.toLocaleString("en-US"),esc(r.status)])).join("");
+function selectRow(i){
+ const r=D.ledger[i], sum=k=>Object.values(r.stats).reduce((n,v)=>n+v[k],0);
+ $("experiment").innerHTML='<h3>'+esc(r.name)+' &nbsp; <span class="light">'+esc(r.status)+'</span></h3><p>'+esc(r.hypothesis)+'. '+sum("both_chosen")+' pairs had two correct job choices. <b>'+r.paired+' pairs passed both worlds.</b> '+sum("passed")+' of 960 individual requests passed.</p><p class="mono">Parent '+esc(r.parent||"—")+' · Size bound '+r.storage_bound.toLocaleString("en-US")+' B'+(r.checks_failed.length?' · Failed '+esc(r.checks_failed.join(", ")):"")+'</p>';
+ [...$("rows").children].forEach((tr,j)=>tr.classList.toggle("active",i===j));
+}
+$("rows").onclick=e=>{if(e.target.matches("button"))selectRow(+e.target.dataset.id)};
+selectRow(D.ledger.map(r=>r.status).lastIndexOf("keep"));
+$("save").onclick=()=>{
+ const a=document.createElement("a");
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(D,null,2)],{type:"application/json"}));
+ a.download="TurtleLab-review.json";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+};
+</script></body></html>

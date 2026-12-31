@@ -1,0 +1,4032 @@
+{
+  "motor": {
+    "both": 27,
+    "cases": {
+      "lab-01-a-1": {
+        "actions": [
+          "digUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-01-a-2": {
+        "actions": [
+          "digUp",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-01-a-3": {
+        "actions": [
+          "dig",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-01-a-4": {
+        "actions": [
+          "digDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-01-b-1": {
+        "actions": [
+          "turnRight",
+          "dig",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-01-b-2": {
+        "actions": [
+          "turnRight",
+          "dig",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-01-b-3": {
+        "actions": [
+          "digDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-01-b-4": {
+        "actions": [
+          "dig",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-02-a-1": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-02-a-2": {
+        "actions": [
+          "turnLeft",
+          "forward",
+          "turnRight",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-02-a-3": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-02-a-4": {
+        "actions": [
+          "turnLeft",
+          "forward",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-02-b-1": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-02-b-2": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-02-b-3": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-02-b-4": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-03-a-1": {
+        "actions": [
+          "placeDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-03-a-2": {
+        "actions": [
+          "turnRight",
+          "select2",
+          "place",
+          "select1",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-03-a-3": {
+        "actions": [
+          "turnRight",
+          "select2",
+          "place",
+          "select1",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-03-a-4": {
+        "actions": [
+          "place",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-03-b-1": {
+        "actions": [
+          "place",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-03-b-2": {
+        "actions": [
+          "select2",
+          "placeUp",
+          "select1",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-03-b-3": {
+        "actions": [
+          "select2",
+          "placeUp",
+          "select1",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-03-b-4": {
+        "actions": [
+          "placeDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-a-1": {
+        "actions": [
+          "dig",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-a-2": {
+        "actions": [
+          "digUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-a-3": {
+        "actions": [
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-a-4": {
+        "actions": [
+          "turnLeft",
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-b-1": {
+        "actions": [
+          "turnLeft",
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-b-2": {
+        "actions": [
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-b-3": {
+        "actions": [
+          "digUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-b-4": {
+        "actions": [
+          "dig",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-05-a-1": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-05-a-2": {
+        "actions": [
+          "turnLeft",
+          "forward",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-05-a-3": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-05-a-4": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-05-b-1": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-05-b-2": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-05-b-3": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-05-b-4": {
+        "actions": [
+          "turnLeft",
+          "forward",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-06-a-1": {
+        "actions": [
+          "select2",
+          "placeDown",
+          "select1",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-06-a-2": {
+        "actions": [
+          "turnLeft",
+          "place",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-06-a-3": {
+        "actions": [
+          "select2",
+          "placeDown",
+          "select1",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-06-a-4": {
+        "actions": [
+          "select2",
+          "place",
+          "select1",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-06-b-1": {
+        "actions": [
+          "placeUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-06-b-2": {
+        "actions": [
+          "select2",
+          "place",
+          "select1",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-06-b-3": {
+        "actions": [
+          "placeUp",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-06-b-4": {
+        "actions": [
+          "turnLeft",
+          "place",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-a-1": {
+        "actions": [
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-a-2": {
+        "actions": [
+          "digDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-a-3": {
+        "actions": [
+          "digUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-a-4": {
+        "actions": [
+          "turnRight",
+          "dig",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-b-1": {
+        "actions": [
+          "digDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-b-2": {
+        "actions": [
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-b-3": {
+        "actions": [
+          "turnRight",
+          "dig",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-b-4": {
+        "actions": [
+          "digUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-a-1": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-a-2": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-a-3": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-a-4": {
+        "actions": [
+          "turnLeft",
+          "forward",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-b-1": {
+        "actions": [
+          "turnLeft",
+          "forward",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-b-2": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-b-3": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-b-4": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-09-a-1": {
+        "actions": [
+          "turnLeft",
+          "select2",
+          "place",
+          "select1",
+          "turnRight",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-09-a-2": {
+        "actions": [
+          "select2",
+          "placeUp",
+          "select1",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-09-a-3": {
+        "actions": [
+          "turnRight",
+          "place",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-09-a-4": {
+        "actions": [
+          "turnLeft",
+          "select2",
+          "place",
+          "select1",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-09-b-1": {
+        "actions": [
+          "turnLeft",
+          "select2",
+          "place",
+          "select1",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-09-b-2": {
+        "actions": [
+          "select2",
+          "placeUp",
+          "select1",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-09-b-3": {
+        "actions": [
+          "turnRight",
+          "place",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-09-b-4": {
+        "actions": [
+          "turnLeft",
+          "select2",
+          "place",
+          "select1",
+          "turnRight",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-10-a-1": {
+        "actions": [
+          "turnLeft",
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-10-a-2": {
+        "actions": [
+          "turnRight",
+          "dig",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-10-a-3": {
+        "actions": [
+          "digDown",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-10-a-4": {
+        "actions": [
+          "turnLeft",
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "turnRight",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-10-b-1": {
+        "actions": [
+          "turnLeft",
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "turnRight",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-10-b-2": {
+        "actions": [
+          "turnRight",
+          "dig",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-10-b-3": {
+        "actions": [
+          "turnRight",
+          "dig",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-10-b-4": {
+        "actions": [
+          "turnLeft",
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-11-a-1": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-11-a-2": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-11-a-3": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-11-a-4": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-11-b-1": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-11-b-2": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-11-b-3": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-11-b-4": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-12-a-1": {
+        "actions": [
+          "placeDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-12-a-2": {
+        "actions": [
+          "turnRight",
+          "select2",
+          "place",
+          "select1",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-12-a-3": {
+        "actions": [
+          "placeUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-12-a-4": {
+        "actions": [
+          "turnLeft",
+          "turnLeft",
+          "select2",
+          "place",
+          "select1",
+          "turnRight",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-12-b-1": {
+        "actions": [
+          "placeDown",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-12-b-2": {
+        "actions": [
+          "turnRight",
+          "select2",
+          "place",
+          "select1",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-12-b-3": {
+        "actions": [
+          "placeUp",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-12-b-4": {
+        "actions": [
+          "turnLeft",
+          "turnLeft",
+          "select2",
+          "place",
+          "select1",
+          "turnRight",
+          "turnRight",
+          "stop"
+        ],
+        "passed": false
+      }
+    },
+    "passed": 68
+  },
+  "reader": {
+    "both": 34,
+    "cases": {
+      "lab-01-a-1": {
+        "actions": [
+          "digUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-01-a-2": {
+        "actions": [
+          "digUp",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-01-a-3": {
+        "actions": [
+          "dig",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-01-a-4": {
+        "actions": [
+          "digDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-01-b-1": {
+        "actions": [
+          "turnRight",
+          "dig",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-01-b-2": {
+        "actions": [
+          "turnRight",
+          "dig",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-01-b-3": {
+        "actions": [
+          "digDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-01-b-4": {
+        "actions": [
+          "dig",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-02-a-1": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-02-a-2": {
+        "actions": [
+          "turnLeft",
+          "forward",
+          "turnRight",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-02-a-3": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-02-a-4": {
+        "actions": [
+          "turnLeft",
+          "forward",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-02-b-1": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-02-b-2": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-02-b-3": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-02-b-4": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-03-a-1": {
+        "actions": [
+          "placeDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-03-a-2": {
+        "actions": [
+          "turnRight",
+          "select2",
+          "place",
+          "select1",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-03-a-3": {
+        "actions": [
+          "turnRight",
+          "select2",
+          "place",
+          "select1",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-03-a-4": {
+        "actions": [
+          "place",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-03-b-1": {
+        "actions": [
+          "place",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-03-b-2": {
+        "actions": [
+          "select2",
+          "placeUp",
+          "select1",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-03-b-3": {
+        "actions": [
+          "select2",
+          "placeUp",
+          "select1",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-03-b-4": {
+        "actions": [
+          "placeDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-a-1": {
+        "actions": [
+          "dig",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-a-2": {
+        "actions": [
+          "digUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-a-3": {
+        "actions": [
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-a-4": {
+        "actions": [
+          "turnLeft",
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-b-1": {
+        "actions": [
+          "turnLeft",
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-b-2": {
+        "actions": [
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-b-3": {
+        "actions": [
+          "digUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-b-4": {
+        "actions": [
+          "dig",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-05-a-1": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-05-a-2": {
+        "actions": [
+          "turnLeft",
+          "forward",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-05-a-3": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-05-a-4": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-05-b-1": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-05-b-2": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-05-b-3": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-05-b-4": {
+        "actions": [
+          "turnLeft",
+          "forward",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-06-a-1": {
+        "actions": [
+          "select2",
+          "placeDown",
+          "select1",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-06-a-2": {
+        "actions": [
+          "turnLeft",
+          "place",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-06-a-3": {
+        "actions": [
+          "select2",
+          "placeDown",
+          "select1",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-06-a-4": {
+        "actions": [
+          "select2",
+          "place",
+          "select1",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-06-b-1": {
+        "actions": [
+          "placeUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-06-b-2": {
+        "actions": [
+          "select2",
+          "place",
+          "select1",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-06-b-3": {
+        "actions": [
+          "placeUp",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-06-b-4": {
+        "actions": [
+          "turnLeft",
+          "place",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-a-1": {
+        "actions": [
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-a-2": {
+        "actions": [
+          "digDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-a-3": {
+        "actions": [
+          "digUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-a-4": {
+        "actions": [
+          "turnRight",
+          "dig",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-b-1": {
+        "actions": [
+          "digDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-b-2": {
+        "actions": [
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-b-3": {
+        "actions": [
+          "turnRight",
+          "dig",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-b-4": {
+        "actions": [
+          "digUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-a-1": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-a-2": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-a-3": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-a-4": {
+        "actions": [
+          "turnLeft",
+          "forward",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-b-1": {
+        "actions": [
+          "turnLeft",
+          "forward",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-b-2": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-b-3": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-b-4": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-09-a-1": {
+        "actions": [
+          "turnLeft",
+          "select2",
+          "place",
+          "select1",
+          "turnRight",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-09-a-2": {
+        "actions": [
+          "select2",
+          "placeUp",
+          "select1",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-09-a-3": {
+        "actions": [
+          "turnRight",
+          "place",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-09-a-4": {
+        "actions": [
+          "turnLeft",
+          "select2",
+          "place",
+          "select1",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-09-b-1": {
+        "actions": [
+          "place",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-09-b-2": {
+        "actions": [
+          "turnRight",
+          "place",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-09-b-3": {
+        "actions": [
+          "turnRight",
+          "place",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-09-b-4": {
+        "actions": [
+          "place",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-10-a-1": {
+        "actions": [
+          "turnLeft",
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-10-a-2": {
+        "actions": [
+          "digDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-10-a-3": {
+        "actions": [
+          "digDown",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-10-a-4": {
+        "actions": [
+          "dig",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-10-b-1": {
+        "actions": [
+          "dig",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-10-b-2": {
+        "actions": [
+          "turnRight",
+          "dig",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-10-b-3": {
+        "actions": [
+          "turnRight",
+          "dig",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-10-b-4": {
+        "actions": [
+          "turnLeft",
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-11-a-1": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-11-a-2": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-11-a-3": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-11-a-4": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-11-b-1": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-11-b-2": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-11-b-3": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-11-b-4": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-12-a-1": {
+        "actions": [
+          "placeDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-12-a-2": {
+        "actions": [
+          "turnRight",
+          "select2",
+          "place",
+          "select1",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-12-a-3": {
+        "actions": [
+          "placeUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-12-a-4": {
+        "actions": [
+          "turnLeft",
+          "turnLeft",
+          "select2",
+          "place",
+          "select1",
+          "turnRight",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-12-b-1": {
+        "actions": [
+          "placeDown",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-12-b-2": {
+        "actions": [
+          "turnRight",
+          "select2",
+          "place",
+          "select1",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-12-b-3": {
+        "actions": [
+          "placeUp",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-12-b-4": {
+        "actions": [
+          "placeUp",
+          "stop"
+        ],
+        "passed": true
+      }
+    },
+    "passed": 75
+  },
+  "reference": {
+    "both": 48,
+    "cases": {
+      "lab-01-a-1": {
+        "actions": [
+          "digUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-01-a-2": {
+        "actions": [
+          "turnRight",
+          "dig",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-01-a-3": {
+        "actions": [
+          "dig",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-01-a-4": {
+        "actions": [
+          "digDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-01-b-1": {
+        "actions": [
+          "turnRight",
+          "dig",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-01-b-2": {
+        "actions": [
+          "digUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-01-b-3": {
+        "actions": [
+          "digDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-01-b-4": {
+        "actions": [
+          "dig",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-02-a-1": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-02-a-2": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-02-a-3": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-02-a-4": {
+        "actions": [
+          "turnLeft",
+          "forward",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-02-b-1": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-02-b-2": {
+        "actions": [
+          "turnLeft",
+          "forward",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-02-b-3": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-02-b-4": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-03-a-1": {
+        "actions": [
+          "placeDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-03-a-2": {
+        "actions": [
+          "select2",
+          "placeUp",
+          "select1",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-03-a-3": {
+        "actions": [
+          "turnRight",
+          "select2",
+          "place",
+          "select1",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-03-a-4": {
+        "actions": [
+          "place",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-03-b-1": {
+        "actions": [
+          "place",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-03-b-2": {
+        "actions": [
+          "turnRight",
+          "select2",
+          "place",
+          "select1",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-03-b-3": {
+        "actions": [
+          "select2",
+          "placeUp",
+          "select1",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-03-b-4": {
+        "actions": [
+          "placeDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-a-1": {
+        "actions": [
+          "dig",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-a-2": {
+        "actions": [
+          "digUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-a-3": {
+        "actions": [
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-a-4": {
+        "actions": [
+          "turnLeft",
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-b-1": {
+        "actions": [
+          "turnLeft",
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-b-2": {
+        "actions": [
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-b-3": {
+        "actions": [
+          "digUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-b-4": {
+        "actions": [
+          "dig",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-05-a-1": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-05-a-2": {
+        "actions": [
+          "turnLeft",
+          "forward",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-05-a-3": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-05-a-4": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-05-b-1": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-05-b-2": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-05-b-3": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-05-b-4": {
+        "actions": [
+          "turnLeft",
+          "forward",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-06-a-1": {
+        "actions": [
+          "select2",
+          "placeDown",
+          "select1",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-06-a-2": {
+        "actions": [
+          "turnLeft",
+          "place",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-06-a-3": {
+        "actions": [
+          "placeUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-06-a-4": {
+        "actions": [
+          "select2",
+          "place",
+          "select1",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-06-b-1": {
+        "actions": [
+          "placeUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-06-b-2": {
+        "actions": [
+          "select2",
+          "place",
+          "select1",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-06-b-3": {
+        "actions": [
+          "select2",
+          "placeDown",
+          "select1",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-06-b-4": {
+        "actions": [
+          "turnLeft",
+          "place",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-a-1": {
+        "actions": [
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-a-2": {
+        "actions": [
+          "digDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-a-3": {
+        "actions": [
+          "digUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-a-4": {
+        "actions": [
+          "turnRight",
+          "dig",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-b-1": {
+        "actions": [
+          "digDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-b-2": {
+        "actions": [
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-b-3": {
+        "actions": [
+          "turnRight",
+          "dig",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-b-4": {
+        "actions": [
+          "digUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-a-1": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-a-2": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-a-3": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-a-4": {
+        "actions": [
+          "turnLeft",
+          "forward",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-b-1": {
+        "actions": [
+          "turnLeft",
+          "forward",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-b-2": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-b-3": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-b-4": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-09-a-1": {
+        "actions": [
+          "place",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-09-a-2": {
+        "actions": [
+          "select2",
+          "placeUp",
+          "select1",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-09-a-3": {
+        "actions": [
+          "turnRight",
+          "place",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-09-a-4": {
+        "actions": [
+          "turnLeft",
+          "select2",
+          "place",
+          "select1",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-09-b-1": {
+        "actions": [
+          "turnLeft",
+          "select2",
+          "place",
+          "select1",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-09-b-2": {
+        "actions": [
+          "turnRight",
+          "place",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-09-b-3": {
+        "actions": [
+          "select2",
+          "placeUp",
+          "select1",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-09-b-4": {
+        "actions": [
+          "place",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-10-a-1": {
+        "actions": [
+          "turnLeft",
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-10-a-2": {
+        "actions": [
+          "digDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-10-a-3": {
+        "actions": [
+          "turnRight",
+          "dig",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-10-a-4": {
+        "actions": [
+          "dig",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-10-b-1": {
+        "actions": [
+          "dig",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-10-b-2": {
+        "actions": [
+          "turnRight",
+          "dig",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-10-b-3": {
+        "actions": [
+          "digDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-10-b-4": {
+        "actions": [
+          "turnLeft",
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-11-a-1": {
+        "actions": [
+          "turnLeft",
+          "forward",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-11-a-2": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-11-a-3": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-11-a-4": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-11-b-1": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-11-b-2": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-11-b-3": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-11-b-4": {
+        "actions": [
+          "turnLeft",
+          "forward",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-12-a-1": {
+        "actions": [
+          "placeDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-12-a-2": {
+        "actions": [
+          "turnRight",
+          "select2",
+          "place",
+          "select1",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-12-a-3": {
+        "actions": [
+          "placeUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-12-a-4": {
+        "actions": [
+          "turnLeft",
+          "turnLeft",
+          "select2",
+          "place",
+          "select1",
+          "turnRight",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-12-b-1": {
+        "actions": [
+          "turnRight",
+          "select2",
+          "place",
+          "select1",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-12-b-2": {
+        "actions": [
+          "placeDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-12-b-3": {
+        "actions": [
+          "turnLeft",
+          "turnLeft",
+          "select2",
+          "place",
+          "select1",
+          "turnRight",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-12-b-4": {
+        "actions": [
+          "placeUp",
+          "stop"
+        ],
+        "passed": true
+      }
+    },
+    "passed": 96
+  },
+  "trial": {
+    "both": 34,
+    "cases": {
+      "lab-01-a-1": {
+        "actions": [
+          "digUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-01-a-2": {
+        "actions": [
+          "digUp",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-01-a-3": {
+        "actions": [
+          "dig",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-01-a-4": {
+        "actions": [
+          "digDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-01-b-1": {
+        "actions": [
+          "turnRight",
+          "dig",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-01-b-2": {
+        "actions": [
+          "turnRight",
+          "dig",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-01-b-3": {
+        "actions": [
+          "digDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-01-b-4": {
+        "actions": [
+          "dig",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-02-a-1": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-02-a-2": {
+        "actions": [
+          "turnLeft",
+          "forward",
+          "turnRight",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-02-a-3": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-02-a-4": {
+        "actions": [
+          "turnLeft",
+          "forward",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-02-b-1": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-02-b-2": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-02-b-3": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-02-b-4": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-03-a-1": {
+        "actions": [
+          "placeDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-03-a-2": {
+        "actions": [
+          "turnRight",
+          "select2",
+          "place",
+          "select1",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-03-a-3": {
+        "actions": [
+          "turnRight",
+          "select2",
+          "place",
+          "select1",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-03-a-4": {
+        "actions": [
+          "place",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-03-b-1": {
+        "actions": [
+          "place",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-03-b-2": {
+        "actions": [
+          "select2",
+          "placeUp",
+          "select1",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-03-b-3": {
+        "actions": [
+          "select2",
+          "placeUp",
+          "select1",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-03-b-4": {
+        "actions": [
+          "placeDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-a-1": {
+        "actions": [
+          "dig",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-a-2": {
+        "actions": [
+          "digUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-a-3": {
+        "actions": [
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-a-4": {
+        "actions": [
+          "turnLeft",
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-b-1": {
+        "actions": [
+          "turnLeft",
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-b-2": {
+        "actions": [
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-b-3": {
+        "actions": [
+          "digUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-b-4": {
+        "actions": [
+          "dig",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-05-a-1": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-05-a-2": {
+        "actions": [
+          "turnLeft",
+          "forward",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-05-a-3": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-05-a-4": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-05-b-1": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-05-b-2": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-05-b-3": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-05-b-4": {
+        "actions": [
+          "turnLeft",
+          "forward",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-06-a-1": {
+        "actions": [
+          "select2",
+          "placeDown",
+          "select1",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-06-a-2": {
+        "actions": [
+          "turnLeft",
+          "place",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-06-a-3": {
+        "actions": [
+          "select2",
+          "placeDown",
+          "select1",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-06-a-4": {
+        "actions": [
+          "select2",
+          "place",
+          "select1",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-06-b-1": {
+        "actions": [
+          "placeUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-06-b-2": {
+        "actions": [
+          "select2",
+          "place",
+          "select1",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-06-b-3": {
+        "actions": [
+          "placeUp",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-06-b-4": {
+        "actions": [
+          "turnLeft",
+          "place",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-a-1": {
+        "actions": [
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-a-2": {
+        "actions": [
+          "digDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-a-3": {
+        "actions": [
+          "digUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-a-4": {
+        "actions": [
+          "turnRight",
+          "dig",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-b-1": {
+        "actions": [
+          "digDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-b-2": {
+        "actions": [
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-b-3": {
+        "actions": [
+          "turnRight",
+          "dig",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-b-4": {
+        "actions": [
+          "digUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-a-1": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-a-2": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-a-3": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-a-4": {
+        "actions": [
+          "turnLeft",
+          "forward",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-b-1": {
+        "actions": [
+          "turnLeft",
+          "forward",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-b-2": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-b-3": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-b-4": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-09-a-1": {
+        "actions": [
+          "turnLeft",
+          "select2",
+          "place",
+          "select1",
+          "turnRight",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-09-a-2": {
+        "actions": [
+          "select2",
+          "placeUp",
+          "select1",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-09-a-3": {
+        "actions": [
+          "turnRight",
+          "place",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-09-a-4": {
+        "actions": [
+          "turnLeft",
+          "select2",
+          "place",
+          "select1",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-09-b-1": {
+        "actions": [
+          "place",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-09-b-2": {
+        "actions": [
+          "turnRight",
+          "place",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-09-b-3": {
+        "actions": [
+          "turnRight",
+          "place",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-09-b-4": {
+        "actions": [
+          "place",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-10-a-1": {
+        "actions": [
+          "turnLeft",
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-10-a-2": {
+        "actions": [
+          "digDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-10-a-3": {
+        "actions": [
+          "digDown",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-10-a-4": {
+        "actions": [
+          "dig",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-10-b-1": {
+        "actions": [
+          "dig",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-10-b-2": {
+        "actions": [
+          "turnRight",
+          "dig",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-10-b-3": {
+        "actions": [
+          "turnRight",
+          "dig",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-10-b-4": {
+        "actions": [
+          "turnLeft",
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-11-a-1": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-11-a-2": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-11-a-3": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-11-a-4": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-11-b-1": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-11-b-2": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-11-b-3": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-11-b-4": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-12-a-1": {
+        "actions": [
+          "placeDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-12-a-2": {
+        "actions": [
+          "turnRight",
+          "select2",
+          "place",
+          "select1",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-12-a-3": {
+        "actions": [
+          "placeUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-12-a-4": {
+        "actions": [
+          "turnLeft",
+          "turnLeft",
+          "select2",
+          "place",
+          "select1",
+          "turnRight",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-12-b-1": {
+        "actions": [
+          "placeDown",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-12-b-2": {
+        "actions": [
+          "turnRight",
+          "select2",
+          "place",
+          "select1",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-12-b-3": {
+        "actions": [
+          "placeUp",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-12-b-4": {
+        "actions": [
+          "placeUp",
+          "stop"
+        ],
+        "passed": true
+      }
+    },
+    "passed": 75
+  },
+  "v8": {
+    "both": 27,
+    "cases": {
+      "lab-01-a-1": {
+        "actions": [
+          "digUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-01-a-2": {
+        "actions": [
+          "digUp",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-01-a-3": {
+        "actions": [
+          "dig",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-01-a-4": {
+        "actions": [
+          "digDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-01-b-1": {
+        "actions": [
+          "turnRight",
+          "dig",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-01-b-2": {
+        "actions": [
+          "turnRight",
+          "dig",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-01-b-3": {
+        "actions": [
+          "digDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-01-b-4": {
+        "actions": [
+          "dig",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-02-a-1": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-02-a-2": {
+        "actions": [
+          "turnLeft",
+          "forward",
+          "turnRight",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-02-a-3": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-02-a-4": {
+        "actions": [
+          "turnLeft",
+          "forward",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-02-b-1": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-02-b-2": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-02-b-3": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-02-b-4": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-03-a-1": {
+        "actions": [
+          "placeDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-03-a-2": {
+        "actions": [
+          "turnRight",
+          "select2",
+          "place",
+          "select1",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-03-a-3": {
+        "actions": [
+          "turnRight",
+          "select2",
+          "place",
+          "select1",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-03-a-4": {
+        "actions": [
+          "place",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-03-b-1": {
+        "actions": [
+          "place",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-03-b-2": {
+        "actions": [
+          "select2",
+          "placeUp",
+          "select1",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-03-b-3": {
+        "actions": [
+          "select2",
+          "placeUp",
+          "select1",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-03-b-4": {
+        "actions": [
+          "placeDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-a-1": {
+        "actions": [
+          "dig",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-a-2": {
+        "actions": [
+          "digUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-a-3": {
+        "actions": [
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-a-4": {
+        "actions": [
+          "turnLeft",
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-b-1": {
+        "actions": [
+          "turnLeft",
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-b-2": {
+        "actions": [
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-b-3": {
+        "actions": [
+          "digUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-04-b-4": {
+        "actions": [
+          "dig",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-05-a-1": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-05-a-2": {
+        "actions": [
+          "turnLeft",
+          "forward",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-05-a-3": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-05-a-4": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-05-b-1": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-05-b-2": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-05-b-3": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-05-b-4": {
+        "actions": [
+          "turnLeft",
+          "forward",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-06-a-1": {
+        "actions": [
+          "select2",
+          "placeDown",
+          "select1",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-06-a-2": {
+        "actions": [
+          "turnLeft",
+          "place",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-06-a-3": {
+        "actions": [
+          "select2",
+          "placeDown",
+          "select1",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-06-a-4": {
+        "actions": [
+          "select2",
+          "place",
+          "select1",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-06-b-1": {
+        "actions": [
+          "placeUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-06-b-2": {
+        "actions": [
+          "select2",
+          "place",
+          "select1",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-06-b-3": {
+        "actions": [
+          "placeUp",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-06-b-4": {
+        "actions": [
+          "turnLeft",
+          "place",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-a-1": {
+        "actions": [
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-a-2": {
+        "actions": [
+          "digDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-a-3": {
+        "actions": [
+          "digUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-a-4": {
+        "actions": [
+          "turnRight",
+          "dig",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-b-1": {
+        "actions": [
+          "digDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-b-2": {
+        "actions": [
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-b-3": {
+        "actions": [
+          "turnRight",
+          "dig",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-07-b-4": {
+        "actions": [
+          "digUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-a-1": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-a-2": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-a-3": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-a-4": {
+        "actions": [
+          "turnLeft",
+          "forward",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-b-1": {
+        "actions": [
+          "turnLeft",
+          "forward",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-b-2": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-b-3": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-08-b-4": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-09-a-1": {
+        "actions": [
+          "turnLeft",
+          "select2",
+          "place",
+          "select1",
+          "turnRight",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-09-a-2": {
+        "actions": [
+          "select2",
+          "placeUp",
+          "select1",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-09-a-3": {
+        "actions": [
+          "turnRight",
+          "place",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-09-a-4": {
+        "actions": [
+          "turnLeft",
+          "select2",
+          "place",
+          "select1",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-09-b-1": {
+        "actions": [
+          "turnLeft",
+          "select2",
+          "place",
+          "select1",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-09-b-2": {
+        "actions": [
+          "select2",
+          "placeUp",
+          "select1",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-09-b-3": {
+        "actions": [
+          "turnRight",
+          "place",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-09-b-4": {
+        "actions": [
+          "turnLeft",
+          "select2",
+          "place",
+          "select1",
+          "turnRight",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-10-a-1": {
+        "actions": [
+          "turnLeft",
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-10-a-2": {
+        "actions": [
+          "turnRight",
+          "dig",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-10-a-3": {
+        "actions": [
+          "digDown",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-10-a-4": {
+        "actions": [
+          "turnLeft",
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "turnRight",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-10-b-1": {
+        "actions": [
+          "turnLeft",
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "turnRight",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-10-b-2": {
+        "actions": [
+          "turnRight",
+          "dig",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-10-b-3": {
+        "actions": [
+          "turnRight",
+          "dig",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-10-b-4": {
+        "actions": [
+          "turnLeft",
+          "turnLeft",
+          "dig",
+          "turnRight",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-11-a-1": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-11-a-2": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-11-a-3": {
+        "actions": [
+          "turnRight",
+          "forward",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-11-a-4": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-11-b-1": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-11-b-2": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-11-b-3": {
+        "actions": [
+          "back",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-11-b-4": {
+        "actions": [
+          "forward",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-12-a-1": {
+        "actions": [
+          "placeDown",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-12-a-2": {
+        "actions": [
+          "turnRight",
+          "select2",
+          "place",
+          "select1",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-12-a-3": {
+        "actions": [
+          "placeUp",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-12-a-4": {
+        "actions": [
+          "turnLeft",
+          "turnLeft",
+          "select2",
+          "place",
+          "select1",
+          "turnRight",
+          "turnRight",
+          "stop"
+        ],
+        "passed": true
+      },
+      "lab-12-b-1": {
+        "actions": [
+          "placeDown",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-12-b-2": {
+        "actions": [
+          "turnRight",
+          "select2",
+          "place",
+          "select1",
+          "turnLeft",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-12-b-3": {
+        "actions": [
+          "placeUp",
+          "stop"
+        ],
+        "passed": false
+      },
+      "lab-12-b-4": {
+        "actions": [
+          "turnLeft",
+          "turnLeft",
+          "select2",
+          "place",
+          "select1",
+          "turnRight",
+          "turnRight",
+          "stop"
+        ],
+        "passed": false
+      }
+    },
+    "passed": 68
+  }
+}
