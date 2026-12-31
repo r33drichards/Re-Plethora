@@ -66,6 +66,50 @@ The learned branch uses a 144-unit projection and a 96-unit layer with a 48-dime
 
 The [storage breakdown](storage.json) was measured against the actual CC:Tweaked configuration. The V6 NPZ is 1,075,638 bytes, before TACT. There are 183,779 trainable parameters and 102,820 frozen V4 head parameters. Even omitting the pending-work head, encoder-only deployment with the existing formats requires 2,774,271 bytes of arrays and tokenizer before Lua. A standard turtle has a 1,000,000-byte disk and an ordinary floppy has 125,000 bytes. This release runs the policy on the host. Earlier [V4 native experiments](../unified_port/) use different files and a custom disk.
 
+### How much did the old policy contribute?
+
+The blend strongly separates the evaluation suites. With a 1.5-bit midpoint, a state within one bit of V4 replay gives the frozen branch at least 71% of the weight on its logits. On the **first decision** every original case was that close to replay, compared with 16/480 on the historical challenge and 0/120 on the sealed set. This is a post-run diagnostic of the routing rule. No suite label enters the model.
+
+| Suite | First decisions favoring V4 | All decisions favoring V4 | Complete paths identical to V4 |
+|---|---:|---:|---:|
+| Original | 319/319 | 4,430/4,616 | 313/319 |
+| Historical | 16/480 | 109/1,926 | 89/480 |
+| Sealed | 0/120 | 8/778 | 18/120 |
+
+The 307 passes therefore measure the retention of the **combined controller**. They do not establish that the newly trained branch learned all of V4’s skills. The coefficient measures relative logit weights, which cannot by itself determine which branch decided an action.
+
+<details>
+<summary>Reproduce the routing counts from the live traces</summary>
+
+```python
+from pathlib import Path
+import json
+import numpy as np
+
+root = Path("turtlebench/v6")
+with np.load(root / "policy.npz") as model:
+    support = np.unpackbits(model["support"], axis=1, count=197)
+    center = float(model["center"])
+
+def favors_v4(event):
+    bits = np.array(event["features"][:197], np.uint8)
+    return int((support != bits).sum(axis=1).min() < center)
+
+def actions(row):
+    return [event["action"] for event in row["trace"]]
+
+for suite in ("original", "contrast", "sealed"):
+    folder = root / "results/v6live" / suite
+    old, new = [json.loads((folder / name / "combined.json").read_text())["cases"]
+                for name in ("v4", "v6")]
+    assert [r["id"] for r in old] == [r["id"] for r in new]
+    print(suite, sum(favors_v4(r["trace"][0]) for r in new),
+          sum(favors_v4(e) for r in new for e in r["trace"]),
+          sum(actions(a) == actions(b) for a, b in zip(old, new)))
+```
+
+</details>
+
 ## What changed in development
 
 Each cell below averages closed-loop outcomes over three seeds with a common blending midpoint of 3.5 bits. The final row of the development table is a control for the architecture. The selected V6 candidate uses the separate midpoint search specified in the protocol.
