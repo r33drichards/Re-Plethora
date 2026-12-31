@@ -1,0 +1,76 @@
+{
+    "schema_version": 1,
+    "id": "c7b056db-93e1-49d2-bf4e-e7e1d18e1fdf",
+    "started_at": "2026-12-31T12:25:41.373974",
+    "updated_at": "2026-12-31T12:39:21.784845",
+    "finished_at": "2026-12-31T12:39:21.784845",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "turtlebench-frozen-iterations__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "v18": 0.71484375,
+                        "v19": 0.76171875,
+                        "v20": 0.73046875,
+                        "v21": 0.8359375,
+                        "v22": 0.8984375,
+                        "v24": 0.85546875,
+                        "v25": 0.75390625
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "v18": {
+                        "0.71484375": [
+                            "generalization__ZjueR9r"
+                        ]
+                    },
+                    "v19": {
+                        "0.76171875": [
+                            "generalization__ZjueR9r"
+                        ]
+                    },
+                    "v20": {
+                        "0.73046875": [
+                            "generalization__ZjueR9r"
+                        ]
+                    },
+                    "v21": {
+                        "0.8359375": [
+                            "generalization__ZjueR9r"
+                        ]
+                    },
+                    "v22": {
+                        "0.8984375": [
+                            "generalization__ZjueR9r"
+                        ]
+                    },
+                    "v24": {
+                        "0.85546875": [
+                            "generalization__ZjueR9r"
+                        ]
+                    },
+                    "v25": {
+                        "0.75390625": [
+                            "generalization__ZjueR9r"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

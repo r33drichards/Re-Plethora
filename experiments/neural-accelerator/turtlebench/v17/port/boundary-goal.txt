@@ -1,0 +1,1 @@
+Consult the distant display once before mining. Check whether the number of gold blocks in the middle column is greater than the number of gold blocks on the right. Dig the ore above if false. Mine the ore directly ahead if true. Leave all other blocks alone.

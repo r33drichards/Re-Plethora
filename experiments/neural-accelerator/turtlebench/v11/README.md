@@ -21,7 +21,7 @@ All three primary policies ran fresh on the same 2,071 cases across nine suites 
 | Grammar · new | 256 | 122 | 160 | 170 | +41 / −3 | +55 / −7 |
 | **All episodes** | 2,071 | 957 | 1,022 | 1,053 | +90 / −25 | +127 / −31 |
 
-**Neither candidate cleared all five predeclared checks.** Both retained the Original result, improved the seven other prior suites pooled and gained on Spatial and Grammar. Both fell from 23 to 22 complete Order assignments. The Original score still includes just two of nine beacons. V10 matched its previous pass or failure on each of the 1,815 older cases. No individual episode changed across the three versions on the first five suites.
+**Neither candidate cleared all five predeclared checks.** Both retained the Original result, improved the seven other prior suites pooled and gained on Spatial and Grammar. Both fell from 23 to 22 complete Order assignments. Across the nine beacon-related cases, each model completed two of the three actual builds. The iron build in Original and the gold build in Contrast passed. The emerald build and six other goals with the same kits in Contrast failed. V10 matched its previous pass or failure on each of the 1,815 older cases. No individual episode changed across the three versions on the first five suites.
 
 | Complete assignments, four passes required | V10 | V11 | V14 |
 | --- | ---: | ---: | ---: |
