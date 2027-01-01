@@ -1,0 +1,76 @@
+{
+  "actions_matched": 454,
+  "arithmetic": 162,
+  "checkpoint_sha256": "36fe904a10e944054642b30c2984e91784a5527a220fd17ab0f9afc075df02d9",
+  "comparisons": {
+    "eq": 72,
+    "ge": 32,
+    "gt": 126,
+    "le": 16,
+    "lt": 48
+  },
+  "compound": 0,
+  "decisions": {
+    "abstain": 114,
+    "conditional": 324,
+    "direct": 4,
+    "general": 12
+  },
+  "episodes": {
+    "archived": 4,
+    "boundary_opening": 32,
+    "boundary_pair": 2,
+    "development": 4,
+    "grammar_opening": 32,
+    "math_opening": 256,
+    "onboard_opening": 8,
+    "order_opening": 32,
+    "spatial_opening": 32,
+    "v10_development": 16,
+    "v8live": 4
+  },
+  "framed_decisions": {
+    "boundary_opening": 16,
+    "boundary_pair": 2,
+    "grammar_opening": 16,
+    "math_opening": 168,
+    "onboard_opening": 4,
+    "order_opening": 8,
+    "spatial_opening": 32,
+    "v10_development": 48
+  },
+  "max_branch_error": 3.280153014761922e-07,
+  "max_confidence_error": 1.5607086845115248e-07,
+  "max_logit_error": 9.139179688588683e-06,
+  "max_slot_error": 1.1742692187510784e-06,
+  "method": "Cobalt and PyTorch use identical observations and pooled Python TACT vectors. Routes, methods, both slots, predicate arguments, jobs, branches, spatial and arithmetic operators, terms, counts, frame regions, spans, explicit goals, abstention reasons and actions must agree. Probabilities, action and slot logits use absolute tolerance 0.001. Openings include all of Math and the first layout pair in every Boundary, Grammar, Spatial and Order group. Offline reader layers reuse a matrix product only for a bit-identical input. First hits are checked against fresh computations. GameTests run uncached.",
+  "methods": {
+    "abstain": 114,
+    "framed": 124,
+    "math": 170,
+    "slots": 10,
+    "v8": 36
+  },
+  "operators": {
+    "dist": 96,
+    "gap": 56,
+    "id": 122,
+    "mul": 66
+  },
+  "refusals": {
+    "incomplete_expression": 8,
+    "incomplete_goals": 8,
+    "unsupported": 90,
+    "zero_divisor": 8
+  },
+  "spatial_decisions": {
+    "boundary_opening": 16,
+    "boundary_pair": 2,
+    "grammar_opening": 16,
+    "math_opening": 168,
+    "onboard_opening": 4,
+    "order_opening": 8,
+    "spatial_opening": 32,
+    "v10_development": 48
+  }
+}

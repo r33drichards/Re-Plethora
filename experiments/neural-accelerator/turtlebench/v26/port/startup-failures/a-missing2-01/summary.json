@@ -1,0 +1,17 @@
+{
+  "case": "missing2",
+  "challenger": false,
+  "changed_world": false,
+  "charged": 5044918,
+  "checkpoint_sha256": "9ab841d0b47eeec4fb27c077b7fd4ce3104d4d40cf3657098d6ae59148605ead",
+  "commands": 0,
+  "decisions": 0,
+  "elapsed_ms": 6387,
+  "events": [
+    "mount",
+    "finish"
+  ],
+  "outcome": "startup_failed",
+  "reason": "/disk/policy.lua:41: Too long without yielding",
+  "sensors": 0
+}

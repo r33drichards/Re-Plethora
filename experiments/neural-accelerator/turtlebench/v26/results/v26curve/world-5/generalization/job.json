@@ -1,0 +1,70 @@
+{
+    "schema_version": 1,
+    "id": "bae1360b-b935-4d3c-af47-72f065652e3f",
+    "started_at": "2027-01-01T14:58:01.181255",
+    "updated_at": "2027-01-01T15:15:35.788776",
+    "finished_at": "2027-01-01T15:15:35.788776",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "turtlebench-frozen-iterations__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "v27": 0.859375,
+                        "v28": 0.84375,
+                        "v29": 0.890625,
+                        "v30": 0.4296875,
+                        "v32": 0.859375,
+                        "v33": 0.8671875
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "v27": {
+                        "0.859375": [
+                            "generalization__jhVboFk"
+                        ]
+                    },
+                    "v28": {
+                        "0.84375": [
+                            "generalization__jhVboFk"
+                        ]
+                    },
+                    "v29": {
+                        "0.890625": [
+                            "generalization__jhVboFk"
+                        ]
+                    },
+                    "v30": {
+                        "0.4296875": [
+                            "generalization__jhVboFk"
+                        ]
+                    },
+                    "v32": {
+                        "0.859375": [
+                            "generalization__jhVboFk"
+                        ]
+                    },
+                    "v33": {
+                        "0.8671875": [
+                            "generalization__jhVboFk"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

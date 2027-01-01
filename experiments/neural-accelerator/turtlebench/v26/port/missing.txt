@@ -1,0 +1,1 @@
+Check whether twice the count of gold blocks in the near row yesterday was greater than five. If true, mine the ore directly ahead. If false, dig the ore above. Leave all other blocks intact.

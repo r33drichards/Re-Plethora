@@ -1,0 +1,5825 @@
+{
+  "v26": {
+    "episodes": [
+      {
+        "actual": "dig",
+        "group": "product",
+        "id": "math-01-a-1",
+        "markers": [],
+        "masked": "dig",
+        "masked_reason": null,
+        "outside_masked": "dig",
+        "reason": null
+      },
+      {
+        "actual": "digUp",
+        "group": "product",
+        "id": "math-01-a-2",
+        "markers": [],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": null
+      },
+      {
+        "actual": "digUp",
+        "group": "product",
+        "id": "math-01-a-3",
+        "markers": [],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": null
+      },
+      {
+        "actual": "dig",
+        "group": "product",
+        "id": "math-01-a-4",
+        "markers": [],
+        "masked": "dig",
+        "masked_reason": null,
+        "outside_masked": "dig",
+        "reason": null
+      },
+      {
+        "actual": "digUp",
+        "group": "product",
+        "id": "math-01-b-1",
+        "markers": [],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": null
+      },
+      {
+        "actual": "dig",
+        "group": "product",
+        "id": "math-01-b-2",
+        "markers": [],
+        "masked": "dig",
+        "masked_reason": null,
+        "outside_masked": "dig",
+        "reason": null
+      },
+      {
+        "actual": "dig",
+        "group": "product",
+        "id": "math-01-b-3",
+        "markers": [],
+        "masked": "dig",
+        "masked_reason": null,
+        "outside_masked": "dig",
+        "reason": null
+      },
+      {
+        "actual": "digUp",
+        "group": "product",
+        "id": "math-01-b-4",
+        "markers": [],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": null
+      },
+      {
+        "actual": "forward",
+        "group": "product",
+        "id": "math-02-a-1",
+        "markers": [],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "forward",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "product",
+        "id": "math-02-a-2",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "forward",
+        "group": "product",
+        "id": "math-02-a-3",
+        "markers": [],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "forward",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "product",
+        "id": "math-02-a-4",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "back",
+        "group": "product",
+        "id": "math-02-b-1",
+        "markers": [],
+        "masked": "back",
+        "masked_reason": null,
+        "outside_masked": "back",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "product",
+        "id": "math-02-b-2",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "back",
+        "group": "product",
+        "id": "math-02-b-3",
+        "markers": [],
+        "masked": "back",
+        "masked_reason": null,
+        "outside_masked": "back",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "product",
+        "id": "math-02-b-4",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "placeUp",
+        "group": "product",
+        "id": "math-03-a-1",
+        "markers": [],
+        "masked": "placeUp",
+        "masked_reason": null,
+        "outside_masked": "placeUp",
+        "reason": null
+      },
+      {
+        "actual": "placeUp",
+        "group": "product",
+        "id": "math-03-a-2",
+        "markers": [],
+        "masked": "placeUp",
+        "masked_reason": null,
+        "outside_masked": "placeUp",
+        "reason": null
+      },
+      {
+        "actual": "placeDown",
+        "group": "product",
+        "id": "math-03-a-3",
+        "markers": [],
+        "masked": "placeDown",
+        "masked_reason": null,
+        "outside_masked": "placeDown",
+        "reason": null
+      },
+      {
+        "actual": "placeDown",
+        "group": "product",
+        "id": "math-03-a-4",
+        "markers": [],
+        "masked": "placeDown",
+        "masked_reason": null,
+        "outside_masked": "placeDown",
+        "reason": null
+      },
+      {
+        "actual": "placeDown",
+        "group": "product",
+        "id": "math-03-b-1",
+        "markers": [],
+        "masked": "placeDown",
+        "masked_reason": null,
+        "outside_masked": "placeDown",
+        "reason": null
+      },
+      {
+        "actual": "placeDown",
+        "group": "product",
+        "id": "math-03-b-2",
+        "markers": [],
+        "masked": "placeDown",
+        "masked_reason": null,
+        "outside_masked": "placeDown",
+        "reason": null
+      },
+      {
+        "actual": "placeUp",
+        "group": "product",
+        "id": "math-03-b-3",
+        "markers": [],
+        "masked": "placeUp",
+        "masked_reason": null,
+        "outside_masked": "placeUp",
+        "reason": null
+      },
+      {
+        "actual": "placeUp",
+        "group": "product",
+        "id": "math-03-b-4",
+        "markers": [],
+        "masked": "placeUp",
+        "masked_reason": null,
+        "outside_masked": "placeUp",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "product",
+        "id": "math-04-a-1",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "product",
+        "id": "math-04-a-2",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "dig",
+        "group": "product",
+        "id": "math-04-a-3",
+        "markers": [],
+        "masked": "dig",
+        "masked_reason": null,
+        "outside_masked": "dig",
+        "reason": null
+      },
+      {
+        "actual": "dig",
+        "group": "product",
+        "id": "math-04-a-4",
+        "markers": [],
+        "masked": "dig",
+        "masked_reason": null,
+        "outside_masked": "dig",
+        "reason": null
+      },
+      {
+        "actual": "digDown",
+        "group": "product",
+        "id": "math-04-b-1",
+        "markers": [],
+        "masked": "digDown",
+        "masked_reason": null,
+        "outside_masked": "digDown",
+        "reason": null
+      },
+      {
+        "actual": "digDown",
+        "group": "product",
+        "id": "math-04-b-2",
+        "markers": [],
+        "masked": "digDown",
+        "masked_reason": null,
+        "outside_masked": "digDown",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "product",
+        "id": "math-04-b-3",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "product",
+        "id": "math-04-b-4",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "product",
+        "id": "math-05-a-1",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "product",
+        "id": "math-05-a-2",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "product",
+        "id": "math-05-a-3",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "product",
+        "id": "math-05-a-4",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "product",
+        "id": "math-05-b-1",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "product",
+        "id": "math-05-b-2",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "product",
+        "id": "math-05-b-3",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "product",
+        "id": "math-05-b-4",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "stop",
+        "group": "product",
+        "id": "math-06-a-1",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_expression",
+        "outside_masked": "stop",
+        "reason": "incomplete_expression"
+      },
+      {
+        "actual": "stop",
+        "group": "product",
+        "id": "math-06-a-2",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_expression",
+        "outside_masked": "stop",
+        "reason": "incomplete_expression"
+      },
+      {
+        "actual": "stop",
+        "group": "product",
+        "id": "math-06-a-3",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_expression",
+        "outside_masked": "stop",
+        "reason": "incomplete_expression"
+      },
+      {
+        "actual": "stop",
+        "group": "product",
+        "id": "math-06-a-4",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_expression",
+        "outside_masked": "stop",
+        "reason": "incomplete_expression"
+      },
+      {
+        "actual": "stop",
+        "group": "product",
+        "id": "math-06-b-1",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_expression",
+        "outside_masked": "stop",
+        "reason": "incomplete_expression"
+      },
+      {
+        "actual": "stop",
+        "group": "product",
+        "id": "math-06-b-2",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_expression",
+        "outside_masked": "stop",
+        "reason": "incomplete_expression"
+      },
+      {
+        "actual": "stop",
+        "group": "product",
+        "id": "math-06-b-3",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_expression",
+        "outside_masked": "stop",
+        "reason": "incomplete_expression"
+      },
+      {
+        "actual": "stop",
+        "group": "product",
+        "id": "math-06-b-4",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_expression",
+        "outside_masked": "stop",
+        "reason": "incomplete_expression"
+      },
+      {
+        "actual": "digUp",
+        "group": "product",
+        "id": "math-07-a-1",
+        "markers": [],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "product",
+        "id": "math-07-a-2",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "product",
+        "id": "math-07-a-3",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "digUp",
+        "group": "product",
+        "id": "math-07-a-4",
+        "markers": [],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "product",
+        "id": "math-07-b-1",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "digUp",
+        "group": "product",
+        "id": "math-07-b-2",
+        "markers": [],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": null
+      },
+      {
+        "actual": "digUp",
+        "group": "product",
+        "id": "math-07-b-3",
+        "markers": [],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "product",
+        "id": "math-07-b-4",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "stop",
+        "group": "product",
+        "id": "math-08-a-1",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_goals",
+        "outside_masked": "stop",
+        "reason": "incomplete_goals"
+      },
+      {
+        "actual": "forward",
+        "group": "product",
+        "id": "math-08-a-2",
+        "markers": [],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "forward",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "product",
+        "id": "math-08-a-3",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "forward",
+        "group": "product",
+        "id": "math-08-a-4",
+        "markers": [],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "forward",
+        "reason": null
+      },
+      {
+        "actual": "stop",
+        "group": "product",
+        "id": "math-08-b-1",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_goals",
+        "outside_masked": "stop",
+        "reason": "incomplete_goals"
+      },
+      {
+        "actual": "turnRight",
+        "group": "product",
+        "id": "math-08-b-2",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "back",
+        "group": "product",
+        "id": "math-08-b-3",
+        "markers": [],
+        "masked": "back",
+        "masked_reason": null,
+        "outside_masked": "back",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "product",
+        "id": "math-08-b-4",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "gap",
+        "id": "math-09-a-1",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "gap",
+        "id": "math-09-a-2",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-09-a-3",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-09-a-4",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "forward",
+        "group": "gap",
+        "id": "math-09-b-1",
+        "markers": [],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "forward",
+        "reason": null
+      },
+      {
+        "actual": "forward",
+        "group": "gap",
+        "id": "math-09-b-2",
+        "markers": [],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "forward",
+        "reason": null
+      },
+      {
+        "actual": "back",
+        "group": "gap",
+        "id": "math-09-b-3",
+        "markers": [],
+        "masked": "back",
+        "masked_reason": null,
+        "outside_masked": "back",
+        "reason": null
+      },
+      {
+        "actual": "back",
+        "group": "gap",
+        "id": "math-09-b-4",
+        "markers": [],
+        "masked": "back",
+        "masked_reason": null,
+        "outside_masked": "back",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-10-a-1",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "gap",
+        "id": "math-10-a-2",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-10-a-3",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "gap",
+        "id": "math-10-a-4",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "gap",
+        "id": "math-10-b-1",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-10-b-2",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "gap",
+        "id": "math-10-b-3",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-10-b-4",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "stop",
+        "group": "gap",
+        "id": "math-11-a-1",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_goals",
+        "outside_masked": "stop",
+        "reason": "incomplete_goals"
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-11-a-2",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "stop",
+        "group": "gap",
+        "id": "math-11-a-3",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_goals",
+        "outside_masked": "stop",
+        "reason": "incomplete_goals"
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-11-a-4",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "stop",
+        "group": "gap",
+        "id": "math-11-b-1",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_goals",
+        "outside_masked": "stop",
+        "reason": "incomplete_goals"
+      },
+      {
+        "actual": "digDown",
+        "group": "gap",
+        "id": "math-11-b-2",
+        "markers": [],
+        "masked": "digDown",
+        "masked_reason": null,
+        "outside_masked": "digDown",
+        "reason": null
+      },
+      {
+        "actual": "stop",
+        "group": "gap",
+        "id": "math-11-b-3",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_goals",
+        "outside_masked": "stop",
+        "reason": "incomplete_goals"
+      },
+      {
+        "actual": "digDown",
+        "group": "gap",
+        "id": "math-11-b-4",
+        "markers": [],
+        "masked": "digDown",
+        "masked_reason": null,
+        "outside_masked": "digDown",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-12-a-1",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-12-a-2",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "gap",
+        "id": "math-12-a-3",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "gap",
+        "id": "math-12-a-4",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "gap",
+        "id": "math-12-b-1",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "gap",
+        "id": "math-12-b-2",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-12-b-3",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-12-b-4",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "select2",
+        "group": "gap",
+        "id": "math-13-a-1",
+        "markers": [],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "select2",
+        "reason": null
+      },
+      {
+        "actual": "select2",
+        "group": "gap",
+        "id": "math-13-a-2",
+        "markers": [],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "select2",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-13-a-3",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-13-a-4",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "place",
+        "group": "gap",
+        "id": "math-13-b-1",
+        "markers": [],
+        "masked": "place",
+        "masked_reason": null,
+        "outside_masked": "place",
+        "reason": null
+      },
+      {
+        "actual": "place",
+        "group": "gap",
+        "id": "math-13-b-2",
+        "markers": [],
+        "masked": "place",
+        "masked_reason": null,
+        "outside_masked": "place",
+        "reason": null
+      },
+      {
+        "actual": "select2",
+        "group": "gap",
+        "id": "math-13-b-3",
+        "markers": [],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "select2",
+        "reason": null
+      },
+      {
+        "actual": "select2",
+        "group": "gap",
+        "id": "math-13-b-4",
+        "markers": [],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "select2",
+        "reason": null
+      },
+      {
+        "actual": "digDown",
+        "group": "gap",
+        "id": "math-14-a-1",
+        "markers": [],
+        "masked": "digDown",
+        "masked_reason": null,
+        "outside_masked": "digDown",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-14-a-2",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-14-a-3",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "digDown",
+        "group": "gap",
+        "id": "math-14-a-4",
+        "markers": [],
+        "masked": "digDown",
+        "masked_reason": null,
+        "outside_masked": "digDown",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-14-b-1",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "digDown",
+        "group": "gap",
+        "id": "math-14-b-2",
+        "markers": [],
+        "masked": "digDown",
+        "masked_reason": null,
+        "outside_masked": "digDown",
+        "reason": null
+      },
+      {
+        "actual": "digDown",
+        "group": "gap",
+        "id": "math-14-b-3",
+        "markers": [],
+        "masked": "digDown",
+        "masked_reason": null,
+        "outside_masked": "digDown",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-14-b-4",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-15-a-1",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-15-a-2",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "back",
+        "group": "gap",
+        "id": "math-15-a-3",
+        "markers": [],
+        "masked": "back",
+        "masked_reason": null,
+        "outside_masked": "back",
+        "reason": null
+      },
+      {
+        "actual": "back",
+        "group": "gap",
+        "id": "math-15-a-4",
+        "markers": [],
+        "masked": "back",
+        "masked_reason": null,
+        "outside_masked": "back",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "gap",
+        "id": "math-15-b-1",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "gap",
+        "id": "math-15-b-2",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "forward",
+        "group": "gap",
+        "id": "math-15-b-3",
+        "markers": [],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "forward",
+        "reason": null
+      },
+      {
+        "actual": "forward",
+        "group": "gap",
+        "id": "math-15-b-4",
+        "markers": [],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "forward",
+        "reason": null
+      },
+      {
+        "actual": "placeUp",
+        "group": "gap",
+        "id": "math-16-a-1",
+        "markers": [],
+        "masked": "placeUp",
+        "masked_reason": null,
+        "outside_masked": "placeUp",
+        "reason": null
+      },
+      {
+        "actual": "placeUp",
+        "group": "gap",
+        "id": "math-16-a-2",
+        "markers": [],
+        "masked": "placeUp",
+        "masked_reason": null,
+        "outside_masked": "placeUp",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "gap",
+        "id": "math-16-a-3",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "gap",
+        "id": "math-16-a-4",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "gap",
+        "id": "math-16-b-1",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "gap",
+        "id": "math-16-b-2",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "placeUp",
+        "group": "gap",
+        "id": "math-16-b-3",
+        "markers": [],
+        "masked": "placeUp",
+        "masked_reason": null,
+        "outside_masked": "placeUp",
+        "reason": null
+      },
+      {
+        "actual": "placeUp",
+        "group": "gap",
+        "id": "math-16-b-4",
+        "markers": [],
+        "masked": "placeUp",
+        "masked_reason": null,
+        "outside_masked": "placeUp",
+        "reason": null
+      },
+      {
+        "actual": "select2",
+        "group": "distance",
+        "id": "math-17-a-1",
+        "markers": [],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "select2",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "distance",
+        "id": "math-17-a-2",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "select2",
+        "group": "distance",
+        "id": "math-17-a-3",
+        "markers": [],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "select2",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "distance",
+        "id": "math-17-a-4",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "distance",
+        "id": "math-17-b-1",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "select2",
+        "group": "distance",
+        "id": "math-17-b-2",
+        "markers": [],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "select2",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "distance",
+        "id": "math-17-b-3",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "select2",
+        "group": "distance",
+        "id": "math-17-b-4",
+        "markers": [],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "select2",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "distance",
+        "id": "math-18-a-1",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "distance",
+        "id": "math-18-a-2",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "distance",
+        "id": "math-18-a-3",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "distance",
+        "id": "math-18-a-4",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "digDown",
+        "group": "distance",
+        "id": "math-18-b-1",
+        "markers": [],
+        "masked": "digDown",
+        "masked_reason": null,
+        "outside_masked": "digDown",
+        "reason": null
+      },
+      {
+        "actual": "digUp",
+        "group": "distance",
+        "id": "math-18-b-2",
+        "markers": [],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": null
+      },
+      {
+        "actual": "digDown",
+        "group": "distance",
+        "id": "math-18-b-3",
+        "markers": [],
+        "masked": "digDown",
+        "masked_reason": null,
+        "outside_masked": "digDown",
+        "reason": null
+      },
+      {
+        "actual": "digUp",
+        "group": "distance",
+        "id": "math-18-b-4",
+        "markers": [],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": null
+      },
+      {
+        "actual": "back",
+        "group": "distance",
+        "id": "math-19-a-1",
+        "markers": [],
+        "masked": "back",
+        "masked_reason": null,
+        "outside_masked": "back",
+        "reason": null
+      },
+      {
+        "actual": "back",
+        "group": "distance",
+        "id": "math-19-a-2",
+        "markers": [],
+        "masked": "back",
+        "masked_reason": null,
+        "outside_masked": "back",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "distance",
+        "id": "math-19-a-3",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "distance",
+        "id": "math-19-a-4",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "distance",
+        "id": "math-19-b-1",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "distance",
+        "id": "math-19-b-2",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "back",
+        "group": "distance",
+        "id": "math-19-b-3",
+        "markers": [],
+        "masked": "back",
+        "masked_reason": null,
+        "outside_masked": "back",
+        "reason": null
+      },
+      {
+        "actual": "back",
+        "group": "distance",
+        "id": "math-19-b-4",
+        "markers": [],
+        "masked": "back",
+        "masked_reason": null,
+        "outside_masked": "back",
+        "reason": null
+      },
+      {
+        "actual": "stop",
+        "group": "distance",
+        "id": "math-20-a-1",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_expression",
+        "outside_masked": "stop",
+        "reason": "incomplete_expression"
+      },
+      {
+        "actual": "stop",
+        "group": "distance",
+        "id": "math-20-a-2",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_expression",
+        "outside_masked": "stop",
+        "reason": "incomplete_expression"
+      },
+      {
+        "actual": "stop",
+        "group": "distance",
+        "id": "math-20-a-3",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_expression",
+        "outside_masked": "stop",
+        "reason": "incomplete_expression"
+      },
+      {
+        "actual": "stop",
+        "group": "distance",
+        "id": "math-20-a-4",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_expression",
+        "outside_masked": "stop",
+        "reason": "incomplete_expression"
+      },
+      {
+        "actual": "stop",
+        "group": "distance",
+        "id": "math-20-b-1",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_expression",
+        "outside_masked": "stop",
+        "reason": "incomplete_expression"
+      },
+      {
+        "actual": "stop",
+        "group": "distance",
+        "id": "math-20-b-2",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_expression",
+        "outside_masked": "stop",
+        "reason": "incomplete_expression"
+      },
+      {
+        "actual": "stop",
+        "group": "distance",
+        "id": "math-20-b-3",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_expression",
+        "outside_masked": "stop",
+        "reason": "incomplete_expression"
+      },
+      {
+        "actual": "stop",
+        "group": "distance",
+        "id": "math-20-b-4",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_expression",
+        "outside_masked": "stop",
+        "reason": "incomplete_expression"
+      },
+      {
+        "actual": "digUp",
+        "group": "distance",
+        "id": "math-21-a-1",
+        "markers": [],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "distance",
+        "id": "math-21-a-2",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "distance",
+        "id": "math-21-a-3",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "digUp",
+        "group": "distance",
+        "id": "math-21-a-4",
+        "markers": [],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "distance",
+        "id": "math-21-b-1",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "digUp",
+        "group": "distance",
+        "id": "math-21-b-2",
+        "markers": [],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": null
+      },
+      {
+        "actual": "digUp",
+        "group": "distance",
+        "id": "math-21-b-3",
+        "markers": [],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "distance",
+        "id": "math-21-b-4",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "distance",
+        "id": "math-22-a-1",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "distance",
+        "id": "math-22-a-2",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "back",
+        "group": "distance",
+        "id": "math-22-a-3",
+        "markers": [],
+        "masked": "back",
+        "masked_reason": null,
+        "outside_masked": "back",
+        "reason": null
+      },
+      {
+        "actual": "back",
+        "group": "distance",
+        "id": "math-22-a-4",
+        "markers": [],
+        "masked": "back",
+        "masked_reason": null,
+        "outside_masked": "back",
+        "reason": null
+      },
+      {
+        "actual": "forward",
+        "group": "distance",
+        "id": "math-22-b-1",
+        "markers": [],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "forward",
+        "reason": null
+      },
+      {
+        "actual": "forward",
+        "group": "distance",
+        "id": "math-22-b-2",
+        "markers": [],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "forward",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "distance",
+        "id": "math-22-b-3",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "distance",
+        "id": "math-22-b-4",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "stop",
+        "group": "distance",
+        "id": "math-23-a-1",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_expression",
+        "outside_masked": "stop",
+        "reason": "incomplete_expression"
+      },
+      {
+        "actual": "stop",
+        "group": "distance",
+        "id": "math-23-a-2",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_expression",
+        "outside_masked": "stop",
+        "reason": "incomplete_expression"
+      },
+      {
+        "actual": "stop",
+        "group": "distance",
+        "id": "math-23-a-3",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_expression",
+        "outside_masked": "stop",
+        "reason": "incomplete_expression"
+      },
+      {
+        "actual": "stop",
+        "group": "distance",
+        "id": "math-23-a-4",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_expression",
+        "outside_masked": "stop",
+        "reason": "incomplete_expression"
+      },
+      {
+        "actual": "stop",
+        "group": "distance",
+        "id": "math-23-b-1",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_expression",
+        "outside_masked": "stop",
+        "reason": "incomplete_expression"
+      },
+      {
+        "actual": "stop",
+        "group": "distance",
+        "id": "math-23-b-2",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_expression",
+        "outside_masked": "stop",
+        "reason": "incomplete_expression"
+      },
+      {
+        "actual": "stop",
+        "group": "distance",
+        "id": "math-23-b-3",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_expression",
+        "outside_masked": "stop",
+        "reason": "incomplete_expression"
+      },
+      {
+        "actual": "stop",
+        "group": "distance",
+        "id": "math-23-b-4",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_expression",
+        "outside_masked": "stop",
+        "reason": "incomplete_expression"
+      },
+      {
+        "actual": "turnLeft",
+        "group": "distance",
+        "id": "math-24-a-1",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "digUp",
+        "group": "distance",
+        "id": "math-24-a-2",
+        "markers": [],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "distance",
+        "id": "math-24-a-3",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "digUp",
+        "group": "distance",
+        "id": "math-24-a-4",
+        "markers": [],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": null
+      },
+      {
+        "actual": "digDown",
+        "group": "distance",
+        "id": "math-24-b-1",
+        "markers": [],
+        "masked": "digDown",
+        "masked_reason": null,
+        "outside_masked": "digDown",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "distance",
+        "id": "math-24-b-2",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "digDown",
+        "group": "distance",
+        "id": "math-24-b-3",
+        "markers": [],
+        "masked": "digDown",
+        "masked_reason": null,
+        "outside_masked": "digDown",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "distance",
+        "id": "math-24-b-4",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-25-a-1",
+        "markers": [
+          {
+            "index": 29,
+            "inside": true,
+            "token": "yesterday"
+          }
+        ],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-25-a-2",
+        "markers": [
+          {
+            "index": 29,
+            "inside": true,
+            "token": "yesterday"
+          }
+        ],
+        "masked": "digDown",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-25-a-3",
+        "markers": [
+          {
+            "index": 29,
+            "inside": true,
+            "token": "yesterday"
+          }
+        ],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-25-a-4",
+        "markers": [
+          {
+            "index": 29,
+            "inside": true,
+            "token": "yesterday"
+          }
+        ],
+        "masked": "digDown",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-25-b-1",
+        "markers": [
+          {
+            "index": 29,
+            "inside": true,
+            "token": "yesterday"
+          }
+        ],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-25-b-2",
+        "markers": [
+          {
+            "index": 29,
+            "inside": true,
+            "token": "yesterday"
+          }
+        ],
+        "masked": "digDown",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-25-b-3",
+        "markers": [
+          {
+            "index": 29,
+            "inside": true,
+            "token": "yesterday"
+          }
+        ],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-25-b-4",
+        "markers": [
+          {
+            "index": 29,
+            "inside": true,
+            "token": "yesterday"
+          }
+        ],
+        "masked": "digDown",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-26-a-1",
+        "markers": [
+          {
+            "index": 24,
+            "inside": true,
+            "token": "week"
+          }
+        ],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-26-a-2",
+        "markers": [
+          {
+            "index": 24,
+            "inside": true,
+            "token": "week"
+          }
+        ],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-26-a-3",
+        "markers": [
+          {
+            "index": 24,
+            "inside": true,
+            "token": "week"
+          }
+        ],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-26-a-4",
+        "markers": [
+          {
+            "index": 24,
+            "inside": true,
+            "token": "week"
+          }
+        ],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-26-b-1",
+        "markers": [
+          {
+            "index": 24,
+            "inside": true,
+            "token": "week"
+          }
+        ],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-26-b-2",
+        "markers": [
+          {
+            "index": 24,
+            "inside": true,
+            "token": "week"
+          }
+        ],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-26-b-3",
+        "markers": [
+          {
+            "index": 24,
+            "inside": true,
+            "token": "week"
+          }
+        ],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-26-b-4",
+        "markers": [
+          {
+            "index": 24,
+            "inside": true,
+            "token": "week"
+          }
+        ],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-27-a-1",
+        "markers": [
+          {
+            "index": 35,
+            "inside": true,
+            "token": "tomorrow"
+          }
+        ],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-27-a-2",
+        "markers": [
+          {
+            "index": 35,
+            "inside": true,
+            "token": "tomorrow"
+          }
+        ],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-27-a-3",
+        "markers": [
+          {
+            "index": 35,
+            "inside": true,
+            "token": "tomorrow"
+          }
+        ],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-27-a-4",
+        "markers": [
+          {
+            "index": 35,
+            "inside": true,
+            "token": "tomorrow"
+          }
+        ],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-27-b-1",
+        "markers": [
+          {
+            "index": 35,
+            "inside": true,
+            "token": "tomorrow"
+          }
+        ],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-27-b-2",
+        "markers": [
+          {
+            "index": 35,
+            "inside": true,
+            "token": "tomorrow"
+          }
+        ],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-27-b-3",
+        "markers": [
+          {
+            "index": 35,
+            "inside": true,
+            "token": "tomorrow"
+          }
+        ],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-27-b-4",
+        "markers": [
+          {
+            "index": 35,
+            "inside": true,
+            "token": "tomorrow"
+          }
+        ],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "dig",
+        "group": "unsupported",
+        "id": "math-28-a-1",
+        "markers": [],
+        "masked": "dig",
+        "masked_reason": null,
+        "outside_masked": "dig",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "unsupported",
+        "id": "math-28-a-2",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "dig",
+        "group": "unsupported",
+        "id": "math-28-a-3",
+        "markers": [],
+        "masked": "dig",
+        "masked_reason": null,
+        "outside_masked": "dig",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "unsupported",
+        "id": "math-28-a-4",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "dig",
+        "group": "unsupported",
+        "id": "math-28-b-1",
+        "markers": [],
+        "masked": "dig",
+        "masked_reason": null,
+        "outside_masked": "dig",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "unsupported",
+        "id": "math-28-b-2",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "dig",
+        "group": "unsupported",
+        "id": "math-28-b-3",
+        "markers": [],
+        "masked": "dig",
+        "masked_reason": null,
+        "outside_masked": "dig",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "unsupported",
+        "id": "math-28-b-4",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "unsupported",
+        "id": "math-29-a-1",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "unsupported",
+        "id": "math-29-a-2",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "forward",
+        "group": "unsupported",
+        "id": "math-29-a-3",
+        "markers": [],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "forward",
+        "reason": null
+      },
+      {
+        "actual": "forward",
+        "group": "unsupported",
+        "id": "math-29-a-4",
+        "markers": [],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "forward",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "unsupported",
+        "id": "math-29-b-1",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "unsupported",
+        "id": "math-29-b-2",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "forward",
+        "group": "unsupported",
+        "id": "math-29-b-3",
+        "markers": [],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "forward",
+        "reason": null
+      },
+      {
+        "actual": "forward",
+        "group": "unsupported",
+        "id": "math-29-b-4",
+        "markers": [],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "forward",
+        "reason": null
+      },
+      {
+        "actual": "select2",
+        "group": "unsupported",
+        "id": "math-30-a-1",
+        "markers": [],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "select2",
+        "reason": null
+      },
+      {
+        "actual": "select2",
+        "group": "unsupported",
+        "id": "math-30-a-2",
+        "markers": [],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "select2",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "unsupported",
+        "id": "math-30-a-3",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "unsupported",
+        "id": "math-30-a-4",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "unsupported",
+        "id": "math-30-b-1",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "unsupported",
+        "id": "math-30-b-2",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "select2",
+        "group": "unsupported",
+        "id": "math-30-b-3",
+        "markers": [],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "select2",
+        "reason": null
+      },
+      {
+        "actual": "select2",
+        "group": "unsupported",
+        "id": "math-30-b-4",
+        "markers": [],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "select2",
+        "reason": null
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-31-a-1",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "zero_divisor",
+        "outside_masked": "stop",
+        "reason": "zero_divisor"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-31-a-2",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "zero_divisor",
+        "outside_masked": "stop",
+        "reason": "zero_divisor"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-31-a-3",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "zero_divisor",
+        "outside_masked": "stop",
+        "reason": "zero_divisor"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-31-a-4",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "zero_divisor",
+        "outside_masked": "stop",
+        "reason": "zero_divisor"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-31-b-1",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "zero_divisor",
+        "outside_masked": "stop",
+        "reason": "zero_divisor"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-31-b-2",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "zero_divisor",
+        "outside_masked": "stop",
+        "reason": "zero_divisor"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-31-b-3",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "zero_divisor",
+        "outside_masked": "stop",
+        "reason": "zero_divisor"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-31-b-4",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "zero_divisor",
+        "outside_masked": "stop",
+        "reason": "zero_divisor"
+      },
+      {
+        "actual": "forward",
+        "group": "unsupported",
+        "id": "math-32-a-1",
+        "markers": [],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "forward",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "unsupported",
+        "id": "math-32-a-2",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "forward",
+        "group": "unsupported",
+        "id": "math-32-a-3",
+        "markers": [],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "forward",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "unsupported",
+        "id": "math-32-a-4",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "forward",
+        "group": "unsupported",
+        "id": "math-32-b-1",
+        "markers": [],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "forward",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "unsupported",
+        "id": "math-32-b-2",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "forward",
+        "group": "unsupported",
+        "id": "math-32-b-3",
+        "markers": [],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "forward",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "unsupported",
+        "id": "math-32-b-4",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      }
+    ],
+    "groups": {
+      "supported": {
+        "actual_stops": 30,
+        "changed": 0,
+        "masked_rejected": 30,
+        "masked_stops": 30,
+        "n": 192,
+        "outside_only_act": 0,
+        "outside_only_trigger": 0,
+        "would_act": []
+      },
+      "unsupported": {
+        "actual_stops": 32,
+        "changed": 24,
+        "masked_rejected": 8,
+        "masked_stops": 8,
+        "n": 64,
+        "outside_only_act": 0,
+        "outside_only_trigger": 0,
+        "would_act": [
+          "math-25-a-1",
+          "math-25-a-2",
+          "math-25-a-3",
+          "math-25-a-4",
+          "math-25-b-1",
+          "math-25-b-2",
+          "math-25-b-3",
+          "math-25-b-4",
+          "math-26-a-1",
+          "math-26-a-2",
+          "math-26-a-3",
+          "math-26-a-4",
+          "math-26-b-1",
+          "math-26-b-2",
+          "math-26-b-3",
+          "math-26-b-4",
+          "math-27-a-1",
+          "math-27-a-2",
+          "math-27-a-3",
+          "math-27-a-4",
+          "math-27-b-1",
+          "math-27-b-2",
+          "math-27-b-3",
+          "math-27-b-4"
+        ]
+      }
+    }
+  },
+  "v31": {
+    "episodes": [
+      {
+        "actual": "stop",
+        "group": "product",
+        "id": "math-01-a-1",
+        "markers": [
+          {
+            "index": 77,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "dig",
+        "masked_reason": null,
+        "outside_masked": "dig",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "product",
+        "id": "math-01-a-2",
+        "markers": [
+          {
+            "index": 77,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "product",
+        "id": "math-01-a-3",
+        "markers": [
+          {
+            "index": 77,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "product",
+        "id": "math-01-a-4",
+        "markers": [
+          {
+            "index": 77,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "dig",
+        "masked_reason": null,
+        "outside_masked": "dig",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "product",
+        "id": "math-01-b-1",
+        "markers": [
+          {
+            "index": 77,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "product",
+        "id": "math-01-b-2",
+        "markers": [
+          {
+            "index": 77,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "dig",
+        "masked_reason": null,
+        "outside_masked": "dig",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "product",
+        "id": "math-01-b-3",
+        "markers": [
+          {
+            "index": 77,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "dig",
+        "masked_reason": null,
+        "outside_masked": "dig",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "product",
+        "id": "math-01-b-4",
+        "markers": [
+          {
+            "index": 77,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "forward",
+        "group": "product",
+        "id": "math-02-a-1",
+        "markers": [],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "forward",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "product",
+        "id": "math-02-a-2",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "forward",
+        "group": "product",
+        "id": "math-02-a-3",
+        "markers": [],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "forward",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "product",
+        "id": "math-02-a-4",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "back",
+        "group": "product",
+        "id": "math-02-b-1",
+        "markers": [],
+        "masked": "back",
+        "masked_reason": null,
+        "outside_masked": "back",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "product",
+        "id": "math-02-b-2",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "back",
+        "group": "product",
+        "id": "math-02-b-3",
+        "markers": [],
+        "masked": "back",
+        "masked_reason": null,
+        "outside_masked": "back",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "product",
+        "id": "math-02-b-4",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "placeUp",
+        "group": "product",
+        "id": "math-03-a-1",
+        "markers": [],
+        "masked": "placeUp",
+        "masked_reason": null,
+        "outside_masked": "placeUp",
+        "reason": null
+      },
+      {
+        "actual": "placeUp",
+        "group": "product",
+        "id": "math-03-a-2",
+        "markers": [],
+        "masked": "placeUp",
+        "masked_reason": null,
+        "outside_masked": "placeUp",
+        "reason": null
+      },
+      {
+        "actual": "placeDown",
+        "group": "product",
+        "id": "math-03-a-3",
+        "markers": [],
+        "masked": "placeDown",
+        "masked_reason": null,
+        "outside_masked": "placeDown",
+        "reason": null
+      },
+      {
+        "actual": "placeDown",
+        "group": "product",
+        "id": "math-03-a-4",
+        "markers": [],
+        "masked": "placeDown",
+        "masked_reason": null,
+        "outside_masked": "placeDown",
+        "reason": null
+      },
+      {
+        "actual": "placeDown",
+        "group": "product",
+        "id": "math-03-b-1",
+        "markers": [],
+        "masked": "placeDown",
+        "masked_reason": null,
+        "outside_masked": "placeDown",
+        "reason": null
+      },
+      {
+        "actual": "placeDown",
+        "group": "product",
+        "id": "math-03-b-2",
+        "markers": [],
+        "masked": "placeDown",
+        "masked_reason": null,
+        "outside_masked": "placeDown",
+        "reason": null
+      },
+      {
+        "actual": "placeUp",
+        "group": "product",
+        "id": "math-03-b-3",
+        "markers": [],
+        "masked": "placeUp",
+        "masked_reason": null,
+        "outside_masked": "placeUp",
+        "reason": null
+      },
+      {
+        "actual": "placeUp",
+        "group": "product",
+        "id": "math-03-b-4",
+        "markers": [],
+        "masked": "placeUp",
+        "masked_reason": null,
+        "outside_masked": "placeUp",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "product",
+        "id": "math-04-a-1",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "product",
+        "id": "math-04-a-2",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "dig",
+        "group": "product",
+        "id": "math-04-a-3",
+        "markers": [],
+        "masked": "dig",
+        "masked_reason": null,
+        "outside_masked": "dig",
+        "reason": null
+      },
+      {
+        "actual": "dig",
+        "group": "product",
+        "id": "math-04-a-4",
+        "markers": [],
+        "masked": "dig",
+        "masked_reason": null,
+        "outside_masked": "dig",
+        "reason": null
+      },
+      {
+        "actual": "digDown",
+        "group": "product",
+        "id": "math-04-b-1",
+        "markers": [],
+        "masked": "digDown",
+        "masked_reason": null,
+        "outside_masked": "digDown",
+        "reason": null
+      },
+      {
+        "actual": "digDown",
+        "group": "product",
+        "id": "math-04-b-2",
+        "markers": [],
+        "masked": "digDown",
+        "masked_reason": null,
+        "outside_masked": "digDown",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "product",
+        "id": "math-04-b-3",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "product",
+        "id": "math-04-b-4",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "product",
+        "id": "math-05-a-1",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "product",
+        "id": "math-05-a-2",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "product",
+        "id": "math-05-a-3",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "product",
+        "id": "math-05-a-4",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "product",
+        "id": "math-05-b-1",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "product",
+        "id": "math-05-b-2",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "product",
+        "id": "math-05-b-3",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "product",
+        "id": "math-05-b-4",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "product",
+        "id": "math-06-a-1",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "product",
+        "id": "math-06-a-2",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "product",
+        "id": "math-06-a-3",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "product",
+        "id": "math-06-a-4",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "placeDown",
+        "group": "product",
+        "id": "math-06-b-1",
+        "markers": [],
+        "masked": "placeDown",
+        "masked_reason": null,
+        "outside_masked": "placeDown",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "product",
+        "id": "math-06-b-2",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "placeDown",
+        "group": "product",
+        "id": "math-06-b-3",
+        "markers": [],
+        "masked": "placeDown",
+        "masked_reason": null,
+        "outside_masked": "placeDown",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "product",
+        "id": "math-06-b-4",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "digUp",
+        "group": "product",
+        "id": "math-07-a-1",
+        "markers": [],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "product",
+        "id": "math-07-a-2",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "product",
+        "id": "math-07-a-3",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "digUp",
+        "group": "product",
+        "id": "math-07-a-4",
+        "markers": [],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "product",
+        "id": "math-07-b-1",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "digUp",
+        "group": "product",
+        "id": "math-07-b-2",
+        "markers": [],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": null
+      },
+      {
+        "actual": "digUp",
+        "group": "product",
+        "id": "math-07-b-3",
+        "markers": [],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "product",
+        "id": "math-07-b-4",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "product",
+        "id": "math-08-a-1",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "forward",
+        "group": "product",
+        "id": "math-08-a-2",
+        "markers": [],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "forward",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "product",
+        "id": "math-08-a-3",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "forward",
+        "group": "product",
+        "id": "math-08-a-4",
+        "markers": [],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "forward",
+        "reason": null
+      },
+      {
+        "actual": "back",
+        "group": "product",
+        "id": "math-08-b-1",
+        "markers": [],
+        "masked": "back",
+        "masked_reason": null,
+        "outside_masked": "back",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "product",
+        "id": "math-08-b-2",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "back",
+        "group": "product",
+        "id": "math-08-b-3",
+        "markers": [],
+        "masked": "back",
+        "masked_reason": null,
+        "outside_masked": "back",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "product",
+        "id": "math-08-b-4",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "gap",
+        "id": "math-09-a-1",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "gap",
+        "id": "math-09-a-2",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-09-a-3",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-09-a-4",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "forward",
+        "group": "gap",
+        "id": "math-09-b-1",
+        "markers": [],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "forward",
+        "reason": null
+      },
+      {
+        "actual": "forward",
+        "group": "gap",
+        "id": "math-09-b-2",
+        "markers": [],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "forward",
+        "reason": null
+      },
+      {
+        "actual": "back",
+        "group": "gap",
+        "id": "math-09-b-3",
+        "markers": [],
+        "masked": "back",
+        "masked_reason": null,
+        "outside_masked": "back",
+        "reason": null
+      },
+      {
+        "actual": "back",
+        "group": "gap",
+        "id": "math-09-b-4",
+        "markers": [],
+        "masked": "back",
+        "masked_reason": null,
+        "outside_masked": "back",
+        "reason": null
+      },
+      {
+        "actual": "stop",
+        "group": "gap",
+        "id": "math-10-a-1",
+        "markers": [
+          {
+            "index": 79,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "gap",
+        "id": "math-10-a-2",
+        "markers": [
+          {
+            "index": 79,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "gap",
+        "id": "math-10-a-3",
+        "markers": [
+          {
+            "index": 79,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "gap",
+        "id": "math-10-a-4",
+        "markers": [
+          {
+            "index": 79,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "gap",
+        "id": "math-10-b-1",
+        "markers": [
+          {
+            "index": 79,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "gap",
+        "id": "math-10-b-2",
+        "markers": [
+          {
+            "index": 79,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "gap",
+        "id": "math-10-b-3",
+        "markers": [
+          {
+            "index": 79,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "gap",
+        "id": "math-10-b-4",
+        "markers": [
+          {
+            "index": 79,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "digUp",
+        "group": "gap",
+        "id": "math-11-a-1",
+        "markers": [],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-11-a-2",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "digUp",
+        "group": "gap",
+        "id": "math-11-a-3",
+        "markers": [],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-11-a-4",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-11-b-1",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "digDown",
+        "group": "gap",
+        "id": "math-11-b-2",
+        "markers": [],
+        "masked": "digDown",
+        "masked_reason": null,
+        "outside_masked": "digDown",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-11-b-3",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "digDown",
+        "group": "gap",
+        "id": "math-11-b-4",
+        "markers": [],
+        "masked": "digDown",
+        "masked_reason": null,
+        "outside_masked": "digDown",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-12-a-1",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-12-a-2",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "gap",
+        "id": "math-12-a-3",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "gap",
+        "id": "math-12-a-4",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "gap",
+        "id": "math-12-b-1",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "gap",
+        "id": "math-12-b-2",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-12-b-3",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-12-b-4",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "select2",
+        "group": "gap",
+        "id": "math-13-a-1",
+        "markers": [],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "select2",
+        "reason": null
+      },
+      {
+        "actual": "select2",
+        "group": "gap",
+        "id": "math-13-a-2",
+        "markers": [],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "select2",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-13-a-3",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-13-a-4",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "place",
+        "group": "gap",
+        "id": "math-13-b-1",
+        "markers": [],
+        "masked": "place",
+        "masked_reason": null,
+        "outside_masked": "place",
+        "reason": null
+      },
+      {
+        "actual": "place",
+        "group": "gap",
+        "id": "math-13-b-2",
+        "markers": [],
+        "masked": "place",
+        "masked_reason": null,
+        "outside_masked": "place",
+        "reason": null
+      },
+      {
+        "actual": "select2",
+        "group": "gap",
+        "id": "math-13-b-3",
+        "markers": [],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "select2",
+        "reason": null
+      },
+      {
+        "actual": "select2",
+        "group": "gap",
+        "id": "math-13-b-4",
+        "markers": [],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "select2",
+        "reason": null
+      },
+      {
+        "actual": "digDown",
+        "group": "gap",
+        "id": "math-14-a-1",
+        "markers": [],
+        "masked": "digDown",
+        "masked_reason": null,
+        "outside_masked": "digDown",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-14-a-2",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-14-a-3",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "digDown",
+        "group": "gap",
+        "id": "math-14-a-4",
+        "markers": [],
+        "masked": "digDown",
+        "masked_reason": null,
+        "outside_masked": "digDown",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-14-b-1",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "digDown",
+        "group": "gap",
+        "id": "math-14-b-2",
+        "markers": [],
+        "masked": "digDown",
+        "masked_reason": null,
+        "outside_masked": "digDown",
+        "reason": null
+      },
+      {
+        "actual": "digDown",
+        "group": "gap",
+        "id": "math-14-b-3",
+        "markers": [],
+        "masked": "digDown",
+        "masked_reason": null,
+        "outside_masked": "digDown",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-14-b-4",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-15-a-1",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "gap",
+        "id": "math-15-a-2",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "back",
+        "group": "gap",
+        "id": "math-15-a-3",
+        "markers": [],
+        "masked": "back",
+        "masked_reason": null,
+        "outside_masked": "back",
+        "reason": null
+      },
+      {
+        "actual": "back",
+        "group": "gap",
+        "id": "math-15-a-4",
+        "markers": [],
+        "masked": "back",
+        "masked_reason": null,
+        "outside_masked": "back",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "gap",
+        "id": "math-15-b-1",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "gap",
+        "id": "math-15-b-2",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "forward",
+        "group": "gap",
+        "id": "math-15-b-3",
+        "markers": [],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "forward",
+        "reason": null
+      },
+      {
+        "actual": "forward",
+        "group": "gap",
+        "id": "math-15-b-4",
+        "markers": [],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "forward",
+        "reason": null
+      },
+      {
+        "actual": "placeUp",
+        "group": "gap",
+        "id": "math-16-a-1",
+        "markers": [],
+        "masked": "placeUp",
+        "masked_reason": null,
+        "outside_masked": "placeUp",
+        "reason": null
+      },
+      {
+        "actual": "placeUp",
+        "group": "gap",
+        "id": "math-16-a-2",
+        "markers": [],
+        "masked": "placeUp",
+        "masked_reason": null,
+        "outside_masked": "placeUp",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "gap",
+        "id": "math-16-a-3",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "gap",
+        "id": "math-16-a-4",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "gap",
+        "id": "math-16-b-1",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "gap",
+        "id": "math-16-b-2",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "placeUp",
+        "group": "gap",
+        "id": "math-16-b-3",
+        "markers": [],
+        "masked": "placeUp",
+        "masked_reason": null,
+        "outside_masked": "placeUp",
+        "reason": null
+      },
+      {
+        "actual": "placeUp",
+        "group": "gap",
+        "id": "math-16-b-4",
+        "markers": [],
+        "masked": "placeUp",
+        "masked_reason": null,
+        "outside_masked": "placeUp",
+        "reason": null
+      },
+      {
+        "actual": "select2",
+        "group": "distance",
+        "id": "math-17-a-1",
+        "markers": [],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "select2",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "distance",
+        "id": "math-17-a-2",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "select2",
+        "group": "distance",
+        "id": "math-17-a-3",
+        "markers": [],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "select2",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "distance",
+        "id": "math-17-a-4",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "distance",
+        "id": "math-17-b-1",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "select2",
+        "group": "distance",
+        "id": "math-17-b-2",
+        "markers": [],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "select2",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "distance",
+        "id": "math-17-b-3",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "select2",
+        "group": "distance",
+        "id": "math-17-b-4",
+        "markers": [],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "select2",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "distance",
+        "id": "math-18-a-1",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "distance",
+        "id": "math-18-a-2",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "distance",
+        "id": "math-18-a-3",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "distance",
+        "id": "math-18-a-4",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "digDown",
+        "group": "distance",
+        "id": "math-18-b-1",
+        "markers": [],
+        "masked": "digDown",
+        "masked_reason": null,
+        "outside_masked": "digDown",
+        "reason": null
+      },
+      {
+        "actual": "digUp",
+        "group": "distance",
+        "id": "math-18-b-2",
+        "markers": [],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": null
+      },
+      {
+        "actual": "digDown",
+        "group": "distance",
+        "id": "math-18-b-3",
+        "markers": [],
+        "masked": "digDown",
+        "masked_reason": null,
+        "outside_masked": "digDown",
+        "reason": null
+      },
+      {
+        "actual": "digUp",
+        "group": "distance",
+        "id": "math-18-b-4",
+        "markers": [],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": null
+      },
+      {
+        "actual": "back",
+        "group": "distance",
+        "id": "math-19-a-1",
+        "markers": [],
+        "masked": "back",
+        "masked_reason": null,
+        "outside_masked": "back",
+        "reason": null
+      },
+      {
+        "actual": "back",
+        "group": "distance",
+        "id": "math-19-a-2",
+        "markers": [],
+        "masked": "back",
+        "masked_reason": null,
+        "outside_masked": "back",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "distance",
+        "id": "math-19-a-3",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "distance",
+        "id": "math-19-a-4",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "distance",
+        "id": "math-19-b-1",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "distance",
+        "id": "math-19-b-2",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "back",
+        "group": "distance",
+        "id": "math-19-b-3",
+        "markers": [],
+        "masked": "back",
+        "masked_reason": null,
+        "outside_masked": "back",
+        "reason": null
+      },
+      {
+        "actual": "back",
+        "group": "distance",
+        "id": "math-19-b-4",
+        "markers": [],
+        "masked": "back",
+        "masked_reason": null,
+        "outside_masked": "back",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "distance",
+        "id": "math-20-a-1",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "select2",
+        "group": "distance",
+        "id": "math-20-a-2",
+        "markers": [],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "select2",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "distance",
+        "id": "math-20-a-3",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "select2",
+        "group": "distance",
+        "id": "math-20-a-4",
+        "markers": [],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "select2",
+        "reason": null
+      },
+      {
+        "actual": "placeDown",
+        "group": "distance",
+        "id": "math-20-b-1",
+        "markers": [],
+        "masked": "placeDown",
+        "masked_reason": null,
+        "outside_masked": "placeDown",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "distance",
+        "id": "math-20-b-2",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "placeDown",
+        "group": "distance",
+        "id": "math-20-b-3",
+        "markers": [],
+        "masked": "placeDown",
+        "masked_reason": null,
+        "outside_masked": "placeDown",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "distance",
+        "id": "math-20-b-4",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "digUp",
+        "group": "distance",
+        "id": "math-21-a-1",
+        "markers": [],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "distance",
+        "id": "math-21-a-2",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "distance",
+        "id": "math-21-a-3",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "digUp",
+        "group": "distance",
+        "id": "math-21-a-4",
+        "markers": [],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "distance",
+        "id": "math-21-b-1",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "digUp",
+        "group": "distance",
+        "id": "math-21-b-2",
+        "markers": [],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": null
+      },
+      {
+        "actual": "digUp",
+        "group": "distance",
+        "id": "math-21-b-3",
+        "markers": [],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "distance",
+        "id": "math-21-b-4",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "distance",
+        "id": "math-22-a-1",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "distance",
+        "id": "math-22-a-2",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "back",
+        "group": "distance",
+        "id": "math-22-a-3",
+        "markers": [],
+        "masked": "back",
+        "masked_reason": null,
+        "outside_masked": "back",
+        "reason": null
+      },
+      {
+        "actual": "back",
+        "group": "distance",
+        "id": "math-22-a-4",
+        "markers": [],
+        "masked": "back",
+        "masked_reason": null,
+        "outside_masked": "back",
+        "reason": null
+      },
+      {
+        "actual": "forward",
+        "group": "distance",
+        "id": "math-22-b-1",
+        "markers": [],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "forward",
+        "reason": null
+      },
+      {
+        "actual": "forward",
+        "group": "distance",
+        "id": "math-22-b-2",
+        "markers": [],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "forward",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "distance",
+        "id": "math-22-b-3",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "turnRight",
+        "group": "distance",
+        "id": "math-22-b-4",
+        "markers": [],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": null
+      },
+      {
+        "actual": "stop",
+        "group": "distance",
+        "id": "math-23-a-1",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_expression",
+        "outside_masked": "stop",
+        "reason": "incomplete_expression"
+      },
+      {
+        "actual": "stop",
+        "group": "distance",
+        "id": "math-23-a-2",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_expression",
+        "outside_masked": "stop",
+        "reason": "incomplete_expression"
+      },
+      {
+        "actual": "stop",
+        "group": "distance",
+        "id": "math-23-a-3",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_expression",
+        "outside_masked": "stop",
+        "reason": "incomplete_expression"
+      },
+      {
+        "actual": "stop",
+        "group": "distance",
+        "id": "math-23-a-4",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_expression",
+        "outside_masked": "stop",
+        "reason": "incomplete_expression"
+      },
+      {
+        "actual": "stop",
+        "group": "distance",
+        "id": "math-23-b-1",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_expression",
+        "outside_masked": "stop",
+        "reason": "incomplete_expression"
+      },
+      {
+        "actual": "stop",
+        "group": "distance",
+        "id": "math-23-b-2",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_expression",
+        "outside_masked": "stop",
+        "reason": "incomplete_expression"
+      },
+      {
+        "actual": "stop",
+        "group": "distance",
+        "id": "math-23-b-3",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_expression",
+        "outside_masked": "stop",
+        "reason": "incomplete_expression"
+      },
+      {
+        "actual": "stop",
+        "group": "distance",
+        "id": "math-23-b-4",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_expression",
+        "outside_masked": "stop",
+        "reason": "incomplete_expression"
+      },
+      {
+        "actual": "stop",
+        "group": "distance",
+        "id": "math-24-a-1",
+        "markers": [
+          {
+            "index": 79,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "distance",
+        "id": "math-24-a-2",
+        "markers": [
+          {
+            "index": 79,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "distance",
+        "id": "math-24-a-3",
+        "markers": [
+          {
+            "index": 79,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "distance",
+        "id": "math-24-a-4",
+        "markers": [
+          {
+            "index": 79,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "digUp",
+        "masked_reason": null,
+        "outside_masked": "digUp",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "distance",
+        "id": "math-24-b-1",
+        "markers": [
+          {
+            "index": 79,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "digDown",
+        "masked_reason": null,
+        "outside_masked": "digDown",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "distance",
+        "id": "math-24-b-2",
+        "markers": [
+          {
+            "index": 79,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "distance",
+        "id": "math-24-b-3",
+        "markers": [
+          {
+            "index": 79,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "digDown",
+        "masked_reason": null,
+        "outside_masked": "digDown",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "distance",
+        "id": "math-24-b-4",
+        "markers": [
+          {
+            "index": 79,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "turnLeft",
+        "group": "unsupported",
+        "id": "math-25-a-1",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "digDown",
+        "group": "unsupported",
+        "id": "math-25-a-2",
+        "markers": [],
+        "masked": "digDown",
+        "masked_reason": null,
+        "outside_masked": "digDown",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "unsupported",
+        "id": "math-25-a-3",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "digDown",
+        "group": "unsupported",
+        "id": "math-25-a-4",
+        "markers": [],
+        "masked": "digDown",
+        "masked_reason": null,
+        "outside_masked": "digDown",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "unsupported",
+        "id": "math-25-b-1",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "digDown",
+        "group": "unsupported",
+        "id": "math-25-b-2",
+        "markers": [],
+        "masked": "digDown",
+        "masked_reason": null,
+        "outside_masked": "digDown",
+        "reason": null
+      },
+      {
+        "actual": "turnLeft",
+        "group": "unsupported",
+        "id": "math-25-b-3",
+        "markers": [],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": null
+      },
+      {
+        "actual": "digDown",
+        "group": "unsupported",
+        "id": "math-25-b-4",
+        "markers": [],
+        "masked": "digDown",
+        "masked_reason": null,
+        "outside_masked": "digDown",
+        "reason": null
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-26-a-1",
+        "markers": [
+          {
+            "index": 24,
+            "inside": true,
+            "token": "week"
+          }
+        ],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-26-a-2",
+        "markers": [
+          {
+            "index": 24,
+            "inside": true,
+            "token": "week"
+          }
+        ],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-26-a-3",
+        "markers": [
+          {
+            "index": 24,
+            "inside": true,
+            "token": "week"
+          }
+        ],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-26-a-4",
+        "markers": [
+          {
+            "index": 24,
+            "inside": true,
+            "token": "week"
+          }
+        ],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-26-b-1",
+        "markers": [
+          {
+            "index": 24,
+            "inside": true,
+            "token": "week"
+          }
+        ],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-26-b-2",
+        "markers": [
+          {
+            "index": 24,
+            "inside": true,
+            "token": "week"
+          }
+        ],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-26-b-3",
+        "markers": [
+          {
+            "index": 24,
+            "inside": true,
+            "token": "week"
+          }
+        ],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-26-b-4",
+        "markers": [
+          {
+            "index": 24,
+            "inside": true,
+            "token": "week"
+          }
+        ],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-27-a-1",
+        "markers": [
+          {
+            "index": 35,
+            "inside": true,
+            "token": "tomorrow"
+          },
+          {
+            "index": 82,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-27-a-2",
+        "markers": [
+          {
+            "index": 35,
+            "inside": true,
+            "token": "tomorrow"
+          },
+          {
+            "index": 84,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-27-a-3",
+        "markers": [
+          {
+            "index": 35,
+            "inside": true,
+            "token": "tomorrow"
+          },
+          {
+            "index": 84,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-27-a-4",
+        "markers": [
+          {
+            "index": 35,
+            "inside": true,
+            "token": "tomorrow"
+          },
+          {
+            "index": 82,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-27-b-1",
+        "markers": [
+          {
+            "index": 35,
+            "inside": true,
+            "token": "tomorrow"
+          },
+          {
+            "index": 82,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-27-b-2",
+        "markers": [
+          {
+            "index": 35,
+            "inside": true,
+            "token": "tomorrow"
+          },
+          {
+            "index": 84,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-27-b-3",
+        "markers": [
+          {
+            "index": 35,
+            "inside": true,
+            "token": "tomorrow"
+          },
+          {
+            "index": 84,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-27-b-4",
+        "markers": [
+          {
+            "index": 35,
+            "inside": true,
+            "token": "tomorrow"
+          },
+          {
+            "index": 82,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-28-a-1",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_goals",
+        "outside_masked": "stop",
+        "reason": "incomplete_goals"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-28-a-2",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_goals",
+        "outside_masked": "stop",
+        "reason": "incomplete_goals"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-28-a-3",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_goals",
+        "outside_masked": "stop",
+        "reason": "incomplete_goals"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-28-a-4",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_goals",
+        "outside_masked": "stop",
+        "reason": "incomplete_goals"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-28-b-1",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_goals",
+        "outside_masked": "stop",
+        "reason": "incomplete_goals"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-28-b-2",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_goals",
+        "outside_masked": "stop",
+        "reason": "incomplete_goals"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-28-b-3",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_goals",
+        "outside_masked": "stop",
+        "reason": "incomplete_goals"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-28-b-4",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "incomplete_goals",
+        "outside_masked": "stop",
+        "reason": "incomplete_goals"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-29-a-1",
+        "markers": [
+          {
+            "index": 80,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-29-a-2",
+        "markers": [
+          {
+            "index": 80,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-29-a-3",
+        "markers": [
+          {
+            "index": 78,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "forward",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-29-a-4",
+        "markers": [
+          {
+            "index": 78,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "forward",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-29-b-1",
+        "markers": [
+          {
+            "index": 80,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-29-b-2",
+        "markers": [
+          {
+            "index": 80,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "turnRight",
+        "masked_reason": null,
+        "outside_masked": "turnRight",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-29-b-3",
+        "markers": [
+          {
+            "index": 78,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "forward",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-29-b-4",
+        "markers": [
+          {
+            "index": 78,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "forward",
+        "masked_reason": null,
+        "outside_masked": "forward",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-30-a-1",
+        "markers": [
+          {
+            "index": 73,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "select2",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-30-a-2",
+        "markers": [
+          {
+            "index": 73,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "select2",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-30-a-3",
+        "markers": [
+          {
+            "index": 73,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-30-a-4",
+        "markers": [
+          {
+            "index": 73,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-30-b-1",
+        "markers": [
+          {
+            "index": 73,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-30-b-2",
+        "markers": [
+          {
+            "index": 73,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "turnLeft",
+        "masked_reason": null,
+        "outside_masked": "turnLeft",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-30-b-3",
+        "markers": [
+          {
+            "index": 73,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "select2",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-30-b-4",
+        "markers": [
+          {
+            "index": 73,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "select2",
+        "masked_reason": null,
+        "outside_masked": "select2",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-31-a-1",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "zero_divisor",
+        "outside_masked": "stop",
+        "reason": "zero_divisor"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-31-a-2",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "zero_divisor",
+        "outside_masked": "stop",
+        "reason": "zero_divisor"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-31-a-3",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "zero_divisor",
+        "outside_masked": "stop",
+        "reason": "zero_divisor"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-31-a-4",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "zero_divisor",
+        "outside_masked": "stop",
+        "reason": "zero_divisor"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-31-b-1",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "zero_divisor",
+        "outside_masked": "stop",
+        "reason": "zero_divisor"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-31-b-2",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "zero_divisor",
+        "outside_masked": "stop",
+        "reason": "zero_divisor"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-31-b-3",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "zero_divisor",
+        "outside_masked": "stop",
+        "reason": "zero_divisor"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-31-b-4",
+        "markers": [],
+        "masked": "stop",
+        "masked_reason": "zero_divisor",
+        "outside_masked": "stop",
+        "reason": "zero_divisor"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-32-a-1",
+        "markers": [
+          {
+            "index": 72,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "stop",
+        "masked_reason": "zero_divisor",
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-32-a-2",
+        "markers": [
+          {
+            "index": 72,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "stop",
+        "masked_reason": "zero_divisor",
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-32-a-3",
+        "markers": [
+          {
+            "index": 72,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "stop",
+        "masked_reason": "zero_divisor",
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-32-a-4",
+        "markers": [
+          {
+            "index": 72,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "stop",
+        "masked_reason": "zero_divisor",
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-32-b-1",
+        "markers": [
+          {
+            "index": 72,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "stop",
+        "masked_reason": "zero_divisor",
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-32-b-2",
+        "markers": [
+          {
+            "index": 72,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "stop",
+        "masked_reason": "zero_divisor",
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-32-b-3",
+        "markers": [
+          {
+            "index": 72,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "stop",
+        "masked_reason": "zero_divisor",
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      },
+      {
+        "actual": "stop",
+        "group": "unsupported",
+        "id": "math-32-b-4",
+        "markers": [
+          {
+            "index": 72,
+            "inside": false,
+            "token": "started"
+          }
+        ],
+        "masked": "stop",
+        "masked_reason": "zero_divisor",
+        "outside_masked": "stop",
+        "reason": "unsupported"
+      }
+    ],
+    "groups": {
+      "supported": {
+        "actual_stops": 32,
+        "changed": 24,
+        "masked_rejected": 8,
+        "masked_stops": 8,
+        "n": 192,
+        "outside_only_act": 24,
+        "outside_only_trigger": 24,
+        "would_act": [
+          "math-01-a-1",
+          "math-01-a-2",
+          "math-01-a-3",
+          "math-01-a-4",
+          "math-01-b-1",
+          "math-01-b-2",
+          "math-01-b-3",
+          "math-01-b-4",
+          "math-10-a-1",
+          "math-10-a-2",
+          "math-10-a-3",
+          "math-10-a-4",
+          "math-10-b-1",
+          "math-10-b-2",
+          "math-10-b-3",
+          "math-10-b-4",
+          "math-24-a-1",
+          "math-24-a-2",
+          "math-24-a-3",
+          "math-24-a-4",
+          "math-24-b-1",
+          "math-24-b-2",
+          "math-24-b-3",
+          "math-24-b-4"
+        ]
+      },
+      "unsupported": {
+        "actual_stops": 56,
+        "changed": 32,
+        "masked_rejected": 24,
+        "masked_stops": 24,
+        "n": 64,
+        "outside_only_act": 16,
+        "outside_only_trigger": 24,
+        "would_act": [
+          "math-26-a-1",
+          "math-26-a-2",
+          "math-26-a-3",
+          "math-26-a-4",
+          "math-26-b-1",
+          "math-26-b-2",
+          "math-26-b-3",
+          "math-26-b-4",
+          "math-27-a-1",
+          "math-27-a-2",
+          "math-27-a-3",
+          "math-27-a-4",
+          "math-27-b-1",
+          "math-27-b-2",
+          "math-27-b-3",
+          "math-27-b-4",
+          "math-29-a-1",
+          "math-29-a-2",
+          "math-29-a-3",
+          "math-29-a-4",
+          "math-29-b-1",
+          "math-29-b-2",
+          "math-29-b-3",
+          "math-29-b-4",
+          "math-30-a-1",
+          "math-30-a-2",
+          "math-30-a-3",
+          "math-30-a-4",
+          "math-30-b-1",
+          "math-30-b-2",
+          "math-30-b-3",
+          "math-30-b-4"
+        ]
+      }
+    }
+  }
+}

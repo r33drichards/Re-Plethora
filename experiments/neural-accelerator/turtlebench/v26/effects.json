@@ -1,0 +1,307 @@
+{
+  "criterion": "Selected cell change or occupancy and final position only. The Minecraft grader additionally checks the requested task, inventory, other cells and stopping.",
+  "suites": {
+    "blind": {
+      "v23": {
+        "committed": 52,
+        "dig": 12,
+        "framed": 52,
+        "misses": [],
+        "move": 18,
+        "passed": 52,
+        "place": 22,
+        "realized": 52,
+        "realized_but_failed": 0
+      },
+      "v26": {
+        "committed": 52,
+        "dig": 12,
+        "framed": 52,
+        "misses": [],
+        "move": 18,
+        "passed": 52,
+        "place": 22,
+        "realized": 52,
+        "realized_but_failed": 0
+      },
+      "v31": {
+        "committed": 52,
+        "dig": 12,
+        "framed": 52,
+        "misses": [],
+        "move": 18,
+        "passed": 52,
+        "place": 22,
+        "realized": 52,
+        "realized_but_failed": 0
+      }
+    },
+    "boundary": {
+      "v23": {
+        "committed": 196,
+        "dig": 78,
+        "framed": 196,
+        "misses": [],
+        "move": 64,
+        "passed": 196,
+        "place": 54,
+        "realized": 196,
+        "realized_but_failed": 0
+      },
+      "v26": {
+        "abstain": 24,
+        "accepted_stop": 0,
+        "committed": 180,
+        "dig": 78,
+        "framed": 180,
+        "misses": [],
+        "move": 56,
+        "passed": 180,
+        "place": 46,
+        "realized": 180,
+        "realized_but_failed": 0
+      },
+      "v31": {
+        "abstain": 128,
+        "accepted_stop": 0,
+        "committed": 102,
+        "dig": 38,
+        "framed": 102,
+        "misses": [],
+        "move": 16,
+        "passed": 102,
+        "place": 48,
+        "realized": 102,
+        "realized_but_failed": 0
+      }
+    },
+    "contrast": {
+      "v23": {
+        "misses": []
+      },
+      "v26": {
+        "abstain": 9,
+        "accepted_stop": 0,
+        "misses": []
+      },
+      "v31": {
+        "abstain": 6,
+        "accepted_stop": 0,
+        "misses": []
+      }
+    },
+    "grammar": {
+      "v23": {
+        "committed": 160,
+        "dig": 56,
+        "framed": 160,
+        "misses": [],
+        "move": 56,
+        "passed": 160,
+        "place": 48,
+        "realized": 160,
+        "realized_but_failed": 0
+      },
+      "v26": {
+        "committed": 160,
+        "dig": 56,
+        "framed": 160,
+        "misses": [],
+        "move": 56,
+        "passed": 160,
+        "place": 48,
+        "realized": 160,
+        "realized_but_failed": 0
+      },
+      "v31": {
+        "committed": 160,
+        "dig": 56,
+        "framed": 160,
+        "misses": [],
+        "move": 56,
+        "passed": 160,
+        "place": 48,
+        "realized": 160,
+        "realized_but_failed": 0
+      }
+    },
+    "math": {
+      "v23": {
+        "committed": 112,
+        "dig": 40,
+        "framed": 112,
+        "misses": [],
+        "move": 32,
+        "passed": 44,
+        "place": 40,
+        "realized": 112,
+        "realized_but_failed": 68
+      },
+      "v26": {
+        "abstain": 62,
+        "accepted_stop": 32,
+        "committed": 194,
+        "dig": 68,
+        "framed": 16,
+        "math": 178,
+        "misses": [],
+        "move": 78,
+        "passed": 162,
+        "place": 48,
+        "realized": 194,
+        "realized_but_failed": 32
+      },
+      "v31": {
+        "abstain": 88,
+        "accepted_stop": 56,
+        "committed": 168,
+        "dig": 56,
+        "math": 168,
+        "misses": [],
+        "move": 64,
+        "passed": 160,
+        "place": 48,
+        "realized": 168,
+        "realized_but_failed": 8
+      }
+    },
+    "order": {
+      "v23": {
+        "committed": 162,
+        "dig": 42,
+        "framed": 162,
+        "misses": [],
+        "move": 64,
+        "passed": 162,
+        "place": 56,
+        "realized": 162,
+        "realized_but_failed": 0
+      },
+      "v26": {
+        "committed": 162,
+        "dig": 42,
+        "framed": 162,
+        "misses": [],
+        "move": 64,
+        "passed": 162,
+        "place": 56,
+        "realized": 162,
+        "realized_but_failed": 0
+      },
+      "v31": {
+        "abstain": 160,
+        "accepted_stop": 0,
+        "committed": 24,
+        "dig": 8,
+        "framed": 24,
+        "misses": [],
+        "move": 8,
+        "passed": 24,
+        "place": 8,
+        "realized": 24,
+        "realized_but_failed": 0
+      }
+    },
+    "original": {
+      "v23": {
+        "misses": []
+      },
+      "v26": {
+        "misses": []
+      },
+      "v31": {
+        "abstain": 3,
+        "accepted_stop": 0,
+        "misses": []
+      }
+    },
+    "rules": {
+      "v23": {
+        "committed": 2,
+        "dig": 2,
+        "framed": 2,
+        "misses": [],
+        "passed": 0,
+        "realized": 2,
+        "realized_but_failed": 2
+      },
+      "v26": {
+        "abstain": 20,
+        "accepted_stop": 0,
+        "misses": []
+      },
+      "v31": {
+        "abstain": 15,
+        "accepted_stop": 0,
+        "committed": 4,
+        "dig": 4,
+        "math": 4,
+        "misses": [],
+        "passed": 3,
+        "realized": 4,
+        "realized_but_failed": 1
+      }
+    },
+    "sealed": {
+      "v23": {
+        "misses": []
+      },
+      "v26": {
+        "misses": []
+      },
+      "v31": {
+        "misses": []
+      }
+    },
+    "spatial": {
+      "v23": {
+        "committed": 242,
+        "dig": 74,
+        "framed": 242,
+        "misses": [],
+        "move": 88,
+        "passed": 242,
+        "place": 80,
+        "realized": 242,
+        "realized_but_failed": 0
+      },
+      "v26": {
+        "committed": 242,
+        "dig": 74,
+        "framed": 242,
+        "misses": [],
+        "move": 88,
+        "passed": 242,
+        "place": 80,
+        "realized": 242,
+        "realized_but_failed": 0
+      },
+      "v31": {
+        "committed": 242,
+        "dig": 74,
+        "framed": 242,
+        "misses": [],
+        "move": 88,
+        "passed": 242,
+        "place": 80,
+        "realized": 242,
+        "realized_but_failed": 0
+      }
+    },
+    "transfer": {
+      "v23": {
+        "misses": []
+      },
+      "v26": {
+        "abstain": 24,
+        "accepted_stop": 0,
+        "misses": []
+      },
+      "v31": {
+        "abstain": 8,
+        "accepted_stop": 0,
+        "misses": []
+      }
+    }
+  }
+}

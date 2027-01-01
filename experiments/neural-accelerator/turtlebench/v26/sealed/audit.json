@@ -1,0 +1,46 @@
+{
+  "checks": {
+    "condition_fragments": {
+      "n": 32,
+      "overlaps": 0
+    },
+    "cue_fragments": {
+      "n": 16,
+      "overlaps": 0
+    },
+    "development": {
+      "n": 512,
+      "overlaps": 0,
+      "unique": 512
+    },
+    "geometry": {
+      "n": 512,
+      "overlaps": 0,
+      "unique": 128
+    },
+    "legacy_197": {
+      "n": 512,
+      "overlaps": 0,
+      "unique": 64
+    },
+    "panel": {
+      "n": 512,
+      "overlaps": 0,
+      "unique": 123
+    },
+    "training": {
+      "n": 60000,
+      "overlaps": 0,
+      "unique": 60000
+    }
+  },
+  "seal": "05500f4ba9bba8b66e2ae30f2238dde3942b3f12d2f9cfb1397d2494f51c75fe",
+  "sha256": {
+    "development.jsonl.gz": "1948a648f6a3781186a69854aa3ce2b458a17dc0afea198b02f997c380317b95",
+    "training-1.jsonl.gz": "03ec0cac821f2e859e93fbb7bd518f44022627ab1b25c5d33c9ea1e831fe3bf5",
+    "training-2.jsonl.gz": "ce9d0b9ce8952aacdec59c27bc8b65b37cbf946640db4258cdbea4946756dccd",
+    "training-3.jsonl.gz": "eae06724219dd1b55fe8a6a31a4412ba679149497548cdce6d1c385c8494c43c",
+    "training-4.jsonl.gz": "65f0507ad0ee60ab965d46924ea6c3dd9a34e4eccf27e5a7b425e4b7d4f70526",
+    "training-5.jsonl.gz": "9e74851e373913dcfb989da044da1a1ebc48b5f7ffbe4b3c82636acb600f52a4"
+  }
+}
