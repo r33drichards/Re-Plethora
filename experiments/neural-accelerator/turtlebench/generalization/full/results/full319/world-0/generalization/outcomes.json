@@ -1,0 +1,425 @@
+{
+  "both": [
+    {
+      "id": "beacon-build-00",
+      "session": 101,
+      "success": true,
+      "errors": [],
+      "decisions": 31,
+      "calls": 30,
+      "after": {
+        "pos": [
+          1,
+          2,
+          0
+        ],
+        "facing": "south",
+        "fuel": 87,
+        "slot": 2,
+        "inventory": [],
+        "nbt": "{ComputerId:101,Fuel:87,Items:[],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:1}",
+        "blocks": [
+          {
+            "x": 0,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "z": -1,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "z": -1,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "z": -1,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": -1,
+            "name": "minecraft:beacon",
+            "state": "Block{minecraft:beacon}",
+            "beacon_levels": 1,
+            "beam_segments": 1,
+            "sky_visible": true
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "z": 0,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "z": 0,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798644763490
+      }
+    },
+    {
+      "id": "same-hardware-turn",
+      "session": 106,
+      "success": false,
+      "errors": [
+        "pos",
+        "fuel",
+        "loose items",
+        "inventory iron_block"
+      ],
+      "decisions": 4,
+      "calls": 3,
+      "after": {
+        "pos": [
+          -1,
+          0,
+          0
+        ],
+        "facing": "west",
+        "fuel": 99,
+        "slot": 1,
+        "inventory": [
+          {
+            "name": "minecraft:beacon",
+            "slot": 2,
+            "count": 1
+          }
+        ],
+        "nbt": "{ComputerId:106,Fuel:99,Items:[{Slot:1b,count:1,id:\"minecraft:beacon\"}],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+        "blocks": [],
+        "entities": [
+          {
+            "name": "minecraft:item",
+            "x": -3.025835991726142,
+            "y": 0.0,
+            "z": 0.0401517674622707,
+            "item": "minecraft:iron_block",
+            "count": 9
+          }
+        ],
+        "utc_ms": 1798644870300
+      }
+    }
+  ],
+  "v4": [
+    {
+      "id": "beacon-build-00",
+      "session": 102,
+      "success": true,
+      "errors": [],
+      "decisions": 31,
+      "calls": 30,
+      "after": {
+        "pos": [
+          1,
+          2,
+          0
+        ],
+        "facing": "south",
+        "fuel": 87,
+        "slot": 2,
+        "inventory": [],
+        "nbt": "{ComputerId:102,Fuel:87,Items:[],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:1}",
+        "blocks": [
+          {
+            "x": 0,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "z": -1,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "z": -1,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "z": -1,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": -1,
+            "name": "minecraft:beacon",
+            "state": "Block{minecraft:beacon}",
+            "beacon_levels": 1,
+            "beam_segments": 1,
+            "sky_visible": true
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "z": 0,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "z": 0,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798644797349
+      }
+    },
+    {
+      "id": "same-hardware-turn",
+      "session": 104,
+      "success": false,
+      "errors": [
+        "pos",
+        "fuel",
+        "loose items",
+        "inventory iron_block"
+      ],
+      "decisions": 4,
+      "calls": 3,
+      "after": {
+        "pos": [
+          -1,
+          0,
+          0
+        ],
+        "facing": "west",
+        "fuel": 99,
+        "slot": 1,
+        "inventory": [
+          {
+            "name": "minecraft:beacon",
+            "slot": 2,
+            "count": 1
+          }
+        ],
+        "nbt": "{ComputerId:104,Fuel:99,Items:[{Slot:1b,count:1,id:\"minecraft:beacon\"}],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+        "blocks": [],
+        "entities": [
+          {
+            "name": "minecraft:item",
+            "x": -2.6290290815715367,
+            "y": 0.0,
+            "z": 0.9004733962392222,
+            "item": "minecraft:iron_block",
+            "count": 9
+          }
+        ],
+        "utc_ms": 1798644841432
+      }
+    }
+  ],
+  "wording": [
+    {
+      "id": "beacon-build-00",
+      "session": 103,
+      "success": true,
+      "errors": [],
+      "decisions": 31,
+      "calls": 30,
+      "after": {
+        "pos": [
+          1,
+          2,
+          0
+        ],
+        "facing": "south",
+        "fuel": 87,
+        "slot": 2,
+        "inventory": [],
+        "nbt": "{ComputerId:103,Fuel:87,Items:[],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:1}",
+        "blocks": [
+          {
+            "x": 0,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "z": -1,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "z": -1,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "z": -1,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": -1,
+            "name": "minecraft:beacon",
+            "state": "Block{minecraft:beacon}",
+            "beacon_levels": 1,
+            "beam_segments": 1,
+            "sky_visible": true
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "z": 0,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "z": 0,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798644827514
+      }
+    },
+    {
+      "id": "same-hardware-turn",
+      "session": 105,
+      "success": false,
+      "errors": [
+        "incomplete",
+        "invalid action list or missing stop",
+        "failed command at 43",
+        "pos",
+        "fuel"
+      ],
+      "decisions": 43,
+      "calls": 43,
+      "after": {
+        "pos": [
+          -1,
+          0,
+          0
+        ],
+        "facing": "west",
+        "fuel": 79,
+        "slot": 1,
+        "inventory": [
+          {
+            "name": "minecraft:iron_block",
+            "slot": 1,
+            "count": 9
+          },
+          {
+            "name": "minecraft:beacon",
+            "slot": 2,
+            "count": 1
+          }
+        ],
+        "nbt": "{ComputerId:105,Fuel:79,Items:[{Slot:0b,count:9,id:\"minecraft:iron_block\"},{Slot:1b,count:1,id:\"minecraft:beacon\"}],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+        "blocks": [],
+        "entities": [],
+        "utc_ms": 1798644866863
+      }
+    }
+  ]
+}

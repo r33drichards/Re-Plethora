@@ -1,0 +1,469 @@
+{
+  "parent_sha256": "903f1c4c7b04f4d1744123893134f4f947e10241aa79ebf826d498f7087ded98",
+  "design_sha256": "0826a862c1d91e8ed6557a8b139b0be0c8b11befde668eef83125370510eebc7",
+  "epochs": 6,
+  "lr": 0.0006,
+  "optimizer": "AdamW",
+  "weight_decay": 0.002,
+  "goal_noise": 0.055,
+  "focus_per_epoch": 2736,
+  "replay_per_epoch": 2736,
+  "updates_per_epoch": 22,
+  "label_histogram": {
+    "placeDown": 432,
+    "forward": 504,
+    "stop": 432,
+    "up": 432,
+    "dig": 720,
+    "down": 144,
+    "dropDown": 72
+  },
+  "selected_by": "fixed final epoch, all seeds, seed 1901 for live validation",
+  "torch": "2.8.0+cpu",
+  "runs": [
+    {
+      "arm": "replay",
+      "seed": 1901,
+      "history": [
+        {
+          "epoch": 1,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 2,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 3,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 4,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 5,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 6,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        }
+      ],
+      "sha256": "8834a0a4817ae335743e84dc5f18dbc21e86905236f33435c8ff3984bd52ce59"
+    },
+    {
+      "arm": "layout",
+      "seed": 1901,
+      "history": [
+        {
+          "epoch": 1,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 2,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 3,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 4,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 5,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 6,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        }
+      ],
+      "sha256": "eeb34865c92007537bde78d7ac00571ae3417f63baf195f4dea183fc7b666b6a"
+    },
+    {
+      "arm": "wording",
+      "seed": 1901,
+      "history": [
+        {
+          "epoch": 1,
+          "focus_correct": 2668,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 2,
+          "focus_correct": 2724,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 3,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 4,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 5,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 6,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        }
+      ],
+      "sha256": "2b2dc0e452746304ac9e0c3ad95df67efee05f8804807124ba180b52d9de87ed"
+    },
+    {
+      "arm": "both",
+      "seed": 1901,
+      "history": [
+        {
+          "epoch": 1,
+          "focus_correct": 2674,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 2,
+          "focus_correct": 2731,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 3,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 4,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 5,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 6,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        }
+      ],
+      "sha256": "3bab40897d1a62b4e69019c3a2522d59b3c4fb5f0fbe2b253c6b8b458c1bb5ad"
+    },
+    {
+      "arm": "replay",
+      "seed": 1902,
+      "history": [
+        {
+          "epoch": 1,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 2,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 3,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 4,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 5,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 6,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        }
+      ],
+      "sha256": "bcc7cae92c5be649df2bb842861600a50c53b8d434866ad66fad2ea5814c6103"
+    },
+    {
+      "arm": "layout",
+      "seed": 1902,
+      "history": [
+        {
+          "epoch": 1,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 2,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 3,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 4,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 5,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 6,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        }
+      ],
+      "sha256": "2faa9a9d94c3f15bee5620c338ad63387e8ba5a420e3fd6d9c44f388abf64d05"
+    },
+    {
+      "arm": "wording",
+      "seed": 1902,
+      "history": [
+        {
+          "epoch": 1,
+          "focus_correct": 2680,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 2,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 3,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 4,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 5,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 6,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        }
+      ],
+      "sha256": "ba5fd0441f724b53976c526a6fefb3b556702f8cf8d7e88417a9af0e650ba78f"
+    },
+    {
+      "arm": "both",
+      "seed": 1902,
+      "history": [
+        {
+          "epoch": 1,
+          "focus_correct": 2683,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 2,
+          "focus_correct": 2732,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 3,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 4,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 5,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 6,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        }
+      ],
+      "sha256": "36b72fe8ec900748e2ed20916bccafa13dee7f49eb40d26ab7ec4adf33d662ff"
+    },
+    {
+      "arm": "replay",
+      "seed": 1903,
+      "history": [
+        {
+          "epoch": 1,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 2,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 3,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 4,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 5,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 6,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        }
+      ],
+      "sha256": "9fc657783ef12f4054840b63d0d3478512a8a5af95b1150de44b3fc7900740c2"
+    },
+    {
+      "arm": "layout",
+      "seed": 1903,
+      "history": [
+        {
+          "epoch": 1,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 2,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 3,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 4,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 5,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 6,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        }
+      ],
+      "sha256": "edbb9e7b18223368c8a1af72a667e60b95f115c0e2689e3c9209e18685917a82"
+    },
+    {
+      "arm": "wording",
+      "seed": 1903,
+      "history": [
+        {
+          "epoch": 1,
+          "focus_correct": 2668,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 2,
+          "focus_correct": 2716,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 3,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 4,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 5,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 6,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        }
+      ],
+      "sha256": "cbaa42dbbebb04ba7a07ea706b764f73cd9b91c86563c33e42ce17dbcd2ff82d"
+    },
+    {
+      "arm": "both",
+      "seed": 1903,
+      "history": [
+        {
+          "epoch": 1,
+          "focus_correct": 2690,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 2,
+          "focus_correct": 2735,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 3,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 4,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 5,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        },
+        {
+          "epoch": 6,
+          "focus_correct": 2736,
+          "replay_correct": 2736
+        }
+      ],
+      "sha256": "f1ef94804375d9ff0a9116da1866010e164d31ea90d0fc6bad8a430908843063"
+    }
+  ]
+}

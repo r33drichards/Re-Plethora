@@ -1,0 +1,659 @@
+{
+  "schema": "<tools>\nmove(direction:enum[forward|back|up|down]!,blocks:integer!)\nturn(direction:enum[left|right]!)\ninspect(direction:enum[forward|up|down]!)\ndig(direction:enum[forward|up|down]!)\nplace(direction:enum[forward|up|down]!)\nselect(slot:integer!)\nrefuel(count:integer!)",
+  "schemaIds": [
+    5,
+    7,
+    2934,
+    4040,
+    3310,
+    904,
+    4033,
+    3993,
+    4064,
+    598,
+    4048,
+    508,
+    132,
+    558,
+    132,
+    450,
+    132,
+    650,
+    4065,
+    354,
+    4047,
+    439,
+    4025,
+    4033,
+    837,
+    281,
+    7,
+    338,
+    4040,
+    3310,
+    904,
+    4033,
+    3993,
+    4064,
+    1911,
+    132,
+    1973,
+    4065,
+    281,
+    7,
+    264,
+    506,
+    368,
+    4040,
+    3310,
+    904,
+    4033,
+    3993,
+    4064,
+    598,
+    4048,
+    508,
+    132,
+    450,
+    132,
+    650,
+    4065,
+    281,
+    7,
+    4030,
+    285,
+    4040,
+    3310,
+    904,
+    4033,
+    3993,
+    4064,
+    598,
+    4048,
+    508,
+    132,
+    450,
+    132,
+    650,
+    4065,
+    281,
+    7,
+    1123,
+    4040,
+    3310,
+    904,
+    4033,
+    3993,
+    4064,
+    598,
+    4048,
+    508,
+    132,
+    450,
+    132,
+    650,
+    4065,
+    281,
+    7,
+    310,
+    321,
+    368,
+    4040,
+    4025,
+    361,
+    4019,
+    4033,
+    837,
+    281,
+    7,
+    315,
+    3845,
+    4040,
+    779,
+    4033,
+    837,
+    281
+  ],
+  "bind_ms": 5152.3294399999995,
+  "rows": [
+    {
+      "request": "turn left",
+      "ids": [
+        4017,
+        4,
+        7,
+        338,
+        1591,
+        1138,
+        7
+      ],
+      "out": [
+        414,
+        355,
+        329,
+        338,
+        346,
+        384,
+        389,
+        3310,
+        904,
+        329,
+        1911,
+        468
+      ],
+      "text": "[{\"name\":\"turn\",\"arguments\":{\"direction\":\"left\"}}]",
+      "expected": [
+        {
+          "name": "turn",
+          "arguments": {
+            "direction": "left"
+          }
+        }
+      ],
+      "correct": true,
+      "encode_ms": 291.78500299999996,
+      "generate_ms": 863.8782619999993
+    },
+    {
+      "request": "move forward one block",
+      "ids": [
+        4017,
+        4,
+        7,
+        2934,
+        394,
+        4048,
+        508,
+        1329,
+        3645,
+        7
+      ],
+      "out": [
+        414,
+        355,
+        329,
+        2934,
+        346,
+        384,
+        389,
+        3310,
+        904,
+        329,
+        598,
+        4048,
+        508,
+        346,
+        4047,
+        439,
+        4025,
+        758,
+        416
+      ],
+      "text": "[{\"name\":\"move\",\"arguments\":{\"direction\":\"forward\",\"blocks\":1}}]",
+      "expected": [
+        {
+          "name": "move",
+          "arguments": {
+            "direction": "forward",
+            "blocks": 1
+          }
+        }
+      ],
+      "correct": true,
+      "encode_ms": 384.92324499999995,
+      "generate_ms": 1124.075081
+    },
+    {
+      "request": "turn left then move forward two blocks",
+      "ids": [
+        4017,
+        4,
+        7,
+        338,
+        1591,
+        1138,
+        316,
+        4023,
+        2025,
+        442,
+        394,
+        4048,
+        508,
+        1086,
+        3645,
+        4025,
+        7
+      ],
+      "out": [
+        414,
+        355,
+        329,
+        338,
+        346,
+        384,
+        389,
+        3310,
+        904,
+        329,
+        1911,
+        767,
+        355,
+        329,
+        2934,
+        346,
+        384,
+        389,
+        3310,
+        904,
+        329,
+        598,
+        4048,
+        508,
+        346,
+        4047,
+        439,
+        4025,
+        1078,
+        416
+      ],
+      "text": "[{\"name\":\"turn\",\"arguments\":{\"direction\":\"left\"}},{\"name\":\"move\",\"arguments\":{\"direction\":\"forward\",\"blocks\":2}}]",
+      "expected": [
+        {
+          "name": "turn",
+          "arguments": {
+            "direction": "left"
+          }
+        },
+        {
+          "name": "move",
+          "arguments": {
+            "direction": "forward",
+            "blocks": 2
+          }
+        }
+      ],
+      "correct": true,
+      "encode_ms": 575.6377429999993,
+      "generate_ms": 1681.623934000001
+    },
+    {
+      "request": "inspect forward",
+      "ids": [
+        4017,
+        4,
+        7,
+        264,
+        506,
+        368,
+        394,
+        4048,
+        508,
+        7
+      ],
+      "out": [
+        414,
+        355,
+        329,
+        264,
+        506,
+        368,
+        346,
+        384,
+        389,
+        3310,
+        904,
+        329,
+        598,
+        4048,
+        508,
+        468
+      ],
+      "text": "[{\"name\":\"inspect\",\"arguments\":{\"direction\":\"forward\"}}]",
+      "expected": [
+        {
+          "name": "inspect",
+          "arguments": {
+            "direction": "forward"
+          }
+        }
+      ],
+      "correct": true,
+      "encode_ms": 348.39679499999875,
+      "generate_ms": 1002.7468900000003
+    },
+    {
+      "request": "dig forward",
+      "ids": [
+        4017,
+        4,
+        7,
+        4030,
+        285,
+        394,
+        4048,
+        508,
+        7
+      ],
+      "out": [
+        414,
+        355,
+        329,
+        4030,
+        285,
+        346,
+        384,
+        389,
+        3310,
+        904,
+        329,
+        598,
+        4048,
+        508,
+        468
+      ],
+      "text": "[{\"name\":\"dig\",\"arguments\":{\"direction\":\"forward\"}}]",
+      "expected": [
+        {
+          "name": "dig",
+          "arguments": {
+            "direction": "forward"
+          }
+        }
+      ],
+      "correct": true,
+      "encode_ms": 318.444082,
+      "generate_ms": 884.4512699999996
+    },
+    {
+      "request": "place forward",
+      "ids": [
+        4017,
+        4,
+        7,
+        1123,
+        394,
+        4048,
+        508,
+        7
+      ],
+      "out": [
+        414,
+        355,
+        329,
+        1123,
+        346,
+        384,
+        389,
+        3310,
+        904,
+        329,
+        598,
+        4048,
+        508,
+        468
+      ],
+      "text": "[{\"name\":\"place\",\"arguments\":{\"direction\":\"forward\"}}]",
+      "expected": [
+        {
+          "name": "place",
+          "arguments": {
+            "direction": "forward"
+          }
+        }
+      ],
+      "correct": true,
+      "encode_ms": 256.8071149999996,
+      "generate_ms": 790.6334999999999
+    },
+    {
+      "request": "refuel one item",
+      "ids": [
+        4017,
+        4,
+        7,
+        315,
+        3845,
+        1329,
+        1592,
+        7
+      ],
+      "out": [
+        414,
+        355,
+        329,
+        315,
+        3845,
+        346,
+        384,
+        389,
+        779,
+        758,
+        416
+      ],
+      "text": "[{\"name\":\"refuel\",\"arguments\":{\"count\":1}}]",
+      "expected": [
+        {
+          "name": "refuel",
+          "arguments": {
+            "count": 1
+          }
+        }
+      ],
+      "correct": true,
+      "encode_ms": 277.5092509999995,
+      "generate_ms": 684.4145559999997
+    },
+    {
+      "request": "select slot 12",
+      "ids": [
+        4017,
+        4,
+        7,
+        310,
+        321,
+        368,
+        328,
+        361,
+        4019,
+        957,
+        7
+      ],
+      "out": [
+        414,
+        355,
+        329,
+        310,
+        321,
+        368,
+        346,
+        384,
+        389,
+        4025,
+        361,
+        4019,
+        3675,
+        416
+      ],
+      "text": "[{\"name\":\"select\",\"arguments\":{\"slot\":12}}]",
+      "expected": [
+        {
+          "name": "select",
+          "arguments": {
+            "slot": 12
+          }
+        }
+      ],
+      "correct": true,
+      "encode_ms": 462.0061310000001,
+      "generate_ms": 1164.2696250000008
+    },
+    {
+      "request": "turn right",
+      "ids": [
+        4017,
+        4,
+        7,
+        338,
+        518,
+        287,
+        7
+      ],
+      "out": [
+        414,
+        355,
+        329,
+        338,
+        346,
+        384,
+        389,
+        3310,
+        904,
+        329,
+        1973,
+        468
+      ],
+      "text": "[{\"name\":\"turn\",\"arguments\":{\"direction\":\"right\"}}]",
+      "expected": [
+        {
+          "name": "turn",
+          "arguments": {
+            "direction": "right"
+          }
+        }
+      ],
+      "correct": true,
+      "encode_ms": 425.75335800000175,
+      "generate_ms": 1076.0713660000001
+    },
+    {
+      "request": "move up three blocks",
+      "ids": [
+        4017,
+        4,
+        7,
+        2934,
+        1523,
+        1411,
+        1979,
+        3645,
+        4025,
+        7
+      ],
+      "out": [
+        414,
+        355,
+        329,
+        2934,
+        346,
+        384,
+        389,
+        3310,
+        904,
+        329,
+        450,
+        346,
+        4047,
+        439,
+        4025,
+        3563
+      ],
+      "text": "[{\"name\":\"move\",\"arguments\":{\"direction\":\"up\",\"blocks\":3}}]",
+      "expected": [
+        {
+          "name": "move",
+          "arguments": {
+            "direction": "up",
+            "blocks": 3
+          }
+        }
+      ],
+      "correct": true,
+      "encode_ms": 648.1102170000013,
+      "generate_ms": 1985.9753229999988
+    },
+    {
+      "request": "dig down",
+      "ids": [
+        4017,
+        4,
+        7,
+        4030,
+        285,
+        3026,
+        7
+      ],
+      "out": [
+        414,
+        355,
+        329,
+        4030,
+        285,
+        346,
+        384,
+        389,
+        3310,
+        904,
+        329,
+        650,
+        468
+      ],
+      "text": "[{\"name\":\"dig\",\"arguments\":{\"direction\":\"down\"}}]",
+      "expected": [
+        {
+          "name": "dig",
+          "arguments": {
+            "direction": "down"
+          }
+        }
+      ],
+      "correct": true,
+      "encode_ms": 968.0856779999995,
+      "generate_ms": 1514.852683000001
+    },
+    {
+      "request": "Advance five blocks",
+      "ids": [
+        4017,
+        4,
+        7,
+        4076,
+        4030,
+        4035,
+        480,
+        308,
+        584,
+        3645,
+        4025,
+        7
+      ],
+      "out": [
+        414,
+        355,
+        329,
+        310,
+        321,
+        368,
+        346,
+        384,
+        389,
+        4025,
+        361,
+        4019,
+        2972
+      ],
+      "text": "[{\"name\":\"select\",\"arguments\":{\"slot\":5}}]",
+      "expected": [
+        {
+          "name": "move",
+          "arguments": {
+            "direction": "forward",
+            "blocks": 5
+          }
+        }
+      ],
+      "correct": false,
+      "encode_ms": 1110.6108520000016,
+      "generate_ms": 1705.8734569999979
+    }
+  ]
+}

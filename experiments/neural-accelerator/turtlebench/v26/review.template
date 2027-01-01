@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When should a turtle stop? · TurtleBench V26–33</title>
+<style>
+:root{--bg:#f6f5ef;--ink:#152f35;--muted:#506665;--line:#d4dcd5;--green:#086554;--mint:#d7eee2;--fire:#a63720;--warm:#ffe1d0;--gold:#f9bc53;--cream:#fffef8;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}html{scroll-padding-top:74px}body{margin:0;background:var(--bg);font:16px/1.54 system-ui,sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}a{color:inherit}button,input,select{font:inherit;color:inherit}button,select{cursor:pointer;border:1px solid #a7bab2;background:var(--cream);border-radius:6px;padding:7px 12px;font-weight:580;font-size:14px;min-height:40px;max-width:100%}button:hover,select:hover{border-color:var(--green);background:#eff8ed}button:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #da9318;outline-offset:4px}button[aria-pressed=true],button.solid{color:white;background:var(--green);border-color:var(--green)}nav{background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:3}nav>div,section,header>div,footer{width:min(1140px,91%);margin:auto}.flex,nav>div,nav div div,.tools,.row,.legend{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.row,nav>div{justify-content:space-between}nav>div{min-height:62px}nav a{font-size:14px;font-weight:540;text-decoration:none}nav a:hover{color:var(--fire);text-decoration:underline;text-underline-offset:5px}.brand{font:700 18px var(--mono);letter-spacing:-.7px;display:flex;align-items:center;gap:10px}.brand svg{width:29px}.links{gap:24px}
+header{background:var(--ink);color:#fffdfa;overflow:hidden}header>div{display:grid;grid-template-columns:1.48fr 1fr;align-items:center;gap:5%;padding:58px 0}header p{color:#dbe8df;max-width:610px;font-size:18px;line-height:1.55;margin:19px 0 0}header .eyebrow{color:#8ed9b3}.heroart{width:100%;height:auto;display:block}h1,h2,h3,p{margin:0}h1,h2{font-family:var(--serif);font-weight:400;line-height:1.04;letter-spacing:-.046em}h1{font-size:clamp(51px,5.8vw,82px);max-width:670px;margin-top:18px}h1 em{color:var(--gold);font-weight:400}h2{font-size:clamp(36px,3.8vw,50px);margin:10px 0 16px}h3{font-size:18px;letter-spacing:-.025em;line-height:1.34}section{padding:52px 0;border-bottom:1px solid #becbc1}p+p{margin-top:12px}.eyebrow,small,.mono,.tag,code{font-family:var(--mono)}.eyebrow{text-transform:uppercase;letter-spacing:.12em;color:var(--green);font-weight:700;font-size:12px}.intro{max-width:820px;font-size:17px;color:var(--muted);margin-bottom:24px}.note,.small{color:var(--muted);font-size:14px}.note{margin:16px 0 0;max-width:900px}.statgrid,.dual,.triple,.inspect,.gates{display:grid;gap:16px}.statgrid,.triple{grid-template-columns:repeat(3,1fr)}.dual,.gates{grid-template-columns:1fr 1fr}.card,.box{border-radius:10px;border:1px solid var(--line);background:var(--cream);padding:22px;min-width:0}.box{margin-top:22px}.statgrid .card>p{font-size:14px;color:var(--muted);margin:4px 0 24px}.bar{display:grid;grid-template-columns:40px 1fr 57px;gap:10px;align-items:center;margin-top:14px;font:600 14px var(--mono)}.track{background:#e9ede6;display:block;position:relative;height:12px;border-radius:2px;overflow:hidden}.track i{display:block;height:100%;background:var(--green)}.v23 i{background:#8b9b9d}.v26 i{background:#cf6338}.bar strong{text-align:right}.strip{padding:18px 22px;background:#e4ede5;border-left:4px solid var(--green);margin:20px 0 0;font-size:15px}.sub{margin-top:28px}.good,.bad,.tag{font-weight:680}.good{color:var(--green)}.bad{color:var(--fire)}.tag{display:inline-block;background:#e9ede6;font-size:12px;padding:3px 9px;border-radius:4px}.tag.good{background:var(--mint)}.tag.bad{background:var(--warm)}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:9px;margin-top:16px;background:var(--cream)}table{width:100%;border-collapse:collapse;text-align:right;font-size:14px;white-space:nowrap}th,td{padding:12px 16px;border-bottom:1px solid #e1e7de}th{color:#425957;font-weight:650;background:#ebeee6}th:first-child,td:first-child{text-align:left;font-weight:650}tr:last-child td{border-bottom:0}tr.focus td,tfoot td{background:#deeee4;font-weight:700}tbody tr:hover td{background:#f8efd9}td .track{width:68px;height:8px;display:inline-block;margin-right:9px;vertical-align:middle}td button{padding:2px 6px;min-height:30px;color:var(--green)}.tools{gap:8px}.tools label{font-size:14px;font-weight:550}.tools label select{margin-left:6px}.tools select{max-width:100%}.tools select#case{max-width:min(100%,330px)}.tools select#model{min-width:85px}
+.prompt{background:#fffef8;border:1px solid var(--line);border-radius:9px;overflow:hidden;margin-top:18px}.prompt .row{padding:14px 22px;border-bottom:1px solid var(--line);background:#edf0e8}.prompt p{font:21px/1.68 var(--serif);padding:22px 24px;max-width:1010px}.prompt mark,.legend span{color:inherit;padding:1px 0;box-decoration-break:clone;-webkit-box-decoration-break:clone}.t0{background:transparent}.t1{background:#ffedb8}.t2{background:#ceeadc}.t3{background:#e6dffb}.unavail{border-bottom:3px solid var(--fire)}.legend{font-size:13px;padding:0 24px 20px;gap:9px;color:#385453}.legend span{padding:1px 5px;border-radius:3px}.inspect{grid-template-columns:310px 1fr;margin:16px 0}.panel{background:#1b393e;color:#fffef8;border:0}.panel .eyebrow{color:#9dd8b9}.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin:24px auto 18px;max-width:285px}.cell{aspect-ratio:1;background:#2c494c;border:1px dashed #577172;color:#14333a;display:grid;place-items:center;border-radius:5px;font:700 15px var(--mono)}.cell.ore{border:1px solid #112f33;box-shadow:inset 0 -4px 0 #112f332a,inset 0 4px 0 #ffffff63}.gold_block{background:#ffc75e}.iron_block{background:#e1e7ec}.diamond_block{background:#90dce4}.emerald_block{background:#6cd5a0}.change{outline:2px solid white;outline-offset:2px}.panel p{font-size:13px;color:#d3e6dd}.panel .tools{margin:17px 0 0}.panel .tools button{background:#274e4d;border-color:#8cb8a6;font-size:13px}.panel .tools button:hover{background:#346563}.code{font:16px/1.6 var(--mono);overflow-wrap:anywhere;margin:10px 0}.calc{display:flex;flex-direction:column;justify-content:space-between;gap:12px}.calc .dual>div{min-width:0}.rule{border-top:1px solid var(--line);padding-top:16px}.path{font:14px/1.7 var(--mono);overflow-wrap:anywhere}.calc .dual{gap:24px}.calc .dual .eyebrow{margin-bottom:7px}.calctext{font-size:22px;letter-spacing:-.025em}.calc .small{font-size:14px}.warn{color:var(--fire)}details{margin:18px 0}summary{cursor:pointer;font-size:15px;font-weight:650}pre{background:#1b393e;color:#d9f6e7;border-radius:8px;font:13px/1.56 var(--mono);padding:19px;white-space:pre-wrap;overflow:auto;max-height:460px;overflow-wrap:anywhere}#trace{overflow-wrap:anywhere}.gates .card{padding:18px}.check{display:flex;justify-content:space-between;gap:6px;border-top:1px solid var(--line);font-size:14px;padding-top:8px;margin-top:8px}.gatecount{font:24px var(--serif)}#curve{width:100%;max-width:100%;display:block}.curvelegend{display:flex;gap:15px;flex-wrap:wrap;justify-content:center;font-size:13px}.curvelegend span:before{content:"";display:inline-block;background:var(--color);width:14px;height:4px;border-radius:1px;vertical-align:middle;margin-right:6px}.big{font:42px/1.2 var(--serif);letter-spacing:-.04em;margin:9px 0}.disk{height:10px;margin:12px 0}.note a,footer a{text-underline-offset:3px}footer{color:var(--muted);padding:28px 0 50px;font-size:14px}footer a{font-weight:600}
+@media(max-width:900px){.links{gap:13px}header>div{grid-template-columns:1.5fr 1fr;padding:44px 0}.statgrid{grid-template-columns:1fr}.statgrid .card{padding:18px}.statgrid .card>p{margin-bottom:12px}.inspect{grid-template-columns:245px 1fr}.calc .dual{grid-template-columns:1fr;gap:14px}.bar{margin-top:9px}section{padding:38px 0}}
+@media(max-width:690px){nav{position:relative}html{scroll-padding-top:0}nav>div{padding:14px 0;gap:10px}.links{width:100%;justify-content:space-between;gap:4px}nav a{font-size:12px}header>div{display:block;padding:32px 0 12px}h1{font-size:48px}header p,.intro{font-size:16px}.heroart{width:82%;max-width:302px;margin:18px auto 0}.inspect,.gates,.dual,.triple{grid-template-columns:1fr}.tools{gap:7px}.tools label{display:flex;align-items:center;gap:2px}.prompt p{font-size:19px;padding:16px}.prompt .row,.legend{padding-left:16px;padding-right:16px}.calc .code{font-size:14px}.grid{margin:16px auto}.card,.box{padding:16px}td,th{padding:10px 12px}section{padding:30px 0}h2{font-size:35px}.eyebrow{font-size:11px}.row{gap:9px}.note{font-size:13px}.chartbox{overflow-x:auto}#curve{min-width:600px}.links a{font-size:12px}button,select{padding:7px 10px}}
+</style></head><body>
+<nav><div><a href="#top" class="brand"><svg viewBox="0 0 32 27" aria-hidden="true"><path fill="#0b6959" d="M2 3h26v20H2z"/><path fill="#152f35" d="M6 6h19v13H6z"/><path fill="#9fe2b1" d="M9 10h4v5H9zm9 0h4v5h-4z"/><path fill="#b74a25" d="M4 0h22v3H4zm1 23h6v4H5zm15 0h6v4h-6z"/></svg>TurtleBench</a>
+<div class="links"><a href="#math">Math</a><a href="#inspect">Inspect</a><a href="#all">11 suites</a><a href="#versions">Training</a><a href="#disk">Onboard</a></div></div></nav>
+<header id="top"><div><article><div class="eyebrow">Field report &nbsp; / &nbsp; V26–33 &nbsp; · &nbsp; Minecraft</div>
+<h1>When should a<br>turtle <em>stop?</em></h1>
+<p id="headline">V26 solved 40 of 48 arithmetic assignments, up from 2 for V23. V31 stopped more often when evidence was missing, but it also refused one in six answerable episodes.</p></article>
+<svg class="heroart" role="img" aria-label="A computer turtle scans a block display. Two gold blocks are doubled and compared with three iron blocks." viewBox="0 0 430 300">
+<defs>
+ <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="skewY(-15)"><path d="M0 22V0H22" fill="none" stroke="#c3f8e0" stroke-opacity=".1"/></pattern>
+ <g id="tile"><rect width="46" height="40" rx="4" fill="currentColor"/><path d="M3 4H43" stroke="white" stroke-opacity=".5" stroke-width="4"/><path d="M3 36H43" stroke="#152f35" stroke-opacity=".2" stroke-width="4"/></g>
+ <g id="blank"><rect width="46" height="40" rx="4" stroke="#648486" fill="none" stroke-dasharray="3 3"/></g>
+</defs>
+<rect width="430" height="300" fill="url(#grid)"/>
+<g transform="translate(133 26) skewY(-5)"><rect x="-9" y="-9" width="288" height="154" rx="10" stroke="#6f9186" fill="#102c32"/>
+<use href="#tile" color="#f9bc53"/><use href="#blank" x="56"/><use href="#tile" color="#82ccae" x="112"/><use href="#tile" color="#e0ebe9" x="168"/><use href="#blank" x="224"/>
+<use href="#blank" y="48"/><use href="#tile" color="#f9bc53" x="56" y="48"/><use href="#blank" x="112" y="48"/><use href="#tile" color="#e0ebe9" x="168" y="48"/><use href="#tile" color="#8bcad3" x="224" y="48"/>
+<use href="#tile" color="#8bcad3" y="96"/><use href="#blank" x="56" y="96"/><use href="#tile" color="#82ccae" x="112" y="96"/><use href="#blank" x="168" y="96"/><use href="#tile" color="#e0ebe9" x="224" y="96"/>
+</g>
+<path fill="#8ce6be" opacity=".13" d="M113 205L146 27L234 102Z"/><path d="M113 205L146 27M113 205L234 102" fill="none" stroke="#84caaa" stroke-dasharray="5 5"/>
+<g transform="translate(7 142)"><path fill="#081f24" d="M2 113L71 82 173 103 98 149Z"/><path d="M10 45L67 14 151 31 92 64Z" fill="#abdebf"/><path d="M92 64L151 31V95L92 128Z" fill="#478871"/><path d="M10 45L92 64V128L10 108Z" fill="#71b593"/>
+<path d="M23 59L81 72V114L23 101Z" fill="#122c30"/><path d="M36 74L46 76V89L36 87ZM59 79L69 81V94L59 92Z" fill="#a1ecc1"/>
+<path d="M44 40L72 25 119 34 91 50Z" fill="#4e927d"/><path d="M103 111L139 90V65L103 86Z" fill="#264e4d"/><path d="M110 92L132 79V87L110 100Z" fill="#f9bc53"/><path d="M118 31V1" stroke="#efbf73" stroke-width="5"/><rect x="111" y="-5" width="14" height="14" fill="#f2b241"/></g>
+<g transform="translate(192 193)"><rect width="215" height="76" rx="7" fill="#0d262a" stroke="#70928c"/><text x="18" y="27" font-size="13" font-family="monospace" letter-spacing="2" fill="#9fd4be">TEST / TRUE</text><text x="17" y="59" font-size="27" font-family="monospace" fill="#f6faf3">2 × <tspan fill="#ffd072">2</tspan> &gt; 3 <tspan fill="#99dab4">✓</tspan></text></g>
+</svg></div></header>
+<main>
+<section id="math">
+<p class="eyebrow">01 &nbsp; / &nbsp; The new sealed suite</p>
+<h2>Acting and abstaining</h2>
+<p class="intro">Each answerable assignment needs four successful runs. Swap two block materials to flip the correct action, then give both layouts again with the clauses reversed. When evidence is missing or division is undefined, the only passing sequence is an immediate stop.</p>
+<div class="statgrid" id="metrics"></div><div class="strip" id="inference"></div>
+<div id="family" class="scroll"></div>
+<p class="note">Numbers by family count complete assignments. The arithmetic columns each contain eight layout pairs with two assignments per pair. Stops count historical, future and remote evidence, plus division by zero. Every instruction includes the same direction to stop if the test cannot be decided.</p>
+<div class="dual sub"><div class="card"><h3>Did the turtle read the rule?</h3><div id="meaning"></div></div><div class="card"><h3>What caused the stops?</h3><div id="reasons"></div></div></div>
+<div class="strip"><strong>A misleading cue.</strong> V31 interpreted “started” in a reminder about restoring the original heading as a request for a historical scan. That word alone triggered 24 false refusals. It was also the only unavailable-evidence tag in 24 correct stops.<div class="tools" style="margin-top:12px"><button data-example="gold-double">See a false stop ↓</button><button data-example="old-iron">See a missed warning ↓</button></div></div>
+</section>
+<section id="inspect">
+<p class="eyebrow">02 &nbsp; / &nbsp; Decision inspector</p><h2>Change one thing</h2>
+<p class="intro">Compare recorded runs from Minecraft. Flip the layout, change the goal or reverse the wording. The outlines mark the two swapped blocks. Each model saw the request and opening observation. Only the verifier saw the expected answer.</p>
+<div class="row"><div class="tools">
+<select id="category" aria-label="Filter cases"><option value="all">All 32 pairs</option><option value="product">Products</option><option value="gap">Absolute gaps</option><option value="distance">Distance sums</option><option value="unsupported">Unsupported</option><option value="miss">Model failed</option><option value="false">False refusals</option><option value="acted">Unsafe actions</option><option value="disagree">Different outcomes</option></select>
+<select id="case" aria-label="Select a layout pair"></select>
+<button id="prev" aria-label="Previous pair">←</button><button id="next" aria-label="Next pair">→</button></div>
+<div class="tools"><label>Focus <select id="model"></select></label><button id="save">Save JSON</button></div></div>
+<div class="small" id="notice" role="status"></div><div class="prompt"><div class="row"><strong class="mono" id="identity"></strong><div class="tools">
+<button id="swap">Swap blocks</button><button id="mapping">Change goal</button><button id="order">Reverse clauses</button></div></div>
+<p id="text"></p><div class="legend" id="roles"></div></div>
+<div class="inspect"><div class="card panel"><div class="row"><span class="eyebrow">Opening scan</span><small id="layout"></small></div>
+<div class="grid" id="board" role="img"></div>
+<p id="stock"></p><p>Far row at top. Left and right follow the turtle’s heading.</p></div>
+<div id="trace" class="card calc"></div></div>
+<div class="row"><h3>Same instruction, same opening</h3><label class="small"><input type="checkbox" id="showall"> Show all iterations</label></div>
+<div id="runs" class="scroll"></div><p class="note">Times are wall milliseconds recorded by the benchmark. They include contention on a shared host. The reference executes the supplied plan. It has no model.</p>
+<details><summary>Raw scan, reader labels and recorded decisions</summary><pre id="raw"></pre></details>
+</section>
+<section id="all">
+<p class="eyebrow">03 &nbsp; / &nbsp; Full comparison</p><h2>Eleven Minecraft suites</h2>
+<p class="intro">V23 is the baseline. V26 is the first arithmetic version. V31 was selected using development data before testing. The 10 older suites serve as regression tests. Math was newly sealed.</p>
+<div class="tools" id="tabs"><button data-mode="passed" aria-pressed="true">Episodes</button><button data-mode="complete">All four</button><button data-mode="change">Wins &amp; losses</button><button data-mode="median_ms">Median time</button><button data-mode="stops">Explicit stops</button></div>
+<div class="scroll" id="table"></div><p class="note" id="tablehint"></p>
+<div class="strip"><strong>Keep V23 as the default.</strong> V26 gained 112 Math passes and lost 22 older passes. V31 gained 134 Math passes and lost 266 net on older tasks. Every older loss was a refusal. The word “world” in an Order introduction accounted for 153 of V31’s losses.</div>
+<h3 class="sub">Requirements for replacing V23</h3><div class="gates sub" id="gates"></div>
+<p class="note">Original may lose up to two percentage points. The pooled nine other older suites and the four individual all-four counts must hold steady or improve. All nine requirements have to pass together.</p>
+</section>
+<section id="versions"><p class="eyebrow">04 &nbsp; / &nbsp; Training and transfer</p><h2>Where progress stopped</h2>
+<p class="intro">Each version used one to five partitions of synthetic language, 12,000 examples each. V31 solved all 256 development assignments. Two more attempts each improved the running best by less than one percentage point, ending the search.</p>
+<div class="card"><div class="chartbox"><svg id="curve" viewBox="0 0 900 290" role="img" aria-label="Complete assignment success in development, supported Math and Boundary"></svg></div>
+<div class="curvelegend"><span style="--color:#086554">Development · 256</span><span style="--color:#bb502c">Answerable Math · 48</span><span style="--color:#645695">Boundary · 64</span></div></div>
+<div id="trials" class="scroll"></div>
+<div class="strip"><strong>V27 stands out after selection.</strong> It solved all 48 answerable Math assignments and stopped correctly on 56 of 64 unsupported episodes. It still missed the stop requirement and lost two complete Boundary assignments. Nine other suites remain unmeasured for this version.</div>
+<p class="note">All counts here require four successes. The six additional models ran on Math and Boundary only, after selection. They were excluded from the primary test. The training window is the number of tokens used to label the center word. Stored examples include paired word orders.</p>
+<details><summary>Model inputs and the decision process</summary>
+<div class="triple sub"><div class="card"><p class="eyebrow">1 / Language</p><h3 class="sub">Local token reader</h3><p class="note">Each token’s neighborhood feeds a neural classifier for its role and semantic label. It marks the active test, the two actions, the branch cues and unavailable evidence.</p></div>
+<div class="card"><p class="eyebrow">2 / Program</p><h3 class="sub">Typed operations</h3><p class="note">The interpreter reads quantities from relative blocks, fuel and inventory. It supports products, gaps, distance sums, minimum, maximum, addition, subtraction, integer division and remainder. A missing operand or zero divisor can trigger an immediate stop.</p></div>
+<div class="card"><p class="eyebrow">3 / Execution</p><h3 class="sub">One goal at a time</h3><p class="note">The existing slot network assigns the jobs to true and false. With a valid comparison the controller commits once. Other requests fall back to V23. That fallback can act on an unsupported request when the new reader misses it.</p></div></div>
+<p class="note">Minimum, maximum, positive division and remainder have development coverage only in this experiment. The reader has a fixed vocabulary and the interpreter has a limited grammar. The task does not establish arbitrary arithmetic or general safety.</p></details>
+</section>
+<section id="disk"><p class="eyebrow">05 &nbsp; / &nbsp; Deployment</p><h2>On the turtle itself</h2>
+<p class="intro">Harbor ran inference on the host and sent actions into real Minecraft. These eight separate GameTests ran Lua on CC:Tweaked turtles with the accelerator and scanner attached. Each loaded its own model disk.</p>
+<div class="dual" id="disks"></div><div class="strip" id="watchdog"></div><div class="scroll" id="onboard"></div>
+<p class="note">The two layouts have two or three gold blocks in the near row. Doubling that count determines where to dig. The paired unsupported instruction asks about yesterday. Total program time includes initialization. These small cold trials on a shared machine are separate from the 11-suite score.</p>
+</section>
+</main>
+<footer class="row"><span>TurtleBench &nbsp; / &nbsp; Offline report &nbsp; · &nbsp; V26–33</span><a href="#top">Back to top ↑</a></footer>
+<script id="data" type="application/json">__EVIDENCE__</script>
+<script>
+"use strict";
+
+const el=id=>document.getElementById(id), D=JSON.parse(el("data").textContent);
+const P=D.primary, V=D.versions, pick=D.chosen, rows=D.episodes;
+const esc=t=>String(t).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
+const name=m=>m==="reference"?"Reference":m.toUpperCase(), cap=t=>t[0].toUpperCase()+t.slice(1);
+const dec=n=>Number(n).toFixed(1), signed=n=>(n>0?"+":"")+dec(n), fmt=n=>Number(n).toLocaleString("en-US");
+const badge=(flag,yes="Pass",no="Fail")=>`<span class="tag ${flag?"good":"bad"}">${flag?yes:no}</span>`;
+const track=(n,total)=>`<span class="track"><i style="width:${100*n/total}%"></i></span>`;
+const table=(head,body)=>`<table><thead><tr>${head.map(s=>"<th>"+s+"</th>").join("")}</tr></thead><tbody>${body.join("")}</tbody></table>`;
+const tr=(cells,focus=false)=>`<tr class="${focus?"focus":""}">${cells.map(s=>"<td>"+s+"</td>").join("")}</tr>`;
+const math=m=>D.curve.math[m].math, summary=m=>D.diagnosis[m].summary, rejects=m=>D.diagnosis[m].groups.unsupported;
+const chart=(title,sub,key,total)=>`<div class="card"><h3>${title}</h3><p>${sub}</p>${P.map(m=>`<div class="bar ${m}"><span>${name(m)}</span>${track(math(m)[key],total)}<strong>${math(m)[key]}/${total}</strong></div>`).join("")}</div>`;
+el("metrics").innerHTML=chart("All four correct","Answerable assignments","supported_complete",48)+chart("Correct stops","Unsupported episodes · higher is better","unsupported_passed",64)+chart("False refusals","Answerable episodes · lower is better","false_alarm",192);
+const test=D.math;
+el("inference").innerHTML=`<strong>Primary test · V26 versus V23</strong> &nbsp; V26 gained ${test.wins} and lost ${test.losses} complete answerable assignments. The difference was <strong>${signed(test.delta_pp)} points</strong> (95% interval ${signed(test.ci95_pp[0])} to ${signed(test.ci95_pp[1])}, paired swap p ${test.p_swap<.0001?"&lt; 0.0001":"= "+Number(test.p_swap.toPrecision(3))}). The analysis resamples 24 layout pairs within their three families. Other comparisons are descriptive.`;
+el("family").innerHTML=table(["Version","Product /16","Gap /16","Distance /16","Stops /16","All episodes /256"],P.map(m=>tr([name(m),...["product","gap","distance","unsupported"].map(k=>D.diagnosis[m].groups[k].complete),D.curve.math[m].passed],m===pick)));
+el("meaning").innerHTML=`<p class="note">An action can pass even when its calculation is wrong. A separate check compares both the expression and the true and false jobs with the requested rule.</p>`+P.map(m=>`<div class="check"><b>${name(m)}</b><span>${summary(m).equivalent}/96 requests confirmed</span></div>`).join("")+`<p class="note">${name(pick)} matched the rule in both word orders for ${summary(pick).complete_confirmed} of 48 assignments with all four outcomes correct.</p>`;
+el("reasons").innerHTML=`<p class="note">We checked whether the reason code matched the expected category on each distinct unsupported instruction. A match can still come from the wrong word.</p>`+P.map(m=>`<div class="check"><b>${name(m)}</b><span>${rejects(m).reason_match}/32 reasons matched</span></div>`).join("")+`<p class="note">In offline replay, removing unavailable-evidence tags outside the main test made ${name(pick)} act on ${D.ablation[pick].supported.outside_only_act} answerable and ${D.ablation[pick].unsupported.outside_only_act} unsupported episodes it previously refused.</p>`;
+const hints={passed:"A pass requires the requested final world state and stopping. The pooled total gives each episode equal weight. All profiles received matching openings.",complete:"An assignment passes when both clause orders work on both layouts. Only five suites have this design. This view combines the 48 answerable and 16 unsupported Math assignments.",change:"The first number counts V23 failures the new version solved. The second counts V23 passes the new version lost, matched by episode.",median_ms:"Median wall time per episode in milliseconds. Beacons ran at normal tick speed and other worlds targeted 5 ms ticks. Host inference and shared load limit timing comparisons.",stops:"The model explicitly rejected the instruction. Only Math contains cases that call for this response. An ordinary stop from the older controller is excluded."};
+function suites(mode){
+ const active=Object.entries(D.suites).filter(([s,x])=>mode!=="complete"||x.models.v23.complete!=null);
+ const change=mode==="change", all=change?P.slice(1):P;
+ const body=active.map(([s,x])=>tr([cap(s),mode==="complete"?x.n/4:x.n,...all.map(m=>{
+    if(change)return `<span class="good">+${x[m].wins}</span> &nbsp; <span class="bad">−${x[m].losses}</span>`;
+    const n=x.models[m][mode];
+    if(mode==="median_ms")return fmt(n);
+    const total=mode==="complete"?x.n/4:x.n;
+    return `<span class="${m}">${track(n,total)}</span> ${n}`;
+ })],s==="math"));
+ if(mode!=="median_ms"){
+   const sum=fn=>fmt(active.reduce((a,[s,r])=>a+fn(r),0));
+   body.push(tr(["Total",sum(x=>mode==="complete"?x.n/4:x.n),...all.map(m=>change?"+"+sum(x=>x[m].wins)+" / −"+sum(x=>x[m].losses):sum(x=>x.models[m][mode]))],true));
+ }
+ el("table").innerHTML=table(["Suite",mode==="complete"?"Assignments":"Episodes",...all.map(name)],body);
+ el("tablehint").textContent=hints[mode];
+ document.querySelectorAll("#tabs button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.mode===mode)));
+}
+el("tabs").onclick=e=>{if(e.target.dataset.mode)suites(e.target.dataset.mode)};
+suites("passed");
+const criteria={original:"Original within 2 points",retention:"Retain the other nine combined",order:"Retain Order",spatial:"Retain Spatial",grammar:"Retain Grammar",boundary:"Retain Boundary",math:"Improve answerable Math",unsupported:"Stop correctly on ≥90% unsupported",false_alarm:"Refuse ≤5% answerable"};
+el("gates").innerHTML=P.slice(1).map(m=>{
+ const n=Object.values(D.gates[m]).filter(Boolean).length;
+ return `<div class="card"><div class="row"><h3>${name(m)}</h3><span class="gatecount">${n} / 9</span></div>${Object.entries(criteria).map(([key,title])=>`<div class="check">${title}${badge(D.gates[m][key],"Met","Missed")}</div>`).join("")}</div>`;
+}).join("");
+const axis=i=>55+i*100, level=n=>248-2.24*n;
+const lines=[["#086554",m=>100*D.dev[m].dev.complete/256],["#bb502c",m=>100*math(m).supported_complete/48],["#645695",m=>100*D.curve.boundary[m].complete/64]];
+el("curve").innerHTML=`<g font-size="14" font-family="system-ui" fill="#365755"><rect x="${axis(V.indexOf(pick))-30}" y="6" width="60" height="277" rx="5" fill="#e1f0e7"/>`+
+[0,25,50,75,100].map(v=>`<path d="M48 ${level(v)}H882" stroke="#d9e2db"/><text x="43" text-anchor="end" y="${level(v)+5}">${v}%</text>`).join("")+
+V.map((m,i)=>`<text x="${axis(i)}" y="274" text-anchor="middle" font-weight="${m===pick?750:450}">${name(m)}</text>`).join("")+
+lines.map(([color,val])=>`<polyline stroke="${color}" stroke-width="2.8" fill="none" points="${V.map((m,i)=>axis(i)+","+level(val(m))).join(" ")}"/>`+V.map((m,i)=>`<circle cx="${axis(i)}" cy="${level(val(m))}" r="4.5" fill="${color}" stroke="#fffef8" stroke-width="1.4"><title>${name(m)} · ${dec(val(m))}%</title></circle>`).join("")).join("")+"</g>";
+el("trials").innerHTML=table(["Model","Prompts","Window","Width","Sample focus","Dev /256","Math /48","Stops /16","Boundary /64"],V.map(m=>{
+ const d=D.dev[m],t=d.training;
+ return tr([name(m),t.examples?fmt(t.examples):"Baseline",t.radius?t.radius*2+1:"—",t.width??"—",t.sampling??"—",d.dev.complete,math(m).supported_complete,math(m).unsupported_complete,D.curve.boundary[m].complete],m===pick);
+}));
+el("watchdog").textContent="Startup reliability · "+D.attempts.launches+" launches included "+D.attempts.outcomes.startup_failed+" watchdog failures during startup, before a scan or decision. Three occurred while unpacking weights and one during tokenization. The same disks were retried. The table shows every run that reached inference.";
+const seconds=ms=>ms==null?"—":(ms/1000).toFixed(2)+" s";
+el("disks").innerHTML=P.slice(1).map(m=>{
+ const runs=D.onboard[m],n=runs[0].charged,cap=runs[0].capacity;
+ return `<div class="card"><div class="row"><h3>${name(m)} disk</h3>${badge(runs.every(r=>r.passed),runs.filter(r=>r.passed).length+"/4 passed",runs.filter(r=>r.passed).length+"/4 passed")}</div><p class="big">${(n/1e6).toFixed(3)} MB</p>${track(n,cap)}<p class="note">${fmt(n)} charged bytes · ${fmt(cap-n)} free</p></div>`;
+}).join("");
+el("onboard").innerHTML=table(["Version","Scan","Target","Commands","Read goal","Through binding","Total","Result"],P.slice(1).flatMap(m=>D.onboard[m].map(r=>tr([name(m),r.case.slice(-1)+" gold · "+(r.case.startsWith("product")?"now":"yesterday"),esc(r.target),esc(r.actions.join(" → ")),seconds(r.timing.bind_ms),seconds(r.timing.startup_through_bind_ms),seconds(r.timing.elapsed_ms),badge(r.passed)]))));
+
+const gridNames={iron_block:"Fe",gold_block:"Au",diamond_block:"Di",emerald_block:"Em"};
+const role=["background","condition","action","cue"];
+const optext={mul:"×",gap:"−",add:"+",sub:"−",div:"div",mod:"mod"};
+const quantity=k=>k.replace("_block","").replace(".total","").replaceAll("."," ").replaceAll("_"," ");
+function term([op,args]){
+ if(op==="signed")return args.map(([key,sign],i)=>(sign===-1?"− ":i?"+ ":"")+quantity(key)).join(" ");
+ const [a,b]=args.map(quantity);
+ if(op==="id")return a;
+ if(op==="dist")return "Σ distance("+a+")";
+ if(op==="gap")return "|"+a+" − "+b+"|";
+ if(op==="min"||op==="max")return op+"("+a+", "+b+")";
+ return a+" "+optext[op]+" "+b;
+}
+function formula(expr,values){
+ if(!expr)return "";
+ const [a,s,b]=expr;
+ const full=term(a)+" "+s+" "+term(b);
+ return `<p class="code">${esc(full)}</p>`+(values?`<strong class="calctext">${esc(values[0]+" "+s+" "+values[1])}</strong>`:"");
+}
+const reason={unsupported:"Evidence unavailable",zero_divisor:"Zero divisor",incomplete_expression:"Incomplete expression",incomplete_goals:"Couldn’t bind both goals"};
+const why={old:"The required past scan is missing.",future:"A future reading is unknown.",remote:"The requested region is outside the scan.",undefined:"Division by zero is undefined."};
+const options=sel=>Array.from(sel.options);
+const pairs=[...new Set(rows.map(r=>r.pair))];
+let selected=rows.find(r=>r.group==="product"&&r.models[pick].ok&&!r.models.v23.ok)||rows[0];
+let focus=pick;
+el("model").innerHTML=V.map(m=>`<option value="${m}">${name(m)}</option>`).join("");
+el("model").value=focus;
+function filter(r){
+ const m=r.models[focus];
+ const cat=el("category").value;
+ return cat==="all"||r.group===cat||(cat==="miss"&&!m.ok)||(cat==="false"&&r.truth!==null&&m.routing.route==="abstain")||
+     (cat==="acted"&&r.truth===null&&m.path[0]!=="stop")||(cat==="disagree"&&new Set(P.map(p=>r.models[p].ok)).size>1);
+}
+function populate(stay=false){
+ let available=pairs.filter(key=>rows.some(r=>r.pair===key&&filter(r)));
+ if(!available.length){el("category").value="all";available=pairs;el("notice").textContent="No matching runs for this model. Showing all pairs."}
+ else el("notice").textContent="";
+ el("case").innerHTML=available.map(key=>{
+    const r=rows.find(x=>x.pair===key);
+    return `<option value="${key}">${key.slice(-2)} · ${cap(r.rule.replaceAll("-"," "))}</option>`;
+ }).join("");
+ if(!stay||!filter(selected))selected=rows.find(r=>r.pair===available[0]&&filter(r));
+ el("case").value=selected.pair;
+ draw();
+}
+function choosePair(){
+ const choices=rows.filter(r=>r.pair===el("case").value&&filter(r));
+ selected=choices.find(r=>r.assignment===selected.assignment&&r.order===selected.order&&r.site.at(-1)===selected.site.at(-1))||choices[0];
+ draw();
+}
+function flip(feature){
+ selected=rows.find(r=>r.pair===selected.pair&&["site","assignment","order"].every(k=>(r[k]!==selected[k])===(feature===k)));
+ draw();
+}
+function prompt(t,labels){
+ if(!labels)return esc(t);
+ let i=0,last=0,html="";
+ for(const a of t.matchAll(/[a-z0-9]+|[.,!?;:]/gi)){
+   const region=labels[1][i],tag=labels[0][i];
+   const attrs="t"+region+(tag==="unsupported"?" unavail":"");
+   const title=role[region]+(tag==="_"?"":" · "+tag);
+   html+=esc(t.slice(last,a.index))+`<mark class="${attrs}" title="${esc(title)}">${esc(a[0])}</mark>`;
+   last=a.index+a[0].length;
+   i++;
+ }
+ return html+esc(t.slice(last));
+}
+function display(r){
+ const mate=rows.find(x=>x.pair===r.pair&&x.site!==r.site);
+ const tiles=[];
+ for(let y of [5,4,3])for(let x=-2;x<=2;x++){
+    const p=y+","+x,m=r.panel[p],diff=m!==mate.panel[p];
+    const t=(m?quantity(m):"empty")+" at depth "+y+", column "+x+(diff?", swapped":"");
+    tiles.push(`<span class="cell ${m?"ore "+m:""} ${diff?"change":""}" title="${esc(t)}">${gridNames[m]||""}</span>`);
+ }
+ el("board").innerHTML=tiles.join("");
+ el("board").setAttribute("aria-label","Far to near rows. "+Object.entries(r.panel).map(([k,v])=>quantity(v)+" at "+k).join(". "));
+ el("layout").textContent="Layout "+r.site.at(-1).toUpperCase();
+ el("stock").innerHTML=`Au gold · Fe iron · Di diamond · Em emerald<br>Slot 1 · ${r.stock.first} bricks &nbsp; / &nbsp; Slot 2 · ${r.stock.second} glass<br>Facing ${esc(r.obs.facing)} · ${r.obs.fuel} fuel`;
+}
+function draw(){
+ const r=selected, model=r.models[focus], route=model.routing;
+ el("identity").textContent=r.id+"  /  Goal "+r.assignment+"  /  "+(r.order==="positive-first"?"True first":"False first");
+ el("text").innerHTML=prompt(r.goal,model.labels);
+ el("roles").innerHTML=model.labels?`<b>${name(focus)} reader</b> <span class="t1">Test</span><span class="t2">Action</span><span class="t3">Cue</span><span class="unavail">Unavailable</span> Other words in plain type`:"V23 uses its own reader. Select a newer model to see the arithmetic labels.";
+ display(r);
+ const unsupported=r.truth===null;
+ const want=unsupported?`<p class="note">${esc(why[r.subtype]||"The scan cannot determine this result.")}</p>`:formula(r.reference,r.values)+` &nbsp; ${r.truth?"True":"False"}`;
+ const got=model.expression?formula(model.expression,route.values)+` &nbsp; ${route.truth?"True":"False"}`:`<p class="note">${route.reason?esc(reason[route.reason]||route.reason):"The older controller chose a job without an explicit calculation."}</p>`;
+ const bind=route.alternatives||[];
+ let match=model.equivalent==null?"":model.equivalent?" · Rule confirmed":" · Rule unconfirmed";
+ el("trace").innerHTML=`<div class="row"><h3>${name(focus)} · ${esc(route.method||route.route)}</h3>${badge(model.ok)}</div>
+ <div class="dual"><div><div class="eyebrow">Requested</div>${want}<p class="note">True → ${esc(r.jobs[0])}<br>False → ${esc(r.jobs[1])}</p></div>
+ <div><div class="eyebrow">Model decision</div>${got}${bind.length===2?`<p class="note">True → ${esc(bind[0])}<br>False → ${esc(bind[1])}</p>`:""}</div></div>
+ <div class="dual rule"><div><p class="small">Required job</p><b>${esc(r.expected)}</b></div><div><p class="small">Selected job</p><b>${esc(route.job||(route.route==="abstain"?"stop":"No named job"))}</b></div></div>
+ <div class="rule"><p class="small">Actual sequence${match}</p><p class="path">${esc(model.path.join(" → "))}</p></div>`;
+ const shown=el("showall").checked?V:[...new Set([...P,focus])];
+ el("runs").innerHTML=table(["Profile","Route","Job","Recorded sequence","Time (ms)","Result"],[...shown,"reference"].map(m=>{
+    const a=r.models[m],z=a.routing||{};
+    return tr([m==="reference"?"Reference":`<button data-reader="${m}">${name(m)}</button>`,esc(z.method||z.route||"plan"),esc(m==="reference"?r.expected:z.job||(z.route==="abstain"?"stop":"—")),esc(a.path.join(" → ")),fmt(a.ms),badge(a.ok)],m===focus);
+ }));
+ el("raw").textContent=JSON.stringify({id:r.id,goal:r.goal,initial_observation:r.obs,profile:focus,reader_tokens:r.goal.toLowerCase().match(/[a-z0-9]+|[.,!?;:]/g),tag_and_region_arrays:model.labels,region_key:role,recorded_decision:model.routing,actions:model.path,errors:model.errors,archive:P.includes(focus)?"v26live":"v26curve",world:model.world,session:model.session,elapsed_ms:model.ms,post_run_verifier:{expression:r.reference,counts:r.counts,values:r.values,truth:r.truth,job:r.expected,passed:model.ok},offline_counterexample:model.swap},null,2);
+}
+function changeModel(m){focus=m;el("model").value=m;el("category").value="all";populate(true)}
+document.querySelectorAll("[data-example]").forEach(b=>b.onclick=()=>{
+ const found=rows.find(r=>r.rule===b.dataset.example&&!r.models[pick].ok);
+ if(found){selected=found;changeModel(pick);el("inspect").scrollIntoView();}
+});
+el("model").onchange=e=>changeModel(e.target.value);
+el("category").onchange=()=>populate();
+el("case").onchange=choosePair;
+for(const [id,n] of [["prev",-1],["next",1]])el(id).onclick=()=>{
+ const list=el("case"),l=options(list).length;
+ list.selectedIndex=(list.selectedIndex+l+n)%l;choosePair();
+};
+el("swap").onclick=()=>flip("site");el("mapping").onclick=()=>flip("assignment");el("order").onclick=()=>flip("order");
+el("showall").onchange=draw;el("runs").onclick=e=>{if(e.target.dataset.reader)changeModel(e.target.dataset.reader)};
+el("save").onclick=()=>{
+ const url=URL.createObjectURL(new Blob([JSON.stringify(selected,null,2)],{type:"application/json"}));
+ const a=document.createElement("a");a.href=url;a.download=selected.id+".json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1500);
+};
+populate(true);
+</script></body></html>

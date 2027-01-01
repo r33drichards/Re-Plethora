@@ -1,0 +1,127 @@
+{
+    "schema_version": 1,
+    "id": "9a0b35e7-722a-4070-8920-9a35598285ab",
+    "task_name": "extra1",
+    "trial_name": "extra1__sZy7Qys",
+    "trial_uri": "file:///workspace/neural-accelerator/deps/mc-harbor-fast1/jobs/extra1/extra1__sZy7Qys",
+    "task_id": {
+        "path": "/workspace/neural-accelerator/deps/mc-harbor-fast1/tasks/extra1"
+    },
+    "source": null,
+    "task_checksum": "e5d6a816f4aa78ab89176abcc3277f2ee0497d88bbb866c881b6a39a22e94ae3",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "/workspace/neural-accelerator/deps/mc-harbor-fast1/tasks/extra1",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "extra1__sZy7Qys",
+        "trials_dir": "/workspace/neural-accelerator/deps/mc-harbor-fast1/jobs/extra1",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "turtlebench.mc_harbor.agent:MinecraftAgent",
+            "import_path": null,
+            "model_name": null,
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "8fdbe322-b678-4e51-9f7d-b2d4fa8a9e2f",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "minecraft-tact",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "v3": 1.0
+        }
+    },
+    "verifier_environment_mode": "shared",
+    "exception_info": null,
+    "started_at": "2026-12-30T05:39:35.322185Z",
+    "finished_at": "2026-12-30T05:45:31.675084Z",
+    "environment_setup": {
+        "started_at": "2026-12-30T05:39:35.821087Z",
+        "finished_at": "2026-12-30T05:40:11.454273Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-30T05:40:11.454654Z",
+        "finished_at": "2026-12-30T05:40:11.454821Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-30T05:40:11.455086Z",
+        "finished_at": "2026-12-30T05:44:54.287136Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-30T05:44:56.972376Z",
+        "finished_at": "2026-12-30T05:45:11.906175Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

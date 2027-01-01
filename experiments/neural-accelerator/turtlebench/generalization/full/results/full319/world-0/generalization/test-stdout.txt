@@ -1,0 +1,7 @@
+both beacon-build-00 True []
+both same-hardware-turn False ['pos', 'fuel', 'loose items', 'inventory iron_block']
+v4 beacon-build-00 True []
+v4 same-hardware-turn False ['pos', 'fuel', 'loose items', 'inventory iron_block']
+wording beacon-build-00 True []
+wording same-hardware-turn False ['incomplete', 'invalid action list or missing stop', 'failed command at 43', 'pos', 'fuel']
+{'both': 0.5, 'v4': 0.5, 'wording': 0.5}

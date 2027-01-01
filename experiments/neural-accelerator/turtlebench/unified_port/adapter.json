@@ -1,0 +1,54 @@
+{
+  "format": "TBHEAD04 + row-major little-endian float32 arrays in listed order",
+  "arrays": {
+    "mean": [
+      512
+    ],
+    "0.weight": [
+      128,
+      709
+    ],
+    "0.bias": [
+      128
+    ],
+    "2.weight": [
+      80,
+      128
+    ],
+    "2.bias": [
+      80
+    ],
+    "4.weight": [
+      20,
+      80
+    ],
+    "4.bias": [
+      20
+    ]
+  },
+  "actions": [
+    "forward",
+    "back",
+    "up",
+    "down",
+    "turnLeft",
+    "turnRight",
+    "dig",
+    "digUp",
+    "digDown",
+    "place",
+    "placeUp",
+    "placeDown",
+    "suck",
+    "suckDown",
+    "drop",
+    "dropDown",
+    "select1",
+    "select2",
+    "refuel",
+    "stop"
+  ],
+  "source_sha256": "903f1c4c7b04f4d1744123893134f4f947e10241aa79ebf826d498f7087ded98",
+  "bytes": 413336,
+  "sha256": "9f2c0619d5ff9d8c03806c32e141da0cf8a1670f0adc54e8e38c4f32cff9d477"
+}

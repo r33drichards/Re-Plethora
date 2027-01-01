@@ -1,0 +1,13 @@
+.gradle/
+/build/
+/upstream/
+/deps/
+/server/
+local.sh
+__pycache__/
+*.pyc
+/dedicated/
+/with-drop/
+/raw-run/
+/traced/
+/compact-run/

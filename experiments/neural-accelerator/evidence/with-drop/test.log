@@ -1,0 +1,447 @@
+Starting net.fabricmc.loader.impl.game.minecraft.BundlerClassPathCapture
+[23:28:23] [main/INFO]: Loading Minecraft 1.21.1 with Fabric Loader 0.18.0
+[23:28:25] [main/INFO]: Loading 53 mods:
+	- computercraft 1.123.0
+	   |-- cc_tweaked_cobalt 0.9.10
+	   |-- com_electronwill_night-config_core 3.9.0
+	   |-- com_electronwill_night-config_toml 3.9.0
+	   |-- com_jcraft_jzlib 1.1.3
+	   |-- io_netty_netty-codec-http 4.1.97
+	   |-- io_netty_netty-codec-socks 4.1.97
+	   \-- io_netty_netty-handler-proxy 4.1.97
+	- fabric-api 0.116.18+1.21.1
+	   |-- fabric-api-base 0.4.42+6573ed8c19
+	   |-- fabric-api-lookup-api-v1 1.6.72+7b3d111d19
+	   |-- fabric-biome-api-v1 13.0.31+d527f9fd19
+	   |-- fabric-block-api-v1 1.1.0+0bc3503219
+	   |-- fabric-block-view-api-v2 1.0.11+ebb2264e19
+	   |-- fabric-blockrenderlayer-v1 1.1.52+0af3f5a719
+	   |-- fabric-client-tags-api-v1 1.2.0+1eb36c0719
+	   |-- fabric-command-api-v1 1.2.49+f71b366f19
+	   |-- fabric-command-api-v2 2.2.28+6ced4dd919
+	   |-- fabric-commands-v0 0.2.66+df3654b319
+	   |-- fabric-content-registries-v0 8.0.19+b559734419
+	   |-- fabric-convention-tags-v1 2.1.7+7f945d5b19
+	   |-- fabric-convention-tags-v2 2.12.0+c3656daa19
+	   |-- fabric-crash-report-info-v1 0.2.29+0af3f5a719
+	   |-- fabric-data-attachment-api-v1 1.4.7+5b36e0f719
+	   |-- fabric-data-generation-api-v1 20.3.1+7439032a19
+	   |-- fabric-dimensions-v1 4.0.1+65213ef819
+	   |-- fabric-entity-events-v1 1.8.0+2b27e0a419
+	   |-- fabric-events-interaction-v0 0.7.14+ba9dae0619
+	   |-- fabric-game-rule-api-v1 1.0.53+6ced4dd919
+	   |-- fabric-item-api-v1 11.3.0+467044f319
+	   |-- fabric-item-group-api-v1 4.1.7+def88e3a19
+	   |-- fabric-key-binding-api-v1 1.0.47+0af3f5a719
+	   |-- fabric-keybindings-v0 0.2.45+df3654b319
+	   |-- fabric-lifecycle-events-v1 2.6.0+0865547519
+	   |-- fabric-loot-api-v2 3.0.15+3f89f5a519
+	   |-- fabric-loot-api-v3 1.0.3+3f89f5a519
+	   |-- fabric-message-api-v1 6.0.14+8aaf3aca19
+	   |-- fabric-model-loading-api-v1 2.1.0+b4d813fc19
+	   |-- fabric-networking-api-v1 4.3.1+d30f6a7919
+	   |-- fabric-object-builder-api-v1 15.2.1+40875a9319
+	   |-- fabric-particles-v1 4.0.2+6573ed8c19
+	   |-- fabric-recipe-api-v1 5.0.16+2475392c19
+	   |-- fabric-registry-sync-v0 5.3.2+e3eddc2119
+	   |-- fabric-renderer-api-v1 3.4.1+b4d813fc19
+	   |-- fabric-renderer-indigo 1.7.1+c705a49c19
+	   |-- fabric-renderer-registries-v1 3.2.71+df3654b319
+	   |-- fabric-rendering-data-attachment-v1 0.3.49+73761d2e19
+	   |-- fabric-rendering-fluids-v1 3.1.6+1daea21519
+	   |-- fabric-rendering-v0 1.1.74+df3654b319
+	   |-- fabric-rendering-v1 5.2.1+f44c2eea19
+	   |-- fabric-resource-conditions-api-v1 4.4.0+7439032a19
+	   |-- fabric-resource-loader-v0 1.3.1+5b5275af19
+	   |-- fabric-screen-api-v1 2.0.26+639b4c0719
+	   |-- fabric-screen-handler-api-v1 1.3.91+b559734419
+	   |-- fabric-sound-api-v1 1.0.23+6573ed8c19
+	   |-- fabric-tag-api-v1 1.3.0+1eb36c0719
+	   |-- fabric-transfer-api-v1 5.4.5+9eaf054019
+	   \-- fabric-transitive-access-wideners-v1 6.2.0+45b9699719
+	- fabric-gametest-api-v1 2.0.5+6fc22b9919
+	- fabricloader 0.18.0
+	   \-- mixinextras 0.5.0
+	- java 21
+	- mangrovetest 0.1.0
+	- minecraft 1.21.1
+	- neuralaccelerator 0.1.0
+[23:28:25] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/workspace/neural-accelerator/with-drop/libraries/net/fabricmc/sponge-mixin/0.16.5+mixin.0.8.7/sponge-mixin-0.16.5+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[23:28:25] [main/INFO]: Compatibility level set to JAVA_21
+[23:28:28] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.0).
+[23:29:12] [main/WARN]: Failed to load eula.txt
+[23:29:12] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[23:29:12] [main/INFO]: Starting test server
+[23:29:18] [Yggdrasil Key Fetcher/ERROR]: Failed to request yggdrasil public key
+com.mojang.authlib.exceptions.MinecraftClientException: Failed to read from https://api.minecraftservices.com/publickeys due to Connection refused (connect failed)
+	at knot/com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:108) ~[authlib-6.0.54.jar:?]
+	at knot/com.mojang.authlib.minecraft.client.MinecraftClient.get(MinecraftClient.java:57) ~[authlib-6.0.54.jar:?]
+	at knot/com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo.fetch(YggdrasilServicesKeyInfo.java:114) ~[authlib-6.0.54.jar:?]
+	at knot/com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo$1.run(YggdrasilServicesKeyInfo.java:89) ~[authlib-6.0.54.jar:?]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572) ~[?:?]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.net.ConnectException: Connection refused (connect failed)
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method) ~[?:?]
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:694) ~[?:?]
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542) ~[?:?]
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592) ~[?:?]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:351) ~[?:?]
+	at java.base/java.net.Socket.connect(Socket.java:751) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304) ~[?:?]
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:539) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:644) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:265) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:378) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:196) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1305) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1146) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1075) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:181) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1707) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1632) ~[?:?]
+	at java.base/java.net.HttpURLConnection.getResponseCode(HttpURLConnection.java:531) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getResponseCode(HttpsURLConnectionImpl.java:307) ~[?:?]
+	at knot/com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:84) ~[authlib-6.0.54.jar:?]
+	... 9 more
+[23:29:22] [main/INFO]: Loaded 1367 recipes
+[23:29:23] [main/INFO]: Loaded 1470 advancements
+[23:29:26] [main/INFO]: Applied 0 biome modifications to 0 of 64 new biomes in 8.624 ms
+[23:29:26] [Server thread/INFO]: Loading config from ./config/computercraft-server.toml
+[23:29:27] [FileWatcher-1-thread-1/INFO]: Loading config from ./config/computercraft-server.toml
+[23:29:29] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[23:29:29] [Worker-Main-3/INFO]: Preparing spawn area: 2%
+[23:29:30] [Worker-Main-3/INFO]: Preparing spawn area: 4%
+[23:29:30] [Worker-Main-3/INFO]: Preparing spawn area: 51%
+[23:29:30] [Server thread/INFO]: Time elapsed: 1240 ms
+[23:29:31] [Server thread/INFO]: Started game test server
+[23:29:31] [Server thread/INFO]: 1 tests are now running at position -13325263, -59, -12848616!
+[23:29:36] [Server thread/INFO]: Running test batch 'defaultBatch:0' (1 tests)...
+[23:29:36] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4963ms or 99 ticks behind
+[23:29:36] [Server thread/INFO]: [ ]
+[23:29:36] [Server thread/INFO]: Gamerule doMobSpawning is now set to: false
+[23:29:36] [Server thread/INFO]: Gamerule doTileDrops is now set to: true
+[23:29:36] [Server thread/INFO]: Gamerule randomTickSpeed is now set to: 3
+[23:29:36] [Server thread/INFO]: [STDOUT]: RIG crafted 1 neuralaccelerator:accelerator at /workspace/neural-accelerator/with-drop/./world/./computercraft
+[23:29:37] [Server thread/INFO]: Successfully filled 2401 block(s)
+[23:29:37] [Server thread/INFO]: Successfully filled 2401 block(s)
+[23:29:37] [Server thread/INFO]: [STDOUT]: RIG READY
+[23:29:37] [Server thread/INFO]: Successfully filled 1 block(s)
+[23:29:38] [Server thread/INFO]: [STDOUT]: RIG minecraft:mangrove seed=42
+[23:29:38] [Server thread/INFO]: Summoned new Apple
+[23:29:38] [Server thread/INFO]: [STDOUT]: RIG loose-item control enabled, one apple external to the tree
+[23:29:38] [Server thread/INFO]: Changed the block at 0, 65, 0
+[23:29:38] [Server thread/INFO]: Changed the block at 0, 67, 0
+[23:29:38] [Server thread/INFO]: Changed the block at 0, 66, -1
+[23:29:38] [Server thread/INFO]: [STDOUT]: RIG disk {Item:{components:{"computercraft:disk_id":42,"computercraft:storage_capacity":8388608L},count:1,id:"computercraft:disk"}}
+[23:29:38] [Server thread/INFO]: Changed the block at 0, 66, 0
+[23:29:38] [Server thread/INFO]: [STDOUT]: RIG harvest before {computercraft:disk_drive=1, computercraft:turtle_advanced=1, minecraft:chest=1, minecraft:mangrove_leaves=156, minecraft:mangrove_log=9, minecraft:mangrove_propagule=3, minecraft:mangrove_roots=16, minecraft:moss_carpet=7, minecraft:vine=54, neuralaccelerator:accelerator=1} loose=[class_1542['Apple'/1, l='ServerLevel[Test Level]', x=5.50, y=66.00, z=2.50]] 0, 66, 0 Block{computercraft:turtle_advanced}[facing=south,waterlogged=false] {ComputerId:42,Fuel:4000,Items:[],LeftUpgrade:{id:"minecraft:diamond_pickaxe",item:{count:1,id:"minecraft:diamond_pickaxe"}},On:1b,RightUpgrade:{id:"neuralaccelerator:tree_sensor",item:{count:1,id:"minecraft:spyglass"}},Slot:0} chest={Items:[]} east=Block{minecraft:air}
+[23:29:40] [Server thread/INFO]: [_]
+[23:29:41] [Server thread/INFO]: [_]
+[23:29:43] [Server thread/INFO]: [_]
+[23:29:44] [Server thread/INFO]: [_]
+[23:29:45] [Server thread/INFO]: [_]
+[23:29:46] [Server thread/INFO]: [_]
+[23:29:47] [Server thread/INFO]: [_]
+[23:29:48] [Server thread/INFO]: [_]
+[23:29:49] [Server thread/INFO]: [_]
+[23:29:50] [Server thread/INFO]: [_]
+[23:29:51] [Server thread/INFO]: [STDOUT]: RIG harvest tick=200 0, 66, 0 Block{computercraft:turtle_advanced}[facing=south,waterlogged=false] {ComputerId:42,Fuel:4000,Items:[],LeftUpgrade:{id:"minecraft:diamond_pickaxe",item:{count:1,id:"minecraft:diamond_pickaxe"}},On:1b,RightUpgrade:{id:"neuralaccelerator:tree_sensor",item:{count:1,id:"minecraft:spyglass"}},Slot:0} chest={Items:[]} east=Block{minecraft:air}
+[23:29:51] [Server thread/INFO]: [_]
+[23:29:52] [Server thread/INFO]: [_]
+[23:29:53] [Server thread/INFO]: [_]
+[23:29:54] [Server thread/INFO]: [_]
+[23:29:54] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 3832ms or 76 ticks behind
+[23:29:56] [Server thread/INFO]: [_]
+[23:29:57] [Server thread/INFO]: [_]
+[23:29:58] [Server thread/INFO]: [_]
+[23:29:59] [Server thread/INFO]: [_]
+[23:30:00] [Server thread/INFO]: [_]
+[23:30:01] [Server thread/INFO]: [_]
+[23:30:02] [Server thread/INFO]: [STDOUT]: RIG harvest tick=400 0, 66, 1 Block{computercraft:turtle_advanced}[facing=south,waterlogged=false] {ComputerId:42,Fuel:3999,Items:[],LeftUpgrade:{id:"minecraft:diamond_pickaxe",item:{count:1,id:"minecraft:diamond_pickaxe"}},On:1b,RightUpgrade:{id:"neuralaccelerator:tree_sensor",item:{count:1,id:"minecraft:spyglass"}},Slot:0} chest={Items:[]} east=Block{minecraft:air}
+[23:30:02] [Server thread/INFO]: [_]
+[23:30:03] [Server thread/INFO]: [_]
+[23:30:04] [Server thread/INFO]: [_]
+[23:30:05] [Server thread/INFO]: [_]
+[23:30:07] [Server thread/INFO]: [_]
+[23:30:08] [Server thread/INFO]: [_]
+[23:30:09] [Server thread/INFO]: [_]
+[23:30:10] [Server thread/INFO]: [_]
+[23:30:11] [Server thread/INFO]: [_]
+[23:30:12] [Server thread/INFO]: [_]
+[23:30:12] [Server thread/INFO]: [STDOUT]: RIG harvest tick=600 0, 69, 7 Block{computercraft:turtle_advanced}[facing=south,waterlogged=false] {ComputerId:42,Fuel:3990,Items:[{Slot:0b,count:2,id:"minecraft:moss_carpet"},{Slot:1b,count:5,id:"minecraft:mangrove_roots"},{Slot:2b,count:2,id:"minecraft:mangrove_log"}],LeftUpgrade:{id:"minecraft:diamond_pickaxe",item:{count:1,id:"minecraft:diamond_pickaxe"}},On:1b,RightUpgrade:{id:"neuralaccelerator:tree_sensor",item:{count:1,id:"minecraft:spyglass"}},Slot:0} chest={Items:[]} east=Block{minecraft:air}
+[23:30:13] [Server thread/INFO]: [_]
+[23:30:14] [Server thread/INFO]: [_]
+[23:30:15] [Server thread/INFO]: [_]
+[23:30:16] [Server thread/INFO]: [_]
+[23:30:17] [Server thread/INFO]: [_]
+[23:30:18] [Server thread/INFO]: [_]
+[23:30:19] [Server thread/INFO]: [_]
+[23:30:20] [Server thread/INFO]: [_]
+[23:30:21] [Server thread/INFO]: [_]
+[23:30:22] [Server thread/INFO]: [_]
+[23:30:22] [Server thread/INFO]: [STDOUT]: RIG harvest tick=800 3, 70, 9 Block{computercraft:turtle_advanced}[facing=east,waterlogged=false] {ComputerId:42,Fuel:3984,Items:[{Slot:0b,count:2,id:"minecraft:moss_carpet"},{Slot:1b,count:5,id:"minecraft:mangrove_roots"},{Slot:2b,count:5,id:"minecraft:mangrove_log"}],LeftUpgrade:{id:"minecraft:diamond_pickaxe",item:{count:1,id:"minecraft:diamond_pickaxe"}},On:1b,RightUpgrade:{id:"neuralaccelerator:tree_sensor",item:{count:1,id:"minecraft:spyglass"}},Slot:0} chest={Items:[]} east=Block{minecraft:air}
+[23:30:23] [Server thread/INFO]: [_]
+[23:30:24] [Server thread/INFO]: [_]
+[23:30:25] [Server thread/INFO]: [_]
+[23:30:26] [Server thread/INFO]: [_]
+[23:30:27] [Server thread/INFO]: [_]
+[23:30:28] [Server thread/INFO]: [_]
+[23:30:29] [Server thread/INFO]: [_]
+[23:30:30] [Server thread/INFO]: [_]
+[23:30:31] [Server thread/INFO]: [_]
+[23:30:32] [Server thread/INFO]: [_]
+[23:30:32] [Server thread/INFO]: [STDOUT]: RIG harvest tick=1000 2, 73, 10 Block{computercraft:turtle_advanced}[facing=west,waterlogged=false] {ComputerId:42,Fuel:3977,Items:[{Slot:0b,count:2,id:"minecraft:moss_carpet"},{Slot:1b,count:5,id:"minecraft:mangrove_roots"},{Slot:2b,count:5,id:"minecraft:mangrove_log"}],LeftUpgrade:{id:"minecraft:diamond_pickaxe",item:{count:1,id:"minecraft:diamond_pickaxe"}},On:1b,RightUpgrade:{id:"neuralaccelerator:tree_sensor",item:{count:1,id:"minecraft:spyglass"}},Slot:0} chest={Items:[]} east=Block{minecraft:air}
+[23:30:33] [Server thread/INFO]: [_]
+[23:30:34] [Server thread/INFO]: [_]
+[23:30:35] [Server thread/INFO]: [_]
+[23:30:36] [Server thread/INFO]: [_]
+[23:30:37] [Server thread/INFO]: [_]
+[23:30:38] [Server thread/INFO]: [_]
+[23:30:39] [Server thread/INFO]: [_]
+[23:30:40] [Server thread/INFO]: [_]
+[23:30:41] [Server thread/INFO]: [_]
+[23:30:42] [Server thread/INFO]: [_]
+[23:30:42] [Server thread/INFO]: [STDOUT]: RIG harvest tick=1200 2, 74, 8 Block{computercraft:turtle_advanced}[facing=north,waterlogged=false] {ComputerId:42,Fuel:3970,Items:[{Slot:0b,count:2,id:"minecraft:moss_carpet"},{Slot:1b,count:5,id:"minecraft:mangrove_roots"},{Slot:2b,count:5,id:"minecraft:mangrove_log"},{Slot:3b,count:2,id:"minecraft:stick"}],LeftUpgrade:{id:"minecraft:diamond_pickaxe",item:{count:1,id:"minecraft:diamond_pickaxe"}},On:1b,RightUpgrade:{id:"neuralaccelerator:tree_sensor",item:{count:1,id:"minecraft:spyglass"}},Slot:0} chest={Items:[]} east=Block{minecraft:air}
+[23:30:43] [Server thread/INFO]: [_]
+[23:30:44] [Server thread/INFO]: [_]
+[23:30:45] [Server thread/INFO]: [_]
+[23:30:46] [Server thread/INFO]: [_]
+[23:30:47] [Server thread/INFO]: [_]
+[23:30:48] [Server thread/INFO]: [_]
+[23:30:49] [Server thread/INFO]: [_]
+[23:30:50] [Server thread/INFO]: [_]
+[23:30:51] [Server thread/INFO]: [_]
+[23:30:52] [Server thread/INFO]: [_]
+[23:30:52] [Server thread/INFO]: [STDOUT]: RIG harvest tick=1400 4, 72, 6 Block{computercraft:turtle_advanced}[facing=east,waterlogged=false] {ComputerId:42,Fuel:3964,Items:[{Slot:0b,count:2,id:"minecraft:moss_carpet"},{Slot:1b,count:5,id:"minecraft:mangrove_roots"},{Slot:2b,count:5,id:"minecraft:mangrove_log"},{Slot:3b,count:2,id:"minecraft:stick"}],LeftUpgrade:{id:"minecraft:diamond_pickaxe",item:{count:1,id:"minecraft:diamond_pickaxe"}},On:1b,RightUpgrade:{id:"neuralaccelerator:tree_sensor",item:{count:1,id:"minecraft:spyglass"}},Slot:0} chest={Items:[]} east=Block{minecraft:air}
+[23:30:53] [Server thread/INFO]: [_]
+[23:30:54] [Server thread/INFO]: [_]
+[23:30:55] [Server thread/INFO]: [_]
+[23:30:56] [Server thread/INFO]: [_]
+[23:30:57] [Server thread/INFO]: [_]
+[23:30:58] [Server thread/INFO]: [_]
+[23:30:59] [Server thread/INFO]: [_]
+[23:31:00] [Server thread/INFO]: [_]
+[23:31:01] [Server thread/INFO]: [_]
+[23:31:02] [Server thread/INFO]: [_]
+[23:31:03] [Server thread/INFO]: [STDOUT]: RIG harvest tick=1600 2, 70, 7 Block{computercraft:turtle_advanced}[facing=east,waterlogged=false] {ComputerId:42,Fuel:3959,Items:[{Slot:0b,count:2,id:"minecraft:moss_carpet"},{Slot:1b,count:5,id:"minecraft:mangrove_roots"},{Slot:2b,count:5,id:"minecraft:mangrove_log"},{Slot:3b,count:2,id:"minecraft:stick"}],LeftUpgrade:{id:"minecraft:diamond_pickaxe",item:{count:1,id:"minecraft:diamond_pickaxe"}},On:1b,RightUpgrade:{id:"neuralaccelerator:tree_sensor",item:{count:1,id:"minecraft:spyglass"}},Slot:0} chest={Items:[]} east=Block{minecraft:air}
+[23:31:03] [Server thread/INFO]: [_]
+[23:31:04] [Server thread/INFO]: [_]
+[23:31:05] [Server thread/INFO]: [_]
+[23:31:06] [Server thread/INFO]: [_]
+[23:31:07] [Server thread/INFO]: [_]
+[23:31:08] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2004ms or 40 ticks behind
+[23:31:08] [Server thread/INFO]: [_]
+[23:31:09] [Server thread/INFO]: [_]
+[23:31:10] [Server thread/INFO]: [_]
+[23:31:11] [Server thread/INFO]: [_]
+[23:31:12] [Server thread/INFO]: [_]
+[23:31:13] [Server thread/INFO]: [STDOUT]: RIG harvest tick=1800 4, 72, 9 Block{computercraft:turtle_advanced}[facing=west,waterlogged=false] {ComputerId:42,Fuel:3953,Items:[{Slot:0b,count:2,id:"minecraft:moss_carpet"},{Slot:1b,count:5,id:"minecraft:mangrove_roots"},{Slot:2b,count:6,id:"minecraft:mangrove_log"},{Slot:3b,count:4,id:"minecraft:stick"}],LeftUpgrade:{id:"minecraft:diamond_pickaxe",item:{count:1,id:"minecraft:diamond_pickaxe"}},On:1b,RightUpgrade:{id:"neuralaccelerator:tree_sensor",item:{count:1,id:"minecraft:spyglass"}},Slot:0} chest={Items:[]} east=Block{minecraft:air}
+[23:31:13] [Server thread/INFO]: [_]
+[23:31:14] [Server thread/INFO]: [_]
+[23:31:15] [Server thread/INFO]: [_]
+[23:31:16] [Server thread/INFO]: [_]
+[23:31:17] [Server thread/INFO]: [_]
+[23:31:18] [Server thread/INFO]: [_]
+[23:31:19] [Server thread/INFO]: [_]
+[23:31:21] [Server thread/INFO]: [_]
+[23:31:22] [Server thread/INFO]: [_]
+[23:31:23] [Server thread/INFO]: [_]
+[23:31:23] [Server thread/INFO]: [STDOUT]: RIG harvest tick=2000 -3, 73, 9 Block{computercraft:turtle_advanced}[facing=west,waterlogged=false] {ComputerId:42,Fuel:3943,Items:[{Slot:0b,count:2,id:"minecraft:moss_carpet"},{Slot:1b,count:5,id:"minecraft:mangrove_roots"},{Slot:2b,count:6,id:"minecraft:mangrove_log"},{Slot:3b,count:6,id:"minecraft:stick"}],LeftUpgrade:{id:"minecraft:diamond_pickaxe",item:{count:1,id:"minecraft:diamond_pickaxe"}},On:1b,RightUpgrade:{id:"neuralaccelerator:tree_sensor",item:{count:1,id:"minecraft:spyglass"}},Slot:0} chest={Items:[]} east=Block{minecraft:air}
+[23:31:24] [Server thread/INFO]: [_]
+[23:31:25] [Server thread/INFO]: [_]
+[23:31:26] [Server thread/INFO]: [_]
+[23:31:27] [Server thread/INFO]: [_]
+[23:31:28] [Server thread/INFO]: [_]
+[23:31:29] [Server thread/INFO]: [_]
+[23:31:30] [Server thread/INFO]: [_]
+[23:31:31] [Server thread/INFO]: [_]
+[23:31:32] [Server thread/INFO]: [_]
+[23:31:33] [Server thread/INFO]: [_]
+[23:31:33] [Server thread/INFO]: [STDOUT]: RIG harvest tick=2200 -2, 73, 10 Block{computercraft:turtle_advanced}[facing=south,waterlogged=false] {ComputerId:42,Fuel:3935,Items:[{Slot:0b,count:2,id:"minecraft:moss_carpet"},{Slot:1b,count:5,id:"minecraft:mangrove_roots"},{Slot:2b,count:6,id:"minecraft:mangrove_log"},{Slot:3b,count:6,id:"minecraft:stick"}],LeftUpgrade:{id:"minecraft:diamond_pickaxe",item:{count:1,id:"minecraft:diamond_pickaxe"}},On:1b,RightUpgrade:{id:"neuralaccelerator:tree_sensor",item:{count:1,id:"minecraft:spyglass"}},Slot:0} chest={Items:[]} east=Block{minecraft:air}
+[23:31:34] [Server thread/INFO]: [_]
+[23:31:35] [Server thread/INFO]: [_]
+[23:31:36] [Server thread/INFO]: [_]
+[23:31:37] [Server thread/INFO]: [_]
+[23:31:38] [Server thread/INFO]: [_]
+[23:31:39] [Server thread/INFO]: [_]
+[23:31:40] [Server thread/INFO]: [_]
+[23:31:41] [Server thread/INFO]: [_]
+[23:31:42] [Server thread/INFO]: [_]
+[23:31:43] [Server thread/INFO]: [_]
+[23:31:43] [Server thread/INFO]: [STDOUT]: RIG harvest tick=2400 1, 69, 11 Block{computercraft:turtle_advanced}[facing=west,waterlogged=false] {ComputerId:42,Fuel:3925,Items:[{Slot:0b,count:2,id:"minecraft:moss_carpet"},{Slot:1b,count:5,id:"minecraft:mangrove_roots"},{Slot:2b,count:6,id:"minecraft:mangrove_log"},{Slot:3b,count:6,id:"minecraft:stick"}],LeftUpgrade:{id:"minecraft:diamond_pickaxe",item:{count:1,id:"minecraft:diamond_pickaxe"}},On:1b,RightUpgrade:{id:"neuralaccelerator:tree_sensor",item:{count:1,id:"minecraft:spyglass"}},Slot:0} chest={Items:[]} east=Block{minecraft:air}
+[23:31:44] [Server thread/INFO]: [_]
+[23:31:45] [Server thread/INFO]: [_]
+[23:31:46] [Server thread/INFO]: [_]
+[23:31:47] [Server thread/INFO]: [_]
+[23:31:48] [Server thread/INFO]: [_]
+[23:31:49] [Server thread/INFO]: [_]
+[23:31:50] [Server thread/INFO]: [_]
+[23:31:51] [Server thread/INFO]: [_]
+[23:31:52] [Server thread/INFO]: [_]
+[23:31:53] [Server thread/INFO]: [_]
+[23:31:53] [Server thread/INFO]: [STDOUT]: RIG harvest tick=2600 -2, 69, 9 Block{computercraft:turtle_advanced}[facing=south,waterlogged=false] {ComputerId:42,Fuel:3912,Items:[{Slot:0b,count:3,id:"minecraft:moss_carpet"},{Slot:1b,count:8,id:"minecraft:mangrove_roots"},{Slot:2b,count:6,id:"minecraft:mangrove_log"},{Slot:3b,count:6,id:"minecraft:stick"}],LeftUpgrade:{id:"minecraft:diamond_pickaxe",item:{count:1,id:"minecraft:diamond_pickaxe"}},On:1b,RightUpgrade:{id:"neuralaccelerator:tree_sensor",item:{count:1,id:"minecraft:spyglass"}},Slot:0} chest={Items:[]} east=Block{minecraft:air}
+[23:31:54] [Server thread/INFO]: [_]
+[23:31:55] [Server thread/INFO]: [_]
+[23:31:56] [Server thread/INFO]: [_]
+[23:31:57] [Server thread/INFO]: [_]
+[23:31:58] [Server thread/INFO]: [_]
+[23:31:59] [Server thread/INFO]: [_]
+[23:32:00] [Server thread/INFO]: [_]
+[23:32:01] [Server thread/INFO]: [_]
+[23:32:02] [Server thread/INFO]: [_]
+[23:32:03] [Server thread/INFO]: [_]
+[23:32:04] [Server thread/INFO]: [STDOUT]: RIG harvest tick=2800 -1, 69, 10 Block{computercraft:turtle_advanced}[facing=north,waterlogged=false] {ComputerId:42,Fuel:3900,Items:[{Slot:0b,count:5,id:"minecraft:moss_carpet"},{Slot:1b,count:12,id:"minecraft:mangrove_roots"},{Slot:2b,count:6,id:"minecraft:mangrove_log"},{Slot:3b,count:6,id:"minecraft:stick"}],LeftUpgrade:{id:"minecraft:diamond_pickaxe",item:{count:1,id:"minecraft:diamond_pickaxe"}},On:1b,RightUpgrade:{id:"neuralaccelerator:tree_sensor",item:{count:1,id:"minecraft:spyglass"}},Slot:0} chest={Items:[]} east=Block{minecraft:air}
+[23:32:04] [Server thread/INFO]: [_]
+[23:32:05] [Server thread/INFO]: [_]
+[23:32:06] [Server thread/INFO]: [_]
+[23:32:07] [Server thread/INFO]: [_]
+[23:32:08] [Server thread/INFO]: [_]
+[23:32:09] [Server thread/INFO]: [_]
+[23:32:10] [Server thread/INFO]: [_]
+[23:32:11] [Server thread/INFO]: [_]
+[23:32:12] [Server thread/INFO]: [_]
+[23:32:13] [Server thread/INFO]: [_]
+[23:32:14] [Server thread/INFO]: [STDOUT]: RIG harvest tick=3000 -1, 74, 6 Block{computercraft:turtle_advanced}[facing=east,waterlogged=false] {ComputerId:42,Fuel:3889,Items:[{Slot:0b,count:5,id:"minecraft:moss_carpet"},{Slot:1b,count:12,id:"minecraft:mangrove_roots"},{Slot:2b,count:6,id:"minecraft:mangrove_log"},{Slot:3b,count:6,id:"minecraft:stick"}],LeftUpgrade:{id:"minecraft:diamond_pickaxe",item:{count:1,id:"minecraft:diamond_pickaxe"}},On:1b,RightUpgrade:{id:"neuralaccelerator:tree_sensor",item:{count:1,id:"minecraft:spyglass"}},Slot:0} chest={Items:[]} east=Block{minecraft:air}
+[23:32:14] [Server thread/INFO]: [_]
+[23:32:15] [Server thread/INFO]: [_]
+[23:32:16] [Server thread/INFO]: [_]
+[23:32:17] [Server thread/INFO]: [_]
+[23:32:18] [Server thread/INFO]: [_]
+[23:32:19] [Server thread/INFO]: [_]
+[23:32:21] [Server thread/INFO]: [_]
+[23:32:22] [Server thread/INFO]: [_]
+[23:32:23] [Server thread/INFO]: [_]
+[23:32:24] [Server thread/INFO]: [_]
+[23:32:24] [Server thread/INFO]: [STDOUT]: RIG harvest tick=3200 2, 73, 8 Block{computercraft:turtle_advanced}[facing=east,waterlogged=false] {ComputerId:42,Fuel:3879,Items:[{Slot:0b,count:5,id:"minecraft:moss_carpet"},{Slot:1b,count:12,id:"minecraft:mangrove_roots"},{Slot:2b,count:8,id:"minecraft:mangrove_log"},{Slot:3b,count:6,id:"minecraft:stick"}],LeftUpgrade:{id:"minecraft:diamond_pickaxe",item:{count:1,id:"minecraft:diamond_pickaxe"}},On:1b,RightUpgrade:{id:"neuralaccelerator:tree_sensor",item:{count:1,id:"minecraft:spyglass"}},Slot:0} chest={Items:[]} east=Block{minecraft:air}
+[23:32:25] [Server thread/INFO]: [_]
+[23:32:26] [Server thread/INFO]: [_]
+[23:32:27] [Server thread/INFO]: [_]
+[23:32:28] [Server thread/INFO]: [_]
+[23:32:29] [Server thread/INFO]: [_]
+[23:32:30] [Server thread/INFO]: [_]
+[23:32:31] [Server thread/INFO]: [_]
+[23:32:32] [Server thread/INFO]: [_]
+[23:32:33] [Server thread/INFO]: [_]
+[23:32:34] [Server thread/INFO]: [_]
+[23:32:34] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2013ms or 40 ticks behind
+[23:32:35] [Server thread/INFO]: [STDOUT]: RIG harvest tick=3400 5, 71, 8 Block{computercraft:turtle_advanced}[facing=north,waterlogged=false] {ComputerId:42,Fuel:3868,Items:[{Slot:0b,count:5,id:"minecraft:moss_carpet"},{Slot:1b,count:12,id:"minecraft:mangrove_roots"},{Slot:2b,count:8,id:"minecraft:mangrove_log"},{Slot:3b,count:7,id:"minecraft:stick"}],LeftUpgrade:{id:"minecraft:diamond_pickaxe",item:{count:1,id:"minecraft:diamond_pickaxe"}},On:1b,RightUpgrade:{id:"neuralaccelerator:tree_sensor",item:{count:1,id:"minecraft:spyglass"}},Slot:0} chest={Items:[]} east=Block{minecraft:air}
+[23:32:36] [Server thread/INFO]: [_]
+[23:32:37] [Server thread/INFO]: [_]
+[23:32:38] [Server thread/INFO]: [_]
+[23:32:39] [Server thread/INFO]: [_]
+[23:32:40] [Server thread/INFO]: [_]
+[23:32:41] [Server thread/INFO]: [_]
+[23:32:42] [Server thread/INFO]: [_]
+[23:32:44] [Server thread/INFO]: [_]
+[23:32:45] [Server thread/INFO]: [_]
+[23:32:46] [Server thread/INFO]: [_]
+[23:32:46] [Server thread/INFO]: [STDOUT]: RIG harvest tick=3600 2, 70, 7 Block{computercraft:turtle_advanced}[facing=west,waterlogged=false] {ComputerId:42,Fuel:3857,Items:[{Slot:0b,count:5,id:"minecraft:moss_carpet"},{Slot:1b,count:12,id:"minecraft:mangrove_roots"},{Slot:2b,count:8,id:"minecraft:mangrove_log"},{Slot:3b,count:7,id:"minecraft:stick"}],LeftUpgrade:{id:"minecraft:diamond_pickaxe",item:{count:1,id:"minecraft:diamond_pickaxe"}},On:1b,RightUpgrade:{id:"neuralaccelerator:tree_sensor",item:{count:1,id:"minecraft:spyglass"}},Slot:0} chest={Items:[]} east=Block{minecraft:air}
+[23:32:47] [Server thread/INFO]: [_]
+[23:32:48] [Server thread/INFO]: [_]
+[23:32:49] [Server thread/INFO]: [_]
+[23:32:50] [Server thread/INFO]: [_]
+[23:32:51] [Server thread/INFO]: [_]
+[23:32:52] [Server thread/INFO]: [_]
+[23:32:52] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2000ms or 40 ticks behind
+[23:32:53] [Server thread/INFO]: [_]
+[23:32:54] [Server thread/INFO]: [_]
+[23:32:56] [Server thread/INFO]: [_]
+[23:32:57] [Server thread/INFO]: [_]
+[23:32:57] [Server thread/INFO]: [STDOUT]: RIG harvest tick=3800 2, 73, 5 Block{computercraft:turtle_advanced}[facing=east,waterlogged=false] {ComputerId:42,Fuel:3848,Items:[{Slot:0b,count:5,id:"minecraft:moss_carpet"},{Slot:1b,count:12,id:"minecraft:mangrove_roots"},{Slot:2b,count:9,id:"minecraft:mangrove_log"},{Slot:3b,count:7,id:"minecraft:stick"}],LeftUpgrade:{id:"minecraft:diamond_pickaxe",item:{count:1,id:"minecraft:diamond_pickaxe"}},On:1b,RightUpgrade:{id:"neuralaccelerator:tree_sensor",item:{count:1,id:"minecraft:spyglass"}},Slot:0} chest={Items:[]} east=Block{minecraft:air}
+[23:32:58] [Server thread/INFO]: [_]
+[23:32:59] [Server thread/INFO]: [_]
+[23:33:00] [Server thread/INFO]: [_]
+[23:33:01] [Server thread/INFO]: [_]
+[23:33:02] [Server thread/INFO]: [_]
+[23:33:03] [Server thread/INFO]: [_]
+[23:33:04] [Server thread/INFO]: [_]
+[23:33:05] [Server thread/INFO]: [_]
+[23:33:06] [Server thread/INFO]: [_]
+[23:33:07] [Server thread/INFO]: [_]
+[23:33:07] [Server thread/INFO]: [STDOUT]: RIG harvest tick=4000 5, 69, 2 Block{computercraft:turtle_advanced}[facing=north,waterlogged=false] {ComputerId:42,Fuel:3834,Items:[{Slot:0b,count:5,id:"minecraft:moss_carpet"},{Slot:1b,count:12,id:"minecraft:mangrove_roots"},{Slot:2b,count:9,id:"minecraft:mangrove_log"},{Slot:3b,count:7,id:"minecraft:stick"},{Slot:4b,count:1,id:"minecraft:apple"}],LeftUpgrade:{id:"minecraft:diamond_pickaxe",item:{count:1,id:"minecraft:diamond_pickaxe"}},On:1b,RightUpgrade:{id:"neuralaccelerator:tree_sensor",item:{count:1,id:"minecraft:spyglass"}},Slot:0} chest={Items:[]} east=Block{minecraft:air}
+[23:33:08] [Server thread/INFO]: [_]
+[23:33:09] [Server thread/INFO]: [_]
+[23:33:10] [Server thread/INFO]: [_]
+[23:33:11] [Server thread/INFO]: [_]
+[23:33:12] [Server thread/INFO]: [_]
+[23:33:13] [Server thread/INFO]: [_]
+[23:33:14] [Server thread/INFO]: [_]
+[23:33:15] [Server thread/INFO]: [_]
+[23:33:16] [Server thread/INFO]: [_]
+[23:33:17] [Server thread/INFO]: [_]
+[23:33:18] [Server thread/INFO]: [STDOUT]: RIG harvest tick=4200 2, 68, 8 Block{computercraft:turtle_advanced}[facing=west,waterlogged=false] {ComputerId:42,Fuel:3814,Items:[{Slot:0b,count:5,id:"minecraft:moss_carpet"},{Slot:1b,count:12,id:"minecraft:mangrove_roots"},{Slot:2b,count:9,id:"minecraft:mangrove_log"},{Slot:3b,count:7,id:"minecraft:stick"},{Slot:4b,count:1,id:"minecraft:apple"}],LeftUpgrade:{id:"minecraft:diamond_pickaxe",item:{count:1,id:"minecraft:diamond_pickaxe"}},On:1b,RightUpgrade:{id:"neuralaccelerator:tree_sensor",item:{count:1,id:"minecraft:spyglass"}},Slot:0} chest={Items:[]} east=Block{minecraft:air}
+[23:33:18] [Server thread/INFO]: [_]
+[23:33:19] [Server thread/INFO]: [_]
+[23:33:20] [Server thread/INFO]: [_]
+[23:33:21] [Server thread/INFO]: [_]
+[23:33:22] [Server thread/INFO]: [_]
+[23:33:23] [Server thread/INFO]: [_]
+[23:33:24] [Server thread/INFO]: [_]
+[23:33:25] [Server thread/INFO]: [_]
+[23:33:27] [Server thread/INFO]: [_]
+[23:33:28] [Server thread/INFO]: [_]
+[23:33:28] [Server thread/INFO]: [STDOUT]: RIG harvest tick=4400 0, 68, 4 Block{computercraft:turtle_advanced}[facing=north,waterlogged=false] {ComputerId:42,Fuel:3800,Items:[{Slot:0b,count:7,id:"minecraft:moss_carpet"},{Slot:1b,count:16,id:"minecraft:mangrove_roots"},{Slot:2b,count:9,id:"minecraft:mangrove_log"},{Slot:3b,count:7,id:"minecraft:stick"},{Slot:4b,count:1,id:"minecraft:apple"}],LeftUpgrade:{id:"minecraft:diamond_pickaxe",item:{count:1,id:"minecraft:diamond_pickaxe"}},On:1b,RightUpgrade:{id:"neuralaccelerator:tree_sensor",item:{count:1,id:"minecraft:spyglass"}},Slot:0} chest={Items:[]} east=Block{minecraft:air}
+[23:33:29] [Server thread/INFO]: [_]
+[23:33:30] [Server thread/INFO]: [_]
+[23:33:31] [Server thread/INFO]: [_]
+[23:33:32] [Server thread/INFO]: [_]
+[23:33:33] [Server thread/INFO]: [_]
+[23:33:34] [Server thread/INFO]: [_]
+[23:33:35] [Server thread/INFO]: [STDOUT]: RIG harvest after {computercraft:disk_drive=1, computercraft:turtle_advanced=1, minecraft:chest=1, neuralaccelerator:accelerator=1} loose=[] 0, 66, 0 Block{computercraft:turtle_advanced}[facing=south,waterlogged=false] {ComputerId:42,Fuel:3794,Items:[],LeftUpgrade:{id:"minecraft:diamond_pickaxe",item:{count:1,id:"minecraft:diamond_pickaxe"}},On:1b,RightUpgrade:{id:"neuralaccelerator:tree_sensor",item:{count:1,id:"minecraft:spyglass"}},Slot:0} chest={Items:[{Slot:0b,count:7,id:"minecraft:moss_carpet"},{Slot:1b,count:16,id:"minecraft:mangrove_roots"},{Slot:2b,count:9,id:"minecraft:mangrove_log"},{Slot:3b,count:7,id:"minecraft:stick"},{Slot:4b,count:1,id:"minecraft:apple"}]} east=Block{minecraft:air}
+[23:33:35] [Server thread/INFO]: [STDOUT]: RIG harvest done, boot-inclusive seconds=236.304234785 verified=true
+[23:33:35] [Server thread/INFO]: [+]
+[23:33:35] [Server thread/INFO]: ========= 1 GAME TESTS COMPLETE IN 4.070 min ======================
+[23:33:35] [Server thread/INFO]: All 1 required tests passed :)
+[23:33:35] [Server thread/INFO]: ====================================================
+[23:33:36] [Server thread/INFO]: Stopping server
+[23:33:36] [Server thread/INFO]: Saving players
+[23:33:36] [Server thread/INFO]: Saving worlds
+[23:33:40] [Server thread/INFO]: Saving chunks for level 'ServerLevel[Test Level]'/minecraft:overworld
+[23:34:19] [Yggdrasil Key Fetcher/ERROR]: Failed to request yggdrasil public key
+com.mojang.authlib.exceptions.MinecraftClientException: Failed to read from https://api.minecraftservices.com/publickeys due to Connection refused (connect failed)
+	at knot/com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:108) ~[authlib-6.0.54.jar:?]
+	at knot/com.mojang.authlib.minecraft.client.MinecraftClient.get(MinecraftClient.java:57) ~[authlib-6.0.54.jar:?]
+	at knot/com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo.fetch(YggdrasilServicesKeyInfo.java:114) ~[authlib-6.0.54.jar:?]
+	at knot/com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo$1.run(YggdrasilServicesKeyInfo.java:89) ~[authlib-6.0.54.jar:?]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572) ~[?:?]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.net.ConnectException: Connection refused (connect failed)
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method) ~[?:?]
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:694) ~[?:?]
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:549) ~[?:?]
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592) ~[?:?]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:351) ~[?:?]
+	at java.base/java.net.Socket.connect(Socket.java:751) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304) ~[?:?]
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:539) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:644) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:265) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:378) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:196) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1305) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1146) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1075) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:181) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1707) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1632) ~[?:?]
+	at java.base/java.net.HttpURLConnection.getResponseCode(HttpURLConnection.java:531) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getResponseCode(HttpsURLConnectionImpl.java:307) ~[?:?]
+	at knot/com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:84) ~[authlib-6.0.54.jar:?]
+	... 9 more
+[23:34:24] [Server thread/INFO]: Saving chunks for level 'ServerLevel[Test Level]'/minecraft:the_end
+[23:34:24] [Server thread/INFO]: Saving chunks for level 'ServerLevel[Test Level]'/minecraft:the_nether
+[23:34:24] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[23:34:24] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[23:34:24] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[23:34:24] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[23:34:26] [Server thread/INFO]: Game test server shutting down

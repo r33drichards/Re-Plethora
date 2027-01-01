@@ -1,0 +1,641 @@
+{
+  "seed_order": [
+    1901,
+    1902,
+    1903
+  ],
+  "episodes_per_condition": 432,
+  "bootstrap": {
+    "replicates": 5000,
+    "random_seed": 611,
+    "percentiles": [
+      2.5,
+      97.5
+    ],
+    "unit": "Sites and wording indices crossed within domain, paired across arms and intents, averaged across seeds"
+  },
+  "live_crosscheck": {
+    "pilot": {
+      "n": 120,
+      "action_path_differences": [],
+      "pass_fail_differences": [],
+      "failures_matching_other_plan": {
+        "v4": [
+          "test-bridge-00-g0",
+          "test-stairs-04-g2",
+          "test-timber-00-g0",
+          "test-timber-04-g2",
+          "test-timber-08-g4"
+        ],
+        "replay": [
+          "test-stairs-04-g2",
+          "test-timber-00-g0",
+          "test-timber-04-g2",
+          "test-timber-08-g4"
+        ],
+        "layout": [
+          "test-stairs-04-g2",
+          "test-timber-00-g0",
+          "test-timber-04-g2",
+          "test-timber-08-g4"
+        ],
+        "wording": [],
+        "both": []
+      }
+    },
+    "supplement": {
+      "n": 60,
+      "action_path_differences": [],
+      "pass_fail_differences": [],
+      "failures_matching_other_plan": {
+        "v4": [],
+        "replay": [],
+        "layout": [],
+        "wording": [
+          "test-bridge-01-g1"
+        ],
+        "both": [
+          "test-bridge-01-g1"
+        ]
+      }
+    }
+  },
+  "test": {
+    "layout": {
+      "models": {
+        "v4": {
+          "passed": [
+            432
+          ],
+          "mean_pct": 100.0,
+          "by_family_pct": {
+            "bridge": 100.0,
+            "stairs": 100.0,
+            "timber": 100.0,
+            "tree": 100.0,
+            "tunnel": 100.0,
+            "ore": 100.0
+          }
+        },
+        "replay": {
+          "passed": [
+            432,
+            432,
+            432
+          ],
+          "mean_pct": 100.0,
+          "by_family_pct": {
+            "bridge": 100.0,
+            "stairs": 100.0,
+            "timber": 100.0,
+            "tree": 100.0,
+            "tunnel": 100.0,
+            "ore": 100.0
+          }
+        },
+        "layout": {
+          "passed": [
+            432,
+            432,
+            432
+          ],
+          "mean_pct": 100.0,
+          "by_family_pct": {
+            "bridge": 100.0,
+            "stairs": 100.0,
+            "timber": 100.0,
+            "tree": 100.0,
+            "tunnel": 100.0,
+            "ore": 100.0
+          }
+        },
+        "wording": {
+          "passed": [
+            432,
+            432,
+            432
+          ],
+          "mean_pct": 100.0,
+          "by_family_pct": {
+            "bridge": 100.0,
+            "stairs": 100.0,
+            "timber": 100.0,
+            "tree": 100.0,
+            "tunnel": 100.0,
+            "ore": 100.0
+          }
+        },
+        "both": {
+          "passed": [
+            432,
+            432,
+            432
+          ],
+          "mean_pct": 100.0,
+          "by_family_pct": {
+            "bridge": 100.0,
+            "stairs": 100.0,
+            "timber": 100.0,
+            "tree": 100.0,
+            "tunnel": 100.0,
+            "ore": 100.0
+          }
+        }
+      },
+      "effects": {
+        "wording_vs_layout": {
+          "pp": 0.0,
+          "by_seed_pp": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "interval_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "wording_vs_replay": {
+          "pp": 0.0,
+          "by_seed_pp": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "interval_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "layout_vs_replay": {
+          "pp": 0.0,
+          "by_seed_pp": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "interval_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "both_vs_replay": {
+          "pp": 0.0,
+          "by_seed_pp": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "interval_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "both_vs_wording": {
+          "pp": 0.0,
+          "by_seed_pp": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "interval_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "wording_vs_v4": {
+          "pp": 0.0,
+          "by_seed_pp": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "interval_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "wording_main": {
+          "pp": 0.0,
+          "by_seed_pp": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "interval_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "layout_main": {
+          "pp": 0.0,
+          "by_seed_pp": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "interval_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "interaction": {
+          "pp": 0.0,
+          "by_seed_pp": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "interval_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "wording": {
+      "models": {
+        "v4": {
+          "passed": [
+            351
+          ],
+          "mean_pct": 81.25,
+          "by_family_pct": {
+            "bridge": 77.778,
+            "stairs": 72.222,
+            "timber": 66.667,
+            "tree": 100.0,
+            "tunnel": 90.278,
+            "ore": 80.556
+          }
+        },
+        "replay": {
+          "passed": [
+            350,
+            350,
+            338
+          ],
+          "mean_pct": 80.093,
+          "by_family_pct": {
+            "bridge": 66.667,
+            "stairs": 72.222,
+            "timber": 72.222,
+            "tree": 100.0,
+            "tunnel": 90.278,
+            "ore": 79.167
+          }
+        },
+        "layout": {
+          "passed": [
+            350,
+            350,
+            334
+          ],
+          "mean_pct": 79.784,
+          "by_family_pct": {
+            "bridge": 66.667,
+            "stairs": 70.37,
+            "timber": 72.222,
+            "tree": 100.0,
+            "tunnel": 90.278,
+            "ore": 79.167
+          }
+        },
+        "wording": {
+          "passed": [
+            413,
+            409,
+            413
+          ],
+          "mean_pct": 95.293,
+          "by_family_pct": {
+            "bridge": 81.481,
+            "stairs": 100.0,
+            "timber": 100.0,
+            "tree": 100.0,
+            "tunnel": 90.278,
+            "ore": 100.0
+          }
+        },
+        "both": {
+          "passed": [
+            413,
+            413,
+            413
+          ],
+          "mean_pct": 95.602,
+          "by_family_pct": {
+            "bridge": 83.333,
+            "stairs": 100.0,
+            "timber": 100.0,
+            "tree": 100.0,
+            "tunnel": 90.278,
+            "ore": 100.0
+          }
+        }
+      },
+      "effects": {
+        "wording_vs_layout": {
+          "pp": 15.509,
+          "by_seed_pp": [
+            14.583,
+            13.657,
+            18.287
+          ],
+          "interval_pp": [
+            1.543,
+            30.093
+          ]
+        },
+        "wording_vs_replay": {
+          "pp": 15.201,
+          "by_seed_pp": [
+            14.583,
+            13.657,
+            17.361
+          ],
+          "interval_pp": [
+            1.464,
+            29.784
+          ]
+        },
+        "layout_vs_replay": {
+          "pp": -0.309,
+          "by_seed_pp": [
+            0.0,
+            0.0,
+            -0.926
+          ],
+          "interval_pp": [
+            -1.157,
+            0.0
+          ]
+        },
+        "both_vs_replay": {
+          "pp": 15.509,
+          "by_seed_pp": [
+            14.583,
+            14.583,
+            17.361
+          ],
+          "interval_pp": [
+            1.543,
+            30.557
+          ]
+        },
+        "both_vs_wording": {
+          "pp": 0.309,
+          "by_seed_pp": [
+            0.0,
+            0.926,
+            0.0
+          ],
+          "interval_pp": [
+            0.0,
+            1.157
+          ]
+        },
+        "wording_vs_v4": {
+          "pp": 14.043,
+          "by_seed_pp": [
+            14.352,
+            13.426,
+            14.352
+          ],
+          "interval_pp": [
+            1.233,
+            28.088
+          ]
+        },
+        "wording_main": {
+          "pp": 15.509,
+          "by_seed_pp": [
+            14.583,
+            14.12,
+            17.824
+          ],
+          "interval_pp": [
+            1.543,
+            30.324
+          ]
+        },
+        "layout_main": {
+          "pp": 0.0,
+          "by_seed_pp": [
+            0.0,
+            0.463,
+            -0.463
+          ],
+          "interval_pp": [
+            -0.463,
+            0.463
+          ]
+        },
+        "interaction": {
+          "pp": 0.617,
+          "by_seed_pp": [
+            0.0,
+            0.926,
+            0.926
+          ],
+          "interval_pp": [
+            0.0,
+            1.852
+          ]
+        }
+      }
+    },
+    "both": {
+      "models": {
+        "v4": {
+          "passed": [
+            341
+          ],
+          "mean_pct": 78.935,
+          "by_family_pct": {
+            "bridge": 76.389,
+            "stairs": 72.222,
+            "timber": 56.944,
+            "tree": 100.0,
+            "tunnel": 84.722,
+            "ore": 83.333
+          }
+        },
+        "replay": {
+          "passed": [
+            345,
+            347,
+            335
+          ],
+          "mean_pct": 79.244,
+          "by_family_pct": {
+            "bridge": 70.37,
+            "stairs": 71.296,
+            "timber": 60.648,
+            "tree": 100.0,
+            "tunnel": 86.111,
+            "ore": 87.037
+          }
+        },
+        "layout": {
+          "passed": [
+            345,
+            349,
+            331
+          ],
+          "mean_pct": 79.09,
+          "by_family_pct": {
+            "bridge": 68.981,
+            "stairs": 69.444,
+            "timber": 64.352,
+            "tree": 100.0,
+            "tunnel": 87.5,
+            "ore": 84.259
+          }
+        },
+        "wording": {
+          "passed": [
+            409,
+            407,
+            411
+          ],
+          "mean_pct": 94.676,
+          "by_family_pct": {
+            "bridge": 81.944,
+            "stairs": 100.0,
+            "timber": 100.0,
+            "tree": 100.0,
+            "tunnel": 86.111,
+            "ore": 100.0
+          }
+        },
+        "both": {
+          "passed": [
+            413,
+            413,
+            411
+          ],
+          "mean_pct": 95.448,
+          "by_family_pct": {
+            "bridge": 82.407,
+            "stairs": 100.0,
+            "timber": 100.0,
+            "tree": 100.0,
+            "tunnel": 90.278,
+            "ore": 100.0
+          }
+        }
+      },
+      "effects": {
+        "wording_vs_layout": {
+          "pp": 15.586,
+          "by_seed_pp": [
+            14.815,
+            13.426,
+            18.519
+          ],
+          "interval_pp": [
+            1.85,
+            30.095
+          ]
+        },
+        "wording_vs_replay": {
+          "pp": 15.432,
+          "by_seed_pp": [
+            14.815,
+            13.889,
+            17.593
+          ],
+          "interval_pp": [
+            1.543,
+            29.861
+          ]
+        },
+        "layout_vs_replay": {
+          "pp": -0.154,
+          "by_seed_pp": [
+            0.0,
+            0.463,
+            -0.926
+          ],
+          "interval_pp": [
+            -1.62,
+            1.312
+          ]
+        },
+        "both_vs_replay": {
+          "pp": 16.204,
+          "by_seed_pp": [
+            15.741,
+            15.278,
+            17.593
+          ],
+          "interval_pp": [
+            2.238,
+            30.787
+          ]
+        },
+        "both_vs_wording": {
+          "pp": 0.772,
+          "by_seed_pp": [
+            0.926,
+            1.389,
+            0.0
+          ],
+          "interval_pp": [
+            0.0,
+            2.469
+          ]
+        },
+        "wording_vs_v4": {
+          "pp": 15.741,
+          "by_seed_pp": [
+            15.741,
+            15.278,
+            16.204
+          ],
+          "interval_pp": [
+            2.544,
+            29.167
+          ]
+        },
+        "wording_main": {
+          "pp": 15.895,
+          "by_seed_pp": [
+            15.278,
+            14.352,
+            18.056
+          ],
+          "interval_pp": [
+            2.043,
+            30.364
+          ]
+        },
+        "layout_main": {
+          "pp": 0.309,
+          "by_seed_pp": [
+            0.463,
+            0.926,
+            -0.463
+          ],
+          "interval_pp": [
+            -0.579,
+            1.427
+          ]
+        },
+        "interaction": {
+          "pp": 0.926,
+          "by_seed_pp": [
+            0.926,
+            0.926,
+            0.926
+          ],
+          "interval_pp": [
+            -0.849,
+            2.932
+          ]
+        }
+      }
+    }
+  }
+}

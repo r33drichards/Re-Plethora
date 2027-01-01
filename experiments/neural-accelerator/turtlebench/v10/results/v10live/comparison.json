@@ -1,0 +1,7033 @@
+{
+  "benchmarks": {
+    "blind": "1a5f9033641ac75b19552fa0eb633e4d5712758dbc0a51bdc269f49173ac314f",
+    "contrast": "97a5677e6ad6467e810eeff7a090542bc83f794154343595d52344b8902f7557",
+    "order": "6ecdf16ce75b29d079bd46064d7ce477a0773f8720d1dba3eecd4f7da9d080a4",
+    "rules": "7ab9357db2715064efe70b62ba0a3ec834f1a4341ff837ccccbb7fedd92d2a39",
+    "sealed": "c805ee763896145bf2e322fa3a602e1d49d88f44dc708e183b4a299dd896ff5b",
+    "spatial": "51abb661ac54d154990a12240ed1ae7ce66340617729a8af62909e51e566df3b",
+    "transfer": "b20ee81dbe0268415233388032fac05ea3f58d55f4b4ce961ebd0b6cda8e2986"
+  },
+  "checkpoints": {
+    "v10": "15521ee19ccffe73ed98a9f36ad4f90fe040263f4a4893fd6af7261f9c0136cb",
+    "v9": "23e7a60b8a04dd19bcb48b5953c2e8f759c40870b97845da8e7f3143703dc53b"
+  },
+  "gates": {
+    "order": true,
+    "original": true,
+    "retention": true,
+    "spatial": true
+  },
+  "method": {
+    "clusters": "Resample whole layout pairs within group. Exact two-sided cluster swaps. All other analyses descriptive.",
+    "draws": 20000,
+    "primary": "All four episodes per assignment on Spatial",
+    "seed": 104201
+  },
+  "sessions": 3886,
+  "suites": {
+    "blind": {
+      "clusters": 12,
+      "controls": "fresh",
+      "episodes": {
+        "both": 78,
+        "ci95_pp": [
+          2.0833,
+          13.5417
+        ],
+        "delta_pp": 7.2917,
+        "losses": 0,
+        "n": 96,
+        "neither": 11,
+        "p_swap": 0.25,
+        "wins": 7
+      },
+      "identical_openings": 96,
+      "matches": {
+        "both": 35,
+        "ci95_pp": [
+          2.0833,
+          25.0
+        ],
+        "delta_pp": 12.5,
+        "losses": 0,
+        "n": 48,
+        "neither": 7,
+        "p_swap": 0.25,
+        "wins": 6
+      },
+      "models": {
+        "v10": {
+          "all_four": 14,
+          "both_jobs_correct": 41,
+          "both_options": 96,
+          "by_family": {
+            "dispatch": {
+              "n": 32,
+              "passed": 29
+            },
+            "panel": {
+              "n": 32,
+              "passed": 29
+            },
+            "sample": {
+              "n": 32,
+              "passed": 27
+            }
+          },
+          "by_group": {
+            "composed": {
+              "n": 32,
+              "passed": 27
+            },
+            "simple": {
+              "n": 32,
+              "passed": 28
+            },
+            "spatial": {
+              "n": 32,
+              "passed": 30
+            }
+          },
+          "by_method": {
+            "slots": {
+              "n": 16,
+              "passed": 16
+            },
+            "spatial": {
+              "n": 42,
+              "passed": 42
+            },
+            "v8": {
+              "n": 38,
+              "passed": 27
+            }
+          },
+          "by_phrasing": {
+            "familiar": {
+              "n": 48,
+              "passed": 48
+            },
+            "novel": {
+              "n": 48,
+              "passed": 37
+            }
+          },
+          "by_route": {
+            "conditional": {
+              "n": 96,
+              "passed": 85
+            }
+          },
+          "by_rule": {
+            "combined-metals": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 5,
+              "sites": 2,
+              "true_passed": 3,
+              "twins": {
+                "both": 2,
+                "changed_first": 3,
+                "changed_path": 3,
+                "n": 4,
+                "neither": 1,
+                "one": 1,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "diamond-iron": {
+              "false_passed": 3,
+              "n": 8,
+              "passed": 6,
+              "sites": 2,
+              "true_passed": 3,
+              "twins": {
+                "both": 3,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 1,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "equal-stacks": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "farthest-gold": {
+              "false_passed": 3,
+              "n": 8,
+              "passed": 6,
+              "sites": 2,
+              "true_passed": 3,
+              "twins": {
+                "both": 3,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 1,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "glass-total": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "gold-total": {
+              "false_passed": 3,
+              "n": 8,
+              "passed": 6,
+              "sites": 2,
+              "true_passed": 3,
+              "twins": {
+                "both": 3,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 1,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "left-diamond": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "middle-gold": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "nearest-iron": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "stock-gap": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 7,
+              "sites": 2,
+              "true_passed": 3,
+              "twins": {
+                "both": 3,
+                "changed_first": 3,
+                "changed_path": 3,
+                "n": 4,
+                "neither": 0,
+                "one": 1,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "stock-panel": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "stock-sum": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 7,
+              "sites": 2,
+              "true_passed": 3,
+              "twins": {
+                "both": 3,
+                "changed_first": 3,
+                "changed_path": 3,
+                "n": 4,
+                "neither": 0,
+                "one": 1,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            }
+          },
+          "calls": 226,
+          "changed_branch": 45,
+          "changed_job": 45,
+          "correct_job": 85,
+          "correct_job_failed": 0,
+          "decisions": 322,
+          "distinct_first": 24,
+          "distinct_path": 24,
+          "errors": {
+            "blocks": 8,
+            "inventory": 3,
+            "pos": 3,
+            "unauthorized edit": 8
+          },
+          "failed": 11,
+          "passed": 85,
+          "rate_pct": 88.5417,
+          "routes": {
+            "conditional": 96
+          },
+          "site_pass_histogram": [
+            0,
+            0,
+            1,
+            9,
+            14
+          ],
+          "target_offered": 96,
+          "twins": {
+            "both": 41,
+            "changed_first": 45,
+            "changed_path": 45,
+            "n": 48,
+            "neither": 4,
+            "one": 3,
+            "same_raw": 0,
+            "same_sensor_bits": 0,
+            "same_sensor_site_pairs": 0,
+            "site_pairs": 12
+          }
+        },
+        "v9": {
+          "all_four": 10,
+          "both_jobs_correct": 35,
+          "both_options": 96,
+          "by_family": {
+            "dispatch": {
+              "n": 32,
+              "passed": 25
+            },
+            "panel": {
+              "n": 32,
+              "passed": 26
+            },
+            "sample": {
+              "n": 32,
+              "passed": 27
+            }
+          },
+          "by_group": {
+            "composed": {
+              "n": 32,
+              "passed": 22
+            },
+            "simple": {
+              "n": 32,
+              "passed": 28
+            },
+            "spatial": {
+              "n": 32,
+              "passed": 28
+            }
+          },
+          "by_method": {
+            "slots": {
+              "n": 32,
+              "passed": 32
+            },
+            "v8": {
+              "n": 64,
+              "passed": 46
+            }
+          },
+          "by_phrasing": {
+            "familiar": {
+              "n": 48,
+              "passed": 46
+            },
+            "novel": {
+              "n": 48,
+              "passed": 32
+            }
+          },
+          "by_route": {
+            "conditional": {
+              "n": 96,
+              "passed": 78
+            }
+          },
+          "by_rule": {
+            "combined-metals": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 5,
+              "sites": 2,
+              "true_passed": 3,
+              "twins": {
+                "both": 2,
+                "changed_first": 3,
+                "changed_path": 3,
+                "n": 4,
+                "neither": 1,
+                "one": 1,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "diamond-iron": {
+              "false_passed": 3,
+              "n": 8,
+              "passed": 6,
+              "sites": 2,
+              "true_passed": 3,
+              "twins": {
+                "both": 3,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 1,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "equal-stacks": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "farthest-gold": {
+              "false_passed": 3,
+              "n": 8,
+              "passed": 6,
+              "sites": 2,
+              "true_passed": 3,
+              "twins": {
+                "both": 3,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 1,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "glass-total": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "gold-total": {
+              "false_passed": 3,
+              "n": 8,
+              "passed": 6,
+              "sites": 2,
+              "true_passed": 3,
+              "twins": {
+                "both": 3,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 1,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "left-diamond": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "middle-gold": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "nearest-iron": {
+              "false_passed": 3,
+              "n": 8,
+              "passed": 6,
+              "sites": 2,
+              "true_passed": 3,
+              "twins": {
+                "both": 3,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 1,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "stock-gap": {
+              "false_passed": 3,
+              "n": 8,
+              "passed": 5,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 1,
+                "changed_first": 1,
+                "changed_path": 1,
+                "n": 4,
+                "neither": 0,
+                "one": 3,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "stock-panel": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 5,
+              "sites": 2,
+              "true_passed": 1,
+              "twins": {
+                "both": 1,
+                "changed_first": 1,
+                "changed_path": 1,
+                "n": 4,
+                "neither": 0,
+                "one": 3,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "stock-sum": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 7,
+              "sites": 2,
+              "true_passed": 3,
+              "twins": {
+                "both": 3,
+                "changed_first": 3,
+                "changed_path": 3,
+                "n": 4,
+                "neither": 0,
+                "one": 1,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            }
+          },
+          "calls": 216,
+          "changed_branch": 40,
+          "changed_job": 40,
+          "correct_job": 78,
+          "correct_job_failed": 0,
+          "decisions": 312,
+          "distinct_first": 24,
+          "distinct_path": 24,
+          "errors": {
+            "blocks": 11,
+            "inventory": 6,
+            "pos": 7,
+            "unauthorized edit": 11
+          },
+          "failed": 18,
+          "passed": 78,
+          "rate_pct": 81.25,
+          "routes": {
+            "conditional": 96
+          },
+          "site_pass_histogram": [
+            0,
+            1,
+            2,
+            11,
+            10
+          ],
+          "target_offered": 96,
+          "twins": {
+            "both": 35,
+            "changed_first": 40,
+            "changed_path": 40,
+            "n": 48,
+            "neither": 5,
+            "one": 8,
+            "same_raw": 0,
+            "same_sensor_bits": 0,
+            "same_sensor_site_pairs": 0,
+            "site_pairs": 12
+          }
+        }
+      },
+      "n": 96,
+      "sites": 24
+    },
+    "contrast": {
+      "clusters": 120,
+      "controls": "fresh",
+      "episodes": {
+        "both": 66,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "delta_pp": 0.0,
+        "losses": 0,
+        "n": 480,
+        "neither": 414,
+        "p_swap": 1.0,
+        "wins": 0
+      },
+      "identical_openings": 480,
+      "models": {
+        "v10": {
+          "all_four": 0,
+          "by_family": {
+            "approach": {
+              "n": 13,
+              "passed": 4
+            },
+            "arch": {
+              "n": 2,
+              "passed": 0
+            },
+            "ascent": {
+              "n": 2,
+              "passed": 0
+            },
+            "barrier": {
+              "n": 1,
+              "passed": 0
+            },
+            "beacon": {
+              "n": 2,
+              "passed": 1
+            },
+            "beacon-build": {
+              "n": 2,
+              "passed": 1
+            },
+            "blocked": {
+              "n": 1,
+              "passed": 0
+            },
+            "bore": {
+              "n": 4,
+              "passed": 1
+            },
+            "bridge": {
+              "n": 24,
+              "passed": 0
+            },
+            "bypass": {
+              "n": 4,
+              "passed": 0
+            },
+            "carrots": {
+              "n": 23,
+              "passed": 5
+            },
+            "ceiling": {
+              "n": 10,
+              "passed": 3
+            },
+            "column": {
+              "n": 10,
+              "passed": 2
+            },
+            "corner": {
+              "n": 3,
+              "passed": 0
+            },
+            "courier": {
+              "n": 6,
+              "passed": 0
+            },
+            "deliver": {
+              "n": 13,
+              "passed": 3
+            },
+            "delivery": {
+              "n": 6,
+              "passed": 0
+            },
+            "detour": {
+              "n": 4,
+              "passed": 0
+            },
+            "floor": {
+              "n": 1,
+              "passed": 0
+            },
+            "foundation": {
+              "n": 2,
+              "passed": 0
+            },
+            "fuel-return": {
+              "n": 8,
+              "passed": 1
+            },
+            "guard": {
+              "n": 8,
+              "passed": 6
+            },
+            "mine-fuel": {
+              "n": 12,
+              "passed": 0
+            },
+            "mine-repair": {
+              "n": 8,
+              "passed": 1
+            },
+            "ore": {
+              "n": 17,
+              "passed": 4
+            },
+            "ore-delivery": {
+              "n": 19,
+              "passed": 3
+            },
+            "pave": {
+              "n": 2,
+              "passed": 0
+            },
+            "pickup": {
+              "n": 8,
+              "passed": 0
+            },
+            "pickup-delivery": {
+              "n": 8,
+              "passed": 1
+            },
+            "platform": {
+              "n": 5,
+              "passed": 0
+            },
+            "prune": {
+              "n": 24,
+              "passed": 0
+            },
+            "quarry": {
+              "n": 21,
+              "passed": 1
+            },
+            "refuel": {
+              "n": 7,
+              "passed": 1
+            },
+            "repair": {
+              "n": 34,
+              "passed": 3
+            },
+            "round-trip": {
+              "n": 3,
+              "passed": 0
+            },
+            "select": {
+              "n": 4,
+              "passed": 0
+            },
+            "shaft": {
+              "n": 10,
+              "passed": 1
+            },
+            "sort": {
+              "n": 7,
+              "passed": 1
+            },
+            "split": {
+              "n": 10,
+              "passed": 0
+            },
+            "stairs": {
+              "n": 9,
+              "passed": 0
+            },
+            "supply": {
+              "n": 4,
+              "passed": 0
+            },
+            "timber": {
+              "n": 15,
+              "passed": 4
+            },
+            "transfer": {
+              "n": 1,
+              "passed": 0
+            },
+            "tree": {
+              "n": 18,
+              "passed": 3
+            },
+            "tunnel": {
+              "n": 11,
+              "passed": 3
+            },
+            "turn": {
+              "n": 6,
+              "passed": 1
+            },
+            "underground-safety": {
+              "n": 10,
+              "passed": 4
+            },
+            "wall": {
+              "n": 14,
+              "passed": 2
+            },
+            "wheat": {
+              "n": 25,
+              "passed": 5
+            },
+            "window": {
+              "n": 19,
+              "passed": 1
+            }
+          },
+          "by_group": {
+            "building": {
+              "n": 120,
+              "passed": 6
+            },
+            "green": {
+              "n": 120,
+              "passed": 21
+            },
+            "industry": {
+              "n": 120,
+              "passed": 17
+            },
+            "routes": {
+              "n": 120,
+              "passed": 22
+            }
+          },
+          "by_method": {
+            "v8": {
+              "n": 480,
+              "passed": 66
+            }
+          },
+          "by_route": {
+            "conditional": {
+              "n": 1,
+              "passed": 0
+            },
+            "general": {
+              "n": 479,
+              "passed": 66
+            }
+          },
+          "calls": 1517,
+          "decisions": 1945,
+          "distinct_first": 73,
+          "distinct_path": 105,
+          "errors": {
+            "blocks": 301,
+            "chest contents": 84,
+            "expected exactly ten placements": 1,
+            "facing": 125,
+            "failed command": 44,
+            "fuel": 268,
+            "incomplete": 52,
+            "invalid action list or missing stop": 52,
+            "inventory": 309,
+            "loose items": 21,
+            "missing center beacon": 1,
+            "pos": 250,
+            "slot": 50,
+            "unauthorized edit": 134,
+            "wrong base, beacon or surrounding terrain": 1
+          },
+          "failed": 414,
+          "passed": 66,
+          "rate_pct": 13.75,
+          "routes": {
+            "conditional": 1,
+            "general": 479
+          },
+          "site_pass_histogram": [
+            65,
+            45,
+            9,
+            1,
+            0
+          ]
+        },
+        "v9": {
+          "all_four": 0,
+          "by_family": {
+            "approach": {
+              "n": 13,
+              "passed": 4
+            },
+            "arch": {
+              "n": 2,
+              "passed": 0
+            },
+            "ascent": {
+              "n": 2,
+              "passed": 0
+            },
+            "barrier": {
+              "n": 1,
+              "passed": 0
+            },
+            "beacon": {
+              "n": 2,
+              "passed": 1
+            },
+            "beacon-build": {
+              "n": 2,
+              "passed": 1
+            },
+            "blocked": {
+              "n": 1,
+              "passed": 0
+            },
+            "bore": {
+              "n": 4,
+              "passed": 1
+            },
+            "bridge": {
+              "n": 24,
+              "passed": 0
+            },
+            "bypass": {
+              "n": 4,
+              "passed": 0
+            },
+            "carrots": {
+              "n": 23,
+              "passed": 5
+            },
+            "ceiling": {
+              "n": 10,
+              "passed": 3
+            },
+            "column": {
+              "n": 10,
+              "passed": 2
+            },
+            "corner": {
+              "n": 3,
+              "passed": 0
+            },
+            "courier": {
+              "n": 6,
+              "passed": 0
+            },
+            "deliver": {
+              "n": 13,
+              "passed": 3
+            },
+            "delivery": {
+              "n": 6,
+              "passed": 0
+            },
+            "detour": {
+              "n": 4,
+              "passed": 0
+            },
+            "floor": {
+              "n": 1,
+              "passed": 0
+            },
+            "foundation": {
+              "n": 2,
+              "passed": 0
+            },
+            "fuel-return": {
+              "n": 8,
+              "passed": 1
+            },
+            "guard": {
+              "n": 8,
+              "passed": 6
+            },
+            "mine-fuel": {
+              "n": 12,
+              "passed": 0
+            },
+            "mine-repair": {
+              "n": 8,
+              "passed": 1
+            },
+            "ore": {
+              "n": 17,
+              "passed": 4
+            },
+            "ore-delivery": {
+              "n": 19,
+              "passed": 3
+            },
+            "pave": {
+              "n": 2,
+              "passed": 0
+            },
+            "pickup": {
+              "n": 8,
+              "passed": 0
+            },
+            "pickup-delivery": {
+              "n": 8,
+              "passed": 1
+            },
+            "platform": {
+              "n": 5,
+              "passed": 0
+            },
+            "prune": {
+              "n": 24,
+              "passed": 0
+            },
+            "quarry": {
+              "n": 21,
+              "passed": 1
+            },
+            "refuel": {
+              "n": 7,
+              "passed": 1
+            },
+            "repair": {
+              "n": 34,
+              "passed": 3
+            },
+            "round-trip": {
+              "n": 3,
+              "passed": 0
+            },
+            "select": {
+              "n": 4,
+              "passed": 0
+            },
+            "shaft": {
+              "n": 10,
+              "passed": 1
+            },
+            "sort": {
+              "n": 7,
+              "passed": 1
+            },
+            "split": {
+              "n": 10,
+              "passed": 0
+            },
+            "stairs": {
+              "n": 9,
+              "passed": 0
+            },
+            "supply": {
+              "n": 4,
+              "passed": 0
+            },
+            "timber": {
+              "n": 15,
+              "passed": 4
+            },
+            "transfer": {
+              "n": 1,
+              "passed": 0
+            },
+            "tree": {
+              "n": 18,
+              "passed": 3
+            },
+            "tunnel": {
+              "n": 11,
+              "passed": 3
+            },
+            "turn": {
+              "n": 6,
+              "passed": 1
+            },
+            "underground-safety": {
+              "n": 10,
+              "passed": 4
+            },
+            "wall": {
+              "n": 14,
+              "passed": 2
+            },
+            "wheat": {
+              "n": 25,
+              "passed": 5
+            },
+            "window": {
+              "n": 19,
+              "passed": 1
+            }
+          },
+          "by_group": {
+            "building": {
+              "n": 120,
+              "passed": 6
+            },
+            "green": {
+              "n": 120,
+              "passed": 21
+            },
+            "industry": {
+              "n": 120,
+              "passed": 17
+            },
+            "routes": {
+              "n": 120,
+              "passed": 22
+            }
+          },
+          "by_method": {
+            "v8": {
+              "n": 480,
+              "passed": 66
+            }
+          },
+          "by_route": {
+            "conditional": {
+              "n": 1,
+              "passed": 0
+            },
+            "general": {
+              "n": 479,
+              "passed": 66
+            }
+          },
+          "calls": 1521,
+          "decisions": 1948,
+          "distinct_first": 73,
+          "distinct_path": 105,
+          "errors": {
+            "blocks": 301,
+            "chest contents": 84,
+            "expected exactly ten placements": 1,
+            "facing": 126,
+            "failed command": 45,
+            "fuel": 269,
+            "incomplete": 53,
+            "invalid action list or missing stop": 53,
+            "inventory": 309,
+            "loose items": 21,
+            "missing center beacon": 1,
+            "pos": 251,
+            "slot": 49,
+            "unauthorized edit": 135,
+            "wrong base, beacon or surrounding terrain": 1
+          },
+          "failed": 414,
+          "passed": 66,
+          "rate_pct": 13.75,
+          "routes": {
+            "conditional": 1,
+            "general": 479
+          },
+          "site_pass_histogram": [
+            65,
+            45,
+            9,
+            1,
+            0
+          ]
+        }
+      },
+      "n": 480,
+      "sites": 120
+    },
+    "order": {
+      "all_four": {
+        "both": 17,
+        "ci95_pp": [
+          -4.6875,
+          17.1875
+        ],
+        "delta_pp": 6.25,
+        "losses": 2,
+        "n": 64,
+        "neither": 39,
+        "p_swap": 0.4375,
+        "wins": 6
+      },
+      "clusters": 32,
+      "controls": "fresh",
+      "episodes": {
+        "both": 114,
+        "ci95_pp": [
+          2.7344,
+          18.3594
+        ],
+        "delta_pp": 10.1562,
+        "losses": 9,
+        "n": 256,
+        "neither": 98,
+        "p_swap": 0.03515625,
+        "wins": 35
+      },
+      "identical_openings": 256,
+      "matches": {
+        "both": 37,
+        "ci95_pp": [
+          -4.6875,
+          15.625
+        ],
+        "delta_pp": 5.4688,
+        "losses": 4,
+        "n": 128,
+        "neither": 76,
+        "p_swap": 0.4375,
+        "wins": 11
+      },
+      "models": {
+        "v10": {
+          "all_four": 30,
+          "both_jobs_correct": 48,
+          "both_options": 200,
+          "by_family": {
+            "dispatch": {
+              "n": 88,
+              "passed": 59
+            },
+            "panel": {
+              "n": 80,
+              "passed": 38
+            },
+            "sample": {
+              "n": 88,
+              "passed": 52
+            }
+          },
+          "by_group": {
+            "arithmetic": {
+              "n": 64,
+              "passed": 36
+            },
+            "inventory": {
+              "n": 64,
+              "passed": 37
+            },
+            "mixed": {
+              "n": 64,
+              "passed": 42
+            },
+            "spatial": {
+              "n": 64,
+              "passed": 34
+            }
+          },
+          "by_method": {
+            "slots": {
+              "n": 64,
+              "passed": 60
+            },
+            "spatial": {
+              "n": 92,
+              "passed": 64
+            },
+            "v8": {
+              "n": 100,
+              "passed": 25
+            }
+          },
+          "by_phrasing": {
+            "familiar": {
+              "n": 0,
+              "passed": 0
+            },
+            "novel": {
+              "n": 256,
+              "passed": 149
+            }
+          },
+          "by_route": {
+            "conditional": {
+              "n": 200,
+              "passed": 146
+            },
+            "direct": {
+              "n": 4,
+              "passed": 2
+            },
+            "general": {
+              "n": 52,
+              "passed": 1
+            }
+          },
+          "by_rule": {
+            "across": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "axis-emerald": {
+              "false_passed": 0,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "brick-shortage": {
+              "false_passed": 1,
+              "n": 8,
+              "passed": 3,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 1,
+                "one": 3,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "central-gap": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "close-diamond": {
+              "false_passed": 0,
+              "n": 8,
+              "passed": 0,
+              "sites": 2,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 3,
+                "n": 4,
+                "neither": 4,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "combined-six": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "emerald-remainder": {
+              "false_passed": 0,
+              "n": 8,
+              "passed": 0,
+              "sites": 2,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 4,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "except-five": {
+              "false_passed": 0,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "glass-emerald": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 1,
+                "changed_first": 2,
+                "changed_path": 2,
+                "n": 4,
+                "neither": 1,
+                "one": 2,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "glass-surplus": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "iron-sides": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "metal-match": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "metal-stock": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "one-five": {
+              "false_passed": 1,
+              "n": 8,
+              "passed": 2,
+              "sites": 2,
+              "true_passed": 1,
+              "twins": {
+                "both": 1,
+                "changed_first": 2,
+                "changed_path": 2,
+                "n": 4,
+                "neither": 3,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "one-limit": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "one-over-two": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "outer-diamond": {
+              "false_passed": 0,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "outer-gold": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 2,
+              "sites": 2,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 2,
+                "one": 2,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "remaining-bricks": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "remote-gold": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "remote-sum": {
+              "false_passed": 3,
+              "n": 8,
+              "passed": 6,
+              "sites": 2,
+              "true_passed": 3,
+              "twins": {
+                "both": 2,
+                "changed_first": 2,
+                "changed_path": 2,
+                "n": 4,
+                "neither": 0,
+                "one": 2,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "row-balance": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "same-stock": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "small-gap": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "split-stock": {
+              "false_passed": 0,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "stock-closest": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "stock-gold": {
+              "false_passed": 0,
+              "n": 8,
+              "passed": 0,
+              "sites": 2,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 4,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "stock-over-eight": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "total-ten": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "two-as-many": {
+              "false_passed": 0,
+              "n": 8,
+              "passed": 0,
+              "sites": 2,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 1,
+                "n": 4,
+                "neither": 4,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "two-below-six": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "two-except-seven": {
+              "false_passed": 0,
+              "n": 8,
+              "passed": 0,
+              "sites": 2,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 1,
+                "changed_path": 1,
+                "n": 4,
+                "neither": 4,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            }
+          },
+          "calls": 590,
+          "changed_branch": 50,
+          "changed_job": 50,
+          "correct_job": 148,
+          "correct_job_failed": 0,
+          "decisions": 842,
+          "distinct_first": 57,
+          "distinct_path": 61,
+          "errors": {
+            "blocks": 75,
+            "facing": 1,
+            "failed command": 4,
+            "fuel": 32,
+            "incomplete": 4,
+            "invalid action list or missing stop": 4,
+            "inventory": 39,
+            "pos": 51,
+            "unauthorized edit": 66
+          },
+          "failed": 107,
+          "order": {
+            "by_binding": {
+              "disjoint": {
+                "n": 128,
+                "passed": 61
+              },
+              "inverse": {
+                "n": 128,
+                "passed": 88
+              }
+            },
+            "by_path": {
+              "slots": {
+                "correct": 60,
+                "n": 64,
+                "passed": 60
+              },
+              "spatial": {
+                "correct": 64,
+                "n": 92,
+                "passed": 64
+              },
+              "v8": {
+                "correct": 24,
+                "n": 100,
+                "passed": 25
+              }
+            },
+            "complete": 23,
+            "group_complete": {
+              "arithmetic": 4,
+              "inventory": 8,
+              "mixed": 7,
+              "spatial": 4
+            },
+            "n": 64,
+            "order_pairs_both": 63,
+            "passes_by_order": {
+              "negative-first": 76,
+              "positive-first": 73
+            },
+            "same_stated_job": 80
+          },
+          "passed": 149,
+          "rate_pct": 58.2031,
+          "routes": {
+            "conditional": 200,
+            "direct": 4,
+            "general": 52
+          },
+          "site_pass_histogram": [
+            19,
+            3,
+            10,
+            2,
+            30
+          ],
+          "target_offered": 200,
+          "twins": {
+            "both": 48,
+            "changed_first": 51,
+            "changed_path": 55,
+            "n": 128,
+            "neither": 27,
+            "one": 53,
+            "same_raw": 0,
+            "same_sensor_bits": 0,
+            "same_sensor_site_pairs": 0,
+            "site_pairs": 32
+          }
+        },
+        "v9": {
+          "all_four": 20,
+          "both_jobs_correct": 41,
+          "both_options": 176,
+          "by_family": {
+            "dispatch": {
+              "n": 88,
+              "passed": 57
+            },
+            "panel": {
+              "n": 80,
+              "passed": 21
+            },
+            "sample": {
+              "n": 88,
+              "passed": 45
+            }
+          },
+          "by_group": {
+            "arithmetic": {
+              "n": 64,
+              "passed": 31
+            },
+            "inventory": {
+              "n": 64,
+              "passed": 37
+            },
+            "mixed": {
+              "n": 64,
+              "passed": 40
+            },
+            "spatial": {
+              "n": 64,
+              "passed": 15
+            }
+          },
+          "by_method": {
+            "slots": {
+              "n": 100,
+              "passed": 85
+            },
+            "v8": {
+              "n": 156,
+              "passed": 38
+            }
+          },
+          "by_phrasing": {
+            "familiar": {
+              "n": 0,
+              "passed": 0
+            },
+            "novel": {
+              "n": 256,
+              "passed": 123
+            }
+          },
+          "by_route": {
+            "conditional": {
+              "n": 176,
+              "passed": 120
+            },
+            "direct": {
+              "n": 4,
+              "passed": 2
+            },
+            "general": {
+              "n": 76,
+              "passed": 1
+            }
+          },
+          "by_rule": {
+            "across": {
+              "false_passed": 0,
+              "n": 8,
+              "passed": 0,
+              "sites": 2,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 4,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "axis-emerald": {
+              "false_passed": 1,
+              "n": 8,
+              "passed": 2,
+              "sites": 2,
+              "true_passed": 1,
+              "twins": {
+                "both": 0,
+                "changed_first": 2,
+                "changed_path": 2,
+                "n": 4,
+                "neither": 2,
+                "one": 2,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "brick-shortage": {
+              "false_passed": 1,
+              "n": 8,
+              "passed": 3,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 1,
+                "one": 3,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "central-gap": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "close-diamond": {
+              "false_passed": 0,
+              "n": 8,
+              "passed": 0,
+              "sites": 2,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 3,
+                "n": 4,
+                "neither": 4,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "combined-six": {
+              "false_passed": 0,
+              "n": 8,
+              "passed": 0,
+              "sites": 2,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 4,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "emerald-remainder": {
+              "false_passed": 0,
+              "n": 8,
+              "passed": 0,
+              "sites": 2,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 4,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "except-five": {
+              "false_passed": 0,
+              "n": 8,
+              "passed": 0,
+              "sites": 2,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 4,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "glass-emerald": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 1,
+                "changed_first": 2,
+                "changed_path": 2,
+                "n": 4,
+                "neither": 1,
+                "one": 2,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "glass-surplus": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 7,
+              "sites": 2,
+              "true_passed": 3,
+              "twins": {
+                "both": 3,
+                "changed_first": 3,
+                "changed_path": 3,
+                "n": 4,
+                "neither": 0,
+                "one": 1,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "iron-sides": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "metal-match": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "metal-stock": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "one-five": {
+              "false_passed": 1,
+              "n": 8,
+              "passed": 2,
+              "sites": 2,
+              "true_passed": 1,
+              "twins": {
+                "both": 1,
+                "changed_first": 2,
+                "changed_path": 2,
+                "n": 4,
+                "neither": 3,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "one-limit": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "one-over-two": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "outer-diamond": {
+              "false_passed": 1,
+              "n": 8,
+              "passed": 3,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 0,
+                "changed_first": 1,
+                "changed_path": 1,
+                "n": 4,
+                "neither": 1,
+                "one": 3,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "outer-gold": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 2,
+              "sites": 2,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 2,
+                "one": 2,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "remaining-bricks": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "remote-gold": {
+              "false_passed": 0,
+              "n": 8,
+              "passed": 0,
+              "sites": 2,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 4,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "remote-sum": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "row-balance": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "same-stock": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "small-gap": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "split-stock": {
+              "false_passed": 3,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 1,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "stock-closest": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "stock-gold": {
+              "false_passed": 0,
+              "n": 8,
+              "passed": 0,
+              "sites": 2,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 4,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "stock-over-eight": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "total-ten": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "two-as-many": {
+              "false_passed": 0,
+              "n": 8,
+              "passed": 0,
+              "sites": 2,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 1,
+                "n": 4,
+                "neither": 4,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "two-below-six": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "two-except-seven": {
+              "false_passed": 0,
+              "n": 8,
+              "passed": 0,
+              "sites": 2,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 1,
+                "changed_path": 1,
+                "n": 4,
+                "neither": 4,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            }
+          },
+          "calls": 644,
+          "changed_branch": 50,
+          "changed_job": 50,
+          "correct_job": 122,
+          "correct_job_failed": 0,
+          "decisions": 894,
+          "distinct_first": 53,
+          "distinct_path": 61,
+          "errors": {
+            "blocks": 99,
+            "facing": 5,
+            "failed command": 6,
+            "fuel": 54,
+            "incomplete": 6,
+            "invalid action list or missing stop": 6,
+            "inventory": 59,
+            "pos": 67,
+            "unauthorized edit": 90
+          },
+          "failed": 133,
+          "order": {
+            "by_binding": {
+              "disjoint": {
+                "n": 128,
+                "passed": 53
+              },
+              "inverse": {
+                "n": 128,
+                "passed": 70
+              }
+            },
+            "by_path": {
+              "slots": {
+                "correct": 85,
+                "n": 100,
+                "passed": 85
+              },
+              "v8": {
+                "correct": 37,
+                "n": 156,
+                "passed": 38
+              }
+            },
+            "complete": 19,
+            "group_complete": {
+              "arithmetic": 5,
+              "inventory": 8,
+              "mixed": 6
+            },
+            "n": 64,
+            "order_pairs_both": 43,
+            "passes_by_order": {
+              "negative-first": 64,
+              "positive-first": 59
+            },
+            "same_stated_job": 54
+          },
+          "passed": 123,
+          "rate_pct": 48.0469,
+          "routes": {
+            "conditional": 176,
+            "direct": 4,
+            "general": 76
+          },
+          "site_pass_histogram": [
+            20,
+            7,
+            15,
+            2,
+            20
+          ],
+          "target_offered": 176,
+          "twins": {
+            "both": 41,
+            "changed_first": 51,
+            "changed_path": 55,
+            "n": 128,
+            "neither": 46,
+            "one": 41,
+            "same_raw": 0,
+            "same_sensor_bits": 0,
+            "same_sensor_site_pairs": 0,
+            "site_pairs": 32
+          }
+        }
+      },
+      "n": 256,
+      "sites": 64
+    },
+    "original": {
+      "clusters": 198,
+      "controls": "fresh",
+      "episodes": {
+        "both": 307,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "delta_pp": 0.0,
+        "losses": 0,
+        "n": 319,
+        "neither": 12,
+        "p_swap": 1.0,
+        "wins": 0
+      },
+      "identical_openings": 319,
+      "models": {
+        "v10": {
+          "all_four": null,
+          "by_family": {
+            "beacon": {
+              "n": 12,
+              "passed": 12
+            },
+            "beacon-build": {
+              "n": 1,
+              "passed": 1
+            },
+            "blocked": {
+              "n": 12,
+              "passed": 12
+            },
+            "bridge": {
+              "n": 12,
+              "passed": 8
+            },
+            "carrots": {
+              "n": 12,
+              "passed": 12
+            },
+            "column": {
+              "n": 12,
+              "passed": 12
+            },
+            "delivery": {
+              "n": 12,
+              "passed": 12
+            },
+            "fuel": {
+              "n": 12,
+              "passed": 12
+            },
+            "fuel-return": {
+              "n": 72,
+              "passed": 72
+            },
+            "fuel-sweep": {
+              "n": 12,
+              "passed": 12
+            },
+            "fuel-transfer": {
+              "n": 24,
+              "passed": 24
+            },
+            "ore": {
+              "n": 18,
+              "passed": 18
+            },
+            "pickup": {
+              "n": 12,
+              "passed": 12
+            },
+            "repair": {
+              "n": 12,
+              "passed": 12
+            },
+            "sort": {
+              "n": 12,
+              "passed": 12
+            },
+            "stairs": {
+              "n": 18,
+              "passed": 12
+            },
+            "timber": {
+              "n": 12,
+              "passed": 12
+            },
+            "tree": {
+              "n": 18,
+              "passed": 16
+            },
+            "tunnel": {
+              "n": 12,
+              "passed": 12
+            },
+            "wheat": {
+              "n": 12,
+              "passed": 12
+            }
+          },
+          "by_group": {
+            "blind": {
+              "n": 102,
+              "passed": 97
+            },
+            "construction": {
+              "n": 1,
+              "passed": 1
+            },
+            "intent": {
+              "n": 18,
+              "passed": 15
+            },
+            "regular": {
+              "n": 102,
+              "passed": 98
+            },
+            "reserve": {
+              "n": 36,
+              "passed": 36
+            },
+            "stress": {
+              "n": 60,
+              "passed": 60
+            }
+          },
+          "by_method": {
+            "v8": {
+              "n": 319,
+              "passed": 307
+            }
+          },
+          "by_route": {
+            "general": {
+              "n": 319,
+              "passed": 307
+            }
+          },
+          "calls": 4299,
+          "decisions": 4616,
+          "errors": {
+            "blocks": 8,
+            "fuel": 12,
+            "incomplete": 2,
+            "invalid action list or missing stop": 2,
+            "inventory": 3,
+            "pos": 12,
+            "unauthorized edit": 5
+          },
+          "failed": 12,
+          "passed": 307,
+          "rate_pct": 96.2382,
+          "routes": {
+            "general": 319
+          }
+        },
+        "v9": {
+          "all_four": null,
+          "by_family": {
+            "beacon": {
+              "n": 12,
+              "passed": 12
+            },
+            "beacon-build": {
+              "n": 1,
+              "passed": 1
+            },
+            "blocked": {
+              "n": 12,
+              "passed": 12
+            },
+            "bridge": {
+              "n": 12,
+              "passed": 8
+            },
+            "carrots": {
+              "n": 12,
+              "passed": 12
+            },
+            "column": {
+              "n": 12,
+              "passed": 12
+            },
+            "delivery": {
+              "n": 12,
+              "passed": 12
+            },
+            "fuel": {
+              "n": 12,
+              "passed": 12
+            },
+            "fuel-return": {
+              "n": 72,
+              "passed": 72
+            },
+            "fuel-sweep": {
+              "n": 12,
+              "passed": 12
+            },
+            "fuel-transfer": {
+              "n": 24,
+              "passed": 24
+            },
+            "ore": {
+              "n": 18,
+              "passed": 18
+            },
+            "pickup": {
+              "n": 12,
+              "passed": 12
+            },
+            "repair": {
+              "n": 12,
+              "passed": 12
+            },
+            "sort": {
+              "n": 12,
+              "passed": 12
+            },
+            "stairs": {
+              "n": 18,
+              "passed": 12
+            },
+            "timber": {
+              "n": 12,
+              "passed": 12
+            },
+            "tree": {
+              "n": 18,
+              "passed": 16
+            },
+            "tunnel": {
+              "n": 12,
+              "passed": 12
+            },
+            "wheat": {
+              "n": 12,
+              "passed": 12
+            }
+          },
+          "by_group": {
+            "blind": {
+              "n": 102,
+              "passed": 97
+            },
+            "construction": {
+              "n": 1,
+              "passed": 1
+            },
+            "intent": {
+              "n": 18,
+              "passed": 15
+            },
+            "regular": {
+              "n": 102,
+              "passed": 98
+            },
+            "reserve": {
+              "n": 36,
+              "passed": 36
+            },
+            "stress": {
+              "n": 60,
+              "passed": 60
+            }
+          },
+          "by_method": {
+            "v8": {
+              "n": 319,
+              "passed": 307
+            }
+          },
+          "by_route": {
+            "general": {
+              "n": 319,
+              "passed": 307
+            }
+          },
+          "calls": 4299,
+          "decisions": 4616,
+          "errors": {
+            "blocks": 8,
+            "fuel": 12,
+            "incomplete": 2,
+            "invalid action list or missing stop": 2,
+            "inventory": 3,
+            "pos": 12,
+            "unauthorized edit": 5
+          },
+          "failed": 12,
+          "passed": 307,
+          "rate_pct": 96.2382,
+          "routes": {
+            "general": 319
+          }
+        }
+      },
+      "n": 319,
+      "sites": 198
+    },
+    "rules": {
+      "clusters": 20,
+      "controls": "fresh",
+      "episodes": {
+        "both": 23,
+        "ci95_pp": [
+          0.0,
+          1.875
+        ],
+        "delta_pp": 0.625,
+        "losses": 0,
+        "n": 160,
+        "neither": 136,
+        "p_swap": 1.0,
+        "wins": 1
+      },
+      "identical_openings": 160,
+      "matches": {
+        "both": 4,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "delta_pp": 0.0,
+        "losses": 0,
+        "n": 80,
+        "neither": 76,
+        "p_swap": 1.0,
+        "wins": 0
+      },
+      "models": {
+        "v10": {
+          "all_four": 0,
+          "by_family": {
+            "dispatch": {
+              "n": 40,
+              "passed": 11
+            },
+            "panel": {
+              "n": 40,
+              "passed": 12
+            },
+            "sample": {
+              "n": 40,
+              "passed": 1
+            },
+            "wheat": {
+              "n": 40,
+              "passed": 0
+            }
+          },
+          "by_group": {
+            "building": {
+              "n": 40,
+              "passed": 12
+            },
+            "green": {
+              "n": 40,
+              "passed": 0
+            },
+            "industry": {
+              "n": 40,
+              "passed": 1
+            },
+            "routes": {
+              "n": 40,
+              "passed": 11
+            }
+          },
+          "by_method": {
+            "slots": {
+              "n": 1,
+              "passed": 1
+            },
+            "spatial": {
+              "n": 2,
+              "passed": 1
+            },
+            "v8": {
+              "n": 157,
+              "passed": 22
+            }
+          },
+          "by_route": {
+            "conditional": {
+              "n": 39,
+              "passed": 21
+            },
+            "general": {
+              "n": 121,
+              "passed": 3
+            }
+          },
+          "by_rule": {
+            "equal-halves": {
+              "false_passed": 0,
+              "n": 16,
+              "passed": 0,
+              "sites": 4,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 1,
+                "changed_path": 3,
+                "n": 8,
+                "neither": 8,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            },
+            "exclusive-or": {
+              "false_passed": 6,
+              "n": 16,
+              "passed": 10,
+              "sites": 4,
+              "true_passed": 4,
+              "twins": {
+                "both": 3,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 8,
+                "neither": 1,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            },
+            "lever": {
+              "false_passed": 1,
+              "n": 16,
+              "passed": 1,
+              "sites": 4,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 4,
+                "n": 8,
+                "neither": 7,
+                "one": 1,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            },
+            "longest-run": {
+              "false_passed": 4,
+              "n": 16,
+              "passed": 5,
+              "sites": 4,
+              "true_passed": 1,
+              "twins": {
+                "both": 1,
+                "changed_first": 2,
+                "changed_path": 5,
+                "n": 8,
+                "neither": 4,
+                "one": 3,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            },
+            "majority": {
+              "false_passed": 4,
+              "n": 16,
+              "passed": 6,
+              "sites": 4,
+              "true_passed": 2,
+              "twins": {
+                "both": 0,
+                "changed_first": 2,
+                "changed_path": 2,
+                "n": 8,
+                "neither": 2,
+                "one": 6,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            },
+            "mirror": {
+              "false_passed": 0,
+              "n": 16,
+              "passed": 0,
+              "sites": 4,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 2,
+                "changed_path": 5,
+                "n": 8,
+                "neither": 8,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            },
+            "palette": {
+              "false_passed": 0,
+              "n": 16,
+              "passed": 1,
+              "sites": 4,
+              "true_passed": 1,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 6,
+                "n": 8,
+                "neither": 7,
+                "one": 1,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            },
+            "path": {
+              "false_passed": 0,
+              "n": 16,
+              "passed": 0,
+              "sites": 4,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 4,
+                "changed_path": 6,
+                "n": 8,
+                "neither": 8,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            },
+            "ring-alternation": {
+              "false_passed": 0,
+              "n": 16,
+              "passed": 0,
+              "sites": 4,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 5,
+                "n": 8,
+                "neither": 8,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            },
+            "whole-batches": {
+              "false_passed": 0,
+              "n": 16,
+              "passed": 1,
+              "sites": 4,
+              "true_passed": 1,
+              "twins": {
+                "both": 0,
+                "changed_first": 2,
+                "changed_path": 7,
+                "n": 8,
+                "neither": 7,
+                "one": 1,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            }
+          },
+          "calls": 687,
+          "changed_branch": 6,
+          "changed_job": 8,
+          "decisions": 830,
+          "distinct_first": 28,
+          "distinct_path": 35,
+          "errors": {
+            "blocks": 115,
+            "facing": 37,
+            "failed command": 3,
+            "fuel": 61,
+            "incomplete": 17,
+            "invalid action list or missing stop": 17,
+            "inventory": 105,
+            "pos": 67,
+            "slot": 16,
+            "unauthorized edit": 114
+          },
+          "failed": 136,
+          "passed": 24,
+          "rate_pct": 15.0,
+          "routes": {
+            "conditional": 39,
+            "general": 121
+          },
+          "site_pass_histogram": [
+            26,
+            7,
+            4,
+            3,
+            0
+          ],
+          "twins": {
+            "both": 4,
+            "changed_first": 17,
+            "changed_path": 47,
+            "n": 80,
+            "neither": 60,
+            "one": 16,
+            "same_raw": 0,
+            "same_sensor_bits": 0,
+            "same_sensor_site_pairs": 0,
+            "site_pairs": 20
+          }
+        },
+        "v9": {
+          "all_four": 0,
+          "by_family": {
+            "dispatch": {
+              "n": 40,
+              "passed": 11
+            },
+            "panel": {
+              "n": 40,
+              "passed": 12
+            },
+            "sample": {
+              "n": 40,
+              "passed": 0
+            },
+            "wheat": {
+              "n": 40,
+              "passed": 0
+            }
+          },
+          "by_group": {
+            "building": {
+              "n": 40,
+              "passed": 12
+            },
+            "green": {
+              "n": 40,
+              "passed": 0
+            },
+            "industry": {
+              "n": 40,
+              "passed": 0
+            },
+            "routes": {
+              "n": 40,
+              "passed": 11
+            }
+          },
+          "by_method": {
+            "slots": {
+              "n": 1,
+              "passed": 1
+            },
+            "v8": {
+              "n": 159,
+              "passed": 22
+            }
+          },
+          "by_route": {
+            "conditional": {
+              "n": 37,
+              "passed": 20
+            },
+            "general": {
+              "n": 123,
+              "passed": 3
+            }
+          },
+          "by_rule": {
+            "equal-halves": {
+              "false_passed": 0,
+              "n": 16,
+              "passed": 0,
+              "sites": 4,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 1,
+                "changed_path": 3,
+                "n": 8,
+                "neither": 8,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            },
+            "exclusive-or": {
+              "false_passed": 6,
+              "n": 16,
+              "passed": 10,
+              "sites": 4,
+              "true_passed": 4,
+              "twins": {
+                "both": 3,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 8,
+                "neither": 1,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            },
+            "lever": {
+              "false_passed": 0,
+              "n": 16,
+              "passed": 0,
+              "sites": 4,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 1,
+                "changed_path": 5,
+                "n": 8,
+                "neither": 8,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            },
+            "longest-run": {
+              "false_passed": 4,
+              "n": 16,
+              "passed": 5,
+              "sites": 4,
+              "true_passed": 1,
+              "twins": {
+                "both": 1,
+                "changed_first": 2,
+                "changed_path": 5,
+                "n": 8,
+                "neither": 4,
+                "one": 3,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            },
+            "majority": {
+              "false_passed": 4,
+              "n": 16,
+              "passed": 6,
+              "sites": 4,
+              "true_passed": 2,
+              "twins": {
+                "both": 0,
+                "changed_first": 2,
+                "changed_path": 2,
+                "n": 8,
+                "neither": 2,
+                "one": 6,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            },
+            "mirror": {
+              "false_passed": 0,
+              "n": 16,
+              "passed": 0,
+              "sites": 4,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 2,
+                "changed_path": 5,
+                "n": 8,
+                "neither": 8,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            },
+            "palette": {
+              "false_passed": 0,
+              "n": 16,
+              "passed": 1,
+              "sites": 4,
+              "true_passed": 1,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 6,
+                "n": 8,
+                "neither": 7,
+                "one": 1,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            },
+            "path": {
+              "false_passed": 0,
+              "n": 16,
+              "passed": 0,
+              "sites": 4,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 4,
+                "changed_path": 6,
+                "n": 8,
+                "neither": 8,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            },
+            "ring-alternation": {
+              "false_passed": 0,
+              "n": 16,
+              "passed": 0,
+              "sites": 4,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 5,
+                "n": 8,
+                "neither": 8,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            },
+            "whole-batches": {
+              "false_passed": 0,
+              "n": 16,
+              "passed": 1,
+              "sites": 4,
+              "true_passed": 1,
+              "twins": {
+                "both": 0,
+                "changed_first": 2,
+                "changed_path": 7,
+                "n": 8,
+                "neither": 7,
+                "one": 1,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            }
+          },
+          "calls": 694,
+          "changed_branch": 6,
+          "changed_job": 8,
+          "decisions": 837,
+          "distinct_first": 27,
+          "distinct_path": 35,
+          "errors": {
+            "blocks": 115,
+            "facing": 39,
+            "failed command": 3,
+            "fuel": 63,
+            "incomplete": 17,
+            "invalid action list or missing stop": 17,
+            "inventory": 105,
+            "pos": 69,
+            "slot": 16,
+            "unauthorized edit": 114
+          },
+          "failed": 137,
+          "passed": 23,
+          "rate_pct": 14.375,
+          "routes": {
+            "conditional": 37,
+            "general": 123
+          },
+          "site_pass_histogram": [
+            27,
+            6,
+            4,
+            3,
+            0
+          ],
+          "twins": {
+            "both": 4,
+            "changed_first": 18,
+            "changed_path": 48,
+            "n": 80,
+            "neither": 61,
+            "one": 15,
+            "same_raw": 0,
+            "same_sensor_bits": 0,
+            "same_sensor_site_pairs": 0,
+            "site_pairs": 20
+          }
+        }
+      },
+      "n": 160,
+      "sites": 40
+    },
+    "sealed": {
+      "clusters": 30,
+      "controls": "fresh",
+      "episodes": {
+        "both": 16,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "delta_pp": 0.0,
+        "losses": 0,
+        "n": 120,
+        "neither": 104,
+        "p_swap": 1.0,
+        "wins": 0
+      },
+      "identical_openings": 120,
+      "models": {
+        "v10": {
+          "all_four": 0,
+          "by_family": {
+            "awning": {
+              "n": 4,
+              "passed": 0
+            },
+            "carrots": {
+              "n": 8,
+              "passed": 2
+            },
+            "clearance": {
+              "n": 4,
+              "passed": 0
+            },
+            "column": {
+              "n": 4,
+              "passed": 0
+            },
+            "courier": {
+              "n": 4,
+              "passed": 1
+            },
+            "crosscut": {
+              "n": 4,
+              "passed": 0
+            },
+            "empty-tank": {
+              "n": 4,
+              "passed": 2
+            },
+            "footpath": {
+              "n": 4,
+              "passed": 0
+            },
+            "fork": {
+              "n": 4,
+              "passed": 0
+            },
+            "fuel-run": {
+              "n": 4,
+              "passed": 1
+            },
+            "gallery": {
+              "n": 4,
+              "passed": 0
+            },
+            "inspect": {
+              "n": 4,
+              "passed": 1
+            },
+            "orchard": {
+              "n": 4,
+              "passed": 0
+            },
+            "panels": {
+              "n": 4,
+              "passed": 2
+            },
+            "pickup": {
+              "n": 4,
+              "passed": 1
+            },
+            "pocket": {
+              "n": 4,
+              "passed": 1
+            },
+            "posts": {
+              "n": 4,
+              "passed": 0
+            },
+            "railing": {
+              "n": 4,
+              "passed": 0
+            },
+            "relay": {
+              "n": 4,
+              "passed": 0
+            },
+            "repair": {
+              "n": 4,
+              "passed": 1
+            },
+            "reserve": {
+              "n": 4,
+              "passed": 0
+            },
+            "riser": {
+              "n": 4,
+              "passed": 1
+            },
+            "shortcut": {
+              "n": 4,
+              "passed": 0
+            },
+            "sorting": {
+              "n": 4,
+              "passed": 0
+            },
+            "sowing": {
+              "n": 4,
+              "passed": 1
+            },
+            "timber": {
+              "n": 4,
+              "passed": 0
+            },
+            "vein": {
+              "n": 4,
+              "passed": 0
+            },
+            "wheat": {
+              "n": 4,
+              "passed": 2
+            },
+            "woodlot": {
+              "n": 4,
+              "passed": 0
+            }
+          },
+          "by_group": {
+            "building": {
+              "n": 32,
+              "passed": 4
+            },
+            "green": {
+              "n": 28,
+              "passed": 5
+            },
+            "industry": {
+              "n": 28,
+              "passed": 1
+            },
+            "routes": {
+              "n": 32,
+              "passed": 6
+            }
+          },
+          "by_method": {
+            "v8": {
+              "n": 120,
+              "passed": 16
+            }
+          },
+          "by_route": {
+            "conditional": {
+              "n": 2,
+              "passed": 0
+            },
+            "general": {
+              "n": 118,
+              "passed": 16
+            }
+          },
+          "calls": 672,
+          "decisions": 763,
+          "distinct_first": 22,
+          "distinct_path": 27,
+          "errors": {
+            "blocks": 73,
+            "chest contents": 22,
+            "facing": 30,
+            "failed command": 24,
+            "fuel": 78,
+            "incomplete": 29,
+            "invalid action list or missing stop": 29,
+            "inventory": 70,
+            "loose items": 4,
+            "pos": 73,
+            "slot": 18,
+            "unauthorized edit": 35
+          },
+          "failed": 104,
+          "passed": 16,
+          "rate_pct": 13.3333,
+          "routes": {
+            "conditional": 2,
+            "general": 118
+          },
+          "site_pass_histogram": [
+            17,
+            10,
+            3,
+            0,
+            0
+          ]
+        },
+        "v9": {
+          "all_four": 0,
+          "by_family": {
+            "awning": {
+              "n": 4,
+              "passed": 0
+            },
+            "carrots": {
+              "n": 8,
+              "passed": 2
+            },
+            "clearance": {
+              "n": 4,
+              "passed": 0
+            },
+            "column": {
+              "n": 4,
+              "passed": 0
+            },
+            "courier": {
+              "n": 4,
+              "passed": 1
+            },
+            "crosscut": {
+              "n": 4,
+              "passed": 0
+            },
+            "empty-tank": {
+              "n": 4,
+              "passed": 2
+            },
+            "footpath": {
+              "n": 4,
+              "passed": 0
+            },
+            "fork": {
+              "n": 4,
+              "passed": 0
+            },
+            "fuel-run": {
+              "n": 4,
+              "passed": 1
+            },
+            "gallery": {
+              "n": 4,
+              "passed": 0
+            },
+            "inspect": {
+              "n": 4,
+              "passed": 1
+            },
+            "orchard": {
+              "n": 4,
+              "passed": 0
+            },
+            "panels": {
+              "n": 4,
+              "passed": 2
+            },
+            "pickup": {
+              "n": 4,
+              "passed": 1
+            },
+            "pocket": {
+              "n": 4,
+              "passed": 1
+            },
+            "posts": {
+              "n": 4,
+              "passed": 0
+            },
+            "railing": {
+              "n": 4,
+              "passed": 0
+            },
+            "relay": {
+              "n": 4,
+              "passed": 0
+            },
+            "repair": {
+              "n": 4,
+              "passed": 1
+            },
+            "reserve": {
+              "n": 4,
+              "passed": 0
+            },
+            "riser": {
+              "n": 4,
+              "passed": 1
+            },
+            "shortcut": {
+              "n": 4,
+              "passed": 0
+            },
+            "sorting": {
+              "n": 4,
+              "passed": 0
+            },
+            "sowing": {
+              "n": 4,
+              "passed": 1
+            },
+            "timber": {
+              "n": 4,
+              "passed": 0
+            },
+            "vein": {
+              "n": 4,
+              "passed": 0
+            },
+            "wheat": {
+              "n": 4,
+              "passed": 2
+            },
+            "woodlot": {
+              "n": 4,
+              "passed": 0
+            }
+          },
+          "by_group": {
+            "building": {
+              "n": 32,
+              "passed": 4
+            },
+            "green": {
+              "n": 28,
+              "passed": 5
+            },
+            "industry": {
+              "n": 28,
+              "passed": 1
+            },
+            "routes": {
+              "n": 32,
+              "passed": 6
+            }
+          },
+          "by_method": {
+            "v8": {
+              "n": 120,
+              "passed": 16
+            }
+          },
+          "by_route": {
+            "conditional": {
+              "n": 2,
+              "passed": 0
+            },
+            "general": {
+              "n": 118,
+              "passed": 16
+            }
+          },
+          "calls": 672,
+          "decisions": 763,
+          "distinct_first": 22,
+          "distinct_path": 27,
+          "errors": {
+            "blocks": 73,
+            "chest contents": 22,
+            "facing": 30,
+            "failed command": 24,
+            "fuel": 78,
+            "incomplete": 29,
+            "invalid action list or missing stop": 29,
+            "inventory": 70,
+            "loose items": 4,
+            "pos": 73,
+            "slot": 18,
+            "unauthorized edit": 35
+          },
+          "failed": 104,
+          "passed": 16,
+          "rate_pct": 13.3333,
+          "routes": {
+            "conditional": 2,
+            "general": 118
+          },
+          "site_pass_histogram": [
+            17,
+            10,
+            3,
+            0,
+            0
+          ]
+        }
+      },
+      "n": 120,
+      "sites": 30
+    },
+    "spatial": {
+      "all_four": {
+        "both": 21,
+        "ci95_pp": [
+          -4.6875,
+          26.5625
+        ],
+        "delta_pp": 10.9375,
+        "losses": 5,
+        "n": 64,
+        "neither": 26,
+        "p_swap": 0.2890625,
+        "wins": 12
+      },
+      "clusters": 32,
+      "controls": "fresh",
+      "episodes": {
+        "both": 152,
+        "ci95_pp": [
+          -7.4219,
+          12.1094
+        ],
+        "delta_pp": 2.7344,
+        "losses": 21,
+        "n": 256,
+        "neither": 55,
+        "p_swap": 0.671875,
+        "wins": 28
+      },
+      "identical_openings": 256,
+      "matches": {
+        "both": 56,
+        "ci95_pp": [
+          -5.4688,
+          17.9688
+        ],
+        "delta_pp": 6.25,
+        "losses": 8,
+        "n": 128,
+        "neither": 48,
+        "p_swap": 0.41796875,
+        "wins": 16
+      },
+      "models": {
+        "reference": {
+          "all_four": 64,
+          "by_family": {
+            "dispatch": {
+              "n": 88,
+              "passed": 88
+            },
+            "panel": {
+              "n": 80,
+              "passed": 80
+            },
+            "sample": {
+              "n": 88,
+              "passed": 88
+            }
+          },
+          "by_group": {
+            "arithmetic": {
+              "n": 64,
+              "passed": 64
+            },
+            "compare": {
+              "n": 64,
+              "passed": 64
+            },
+            "mixed": {
+              "n": 64,
+              "passed": 64
+            },
+            "region": {
+              "n": 64,
+              "passed": 64
+            }
+          },
+          "by_rule": {
+            "center-diamond": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": null,
+                "same_sensor_site_pairs": null,
+                "site_pairs": 1
+              }
+            },
+            "crossed-sum": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": null,
+                "same_sensor_site_pairs": null,
+                "site_pairs": 1
+              }
+            },
+            "diamond-sides": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": null,
+                "same_sensor_site_pairs": null,
+                "site_pairs": 1
+              }
+            },
+            "edge-minus-center": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": null,
+                "same_sensor_site_pairs": null,
+                "site_pairs": 1
+              }
+            },
+            "emerald-axis": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": null,
+                "same_sensor_site_pairs": null,
+                "site_pairs": 1
+              }
+            },
+            "far-plus-center": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": null,
+                "same_sensor_site_pairs": null,
+                "site_pairs": 1
+              }
+            },
+            "front-diamond": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": null,
+                "same_sensor_site_pairs": null,
+                "site_pairs": 1
+              }
+            },
+            "front-minus-edge": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": null,
+                "same_sensor_site_pairs": null,
+                "site_pairs": 1
+              }
+            },
+            "gold-ends": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": null,
+                "same_sensor_site_pairs": null,
+                "site_pairs": 1
+              }
+            },
+            "gold-iron": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": null,
+                "same_sensor_site_pairs": null,
+                "site_pairs": 1
+              }
+            },
+            "gold-stock": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": null,
+                "same_sensor_site_pairs": null,
+                "site_pairs": 1
+              }
+            },
+            "iron-corners": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": null,
+                "same_sensor_site_pairs": null,
+                "site_pairs": 1
+              }
+            },
+            "left-emerald": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": null,
+                "same_sensor_site_pairs": null,
+                "site_pairs": 1
+              }
+            },
+            "metals-on-left": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": null,
+                "same_sensor_site_pairs": null,
+                "site_pairs": 1
+              }
+            },
+            "near-iron": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": null,
+                "same_sensor_site_pairs": null,
+                "site_pairs": 1
+              }
+            },
+            "near-right": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": null,
+                "same_sensor_site_pairs": null,
+                "site_pairs": 1
+              }
+            },
+            "near-stock": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": null,
+                "same_sensor_site_pairs": null,
+                "site_pairs": 1
+              }
+            },
+            "neighbor-rows": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": null,
+                "same_sensor_site_pairs": null,
+                "site_pairs": 1
+              }
+            },
+            "outer-gold": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": null,
+                "same_sensor_site_pairs": null,
+                "site_pairs": 1
+              }
+            },
+            "outer-iron": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": null,
+                "same_sensor_site_pairs": null,
+                "site_pairs": 1
+              }
+            },
+            "outer-rear": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": null,
+                "same_sensor_site_pairs": null,
+                "site_pairs": 1
+              }
+            },
+            "outer-stock": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": null,
+                "same_sensor_site_pairs": null,
+                "site_pairs": 1
+              }
+            },
+            "rear-edge": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": null,
+                "same_sensor_site_pairs": null,
+                "site_pairs": 1
+              }
+            },
+            "rear-emerald": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": null,
+                "same_sensor_site_pairs": null,
+                "site_pairs": 1
+              }
+            },
+            "remote-stock": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": null,
+                "same_sensor_site_pairs": null,
+                "site_pairs": 1
+              }
+            },
+            "right-gold": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": null,
+                "same_sensor_site_pairs": null,
+                "site_pairs": 1
+              }
+            },
+            "sides-difference": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": null,
+                "same_sensor_site_pairs": null,
+                "site_pairs": 1
+              }
+            },
+            "stock-edge": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": null,
+                "same_sensor_site_pairs": null,
+                "site_pairs": 1
+              }
+            },
+            "stock-gaps": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": null,
+                "same_sensor_site_pairs": null,
+                "site_pairs": 1
+              }
+            },
+            "stock-left": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": null,
+                "same_sensor_site_pairs": null,
+                "site_pairs": 1
+              }
+            },
+            "stock-right": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": null,
+                "same_sensor_site_pairs": null,
+                "site_pairs": 1
+              }
+            },
+            "two-rows": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": null,
+                "same_sensor_site_pairs": null,
+                "site_pairs": 1
+              }
+            }
+          },
+          "calls": 624,
+          "decisions": 880,
+          "distinct_first": 63,
+          "distinct_path": 64,
+          "errors": {},
+          "failed": 0,
+          "order": {
+            "by_binding": {
+              "disjoint": {
+                "n": 128,
+                "passed": 128
+              },
+              "inverse": {
+                "n": 128,
+                "passed": 128
+              }
+            },
+            "complete": 64,
+            "group_complete": {
+              "arithmetic": 16,
+              "compare": 16,
+              "mixed": 16,
+              "region": 16
+            },
+            "n": 64,
+            "order_pairs_both": 128,
+            "passes_by_order": {
+              "negative-first": 128,
+              "positive-first": 128
+            }
+          },
+          "passed": 256,
+          "rate_pct": 100.0,
+          "site_pass_histogram": [
+            0,
+            0,
+            0,
+            0,
+            64
+          ],
+          "twins": {
+            "both": 128,
+            "changed_first": 128,
+            "changed_path": 128,
+            "n": 128,
+            "neither": 0,
+            "one": 0,
+            "same_raw": 0,
+            "same_sensor_bits": null,
+            "same_sensor_site_pairs": null,
+            "site_pairs": 32
+          }
+        },
+        "v10": {
+          "all_four": 36,
+          "both_jobs_correct": 72,
+          "both_options": 248,
+          "by_family": {
+            "dispatch": {
+              "n": 88,
+              "passed": 68
+            },
+            "panel": {
+              "n": 80,
+              "passed": 64
+            },
+            "sample": {
+              "n": 88,
+              "passed": 48
+            }
+          },
+          "by_group": {
+            "arithmetic": {
+              "n": 64,
+              "passed": 40
+            },
+            "compare": {
+              "n": 64,
+              "passed": 52
+            },
+            "mixed": {
+              "n": 64,
+              "passed": 40
+            },
+            "region": {
+              "n": 64,
+              "passed": 48
+            }
+          },
+          "by_method": {
+            "slots": {
+              "n": 12,
+              "passed": 8
+            },
+            "spatial": {
+              "n": 180,
+              "passed": 144
+            },
+            "v8": {
+              "n": 64,
+              "passed": 28
+            }
+          },
+          "by_phrasing": {
+            "familiar": {
+              "n": 0,
+              "passed": 0
+            },
+            "novel": {
+              "n": 256,
+              "passed": 180
+            }
+          },
+          "by_route": {
+            "conditional": {
+              "n": 248,
+              "passed": 180
+            },
+            "general": {
+              "n": 8,
+              "passed": 0
+            }
+          },
+          "by_rule": {
+            "center-diamond": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 2,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 2,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "crossed-sum": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 2,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 2,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "diamond-sides": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "edge-minus-center": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "emerald-axis": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 2,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 2,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "far-plus-center": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "front-diamond": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "front-minus-edge": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "gold-ends": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "gold-iron": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "gold-stock": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "iron-corners": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "left-emerald": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "metals-on-left": {
+              "false_passed": 0,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "near-iron": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "near-right": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "near-stock": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "neighbor-rows": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "outer-gold": {
+              "false_passed": 0,
+              "n": 8,
+              "passed": 0,
+              "sites": 2,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 4,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "outer-iron": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "outer-rear": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "outer-stock": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "rear-edge": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "rear-emerald": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "remote-stock": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 2,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 2,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "right-gold": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "sides-difference": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "stock-edge": {
+              "false_passed": 0,
+              "n": 8,
+              "passed": 0,
+              "sites": 2,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 4,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "stock-gaps": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "stock-left": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "stock-right": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "two-rows": {
+              "false_passed": 0,
+              "n": 8,
+              "passed": 0,
+              "sites": 2,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 4,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            }
+          },
+          "calls": 624,
+          "changed_branch": 88,
+          "changed_job": 88,
+          "correct_job": 180,
+          "correct_job_failed": 0,
+          "decisions": 880,
+          "distinct_first": 59,
+          "distinct_path": 60,
+          "errors": {
+            "blocks": 52,
+            "fuel": 8,
+            "inventory": 8,
+            "pos": 28,
+            "unauthorized edit": 52
+          },
+          "failed": 76,
+          "order": {
+            "by_binding": {
+              "disjoint": {
+                "n": 128,
+                "passed": 100
+              },
+              "inverse": {
+                "n": 128,
+                "passed": 80
+              }
+            },
+            "by_path": {
+              "slots": {
+                "correct": 8,
+                "n": 12,
+                "passed": 8
+              },
+              "spatial": {
+                "correct": 144,
+                "n": 180,
+                "passed": 144
+              },
+              "v8": {
+                "correct": 28,
+                "n": 64,
+                "passed": 28
+              }
+            },
+            "complete": 33,
+            "group_complete": {
+              "arithmetic": 7,
+              "compare": 10,
+              "mixed": 6,
+              "region": 10
+            },
+            "n": 64,
+            "order_pairs_both": 74,
+            "passes_by_order": {
+              "negative-first": 88,
+              "positive-first": 92
+            },
+            "same_stated_job": 92
+          },
+          "passed": 180,
+          "rate_pct": 70.3125,
+          "routes": {
+            "conditional": 248,
+            "general": 8
+          },
+          "site_pass_histogram": [
+            10,
+            0,
+            18,
+            0,
+            36
+          ],
+          "target_offered": 248,
+          "twins": {
+            "both": 72,
+            "changed_first": 88,
+            "changed_path": 88,
+            "n": 128,
+            "neither": 20,
+            "one": 36,
+            "same_raw": 0,
+            "same_sensor_bits": 0,
+            "same_sensor_site_pairs": 0,
+            "site_pairs": 32
+          }
+        },
+        "v9": {
+          "all_four": 28,
+          "both_jobs_correct": 64,
+          "both_options": 240,
+          "by_family": {
+            "dispatch": {
+              "n": 88,
+              "passed": 64
+            },
+            "panel": {
+              "n": 80,
+              "passed": 62
+            },
+            "sample": {
+              "n": 88,
+              "passed": 47
+            }
+          },
+          "by_group": {
+            "arithmetic": {
+              "n": 64,
+              "passed": 43
+            },
+            "compare": {
+              "n": 64,
+              "passed": 48
+            },
+            "mixed": {
+              "n": 64,
+              "passed": 44
+            },
+            "region": {
+              "n": 64,
+              "passed": 38
+            }
+          },
+          "by_method": {
+            "slots": {
+              "n": 134,
+              "passed": 120
+            },
+            "v8": {
+              "n": 122,
+              "passed": 53
+            }
+          },
+          "by_phrasing": {
+            "familiar": {
+              "n": 0,
+              "passed": 0
+            },
+            "novel": {
+              "n": 256,
+              "passed": 173
+            }
+          },
+          "by_route": {
+            "conditional": {
+              "n": 240,
+              "passed": 173
+            },
+            "general": {
+              "n": 16,
+              "passed": 0
+            }
+          },
+          "by_rule": {
+            "center-diamond": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 2,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 2,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "crossed-sum": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "diamond-sides": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "edge-minus-center": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "emerald-axis": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "far-plus-center": {
+              "false_passed": 3,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 1,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "front-diamond": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "front-minus-edge": {
+              "false_passed": 3,
+              "n": 8,
+              "passed": 7,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 3,
+                "changed_first": 3,
+                "changed_path": 3,
+                "n": 4,
+                "neither": 0,
+                "one": 1,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "gold-ends": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "gold-iron": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "gold-stock": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 2,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 2,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "iron-corners": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "left-emerald": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "metals-on-left": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "near-iron": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "near-right": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "near-stock": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "neighbor-rows": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "outer-gold": {
+              "false_passed": 0,
+              "n": 8,
+              "passed": 0,
+              "sites": 2,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 4,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "outer-iron": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "outer-rear": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 2,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 2,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "outer-stock": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "rear-edge": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "rear-emerald": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 2,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 2,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "remote-stock": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 2,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 2,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "right-gold": {
+              "false_passed": 3,
+              "n": 8,
+              "passed": 6,
+              "sites": 2,
+              "true_passed": 3,
+              "twins": {
+                "both": 3,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 1,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "sides-difference": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "stock-edge": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 8,
+              "sites": 2,
+              "true_passed": 4,
+              "twins": {
+                "both": 4,
+                "changed_first": 4,
+                "changed_path": 4,
+                "n": 4,
+                "neither": 0,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "stock-gaps": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "stock-left": {
+              "false_passed": 4,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "stock-right": {
+              "false_passed": 2,
+              "n": 8,
+              "passed": 4,
+              "sites": 2,
+              "true_passed": 2,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 0,
+                "one": 4,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            },
+            "two-rows": {
+              "false_passed": 0,
+              "n": 8,
+              "passed": 0,
+              "sites": 2,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 4,
+                "neither": 4,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 1
+              }
+            }
+          },
+          "calls": 636,
+          "changed_branch": 75,
+          "changed_job": 75,
+          "correct_job": 173,
+          "correct_job_failed": 0,
+          "decisions": 884,
+          "distinct_first": 59,
+          "distinct_path": 62,
+          "errors": {
+            "blocks": 55,
+            "failed command": 8,
+            "fuel": 8,
+            "incomplete": 8,
+            "invalid action list or missing stop": 8,
+            "inventory": 16,
+            "pos": 32,
+            "slot": 2,
+            "unauthorized edit": 51
+          },
+          "failed": 83,
+          "order": {
+            "by_binding": {
+              "disjoint": {
+                "n": 128,
+                "passed": 87
+              },
+              "inverse": {
+                "n": 128,
+                "passed": 86
+              }
+            },
+            "by_path": {
+              "slots": {
+                "correct": 120,
+                "n": 134,
+                "passed": 120
+              },
+              "v8": {
+                "correct": 53,
+                "n": 122,
+                "passed": 53
+              }
+            },
+            "complete": 26,
+            "group_complete": {
+              "arithmetic": 7,
+              "compare": 8,
+              "mixed": 6,
+              "region": 5
+            },
+            "n": 64,
+            "order_pairs_both": 60,
+            "passes_by_order": {
+              "negative-first": 84,
+              "positive-first": 89
+            },
+            "same_stated_job": 67
+          },
+          "passed": 173,
+          "rate_pct": 67.5781,
+          "routes": {
+            "conditional": 240,
+            "general": 16
+          },
+          "site_pass_histogram": [
+            7,
+            1,
+            24,
+            4,
+            28
+          ],
+          "target_offered": 240,
+          "twins": {
+            "both": 64,
+            "changed_first": 75,
+            "changed_path": 75,
+            "n": 128,
+            "neither": 19,
+            "one": 45,
+            "same_raw": 0,
+            "same_sensor_bits": 0,
+            "same_sensor_site_pairs": 0,
+            "site_pairs": 32
+          }
+        }
+      },
+      "n": 256,
+      "sites": 64
+    },
+    "transfer": {
+      "clusters": 16,
+      "controls": "fresh",
+      "episodes": {
+        "both": 8,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "delta_pp": 0.0,
+        "losses": 0,
+        "n": 128,
+        "neither": 120,
+        "p_swap": 1.0,
+        "wins": 0
+      },
+      "identical_openings": 128,
+      "matches": {
+        "both": 0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "delta_pp": 0.0,
+        "losses": 0,
+        "n": 64,
+        "neither": 64,
+        "p_swap": 1.0,
+        "wins": 0
+      },
+      "models": {
+        "v10": {
+          "all_four": 0,
+          "by_family": {
+            "dispatch": {
+              "n": 32,
+              "passed": 1
+            },
+            "panel": {
+              "n": 32,
+              "passed": 7
+            },
+            "sample": {
+              "n": 32,
+              "passed": 0
+            },
+            "wheat": {
+              "n": 32,
+              "passed": 0
+            }
+          },
+          "by_group": {
+            "building": {
+              "n": 32,
+              "passed": 7
+            },
+            "green": {
+              "n": 32,
+              "passed": 0
+            },
+            "industry": {
+              "n": 32,
+              "passed": 0
+            },
+            "routes": {
+              "n": 32,
+              "passed": 1
+            }
+          },
+          "by_method": {
+            "slots": {
+              "n": 4,
+              "passed": 2
+            },
+            "v8": {
+              "n": 124,
+              "passed": 6
+            }
+          },
+          "by_route": {
+            "conditional": {
+              "n": 12,
+              "passed": 5
+            },
+            "general": {
+              "n": 116,
+              "passed": 3
+            }
+          },
+          "by_rule": {
+            "boundary-count": {
+              "false_passed": 0,
+              "n": 16,
+              "passed": 0,
+              "sites": 4,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 1,
+                "changed_path": 3,
+                "n": 8,
+                "neither": 8,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            },
+            "column-matches": {
+              "false_passed": 1,
+              "n": 16,
+              "passed": 2,
+              "sites": 4,
+              "true_passed": 1,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 1,
+                "n": 8,
+                "neither": 6,
+                "one": 2,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            },
+            "diagonal-count": {
+              "false_passed": 0,
+              "n": 16,
+              "passed": 0,
+              "sites": 4,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 1,
+                "n": 8,
+                "neither": 8,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            },
+            "edge-load": {
+              "false_passed": 1,
+              "n": 16,
+              "passed": 2,
+              "sites": 4,
+              "true_passed": 1,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 2,
+                "n": 8,
+                "neither": 6,
+                "one": 2,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            },
+            "indexed-gold": {
+              "false_passed": 0,
+              "n": 16,
+              "passed": 0,
+              "sites": 4,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 8,
+                "neither": 8,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            },
+            "net-stock": {
+              "false_passed": 2,
+              "n": 16,
+              "passed": 3,
+              "sites": 4,
+              "true_passed": 1,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 8,
+                "neither": 5,
+                "one": 3,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            },
+            "open-window": {
+              "false_passed": 1,
+              "n": 16,
+              "passed": 1,
+              "sites": 4,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 1,
+                "changed_path": 1,
+                "n": 8,
+                "neither": 7,
+                "one": 1,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            },
+            "row-shift": {
+              "false_passed": 0,
+              "n": 16,
+              "passed": 0,
+              "sites": 4,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 1,
+                "changed_path": 6,
+                "n": 8,
+                "neither": 8,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            }
+          },
+          "calls": 552,
+          "changed_branch": 0,
+          "changed_job": 0,
+          "decisions": 670,
+          "distinct_first": 14,
+          "distinct_path": 30,
+          "errors": {
+            "blocks": 93,
+            "facing": 51,
+            "failed command": 1,
+            "fuel": 63,
+            "incomplete": 10,
+            "invalid action list or missing stop": 10,
+            "inventory": 80,
+            "pos": 72,
+            "slot": 13,
+            "unauthorized edit": 84
+          },
+          "failed": 120,
+          "passed": 8,
+          "rate_pct": 6.25,
+          "routes": {
+            "conditional": 12,
+            "general": 116
+          },
+          "site_pass_histogram": [
+            25,
+            6,
+            1,
+            0,
+            0
+          ],
+          "twins": {
+            "both": 0,
+            "changed_first": 3,
+            "changed_path": 14,
+            "n": 64,
+            "neither": 56,
+            "one": 8,
+            "same_raw": 0,
+            "same_sensor_bits": 0,
+            "same_sensor_site_pairs": 0,
+            "site_pairs": 16
+          }
+        },
+        "v9": {
+          "all_four": 0,
+          "by_family": {
+            "dispatch": {
+              "n": 32,
+              "passed": 1
+            },
+            "panel": {
+              "n": 32,
+              "passed": 7
+            },
+            "sample": {
+              "n": 32,
+              "passed": 0
+            },
+            "wheat": {
+              "n": 32,
+              "passed": 0
+            }
+          },
+          "by_group": {
+            "building": {
+              "n": 32,
+              "passed": 7
+            },
+            "green": {
+              "n": 32,
+              "passed": 0
+            },
+            "industry": {
+              "n": 32,
+              "passed": 0
+            },
+            "routes": {
+              "n": 32,
+              "passed": 1
+            }
+          },
+          "by_method": {
+            "slots": {
+              "n": 4,
+              "passed": 2
+            },
+            "v8": {
+              "n": 124,
+              "passed": 6
+            }
+          },
+          "by_route": {
+            "conditional": {
+              "n": 12,
+              "passed": 5
+            },
+            "general": {
+              "n": 116,
+              "passed": 3
+            }
+          },
+          "by_rule": {
+            "boundary-count": {
+              "false_passed": 0,
+              "n": 16,
+              "passed": 0,
+              "sites": 4,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 1,
+                "changed_path": 3,
+                "n": 8,
+                "neither": 8,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            },
+            "column-matches": {
+              "false_passed": 1,
+              "n": 16,
+              "passed": 2,
+              "sites": 4,
+              "true_passed": 1,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 1,
+                "n": 8,
+                "neither": 6,
+                "one": 2,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            },
+            "diagonal-count": {
+              "false_passed": 0,
+              "n": 16,
+              "passed": 0,
+              "sites": 4,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 1,
+                "n": 8,
+                "neither": 8,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            },
+            "edge-load": {
+              "false_passed": 1,
+              "n": 16,
+              "passed": 2,
+              "sites": 4,
+              "true_passed": 1,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 2,
+                "n": 8,
+                "neither": 6,
+                "one": 2,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            },
+            "indexed-gold": {
+              "false_passed": 0,
+              "n": 16,
+              "passed": 0,
+              "sites": 4,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 8,
+                "neither": 8,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            },
+            "net-stock": {
+              "false_passed": 2,
+              "n": 16,
+              "passed": 3,
+              "sites": 4,
+              "true_passed": 1,
+              "twins": {
+                "both": 0,
+                "changed_first": 0,
+                "changed_path": 0,
+                "n": 8,
+                "neither": 5,
+                "one": 3,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            },
+            "open-window": {
+              "false_passed": 1,
+              "n": 16,
+              "passed": 1,
+              "sites": 4,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 1,
+                "changed_path": 1,
+                "n": 8,
+                "neither": 7,
+                "one": 1,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            },
+            "row-shift": {
+              "false_passed": 0,
+              "n": 16,
+              "passed": 0,
+              "sites": 4,
+              "true_passed": 0,
+              "twins": {
+                "both": 0,
+                "changed_first": 1,
+                "changed_path": 6,
+                "n": 8,
+                "neither": 8,
+                "one": 0,
+                "same_raw": 0,
+                "same_sensor_bits": 0,
+                "same_sensor_site_pairs": 0,
+                "site_pairs": 2
+              }
+            }
+          },
+          "calls": 552,
+          "changed_branch": 0,
+          "changed_job": 0,
+          "decisions": 670,
+          "distinct_first": 14,
+          "distinct_path": 30,
+          "errors": {
+            "blocks": 93,
+            "facing": 51,
+            "failed command": 1,
+            "fuel": 63,
+            "incomplete": 10,
+            "invalid action list or missing stop": 10,
+            "inventory": 80,
+            "pos": 72,
+            "slot": 13,
+            "unauthorized edit": 84
+          },
+          "failed": 120,
+          "passed": 8,
+          "rate_pct": 6.25,
+          "routes": {
+            "conditional": 12,
+            "general": 116
+          },
+          "site_pass_histogram": [
+            25,
+            6,
+            1,
+            0,
+            0
+          ],
+          "twins": {
+            "both": 0,
+            "changed_first": 3,
+            "changed_path": 14,
+            "n": 64,
+            "neither": 56,
+            "one": 8,
+            "same_raw": 0,
+            "same_sensor_bits": 0,
+            "same_sensor_site_pairs": 0,
+            "site_pairs": 16
+          }
+        }
+      },
+      "n": 128,
+      "sites": 32
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "pass_trace": true,
+  "commands": 709,
+  "successes": {
+    "forward": 116,
+    "inspect": 134,
+    "dig": 134,
+    "inspectUp": 30,
+    "digUp": 30,
+    "up": 46,
+    "turnLeft": 22,
+    "inspectDown": 39,
+    "digDown": 38,
+    "turnRight": 42,
+    "down": 46,
+    "suckDown": 1,
+    "select": 6,
+    "dropDown": 5
+  },
+  "unsuccessful": {
+    "inspectUp": 2,
+    "inspectDown": 6,
+    "inspect": 12
+  },
+  "sensor_calls": {
+    "scan": 15,
+    "sense": 19
+  },
+  "sensor_rows": 1254,
+  "elapsed_ms": 271727,
+  "items": {
+    "minecraft:mangrove_log": 9,
+    "minecraft:moss_carpet": 7,
+    "minecraft:stick": 7,
+    "minecraft:mangrove_roots": 16,
+    "minecraft:apple": 1
+  }
+}

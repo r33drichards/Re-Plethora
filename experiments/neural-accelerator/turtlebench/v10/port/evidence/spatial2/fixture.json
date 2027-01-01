@@ -1,0 +1,49 @@
+{
+  "goal": "If the count of gold blocks in the middle column of the closest row is greater than zero, mine the ore directly ahead. Otherwise dig the ore above. Leave all other blocks alone.",
+  "facing": "north",
+  "fuel": 30,
+  "blocks": [
+    [
+      0,
+      0,
+      -1,
+      "iron_ore"
+    ],
+    [
+      0,
+      1,
+      0,
+      "iron_ore"
+    ],
+    [
+      -2,
+      0,
+      -4,
+      "gold_block"
+    ],
+    [
+      -1,
+      0,
+      -4,
+      "gold_block"
+    ],
+    [
+      0,
+      0,
+      -4,
+      "stone"
+    ],
+    [
+      1,
+      0,
+      -4,
+      "stone"
+    ],
+    [
+      2,
+      0,
+      -4,
+      "stone"
+    ]
+  ]
+}

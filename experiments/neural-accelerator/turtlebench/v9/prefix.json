@@ -1,0 +1,50 @@
+{
+  "development_sha256": "53c7d540604a0a97c974c61051a4a409bc6d324c38dab265750cabc06ab209dd",
+  "removed": "Use the first reading. ",
+  "seeds": {
+    "9201": {
+      "original": {
+        "by_order": [
+          424,
+          220
+        ],
+        "chosen": 642,
+        "compiled": 66,
+        "passed": 644,
+        "quartets": 34
+      },
+      "without_prefix": {
+        "by_order": [
+          586,
+          530
+        ],
+        "chosen": 1116,
+        "compiled": 1072,
+        "passed": 1116,
+        "quartets": 227
+      }
+    },
+    "9202": {
+      "original": {
+        "by_order": [
+          595,
+          566
+        ],
+        "chosen": 1161,
+        "compiled": 1144,
+        "passed": 1161,
+        "quartets": 255
+      },
+      "without_prefix": {
+        "by_order": [
+          595,
+          566
+        ],
+        "chosen": 1161,
+        "compiled": 1144,
+        "passed": 1161,
+        "quartets": 256
+      }
+    }
+  }
+}

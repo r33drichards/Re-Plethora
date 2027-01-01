@@ -1,0 +1,52 @@
+{
+    "schema_version": 1,
+    "id": "54589e44-485a-492d-91af-a13956a7b91b",
+    "started_at": "2026-12-30T10:26:54.499261",
+    "updated_at": "2026-12-30T10:49:05.736166",
+    "finished_at": "2026-12-30T10:49:05.736166",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "minecraft-v4-generalization__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "both": 0.9746835443037974,
+                        "v4": 0.9746835443037974,
+                        "wording": 0.9746835443037974
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "both": {
+                        "0.9746835443037974": [
+                            "generalization__Y928LjY"
+                        ]
+                    },
+                    "v4": {
+                        "0.9746835443037974": [
+                            "generalization__Y928LjY"
+                        ]
+                    },
+                    "wording": {
+                        "0.9746835443037974": [
+                            "generalization__Y928LjY"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

@@ -1,0 +1,14 @@
+{
+  "hardware_pass": true,
+  "model_pass": false,
+  "attempts": 6,
+  "accepted": 0,
+  "separate_diagnostic": true,
+  "elapsed_from_motion_start_through_deposit_ms": 17672,
+  "successful_pickups": 2,
+  "deposited": {
+    "minecraft:mangrove_log": 3,
+    "minecraft:mangrove_roots": 4
+  },
+  "items_left": 0
+}

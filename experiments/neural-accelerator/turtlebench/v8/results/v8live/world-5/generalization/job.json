@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "id": "a13351b2-66c3-484d-93d7-918402580ab2",
+    "started_at": "2026-12-30T20:42:57.036646",
+    "updated_at": "2026-12-30T20:43:46.762542",
+    "finished_at": "2026-12-30T20:43:46.762542",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "turtlebench-v8-comparison__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 1.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reference": {
+                        "1.0": [
+                            "generalization__8vJqQfp"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

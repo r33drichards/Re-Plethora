@@ -1,0 +1,1530 @@
+{
+  "adapter": [
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 3,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1000,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "wheat_seeds",
+            1
+          ],
+          [
+            2,
+            "wheat",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            -1,
+            -1,
+            "farmland[moisture=7]"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "wheat[age=0]"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1017,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "wheat_seeds",
+            3
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            -1,
+            "farmland[moisture=7]"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "wheat[age=6]"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1034,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "wheat_seeds",
+            4
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            -1,
+            -1,
+            "farmland[moisture=7]"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "wheat[age=3]"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 3,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1051,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "wheat_seeds",
+            1
+          ],
+          [
+            2,
+            "wheat",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            -1,
+            "farmland[moisture=7]"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "wheat[age=0]"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "no material or occupied"
+      ],
+      "stopped": false,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 3,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1068,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "wheat_seeds",
+            2
+          ],
+          [
+            2,
+            "wheat",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "barrel"
+          ],
+          [
+            0,
+            -1,
+            -1,
+            "farmland[moisture=7]"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "wheat[age=0]"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "no material or occupied"
+      ],
+      "stopped": false,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1085,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "wheat_seeds",
+            4
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            -1,
+            "farmland[moisture=7]"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "wheat[age=6]"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    }
+  ],
+  "base": [
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "items"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1000,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "wheat_seeds",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            -1,
+            -1,
+            "farmland[moisture=7]"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "wheat[age=7]"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1017,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "wheat_seeds",
+            3
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            -1,
+            "farmland[moisture=7]"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "wheat[age=6]"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1034,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "wheat_seeds",
+            4
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            -1,
+            -1,
+            "farmland[moisture=7]"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "wheat[age=3]"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "items"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1051,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "wheat_seeds",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            -1,
+            "farmland[moisture=7]"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "wheat[age=7]"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "missing or protected block"
+      ],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "items"
+      ],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1068,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "wheat_seeds",
+            3
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "barrel"
+          ],
+          [
+            0,
+            -1,
+            -1,
+            "farmland[moisture=7]"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "wheat[age=7]"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "missing or protected block"
+      ],
+      "stopped": false,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1085,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "wheat_seeds",
+            4
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            -1,
+            "farmland[moisture=7]"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "wheat[age=6]"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    }
+  ],
+  "decoder": [
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 3,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1000,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "wheat_seeds",
+            1
+          ],
+          [
+            2,
+            "wheat",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            -1,
+            -1,
+            "farmland[moisture=7]"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "wheat[age=0]"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1017,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "wheat_seeds",
+            3
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            -1,
+            "farmland[moisture=7]"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "wheat[age=6]"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1034,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "wheat_seeds",
+            4
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            -1,
+            -1,
+            "farmland[moisture=7]"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "wheat[age=3]"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [
+        "blocks",
+        "items"
+      ],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1051,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "wheat_seeds",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            -1,
+            "farmland[moisture=7]"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "wheat[age=7]"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "items",
+        "slot"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1068,
+        "slot": 2,
+        "items": [
+          [
+            1,
+            "wheat_seeds",
+            3
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "barrel"
+          ],
+          [
+            0,
+            -1,
+            -1,
+            "farmland[moisture=7]"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "wheat[age=7]"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "slot"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1085,
+        "slot": 2,
+        "items": [
+          [
+            1,
+            "wheat_seeds",
+            4
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            -1,
+            "farmland[moisture=7]"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "wheat[age=6]"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    }
+  ],
+  "gain": [
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "items"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1000,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "wheat_seeds",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            -1,
+            -1,
+            "farmland[moisture=7]"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "wheat[age=7]"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "missing or protected block"
+      ],
+      "stopped": false,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1017,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "wheat_seeds",
+            3
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            -1,
+            "farmland[moisture=7]"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "wheat[age=6]"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1034,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "wheat_seeds",
+            4
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            -1,
+            -1,
+            "farmland[moisture=7]"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "wheat[age=3]"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "missing or protected block"
+      ],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "items"
+      ],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1051,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "wheat_seeds",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            -1,
+            "farmland[moisture=7]"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "wheat[age=7]"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "missing or protected block"
+      ],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "items"
+      ],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1068,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "wheat_seeds",
+            3
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "barrel"
+          ],
+          [
+            0,
+            -1,
+            -1,
+            "farmland[moisture=7]"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "wheat[age=7]"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "missing or protected block"
+      ],
+      "stopped": false,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1085,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "wheat_seeds",
+            4
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            -1,
+            "farmland[moisture=7]"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "wheat[age=6]"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    }
+  ],
+  "no_goal": [
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 3,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1000,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "wheat_seeds",
+            1
+          ],
+          [
+            2,
+            "wheat",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            -1,
+            -1,
+            "farmland[moisture=7]"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "wheat[age=0]"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1017,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "wheat_seeds",
+            3
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            -1,
+            "farmland[moisture=7]"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "wheat[age=6]"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1034,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "wheat_seeds",
+            4
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            -1,
+            -1,
+            "farmland[moisture=7]"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "wheat[age=3]"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 3,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1051,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "wheat_seeds",
+            1
+          ],
+          [
+            2,
+            "wheat",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            -1,
+            "farmland[moisture=7]"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "wheat[age=0]"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 3,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1068,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "wheat_seeds",
+            2
+          ],
+          [
+            2,
+            "wheat",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "barrel"
+          ],
+          [
+            0,
+            -1,
+            -1,
+            "farmland[moisture=7]"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "wheat[age=0]"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1085,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "wheat_seeds",
+            4
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            -1,
+            "farmland[moisture=7]"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "wheat[age=6]"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    }
+  ]
+}

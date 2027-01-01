@@ -1,0 +1,22 @@
+gamerule doMobSpawning false
+forceload add -24 -24 24 24
+fill -12 65 -12 12 65 12 minecraft:grass_block
+setblock 0 65 0 minecraft:chest[facing=south]
+setblock 0 67 0 neuralaccelerator:accelerator
+setblock 0 66 -1 computercraft:disk_drive[facing=north]{Item:{id:"computercraft:disk",count:1,components:{"computercraft:disk_id":42,"computercraft:storage_capacity":8388608L}}}
+summon minecraft:item -1.5 66 3.5 {Item:{id:"minecraft:mangrove_log",count:3},PickupDelay:0s}
+summon minecraft:item 2.5 66 5.5 {Item:{id:"minecraft:mangrove_roots",count:4},PickupDelay:0s}
+data get block 0 65 0
+execute as @e[type=minecraft:item] run data get entity @s Item
+setblock 0 66 0 computercraft:turtle_advanced[facing=south]{ComputerId:42,On:1b,Fuel:4000,LeftUpgrade:{id:"minecraft:diamond_pickaxe"},RightUpgrade:{id:"neuralaccelerator:tree_sensor"}}
+data get block 0 65 0
+data get block 0 66 0
+execute unless entity @e[type=minecraft:item] run say Ground clear
+tick query
+stop
+Traceback (most recent call last):
+  File "/workspace/neural-accelerator/test/world/run_positive.py", line 36, in <module>
+    if (root/'failed').exists():raise RuntimeError((root/'failed').read_text())
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: /disk/pickup.lua:312: Pickup prediction rejected
+

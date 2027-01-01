@@ -1,0 +1,101 @@
+{
+  "v4": [
+    {
+      "id": "beacon-build-00",
+      "session": 101,
+      "success": true,
+      "errors": [],
+      "decisions": 31,
+      "calls": 30,
+      "after": {
+        "pos": [
+          1,
+          2,
+          0
+        ],
+        "facing": "south",
+        "fuel": 87,
+        "slot": 2,
+        "inventory": [],
+        "nbt": "{ComputerId:101,Fuel:87,Items:[],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:1}",
+        "blocks": [
+          {
+            "x": 0,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "z": -1,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "z": -1,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "z": -1,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "z": -1,
+            "name": "minecraft:beacon",
+            "state": "Block{minecraft:beacon}",
+            "beacon_levels": 1,
+            "beam_segments": 1,
+            "sky_visible": true
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "z": 0,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "z": 0,
+            "name": "minecraft:iron_block",
+            "state": "Block{minecraft:iron_block}"
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798610367021
+      }
+    }
+  ]
+}

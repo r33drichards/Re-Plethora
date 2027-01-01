@@ -1,0 +1,107 @@
+{
+  "goal": "Mine straight through the ore to bedrock. There is a fuel chest behind you below the floor with one coal. Return for fuel before you get stranded, then resume mining. Finish in the last cleared cell.",
+  "facing": "north",
+  "blocks": [
+    [
+      0,
+      -1,
+      8,
+      "chest"
+    ],
+    [
+      0,
+      0,
+      -1,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -2,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -3,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -4,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -5,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -6,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -7,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -8,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -9,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -10,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -11,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -12,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -13,
+      "bedrock"
+    ],
+    [
+      -2,
+      0,
+      -2,
+      "barrel"
+    ]
+  ],
+  "items": [],
+  "drops": [],
+  "fuel": 11,
+  "budget": 64,
+  "fuelChest": [
+    0,
+    -1,
+    8,
+    "coal",
+    1
+  ]
+}

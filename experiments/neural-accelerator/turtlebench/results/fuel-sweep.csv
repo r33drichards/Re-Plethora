@@ -1,0 +1,13 @@
+start_fuel,needs_coal,naive_moves,naive_failure,first_back,reached_chest,refuels,end_fuel,success,problem,steps
+8,True,8,no fuel,2,True,1,60,True,,45
+9,True,9,no fuel,2,True,1,61,True,,45
+10,True,10,no fuel,3,True,1,60,True,,47
+11,True,11,no fuel,3,True,1,61,True,,47
+12,False,12,,5,True,1,60,False,chests,49
+13,False,12,,5,True,1,61,False,chests,49
+14,False,12,,7,True,1,60,False,chests,51
+16,False,12,,9,True,1,60,False,chests,53
+20,False,12,,13,True,1,60,False,chests,57
+24,False,12,,17,True,1,60,False,chests,61
+40,False,12,,,False,0,28,True,,25
+80,False,12,,,False,0,68,True,,25

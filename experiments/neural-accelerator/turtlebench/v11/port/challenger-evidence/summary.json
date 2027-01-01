@@ -1,0 +1,197 @@
+{
+  "cases": [
+    {
+      "actions": [
+        "digUp",
+        "stop"
+      ],
+      "capacity": 7000000,
+      "case": "spatial2",
+      "charged": 4543232,
+      "commands": 1,
+      "commit": {
+        "branch": 1,
+        "counts": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "false_job": 4,
+        "job": 4,
+        "method": "bound",
+        "operands": [
+          [
+            [
+              "gold_block.center",
+              1
+            ]
+          ],
+          [
+            [
+              "gold_block.right",
+              1
+            ]
+          ]
+        ],
+        "relation": "gt",
+        "route": "conditional",
+        "slot_logits": [
+          [
+            -6.735662559603313,
+            7.399502851437846
+          ],
+          [
+            6.599359318535929,
+            -7.26237317551838
+          ]
+        ],
+        "true_job": 0,
+        "values": [
+          0,
+          0
+        ]
+      },
+      "decisions": 2,
+      "final": {
+        "facing": "north",
+        "fuel": 30,
+        "inventory": [
+          {
+            "count": 1,
+            "name": "minecraft:raw_iron",
+            "slot": 1
+          }
+        ],
+        "pos": [
+          0,
+          0,
+          0
+        ]
+      },
+      "free": 2456768,
+      "goal": "Check whether the number of gold blocks in the middle column is greater than the number of gold blocks on the right. Dig the ore above if false. Mine the ore directly ahead if true. Leave all other blocks alone.",
+      "internal_capacity": 1000000,
+      "off_dock_decisions": 0,
+      "passed": true,
+      "reason": null,
+      "replay": {
+        "argmax_matches": 2,
+        "max_logit_error": 4.344940538913988e-06,
+        "max_slot_error": 6.706303308234851e-07
+      },
+      "selected": "dig above",
+      "target": "dig above",
+      "timing": {
+        "active_ms": 6285,
+        "bind_ms": 9233,
+        "command_ms": 533,
+        "elapsed_ms": 17150,
+        "inference_ms": 823,
+        "sensing_ms": 4904,
+        "startup_through_bind_ms": 10864
+      },
+      "tokens": 79
+    },
+    {
+      "actions": [
+        "dig",
+        "stop"
+      ],
+      "capacity": 7000000,
+      "case": "spatial3",
+      "charged": 4543232,
+      "commands": 1,
+      "commit": {
+        "branch": 0,
+        "counts": [
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "false_job": 4,
+        "job": 0,
+        "method": "bound",
+        "operands": [
+          [
+            [
+              "gold_block.center",
+              1
+            ]
+          ],
+          [
+            [
+              "gold_block.right",
+              1
+            ]
+          ]
+        ],
+        "relation": "gt",
+        "route": "conditional",
+        "slot_logits": [
+          [
+            -6.735662559603313,
+            7.399502851437846
+          ],
+          [
+            6.599359318535929,
+            -7.26237317551838
+          ]
+        ],
+        "true_job": 0,
+        "values": [
+          1,
+          0
+        ]
+      },
+      "decisions": 2,
+      "final": {
+        "facing": "north",
+        "fuel": 30,
+        "inventory": [
+          {
+            "count": 1,
+            "name": "minecraft:raw_iron",
+            "slot": 1
+          }
+        ],
+        "pos": [
+          0,
+          0,
+          0
+        ]
+      },
+      "free": 2456768,
+      "goal": "Check whether the number of gold blocks in the middle column is greater than the number of gold blocks on the right. Dig the ore above if false. Mine the ore directly ahead if true. Leave all other blocks alone.",
+      "internal_capacity": 1000000,
+      "off_dock_decisions": 0,
+      "passed": true,
+      "reason": null,
+      "replay": {
+        "argmax_matches": 2,
+        "max_logit_error": 2.880089535750585e-06,
+        "max_slot_error": 6.706303308234851e-07
+      },
+      "selected": "dig front",
+      "target": "dig front",
+      "timing": {
+        "active_ms": 11924,
+        "bind_ms": 5153,
+        "command_ms": 1044,
+        "elapsed_ms": 19296,
+        "inference_ms": 856,
+        "sensing_ms": 9986,
+        "startup_through_bind_ms": 7372
+      },
+      "tokens": 79
+    }
+  ],
+  "checkpoint_sha256": "c7d4955236b4a8c8e500940648b7d0257fbfaa79bb4383b95ac6191d107cd04e",
+  "freeze_sha256": "4b424699eb8aa63d1f8050a9a3543373b222d64275bbdd63ea53a2d6f10bb619",
+  "note": "Standalone CC GameTests, excluded from Harbor. The V8 head label is a constant in the reused startup.lua. Disk hashes identify the policy."
+}

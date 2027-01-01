@@ -1,0 +1,1150 @@
+{
+  "adapter": [
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [
+        "fuel",
+        "items"
+      ],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 0,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "charcoal",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 80,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "coal",
+            3
+          ]
+        ],
+        "blocks": [
+          [
+            2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 159,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "charcoal",
+            3
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 150,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "coal",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "not a building item"
+      ],
+      "stopped": false,
+      "diff": [
+        "fuel",
+        "items"
+      ],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 43,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "charcoal",
+            3
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "not a building item"
+      ],
+      "stopped": false,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 81,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "coal",
+            4
+          ]
+        ],
+        "blocks": [
+          [
+            2,
+            0,
+            -2,
+            "bricks"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    }
+  ],
+  "base": [
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "fuel",
+        "items"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 0,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "charcoal",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 80,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "coal",
+            3
+          ]
+        ],
+        "blocks": [
+          [
+            2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "fuel",
+        "items"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 79,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "charcoal",
+            4
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 150,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "coal",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "fuel",
+        "items"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 43,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "charcoal",
+            3
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 81,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "coal",
+            4
+          ]
+        ],
+        "blocks": [
+          [
+            2,
+            0,
+            -2,
+            "bricks"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    }
+  ],
+  "decoder": [
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [
+        "fuel",
+        "items"
+      ],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 0,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "charcoal",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 80,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "coal",
+            3
+          ]
+        ],
+        "blocks": [
+          [
+            2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 159,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "charcoal",
+            3
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 150,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "coal",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "outside fixture"
+      ],
+      "stopped": false,
+      "diff": [
+        "fuel",
+        "items"
+      ],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 43,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "charcoal",
+            3
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "outside fixture"
+      ],
+      "stopped": false,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 81,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "coal",
+            4
+          ]
+        ],
+        "blocks": [
+          [
+            2,
+            0,
+            -2,
+            "bricks"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    }
+  ],
+  "gain": [
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "fuel",
+        "items"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 0,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "charcoal",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 80,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "coal",
+            3
+          ]
+        ],
+        "blocks": [
+          [
+            2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "fuel",
+        "items"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 79,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "charcoal",
+            4
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 150,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "coal",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "fuel",
+        "items"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 43,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "charcoal",
+            3
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 81,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "coal",
+            4
+          ]
+        ],
+        "blocks": [
+          [
+            2,
+            0,
+            -2,
+            "bricks"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    }
+  ],
+  "no_goal": [
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [
+        "fuel",
+        "items"
+      ],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 0,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "charcoal",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [
+        "fuel",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          -1
+        ],
+        "facing": "north",
+        "fuel": 79,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "coal",
+            3
+          ]
+        ],
+        "blocks": [
+          [
+            2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          -1
+        ],
+        "facing": "north",
+        "fuel": 78,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "charcoal",
+            4
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [
+        "fuel",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          -1
+        ],
+        "facing": "north",
+        "fuel": 149,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "coal",
+            2
+          ]
+        ],
+        "blocks": [
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          -1
+        ],
+        "facing": "north",
+        "fuel": 42,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "charcoal",
+            3
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [
+        "fuel",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          -1
+        ],
+        "facing": "north",
+        "fuel": 80,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "coal",
+            4
+          ]
+        ],
+        "blocks": [
+          [
+            2,
+            0,
+            -2,
+            "bricks"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "json": [
+    {
+      "id": "same-hardware-turn",
+      "session": 102,
+      "success": false,
+      "errors": [
+        "invalid JSON tool call",
+        "incomplete",
+        "invalid action list or missing stop"
+      ],
+      "decisions": 2,
+      "calls": 1,
+      "after": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "west",
+        "fuel": 100,
+        "slot": 1,
+        "inventory": [
+          {
+            "name": "minecraft:iron_block",
+            "count": 9,
+            "slot": 1
+          },
+          {
+            "name": "minecraft:beacon",
+            "count": 1,
+            "slot": 2
+          }
+        ],
+        "nbt": "{ComputerId:102,Fuel:100,Items:[{Slot:0b,count:9,id:\"minecraft:iron_block\"},{Slot:1b,count:1,id:\"minecraft:beacon\"}],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+        "blocks": [],
+        "entities": [],
+        "utc_ms": 1798611548284
+      },
+      "termination": "rejected"
+    }
+  ]
+}

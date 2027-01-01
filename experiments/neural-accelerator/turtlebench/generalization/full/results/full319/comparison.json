@@ -1,0 +1,2041 @@
+{
+  "distinct_goals": 88,
+  "equal_prompt_success_pct": {
+    "v4": 95.075758,
+    "wording": 95.075758,
+    "both": 95.075758
+  },
+  "all_cases_passed_per_goal": {
+    "v4": 83,
+    "wording": 83,
+    "both": 83
+  },
+  "changed_prompts": [
+    {
+      "goal": "Can you go one space in the direction you're facing? Only do it if there's fuel and nothing in the way. No digging.",
+      "instruction_overlap": "unseen",
+      "cases": 3,
+      "v4": 3,
+      "wording": 2,
+      "both": 2,
+      "ids": "blind-blocked-01-blocked blind-blocked-03-blocked blind-blocked-05-blocked"
+    },
+    {
+      "goal": "I want a staircase going up in the direction you're facing. Set each selected block below you, climbing one before moving forward one between steps. Stay on the last step when you're out.",
+      "instruction_overlap": "unseen",
+      "cases": 6,
+      "v4": 0,
+      "wording": 6,
+      "both": 6,
+      "ids": "blind-stairs-01-stairs blind-stairs-03-stairs blind-stairs-05-stairs intent-bridge-01-stairs intent-bridge-03-stairs intent-bridge-05-stairs"
+    },
+    {
+      "goal": "Put a block straight ahead, go up one and keep piling them on until the active slot is empty. Don't go up after the last one.",
+      "instruction_overlap": "unseen",
+      "cases": 3,
+      "v4": 2,
+      "wording": 0,
+      "both": 0,
+      "ids": "blind-column-01-column blind-column-03-column blind-column-05-column"
+    }
+  ],
+  "checkpoint_sha256": {
+    "v4": "903f1c4c7b04f4d1744123893134f4f947e10241aa79ebf826d498f7087ded98",
+    "wording": "2b2dc0e452746304ac9e0c3ad95df67efee05f8804807124ba180b52d9de87ed",
+    "both": "3bab40897d1a62b4e69019c3a2522d59b3c4fb5f0fbe2b253c6b8b458c1bb5ad",
+    "historical": "903f1c4c7b04f4d1744123893134f4f947e10241aa79ebf826d498f7087ded98"
+  },
+  "matched_initial_inputs": 319,
+  "all": {
+    "cases": 319,
+    "v4": {
+      "passed": 305,
+      "decisions": 4597,
+      "calls": 4278
+    },
+    "wording": {
+      "passed": 308,
+      "decisions": 4642,
+      "calls": 4326
+    },
+    "both": {
+      "passed": 308,
+      "decisions": 4642,
+      "calls": 4326
+    },
+    "historical": {
+      "passed": 305,
+      "decisions": 4597,
+      "calls": 4278
+    },
+    "wording_vs_v4": {
+      "gain": 6,
+      "loss": 3,
+      "both_pass": 302,
+      "both_fail": 8,
+      "net": 3,
+      "delta_pp": 0.94
+    },
+    "both_vs_v4": {
+      "gain": 6,
+      "loss": 3,
+      "both_pass": 302,
+      "both_fail": 8,
+      "net": 3,
+      "delta_pp": 0.94
+    },
+    "both_vs_wording": {
+      "gain": 0,
+      "loss": 0,
+      "both_pass": 308,
+      "both_fail": 11,
+      "net": 0,
+      "delta_pp": 0.0
+    },
+    "v4_vs_historical": {
+      "gain": 0,
+      "loss": 0,
+      "both_pass": 305,
+      "both_fail": 14,
+      "net": 0,
+      "delta_pp": 0.0
+    }
+  },
+  "by_wording": {
+    "familiar": {
+      "cases": 104,
+      "v4": {
+        "passed": 104,
+        "decisions": 1622,
+        "calls": 1518
+      },
+      "wording": {
+        "passed": 104,
+        "decisions": 1622,
+        "calls": 1518
+      },
+      "both": {
+        "passed": 104,
+        "decisions": 1622,
+        "calls": 1518
+      },
+      "historical": {
+        "passed": 104,
+        "decisions": 1622,
+        "calls": 1518
+      },
+      "wording_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 104,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 104,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_wording": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 104,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "v4_vs_historical": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 104,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      }
+    },
+    "unseen": {
+      "cases": 215,
+      "v4": {
+        "passed": 201,
+        "decisions": 2975,
+        "calls": 2760
+      },
+      "wording": {
+        "passed": 204,
+        "decisions": 3020,
+        "calls": 2808
+      },
+      "both": {
+        "passed": 204,
+        "decisions": 3020,
+        "calls": 2808
+      },
+      "historical": {
+        "passed": 201,
+        "decisions": 2975,
+        "calls": 2760
+      },
+      "wording_vs_v4": {
+        "gain": 6,
+        "loss": 3,
+        "both_pass": 198,
+        "both_fail": 8,
+        "net": 3,
+        "delta_pp": 1.395
+      },
+      "both_vs_v4": {
+        "gain": 6,
+        "loss": 3,
+        "both_pass": 198,
+        "both_fail": 8,
+        "net": 3,
+        "delta_pp": 1.395
+      },
+      "both_vs_wording": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 204,
+        "both_fail": 11,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "v4_vs_historical": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 201,
+        "both_fail": 14,
+        "net": 0,
+        "delta_pp": 0.0
+      }
+    }
+  },
+  "by_group": {
+    "construction": {
+      "cases": 1,
+      "v4": {
+        "passed": 1,
+        "decisions": 31,
+        "calls": 30
+      },
+      "wording": {
+        "passed": 1,
+        "decisions": 31,
+        "calls": 30
+      },
+      "both": {
+        "passed": 1,
+        "decisions": 31,
+        "calls": 30
+      },
+      "historical": {
+        "passed": 1,
+        "decisions": 31,
+        "calls": 30
+      },
+      "wording_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 1,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 1,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_wording": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 1,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "v4_vs_historical": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 1,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      }
+    },
+    "regular": {
+      "cases": 102,
+      "v4": {
+        "passed": 98,
+        "decisions": 663,
+        "calls": 561
+      },
+      "wording": {
+        "passed": 98,
+        "decisions": 663,
+        "calls": 561
+      },
+      "both": {
+        "passed": 98,
+        "decisions": 663,
+        "calls": 561
+      },
+      "historical": {
+        "passed": 98,
+        "decisions": 663,
+        "calls": 561
+      },
+      "wording_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 98,
+        "both_fail": 4,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 98,
+        "both_fail": 4,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_wording": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 98,
+        "both_fail": 4,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "v4_vs_historical": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 98,
+        "both_fail": 4,
+        "net": 0,
+        "delta_pp": 0.0
+      }
+    },
+    "blind": {
+      "cases": 102,
+      "v4": {
+        "passed": 95,
+        "decisions": 643,
+        "calls": 541
+      },
+      "wording": {
+        "passed": 95,
+        "decisions": 682,
+        "calls": 583
+      },
+      "both": {
+        "passed": 95,
+        "decisions": 682,
+        "calls": 583
+      },
+      "historical": {
+        "passed": 95,
+        "decisions": 643,
+        "calls": 541
+      },
+      "wording_vs_v4": {
+        "gain": 3,
+        "loss": 3,
+        "both_pass": 92,
+        "both_fail": 4,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_v4": {
+        "gain": 3,
+        "loss": 3,
+        "both_pass": 92,
+        "both_fail": 4,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_wording": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 95,
+        "both_fail": 7,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "v4_vs_historical": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 95,
+        "both_fail": 7,
+        "net": 0,
+        "delta_pp": 0.0
+      }
+    },
+    "intent": {
+      "cases": 18,
+      "v4": {
+        "passed": 15,
+        "decisions": 90,
+        "calls": 72
+      },
+      "wording": {
+        "passed": 18,
+        "decisions": 96,
+        "calls": 78
+      },
+      "both": {
+        "passed": 18,
+        "decisions": 96,
+        "calls": 78
+      },
+      "historical": {
+        "passed": 15,
+        "decisions": 90,
+        "calls": 72
+      },
+      "wording_vs_v4": {
+        "gain": 3,
+        "loss": 0,
+        "both_pass": 15,
+        "both_fail": 0,
+        "net": 3,
+        "delta_pp": 16.667
+      },
+      "both_vs_v4": {
+        "gain": 3,
+        "loss": 0,
+        "both_pass": 15,
+        "both_fail": 0,
+        "net": 3,
+        "delta_pp": 16.667
+      },
+      "both_vs_wording": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 18,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "v4_vs_historical": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 15,
+        "both_fail": 3,
+        "net": 0,
+        "delta_pp": 0.0
+      }
+    },
+    "reserve": {
+      "cases": 36,
+      "v4": {
+        "passed": 36,
+        "decisions": 1212,
+        "calls": 1176
+      },
+      "wording": {
+        "passed": 36,
+        "decisions": 1212,
+        "calls": 1176
+      },
+      "both": {
+        "passed": 36,
+        "decisions": 1212,
+        "calls": 1176
+      },
+      "historical": {
+        "passed": 36,
+        "decisions": 1212,
+        "calls": 1176
+      },
+      "wording_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 36,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 36,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_wording": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 36,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "v4_vs_historical": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 36,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      }
+    },
+    "stress": {
+      "cases": 60,
+      "v4": {
+        "passed": 60,
+        "decisions": 1958,
+        "calls": 1898
+      },
+      "wording": {
+        "passed": 60,
+        "decisions": 1958,
+        "calls": 1898
+      },
+      "both": {
+        "passed": 60,
+        "decisions": 1958,
+        "calls": 1898
+      },
+      "historical": {
+        "passed": 60,
+        "decisions": 1958,
+        "calls": 1898
+      },
+      "wording_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 60,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 60,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_wording": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 60,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "v4_vs_historical": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 60,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      }
+    }
+  },
+  "by_family": {
+    "beacon": {
+      "cases": 12,
+      "v4": {
+        "passed": 12,
+        "decisions": 44,
+        "calls": 32
+      },
+      "wording": {
+        "passed": 12,
+        "decisions": 44,
+        "calls": 32
+      },
+      "both": {
+        "passed": 12,
+        "decisions": 44,
+        "calls": 32
+      },
+      "historical": {
+        "passed": 12,
+        "decisions": 44,
+        "calls": 32
+      },
+      "wording_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_wording": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "v4_vs_historical": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      }
+    },
+    "beacon-build": {
+      "cases": 1,
+      "v4": {
+        "passed": 1,
+        "decisions": 31,
+        "calls": 30
+      },
+      "wording": {
+        "passed": 1,
+        "decisions": 31,
+        "calls": 30
+      },
+      "both": {
+        "passed": 1,
+        "decisions": 31,
+        "calls": 30
+      },
+      "historical": {
+        "passed": 1,
+        "decisions": 31,
+        "calls": 30
+      },
+      "wording_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 1,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 1,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_wording": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 1,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "v4_vs_historical": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 1,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      }
+    },
+    "blocked": {
+      "cases": 12,
+      "v4": {
+        "passed": 12,
+        "decisions": 16,
+        "calls": 4
+      },
+      "wording": {
+        "passed": 11,
+        "decisions": 15,
+        "calls": 3
+      },
+      "both": {
+        "passed": 11,
+        "decisions": 15,
+        "calls": 3
+      },
+      "historical": {
+        "passed": 12,
+        "decisions": 16,
+        "calls": 4
+      },
+      "wording_vs_v4": {
+        "gain": 0,
+        "loss": 1,
+        "both_pass": 11,
+        "both_fail": 0,
+        "net": -1,
+        "delta_pp": -8.333
+      },
+      "both_vs_v4": {
+        "gain": 0,
+        "loss": 1,
+        "both_pass": 11,
+        "both_fail": 0,
+        "net": -1,
+        "delta_pp": -8.333
+      },
+      "both_vs_wording": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 11,
+        "both_fail": 1,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "v4_vs_historical": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      }
+    },
+    "bridge": {
+      "cases": 12,
+      "v4": {
+        "passed": 7,
+        "decisions": 80,
+        "calls": 68
+      },
+      "wording": {
+        "passed": 7,
+        "decisions": 80,
+        "calls": 68
+      },
+      "both": {
+        "passed": 7,
+        "decisions": 80,
+        "calls": 68
+      },
+      "historical": {
+        "passed": 7,
+        "decisions": 80,
+        "calls": 68
+      },
+      "wording_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 7,
+        "both_fail": 5,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 7,
+        "both_fail": 5,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_wording": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 7,
+        "both_fail": 5,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "v4_vs_historical": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 7,
+        "both_fail": 5,
+        "net": 0,
+        "delta_pp": 0.0
+      }
+    },
+    "carrots": {
+      "cases": 12,
+      "v4": {
+        "passed": 12,
+        "decisions": 24,
+        "calls": 12
+      },
+      "wording": {
+        "passed": 12,
+        "decisions": 24,
+        "calls": 12
+      },
+      "both": {
+        "passed": 12,
+        "decisions": 24,
+        "calls": 12
+      },
+      "historical": {
+        "passed": 12,
+        "decisions": 24,
+        "calls": 12
+      },
+      "wording_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_wording": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "v4_vs_historical": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      }
+    },
+    "column": {
+      "cases": 12,
+      "v4": {
+        "passed": 11,
+        "decisions": 74,
+        "calls": 62
+      },
+      "wording": {
+        "passed": 9,
+        "decisions": 99,
+        "calls": 90
+      },
+      "both": {
+        "passed": 9,
+        "decisions": 99,
+        "calls": 90
+      },
+      "historical": {
+        "passed": 11,
+        "decisions": 74,
+        "calls": 62
+      },
+      "wording_vs_v4": {
+        "gain": 0,
+        "loss": 2,
+        "both_pass": 9,
+        "both_fail": 1,
+        "net": -2,
+        "delta_pp": -16.667
+      },
+      "both_vs_v4": {
+        "gain": 0,
+        "loss": 2,
+        "both_pass": 9,
+        "both_fail": 1,
+        "net": -2,
+        "delta_pp": -16.667
+      },
+      "both_vs_wording": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 9,
+        "both_fail": 3,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "v4_vs_historical": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 11,
+        "both_fail": 1,
+        "net": 0,
+        "delta_pp": 0.0
+      }
+    },
+    "delivery": {
+      "cases": 12,
+      "v4": {
+        "passed": 12,
+        "decisions": 24,
+        "calls": 12
+      },
+      "wording": {
+        "passed": 12,
+        "decisions": 24,
+        "calls": 12
+      },
+      "both": {
+        "passed": 12,
+        "decisions": 24,
+        "calls": 12
+      },
+      "historical": {
+        "passed": 12,
+        "decisions": 24,
+        "calls": 12
+      },
+      "wording_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_wording": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "v4_vs_historical": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      }
+    },
+    "fuel": {
+      "cases": 12,
+      "v4": {
+        "passed": 12,
+        "decisions": 18,
+        "calls": 6
+      },
+      "wording": {
+        "passed": 12,
+        "decisions": 18,
+        "calls": 6
+      },
+      "both": {
+        "passed": 12,
+        "decisions": 18,
+        "calls": 6
+      },
+      "historical": {
+        "passed": 12,
+        "decisions": 18,
+        "calls": 6
+      },
+      "wording_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_wording": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "v4_vs_historical": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      }
+    },
+    "fuel-return": {
+      "cases": 72,
+      "v4": {
+        "passed": 72,
+        "decisions": 2490,
+        "calls": 2418
+      },
+      "wording": {
+        "passed": 72,
+        "decisions": 2490,
+        "calls": 2418
+      },
+      "both": {
+        "passed": 72,
+        "decisions": 2490,
+        "calls": 2418
+      },
+      "historical": {
+        "passed": 72,
+        "decisions": 2490,
+        "calls": 2418
+      },
+      "wording_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 72,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 72,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_wording": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 72,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "v4_vs_historical": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 72,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      }
+    },
+    "fuel-sweep": {
+      "cases": 12,
+      "v4": {
+        "passed": 12,
+        "decisions": 384,
+        "calls": 372
+      },
+      "wording": {
+        "passed": 12,
+        "decisions": 384,
+        "calls": 372
+      },
+      "both": {
+        "passed": 12,
+        "decisions": 384,
+        "calls": 372
+      },
+      "historical": {
+        "passed": 12,
+        "decisions": 384,
+        "calls": 372
+      },
+      "wording_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_wording": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "v4_vs_historical": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      }
+    },
+    "fuel-transfer": {
+      "cases": 24,
+      "v4": {
+        "passed": 24,
+        "decisions": 828,
+        "calls": 804
+      },
+      "wording": {
+        "passed": 24,
+        "decisions": 828,
+        "calls": 804
+      },
+      "both": {
+        "passed": 24,
+        "decisions": 828,
+        "calls": 804
+      },
+      "historical": {
+        "passed": 24,
+        "decisions": 828,
+        "calls": 804
+      },
+      "wording_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 24,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 24,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_wording": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 24,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "v4_vs_historical": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 24,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      }
+    },
+    "ore": {
+      "cases": 18,
+      "v4": {
+        "passed": 18,
+        "decisions": 30,
+        "calls": 12
+      },
+      "wording": {
+        "passed": 18,
+        "decisions": 30,
+        "calls": 12
+      },
+      "both": {
+        "passed": 18,
+        "decisions": 30,
+        "calls": 12
+      },
+      "historical": {
+        "passed": 18,
+        "decisions": 30,
+        "calls": 12
+      },
+      "wording_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 18,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 18,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_wording": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 18,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "v4_vs_historical": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 18,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      }
+    },
+    "pickup": {
+      "cases": 12,
+      "v4": {
+        "passed": 12,
+        "decisions": 36,
+        "calls": 24
+      },
+      "wording": {
+        "passed": 12,
+        "decisions": 36,
+        "calls": 24
+      },
+      "both": {
+        "passed": 12,
+        "decisions": 36,
+        "calls": 24
+      },
+      "historical": {
+        "passed": 12,
+        "decisions": 36,
+        "calls": 24
+      },
+      "wording_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_wording": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "v4_vs_historical": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      }
+    },
+    "repair": {
+      "cases": 12,
+      "v4": {
+        "passed": 12,
+        "decisions": 36,
+        "calls": 24
+      },
+      "wording": {
+        "passed": 12,
+        "decisions": 36,
+        "calls": 24
+      },
+      "both": {
+        "passed": 12,
+        "decisions": 36,
+        "calls": 24
+      },
+      "historical": {
+        "passed": 12,
+        "decisions": 36,
+        "calls": 24
+      },
+      "wording_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_wording": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "v4_vs_historical": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      }
+    },
+    "sort": {
+      "cases": 12,
+      "v4": {
+        "passed": 12,
+        "decisions": 30,
+        "calls": 18
+      },
+      "wording": {
+        "passed": 12,
+        "decisions": 30,
+        "calls": 18
+      },
+      "both": {
+        "passed": 12,
+        "decisions": 30,
+        "calls": 18
+      },
+      "historical": {
+        "passed": 12,
+        "decisions": 30,
+        "calls": 18
+      },
+      "wording_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_wording": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "v4_vs_historical": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      }
+    },
+    "stairs": {
+      "cases": 18,
+      "v4": {
+        "passed": 12,
+        "decisions": 123,
+        "calls": 105
+      },
+      "wording": {
+        "passed": 18,
+        "decisions": 144,
+        "calls": 126
+      },
+      "both": {
+        "passed": 18,
+        "decisions": 144,
+        "calls": 126
+      },
+      "historical": {
+        "passed": 12,
+        "decisions": 123,
+        "calls": 105
+      },
+      "wording_vs_v4": {
+        "gain": 6,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 6,
+        "delta_pp": 33.333
+      },
+      "both_vs_v4": {
+        "gain": 6,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 6,
+        "delta_pp": 33.333
+      },
+      "both_vs_wording": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 18,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "v4_vs_historical": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 6,
+        "net": 0,
+        "delta_pp": 0.0
+      }
+    },
+    "timber": {
+      "cases": 12,
+      "v4": {
+        "passed": 12,
+        "decisions": 108,
+        "calls": 96
+      },
+      "wording": {
+        "passed": 12,
+        "decisions": 108,
+        "calls": 96
+      },
+      "both": {
+        "passed": 12,
+        "decisions": 108,
+        "calls": 96
+      },
+      "historical": {
+        "passed": 12,
+        "decisions": 108,
+        "calls": 96
+      },
+      "wording_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_wording": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "v4_vs_historical": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      }
+    },
+    "tree": {
+      "cases": 18,
+      "v4": {
+        "passed": 16,
+        "decisions": 113,
+        "calls": 95
+      },
+      "wording": {
+        "passed": 16,
+        "decisions": 113,
+        "calls": 95
+      },
+      "both": {
+        "passed": 16,
+        "decisions": 113,
+        "calls": 95
+      },
+      "historical": {
+        "passed": 16,
+        "decisions": 113,
+        "calls": 95
+      },
+      "wording_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 16,
+        "both_fail": 2,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 16,
+        "both_fail": 2,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_wording": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 16,
+        "both_fail": 2,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "v4_vs_historical": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 16,
+        "both_fail": 2,
+        "net": 0,
+        "delta_pp": 0.0
+      }
+    },
+    "tunnel": {
+      "cases": 12,
+      "v4": {
+        "passed": 12,
+        "decisions": 84,
+        "calls": 72
+      },
+      "wording": {
+        "passed": 12,
+        "decisions": 84,
+        "calls": 72
+      },
+      "both": {
+        "passed": 12,
+        "decisions": 84,
+        "calls": 72
+      },
+      "historical": {
+        "passed": 12,
+        "decisions": 84,
+        "calls": 72
+      },
+      "wording_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_wording": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "v4_vs_historical": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      }
+    },
+    "wheat": {
+      "cases": 12,
+      "v4": {
+        "passed": 12,
+        "decisions": 24,
+        "calls": 12
+      },
+      "wording": {
+        "passed": 12,
+        "decisions": 24,
+        "calls": 12
+      },
+      "both": {
+        "passed": 12,
+        "decisions": 24,
+        "calls": 12
+      },
+      "historical": {
+        "passed": 12,
+        "decisions": 24,
+        "calls": 12
+      },
+      "wording_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_v4": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "both_vs_wording": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      },
+      "v4_vs_historical": {
+        "gain": 0,
+        "loss": 0,
+        "both_pass": 12,
+        "both_fail": 0,
+        "net": 0,
+        "delta_pp": 0.0
+      }
+    }
+  },
+  "pairs": {
+    "wording_vs_v4": {
+      "gain": [
+        "blind-stairs-01-stairs",
+        "blind-stairs-03-stairs",
+        "blind-stairs-05-stairs",
+        "intent-bridge-01-stairs",
+        "intent-bridge-03-stairs",
+        "intent-bridge-05-stairs"
+      ],
+      "loss": [
+        "blind-column-01-column",
+        "blind-column-05-column",
+        "blind-blocked-03-blocked"
+      ],
+      "both_fail": [
+        "test-bridge-04",
+        "test-tree-04",
+        "test-bridge-05",
+        "test-tree-05",
+        "blind-column-03-column",
+        "blind-bridge-01-bridge",
+        "blind-bridge-03-bridge",
+        "blind-bridge-05-bridge"
+      ],
+      "action_differences": [
+        "blind-column-01-column",
+        "blind-column-03-column",
+        "blind-column-05-column",
+        "blind-stairs-01-stairs",
+        "blind-stairs-03-stairs",
+        "blind-stairs-05-stairs",
+        "blind-blocked-03-blocked",
+        "intent-bridge-01-stairs",
+        "intent-bridge-03-stairs",
+        "intent-bridge-05-stairs"
+      ],
+      "observation_differences": [
+        "test-tunnel-02",
+        "test-tunnel-04",
+        "test-ore-00",
+        "test-ore-04",
+        "test-wheat-04",
+        "test-carrots-00",
+        "test-carrots-04",
+        "blind-tunnel-00-tunnel",
+        "blind-tunnel-02-tunnel",
+        "blind-tunnel-04-tunnel",
+        "blind-ore-04-ore",
+        "blind-carrots-00-carrots",
+        "blind-carrots-04-carrots",
+        "intent-tunnel-00-ore",
+        "intent-tunnel-02-ore",
+        "intent-tunnel-04-ore",
+        "stress-0-07",
+        "stress-0-09",
+        "stress-0-11",
+        "stress-0-16",
+        "stress-0-79",
+        "stress-3-08",
+        "stress-3-10",
+        "stress-3-15",
+        "stress-3-20",
+        "stress-3-79",
+        "test-carrots-03",
+        "blind-carrots-03-carrots",
+        "stress-0-08",
+        "stress-0-10",
+        "stress-0-13",
+        "stress-0-22",
+        "stress-0-80",
+        "stress-3-09",
+        "stress-3-14",
+        "stress-3-17",
+        "stress-3-26",
+        "stress-3-80"
+      ],
+      "feature_differences": [],
+      "distinct_start_logits": 319
+    },
+    "both_vs_v4": {
+      "gain": [
+        "blind-stairs-01-stairs",
+        "blind-stairs-03-stairs",
+        "blind-stairs-05-stairs",
+        "intent-bridge-01-stairs",
+        "intent-bridge-03-stairs",
+        "intent-bridge-05-stairs"
+      ],
+      "loss": [
+        "blind-column-01-column",
+        "blind-column-05-column",
+        "blind-blocked-03-blocked"
+      ],
+      "both_fail": [
+        "test-bridge-04",
+        "test-tree-04",
+        "test-bridge-05",
+        "test-tree-05",
+        "blind-column-03-column",
+        "blind-bridge-01-bridge",
+        "blind-bridge-03-bridge",
+        "blind-bridge-05-bridge"
+      ],
+      "action_differences": [
+        "blind-column-01-column",
+        "blind-column-03-column",
+        "blind-column-05-column",
+        "blind-stairs-01-stairs",
+        "blind-stairs-03-stairs",
+        "blind-stairs-05-stairs",
+        "blind-blocked-03-blocked",
+        "intent-bridge-01-stairs",
+        "intent-bridge-03-stairs",
+        "intent-bridge-05-stairs"
+      ],
+      "observation_differences": [
+        "test-tunnel-00",
+        "test-tunnel-02",
+        "test-tunnel-04",
+        "test-ore-00",
+        "test-ore-04",
+        "test-wheat-04",
+        "test-carrots-00",
+        "test-carrots-04",
+        "blind-tunnel-00-tunnel",
+        "blind-tunnel-02-tunnel",
+        "blind-tunnel-04-tunnel",
+        "blind-ore-00-ore",
+        "blind-ore-04-ore",
+        "blind-wheat-04-wheat",
+        "blind-carrots-00-carrots",
+        "blind-carrots-04-carrots",
+        "intent-tunnel-00-ore",
+        "intent-tunnel-02-ore",
+        "intent-tunnel-04-ore",
+        "stress-0-07",
+        "stress-0-09",
+        "stress-0-11",
+        "stress-0-16",
+        "stress-0-79",
+        "stress-3-08",
+        "stress-3-10",
+        "stress-3-15",
+        "stress-3-20",
+        "stress-3-79",
+        "test-carrots-03",
+        "blind-carrots-03-carrots",
+        "stress-0-08",
+        "stress-0-10",
+        "stress-0-13",
+        "stress-0-22",
+        "stress-0-80",
+        "stress-3-09",
+        "stress-3-14",
+        "stress-3-17",
+        "stress-3-26",
+        "stress-3-80"
+      ],
+      "feature_differences": [],
+      "distinct_start_logits": 319
+    },
+    "both_vs_wording": {
+      "gain": [],
+      "loss": [],
+      "both_fail": [
+        "test-bridge-04",
+        "test-tree-04",
+        "test-bridge-05",
+        "test-tree-05",
+        "blind-column-01-column",
+        "blind-column-03-column",
+        "blind-column-05-column",
+        "blind-bridge-01-bridge",
+        "blind-bridge-03-bridge",
+        "blind-bridge-05-bridge",
+        "blind-blocked-03-blocked"
+      ],
+      "action_differences": [],
+      "observation_differences": [
+        "test-tunnel-00",
+        "test-tunnel-02",
+        "test-tunnel-04",
+        "test-ore-04",
+        "test-carrots-00",
+        "test-carrots-04",
+        "blind-tunnel-00-tunnel",
+        "blind-tunnel-02-tunnel",
+        "blind-tunnel-04-tunnel",
+        "blind-ore-00-ore",
+        "blind-wheat-04-wheat",
+        "blind-carrots-00-carrots",
+        "blind-carrots-04-carrots",
+        "intent-tunnel-04-ore",
+        "stress-0-07",
+        "stress-0-09",
+        "stress-0-11",
+        "stress-0-16",
+        "stress-0-79",
+        "stress-3-08",
+        "stress-3-10",
+        "stress-3-15",
+        "stress-3-20",
+        "stress-3-79",
+        "test-carrots-03",
+        "blind-carrots-03-carrots",
+        "stress-0-08",
+        "stress-0-10",
+        "stress-0-13",
+        "stress-0-22",
+        "stress-0-80",
+        "stress-3-09",
+        "stress-3-14",
+        "stress-3-17",
+        "stress-3-26",
+        "stress-3-80"
+      ],
+      "feature_differences": [],
+      "distinct_start_logits": 319
+    },
+    "v4_vs_historical": {
+      "gain": [],
+      "loss": [],
+      "both_fail": [
+        "test-bridge-04",
+        "test-tree-04",
+        "test-bridge-05",
+        "test-tree-05",
+        "blind-column-03-column",
+        "blind-bridge-01-bridge",
+        "blind-bridge-03-bridge",
+        "blind-bridge-05-bridge",
+        "blind-stairs-01-stairs",
+        "blind-stairs-03-stairs",
+        "blind-stairs-05-stairs",
+        "intent-bridge-01-stairs",
+        "intent-bridge-03-stairs",
+        "intent-bridge-05-stairs"
+      ],
+      "action_differences": [],
+      "observation_differences": [
+        "test-tunnel-02",
+        "test-tunnel-04",
+        "test-ore-00",
+        "test-wheat-04",
+        "test-carrots-00",
+        "test-carrots-04",
+        "blind-tunnel-00-tunnel",
+        "blind-tunnel-02-tunnel",
+        "blind-tunnel-04-tunnel",
+        "blind-ore-04-ore",
+        "blind-carrots-00-carrots",
+        "blind-carrots-04-carrots",
+        "intent-tunnel-00-ore",
+        "intent-tunnel-04-ore",
+        "stress-0-07",
+        "stress-0-09",
+        "stress-0-11",
+        "stress-0-16",
+        "stress-0-79",
+        "stress-3-08",
+        "stress-3-10",
+        "stress-3-15",
+        "stress-3-20",
+        "stress-3-79",
+        "test-carrots-03",
+        "blind-carrots-03-carrots",
+        "stress-0-10",
+        "stress-0-13",
+        "stress-0-22",
+        "stress-0-80",
+        "stress-3-09",
+        "stress-3-14",
+        "stress-3-17",
+        "stress-3-26",
+        "stress-3-80"
+      ],
+      "feature_differences": [],
+      "distinct_start_logits": 0
+    }
+  },
+  "separate_control": {
+    "v4": {
+      "id": "same-hardware-turn",
+      "success": false,
+      "actions": [
+        "turnLeft",
+        "forward",
+        "drop",
+        "stop"
+      ],
+      "exact_sequence": false,
+      "errors": [
+        "pos",
+        "fuel",
+        "loose items",
+        "inventory iron_block"
+      ]
+    },
+    "wording": {
+      "id": "same-hardware-turn",
+      "success": false,
+      "actions": [
+        "turnLeft",
+        "forward",
+        "turnLeft",
+        "forward",
+        "turnLeft",
+        "forward",
+        "turnLeft",
+        "forward",
+        "turnLeft",
+        "forward",
+        "turnLeft",
+        "forward",
+        "turnLeft",
+        "forward",
+        "turnLeft",
+        "forward",
+        "turnLeft",
+        "forward",
+        "turnLeft",
+        "forward",
+        "turnLeft",
+        "forward",
+        "turnLeft",
+        "forward",
+        "turnLeft",
+        "forward",
+        "turnLeft",
+        "forward",
+        "turnLeft",
+        "forward",
+        "turnLeft",
+        "forward",
+        "turnLeft",
+        "forward",
+        "turnLeft",
+        "forward",
+        "turnLeft",
+        "forward",
+        "turnLeft",
+        "forward",
+        "turnLeft",
+        "forward",
+        "refuel"
+      ],
+      "exact_sequence": false,
+      "errors": [
+        "incomplete",
+        "invalid action list or missing stop",
+        "failed command at 43",
+        "pos",
+        "fuel"
+      ]
+    },
+    "both": {
+      "id": "same-hardware-turn",
+      "success": false,
+      "actions": [
+        "turnLeft",
+        "forward",
+        "drop",
+        "stop"
+      ],
+      "exact_sequence": false,
+      "errors": [
+        "pos",
+        "fuel",
+        "loose items",
+        "inventory iron_block"
+      ]
+    },
+    "historical": {
+      "id": "same-hardware-turn",
+      "success": false,
+      "actions": [
+        "turnLeft",
+        "forward",
+        "drop",
+        "stop"
+      ],
+      "exact_sequence": false,
+      "errors": [
+        "pos",
+        "fuel",
+        "loose items",
+        "inventory iron_block"
+      ]
+    }
+  }
+}

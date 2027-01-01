@@ -1,0 +1,67 @@
+id,model,success,elapsed_ms,setup_ms,end_fuel,errors,commands
+test-beacon-00,V1,True,861,759,999,,forward stop
+test-beacon-01,V1,True,3845,996,1015,,turnRight forward forward stop
+test-blocked-00,V1,True,934,1046,999,,forward stop
+test-blocked-01,V1,True,51,1805,1017,,stop
+test-bridge-00,V1,True,2575,644,999,,placeDown forward placeDown stop
+test-carrots-00,V1,True,1348,1273,1000,,dig place stop
+test-column-00,V1,True,2893,939,999,,place up place stop
+test-delivery-00,V1,True,788,812,1000,,dropDown stop
+test-fuel-00,V1,False,52,918,0,fuel|inventory charcoal,stop
+test-fuel-return-00,V1,True,91836,4024,61,,dig forward back back back back back back back back back select2 suckDown refuel select1 forward forward forward forward forward forward forward forward forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward stop
+test-fuel-return-01,V1,True,31294,929,68,,dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward stop
+test-ore-00,V1,True,1222,740,1000,,dig stop
+test-ore-01,V1,True,63,1029,1017,,stop
+test-pickup-00,V1,True,1953,943,1000,,suck dropDown stop
+test-repair-00,V1,True,3003,635,1000,,dig place stop
+test-sort-00,V1,True,793,853,1000,,dropDown stop
+test-stairs-00,V1,True,3585,655,998,,placeDown up forward placeDown stop
+test-timber-00,V1,True,6437,857,998,,dig up dig down dropDown stop
+test-tree-00,V1,True,2325,766,999,,dig up dig stop
+test-tunnel-00,V1,True,4442,682,998,,dig forward dig forward stop
+test-wheat-00,V1,True,1356,824,1000,,dig place stop
+test-wheat-01,V1,True,63,1785,1017,,stop
+v2-test-beacon-00,V2,True,5177,2489,999,,forward stop
+v2-test-beacon-01,V2,True,4337,1318,1015,,turnRight forward forward stop
+v2-test-blocked-00,V2,True,7486,3945,999,,forward stop
+v2-test-blocked-01,V2,True,212,913,1017,,stop
+v2-test-bridge-00,V2,True,5895,1374,999,,placeDown forward placeDown stop
+v2-test-carrots-00,V2,True,3497,1885,1000,,dig place stop
+v2-test-column-00,V2,True,5765,815,999,,place up place stop
+v2-test-delivery-00,V2,True,1652,2761,1000,,dropDown stop
+v2-test-fuel-00,V2,True,3754,2314,80,,refuel stop
+v2-test-fuel-return-00,V2,True,56556,122445,61,,dig forward back back back back back back back back back select2 suckDown refuel select1 forward forward forward forward forward forward forward forward forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward stop
+v2-test-fuel-return-01,V2,True,42284,2566,68,,dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward stop
+v2-test-ore-00,V2,True,1303,991,1000,,dig stop
+v2-test-ore-01,V2,True,116,1407,1017,,stop
+v2-test-pickup-00,V2,True,5948,2580,1000,,suck dropDown stop
+v2-test-repair-00,V2,True,3040,987,1000,,dig place stop
+v2-test-sort-00,V2,True,5380,3173,1000,,dropDown stop
+v2-test-stairs-00,V2,True,6050,948,998,,placeDown up forward placeDown stop
+v2-test-timber-00,V2,True,9074,1930,998,,dig up dig down dropDown stop
+v2-test-tree-00,V2,True,6779,1277,999,,dig up dig stop
+v2-test-tunnel-00,V2,True,5305,800,998,,dig forward dig forward stop
+v2-test-wheat-00,V2,True,4494,1748,1000,,dig place stop
+v2-test-wheat-01,V2,True,84,3659,1017,,stop
+v3-test-beacon-00,V3,True,967,852,999,,forward stop
+v3-test-beacon-01,V3,True,2599,872,1015,,turnRight forward forward stop
+v3-test-blocked-00,V3,True,849,924,999,,forward stop
+v3-test-blocked-01,V3,True,68,869,1017,,stop
+v3-test-bridge-00,V3,True,2694,641,999,,placeDown forward placeDown stop
+v3-test-carrots-00,V3,True,3563,1276,1000,,dig place stop
+v3-test-column-00,V3,True,2191,974,999,,place up place stop
+v3-test-delivery-00,V3,True,681,782,1000,,dropDown stop
+v3-test-fuel-00,V3,True,846,776,80,,refuel stop
+v3-test-fuel-return-00,V3,True,76490,115426,61,,dig forward back back back back back back back back back select2 suckDown refuel select1 forward forward forward forward forward forward forward forward forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward stop
+v3-test-fuel-return-01,V3,True,22057,705,68,,dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward stop
+v3-test-ore-00,V3,True,1043,1183,1000,,dig stop
+v3-test-ore-01,V3,True,41,899,1017,,stop
+v3-test-pickup-00,V3,True,1452,917,1000,,suck dropDown stop
+v3-test-repair-00,V3,True,2212,1108,1000,,dig place stop
+v3-test-sort-00,V3,True,1164,1628,1000,,dropDown stop
+v3-test-stairs-00,V3,True,3867,1052,998,,placeDown up forward placeDown stop
+v3-test-timber-00,V3,True,8117,813,998,,dig up dig down dropDown stop
+v3-test-tree-00,V3,True,6216,999,999,,dig up dig stop
+v3-test-tunnel-00,V3,True,3369,714,998,,dig forward dig forward stop
+v3-test-wheat-00,V3,True,3808,1324,1000,,dig place stop
+v3-test-wheat-01,V3,True,41,923,1017,,stop

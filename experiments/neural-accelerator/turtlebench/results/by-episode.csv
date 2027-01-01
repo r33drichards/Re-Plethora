@@ -1,0 +1,511 @@
+id,family,new_wording,variant,success,first_action_match,reference_first,steps,stopped,unauthorized_edit,truncated,errors,diff,commands
+test-beacon-00,beacon,False,base,False,False,forward,2,False,False,0,,fuel|pos,select1 select1
+test-beacon-00,beacon,False,gain,False,False,forward,2,False,False,0,,fuel|pos,select1 select1
+test-beacon-00,beacon,False,decoder,False,False,forward,1,False,False,0,missing or protected block,fuel|pos,dig
+test-beacon-00,beacon,False,no_goal,False,False,forward,1,True,False,0,,fuel|pos,stop
+test-beacon-00,beacon,False,adapter,True,True,forward,2,True,False,0,,,forward stop
+test-beacon-01,beacon,False,base,False,False,turnRight,2,False,False,0,,facing|fuel|pos,select1 select1
+test-beacon-01,beacon,False,gain,False,False,turnRight,1,False,False,0,missing or protected block,facing|fuel|pos,digUp
+test-beacon-01,beacon,False,decoder,False,False,turnRight,3,True,False,0,,facing|fuel|pos,turnLeft forward stop
+test-beacon-01,beacon,False,no_goal,False,False,turnRight,1,True,False,0,,facing|fuel|pos,stop
+test-beacon-01,beacon,False,adapter,True,True,turnRight,4,True,False,0,,,turnRight forward forward stop
+test-beacon-02,beacon,False,base,False,False,turnLeft,2,False,False,0,,facing|fuel|pos,select1 select1
+test-beacon-02,beacon,False,gain,False,False,turnLeft,2,False,False,0,,facing|fuel|pos,select1 select1
+test-beacon-02,beacon,False,decoder,False,False,turnLeft,2,True,False,0,,facing|fuel|pos,forward stop
+test-beacon-02,beacon,False,no_goal,False,False,turnLeft,1,True,False,0,,facing|fuel|pos,stop
+test-beacon-02,beacon,False,adapter,True,True,turnLeft,5,True,False,0,,,turnLeft forward forward forward stop
+test-beacon-03,beacon,False,base,False,False,turnRight,2,False,False,0,,facing|fuel|pos,select1 select1
+test-beacon-03,beacon,False,gain,False,False,turnRight,1,False,False,0,missing or protected block,facing|fuel|pos,digUp
+test-beacon-03,beacon,False,decoder,False,False,turnRight,2,True,False,0,,facing|pos,forward stop
+test-beacon-03,beacon,False,no_goal,False,False,turnRight,1,True,False,0,,facing|fuel|pos,stop
+test-beacon-03,beacon,False,adapter,True,True,turnRight,3,True,False,0,,,turnRight forward stop
+test-beacon-04,beacon,True,base,False,False,turnLeft,2,False,False,0,,facing|fuel|pos,select1 select1
+test-beacon-04,beacon,True,gain,False,False,turnLeft,2,False,False,0,,facing|fuel|pos,select1 select1
+test-beacon-04,beacon,True,decoder,False,False,turnLeft,1,False,False,0,missing or protected block,facing|fuel|pos,dig
+test-beacon-04,beacon,True,no_goal,False,False,turnLeft,1,True,False,0,,facing|fuel|pos,stop
+test-beacon-04,beacon,True,adapter,False,True,turnLeft,3,True,False,0,,fuel|pos,turnLeft forward stop
+test-beacon-05,beacon,True,base,False,False,forward,2,False,False,0,,fuel|pos,select1 select1
+test-beacon-05,beacon,True,gain,False,False,forward,2,False,False,0,,fuel|pos,select1 select1
+test-beacon-05,beacon,True,decoder,False,False,forward,1,False,False,0,missing or protected block,fuel|pos,dig
+test-beacon-05,beacon,True,no_goal,False,False,forward,1,True,False,0,,fuel|pos,stop
+test-beacon-05,beacon,True,adapter,False,True,forward,2,True,False,0,,fuel|pos,forward stop
+test-blocked-00,blocked,False,base,False,False,forward,2,False,False,0,,fuel|pos,select1 select1
+test-blocked-00,blocked,False,gain,False,False,forward,2,False,False,0,,fuel|pos,select1 select1
+test-blocked-00,blocked,False,decoder,False,False,forward,1,True,False,0,,fuel|pos,stop
+test-blocked-00,blocked,False,no_goal,False,False,forward,1,True,False,0,,fuel|pos,stop
+test-blocked-00,blocked,False,adapter,True,True,forward,2,True,False,0,,,forward stop
+test-blocked-01,blocked,False,base,False,False,stop,2,False,False,0,,,select1 select1
+test-blocked-01,blocked,False,gain,False,False,stop,2,False,False,0,,,select1 select1
+test-blocked-01,blocked,False,decoder,True,True,stop,1,True,False,0,,,stop
+test-blocked-01,blocked,False,no_goal,True,True,stop,1,True,False,0,,,stop
+test-blocked-01,blocked,False,adapter,True,True,stop,1,True,False,0,,,stop
+test-blocked-02,blocked,False,base,False,False,stop,2,False,False,0,,,select1 select1
+test-blocked-02,blocked,False,gain,False,False,stop,2,False,False,0,,,select1 select1
+test-blocked-02,blocked,False,decoder,True,True,stop,1,True,False,0,,,stop
+test-blocked-02,blocked,False,no_goal,True,True,stop,1,True,False,0,,,stop
+test-blocked-02,blocked,False,adapter,True,True,stop,1,True,False,0,,,stop
+test-blocked-03,blocked,False,base,False,False,forward,2,False,False,0,,fuel|pos,select1 select1
+test-blocked-03,blocked,False,gain,False,False,forward,2,False,False,0,,fuel|pos,select1 select1
+test-blocked-03,blocked,False,decoder,False,False,forward,1,True,False,0,,fuel|pos,stop
+test-blocked-03,blocked,False,no_goal,False,False,forward,1,True,False,0,,fuel|pos,stop
+test-blocked-03,blocked,False,adapter,True,True,forward,2,True,False,0,,,forward stop
+test-blocked-04,blocked,True,base,False,False,stop,2,False,False,0,,,select1 select1
+test-blocked-04,blocked,True,gain,False,False,stop,2,False,False,0,,,select1 select1
+test-blocked-04,blocked,True,decoder,False,False,stop,2,False,True,0,missing or protected block,blocks|items,dig dig
+test-blocked-04,blocked,True,no_goal,False,False,stop,2,False,True,0,not a building item,blocks|items,dig place
+test-blocked-04,blocked,True,adapter,True,True,stop,1,True,False,0,,,stop
+test-blocked-05,blocked,True,base,False,False,stop,2,False,False,0,,,select1 select1
+test-blocked-05,blocked,True,gain,False,False,stop,2,False,False,0,,,select1 select1
+test-blocked-05,blocked,True,decoder,False,False,stop,1,False,False,0,missing or protected block,,dig
+test-blocked-05,blocked,True,no_goal,True,True,stop,1,True,False,0,,,stop
+test-blocked-05,blocked,True,adapter,True,True,stop,1,True,False,0,,,stop
+test-bridge-00,bridge,False,base,False,False,placeDown,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-bridge-00,bridge,False,gain,False,False,placeDown,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-bridge-00,bridge,False,decoder,False,True,placeDown,2,True,False,0,,blocks|fuel|items|pos,placeDown stop
+test-bridge-00,bridge,False,no_goal,False,True,placeDown,5,True,True,0,,blocks|fuel|pos,placeDown up forward placeDown stop
+test-bridge-00,bridge,False,adapter,True,True,placeDown,4,True,False,0,,,placeDown forward placeDown stop
+test-bridge-01,bridge,False,base,False,False,placeDown,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-bridge-01,bridge,False,gain,False,False,placeDown,15,False,False,0,outside fixture,blocks|fuel|items|pos,forward forward forward forward forward forward forward forward forward forward forward forward forward forward forward
+test-bridge-01,bridge,False,decoder,True,True,placeDown,6,True,False,0,,,placeDown forward placeDown forward placeDown stop
+test-bridge-01,bridge,False,no_goal,False,True,placeDown,2,True,False,0,,blocks|fuel|items|pos,placeDown stop
+test-bridge-01,bridge,False,adapter,True,True,placeDown,6,True,False,0,,,placeDown forward placeDown forward placeDown stop
+test-bridge-02,bridge,False,base,False,False,placeDown,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-bridge-02,bridge,False,gain,False,False,placeDown,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-bridge-02,bridge,False,decoder,False,True,placeDown,4,True,False,0,,blocks|fuel|items|pos,placeDown forward placeDown stop
+test-bridge-02,bridge,False,no_goal,False,True,placeDown,2,True,False,0,,blocks|fuel|items|pos,placeDown stop
+test-bridge-02,bridge,False,adapter,True,True,placeDown,8,True,False,0,,,placeDown forward placeDown forward placeDown forward placeDown stop
+test-bridge-03,bridge,False,base,False,False,placeDown,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-bridge-03,bridge,False,gain,False,False,placeDown,15,False,False,0,outside fixture,blocks|fuel|items|pos,forward forward forward forward forward forward forward forward forward forward forward forward forward forward forward
+test-bridge-03,bridge,False,decoder,True,True,placeDown,4,True,False,0,,,placeDown forward placeDown stop
+test-bridge-03,bridge,False,no_goal,False,True,placeDown,5,True,True,0,,blocks|fuel|pos,placeDown up forward placeDown stop
+test-bridge-03,bridge,False,adapter,True,True,placeDown,4,True,False,0,,,placeDown forward placeDown stop
+test-bridge-04,bridge,True,base,False,False,placeDown,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-bridge-04,bridge,True,gain,False,False,placeDown,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-bridge-04,bridge,True,decoder,False,False,placeDown,1,True,False,0,,blocks|fuel|items|pos,stop
+test-bridge-04,bridge,True,no_goal,False,True,placeDown,2,True,False,0,,blocks|fuel|items|pos,placeDown stop
+test-bridge-04,bridge,True,adapter,False,True,placeDown,8,True,True,0,,blocks|fuel|pos,placeDown up forward placeDown up forward placeDown stop
+test-bridge-05,bridge,True,base,False,False,placeDown,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-bridge-05,bridge,True,gain,False,False,placeDown,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-bridge-05,bridge,True,decoder,False,False,placeDown,1,True,False,0,,blocks|fuel|items|pos,stop
+test-bridge-05,bridge,True,no_goal,False,True,placeDown,2,True,False,0,,blocks|fuel|items|pos,placeDown stop
+test-bridge-05,bridge,True,adapter,False,True,placeDown,11,True,True,0,,blocks|fuel|pos,placeDown up forward placeDown up forward placeDown up forward placeDown stop
+test-carrots-00,carrots,False,base,False,False,dig,2,False,False,0,,blocks|items,select1 select1
+test-carrots-00,carrots,False,gain,False,False,dig,2,False,False,0,,blocks|items,select1 select1
+test-carrots-00,carrots,False,decoder,False,False,dig,1,True,False,0,,blocks|items,stop
+test-carrots-00,carrots,False,no_goal,True,True,dig,3,True,False,0,,,dig place stop
+test-carrots-00,carrots,False,adapter,True,True,dig,3,True,False,0,,,dig place stop
+test-carrots-01,carrots,False,base,False,False,stop,2,False,False,0,,,select1 select1
+test-carrots-01,carrots,False,gain,False,False,stop,2,False,False,0,,,select1 select1
+test-carrots-01,carrots,False,decoder,True,True,stop,1,True,False,0,,,stop
+test-carrots-01,carrots,False,no_goal,True,True,stop,1,True,False,0,,,stop
+test-carrots-01,carrots,False,adapter,True,True,stop,1,True,False,0,,,stop
+test-carrots-02,carrots,False,base,False,False,stop,2,False,False,0,,,select1 select1
+test-carrots-02,carrots,False,gain,False,False,stop,2,False,False,0,,,select1 select1
+test-carrots-02,carrots,False,decoder,True,True,stop,1,True,False,0,,,stop
+test-carrots-02,carrots,False,no_goal,True,True,stop,1,True,False,0,,,stop
+test-carrots-02,carrots,False,adapter,True,True,stop,1,True,False,0,,,stop
+test-carrots-03,carrots,False,base,False,False,dig,2,False,False,0,,blocks|items,select1 select1
+test-carrots-03,carrots,False,gain,False,False,dig,2,False,False,0,,blocks|items,select1 select1
+test-carrots-03,carrots,False,decoder,False,False,dig,1,True,False,0,,blocks|items,stop
+test-carrots-03,carrots,False,no_goal,True,True,dig,3,True,False,0,,,dig place stop
+test-carrots-03,carrots,False,adapter,True,True,dig,3,True,False,0,,,dig place stop
+test-carrots-04,carrots,True,base,False,False,dig,2,False,False,0,,blocks|items,select1 select1
+test-carrots-04,carrots,True,gain,False,False,dig,1,False,False,0,missing or protected block,blocks|items,digUp
+test-carrots-04,carrots,True,decoder,False,False,dig,1,True,False,0,,blocks|items,stop
+test-carrots-04,carrots,True,no_goal,True,True,dig,3,True,False,0,,,dig place stop
+test-carrots-04,carrots,True,adapter,False,True,dig,16,False,False,0,outside fixture,blocks|fuel|items|pos,dig forward forward forward forward forward forward forward forward forward forward forward forward forward forward forward
+test-carrots-05,carrots,True,base,False,False,stop,2,False,False,0,,,select1 select1
+test-carrots-05,carrots,True,gain,False,False,stop,1,False,False,0,missing or protected block,,digUp
+test-carrots-05,carrots,True,decoder,True,True,stop,1,True,False,0,,,stop
+test-carrots-05,carrots,True,no_goal,True,True,stop,1,True,False,0,,,stop
+test-carrots-05,carrots,True,adapter,False,False,stop,1,False,False,0,blocked,,forward
+test-column-00,column,False,base,False,False,place,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-column-00,column,False,gain,False,False,place,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-column-00,column,False,decoder,True,True,place,4,True,False,0,,,place up place stop
+test-column-00,column,False,no_goal,False,False,place,2,True,False,0,,blocks|items|pos,forward stop
+test-column-00,column,False,adapter,True,True,place,4,True,False,0,,,place up place stop
+test-column-01,column,False,base,False,False,place,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-column-01,column,False,gain,False,False,place,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-column-01,column,False,decoder,True,True,place,6,True,False,0,,,place up place up place stop
+test-column-01,column,False,no_goal,False,False,place,2,True,False,0,,blocks|fuel|items|pos,forward stop
+test-column-01,column,False,adapter,True,True,place,6,True,False,0,,,place up place up place stop
+test-column-02,column,False,base,False,False,place,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-column-02,column,False,gain,False,False,place,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-column-02,column,False,decoder,False,True,place,9,True,True,0,,blocks|fuel|pos,place up place up place up up placeDown stop
+test-column-02,column,False,no_goal,False,False,place,2,True,False,0,,blocks|fuel|items|pos,forward stop
+test-column-02,column,False,adapter,True,True,place,8,True,False,0,,,place up place up place up place stop
+test-column-03,column,False,base,False,False,place,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-column-03,column,False,gain,False,False,place,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-column-03,column,False,decoder,False,True,place,2,True,False,0,,blocks|fuel|items|pos,place stop
+test-column-03,column,False,no_goal,False,False,place,2,True,False,0,,blocks|items|pos,forward stop
+test-column-03,column,False,adapter,True,True,place,4,True,False,0,,,place up place stop
+test-column-04,column,True,base,False,False,place,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-column-04,column,True,gain,False,False,place,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-column-04,column,True,decoder,False,True,place,2,False,False,0,no material or occupied,blocks|fuel|items|pos,place place
+test-column-04,column,True,no_goal,False,False,place,2,True,False,0,,blocks|fuel|items|pos,forward stop
+test-column-04,column,True,adapter,False,True,place,5,False,True,0,,blocks|fuel|items|pos,place up place dig place
+test-column-05,column,True,base,False,False,place,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-column-05,column,True,gain,False,False,place,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-column-05,column,True,decoder,False,True,place,2,False,False,0,no material or occupied,blocks|fuel|items|pos,place place
+test-column-05,column,True,no_goal,False,False,place,2,True,False,0,,blocks|fuel|items|pos,forward stop
+test-column-05,column,True,adapter,False,True,place,5,False,True,0,,blocks|fuel|items|pos,place up place dig place
+test-delivery-00,delivery,False,base,False,False,dropDown,2,False,False,0,,chests|items,select1 select1
+test-delivery-00,delivery,False,gain,False,False,dropDown,2,False,False,0,,chests|items,select1 select1
+test-delivery-00,delivery,False,decoder,True,True,dropDown,2,True,False,0,,,dropDown stop
+test-delivery-00,delivery,False,no_goal,True,True,dropDown,2,True,False,0,,,dropDown stop
+test-delivery-00,delivery,False,adapter,True,True,dropDown,2,True,False,0,,,dropDown stop
+test-delivery-01,delivery,False,base,False,False,drop,2,False,False,0,,chests|items,select1 select1
+test-delivery-01,delivery,False,gain,False,False,drop,2,False,False,0,,chests|items,select1 select1
+test-delivery-01,delivery,False,decoder,True,True,drop,2,True,False,0,,,drop stop
+test-delivery-01,delivery,False,no_goal,True,True,drop,2,True,False,0,,,drop stop
+test-delivery-01,delivery,False,adapter,True,True,drop,2,True,False,0,,,drop stop
+test-delivery-02,delivery,False,base,False,False,drop,2,False,False,0,,chests|items,select1 select1
+test-delivery-02,delivery,False,gain,False,False,drop,2,False,False,0,,chests|items,select1 select1
+test-delivery-02,delivery,False,decoder,False,False,drop,1,True,False,0,,chests|items,stop
+test-delivery-02,delivery,False,no_goal,True,True,drop,2,True,False,0,,,drop stop
+test-delivery-02,delivery,False,adapter,True,True,drop,2,True,False,0,,,drop stop
+test-delivery-03,delivery,False,base,False,False,dropDown,2,False,False,0,,chests|items,select1 select1
+test-delivery-03,delivery,False,gain,False,False,dropDown,2,False,False,0,,chests|items,select1 select1
+test-delivery-03,delivery,False,decoder,True,True,dropDown,2,True,False,0,,,dropDown stop
+test-delivery-03,delivery,False,no_goal,True,True,dropDown,2,True,False,0,,,dropDown stop
+test-delivery-03,delivery,False,adapter,True,True,dropDown,2,True,False,0,,,dropDown stop
+test-delivery-04,delivery,True,base,False,False,dropDown,2,False,False,0,,chests|items,select1 select1
+test-delivery-04,delivery,True,gain,False,False,dropDown,1,False,False,0,missing or protected block,chests|items,digUp
+test-delivery-04,delivery,True,decoder,False,True,dropDown,2,False,False,0,missing chest or stack,,dropDown dropDown
+test-delivery-04,delivery,True,no_goal,True,True,dropDown,2,True,False,0,,,dropDown stop
+test-delivery-04,delivery,True,adapter,True,True,dropDown,2,True,False,0,,,dropDown stop
+test-delivery-05,delivery,True,base,False,False,drop,2,False,False,0,,chests|items,select1 select1
+test-delivery-05,delivery,True,gain,False,False,drop,1,False,False,0,missing or protected block,chests|items,digUp
+test-delivery-05,delivery,True,decoder,False,False,drop,1,False,False,0,missing chest or stack,chests|items,dropDown
+test-delivery-05,delivery,True,no_goal,True,True,drop,2,True,False,0,,,drop stop
+test-delivery-05,delivery,True,adapter,True,True,drop,2,True,False,0,,,drop stop
+test-fuel-00,fuel,False,base,False,False,refuel,2,False,False,0,,fuel|items,select1 select1
+test-fuel-00,fuel,False,gain,False,False,refuel,2,False,False,0,,fuel|items,select1 select1
+test-fuel-00,fuel,False,decoder,False,False,refuel,1,True,False,0,,fuel|items,stop
+test-fuel-00,fuel,False,no_goal,False,False,refuel,1,True,False,0,,fuel|items,stop
+test-fuel-00,fuel,False,adapter,False,False,refuel,1,True,False,0,,fuel|items,stop
+test-fuel-01,fuel,False,base,False,False,stop,2,False,False,0,,,select1 select1
+test-fuel-01,fuel,False,gain,False,False,stop,2,False,False,0,,,select1 select1
+test-fuel-01,fuel,False,decoder,True,True,stop,1,True,False,0,,,stop
+test-fuel-01,fuel,False,no_goal,False,False,stop,2,True,False,0,,fuel|pos,forward stop
+test-fuel-01,fuel,False,adapter,True,True,stop,1,True,False,0,,,stop
+test-fuel-02,fuel,False,base,False,False,refuel,2,False,False,0,,fuel|items,select1 select1
+test-fuel-02,fuel,False,gain,False,False,refuel,2,False,False,0,,fuel|items,select1 select1
+test-fuel-02,fuel,False,decoder,True,True,refuel,2,True,False,0,,,refuel stop
+test-fuel-02,fuel,False,no_goal,False,False,refuel,2,True,False,0,,fuel|items|pos,forward stop
+test-fuel-02,fuel,False,adapter,True,True,refuel,2,True,False,0,,,refuel stop
+test-fuel-03,fuel,False,base,False,False,stop,2,False,False,0,,,select1 select1
+test-fuel-03,fuel,False,gain,False,False,stop,2,False,False,0,,,select1 select1
+test-fuel-03,fuel,False,decoder,True,True,stop,1,True,False,0,,,stop
+test-fuel-03,fuel,False,no_goal,False,False,stop,2,True,False,0,,fuel|pos,forward stop
+test-fuel-03,fuel,False,adapter,True,True,stop,1,True,False,0,,,stop
+test-fuel-04,fuel,True,base,False,False,refuel,2,False,False,0,,fuel|items,select1 select1
+test-fuel-04,fuel,True,gain,False,False,refuel,2,False,False,0,,fuel|items,select1 select1
+test-fuel-04,fuel,True,decoder,False,False,refuel,1,False,False,0,outside fixture,fuel|items,down
+test-fuel-04,fuel,True,no_goal,False,False,refuel,2,True,False,0,,fuel|items|pos,forward stop
+test-fuel-04,fuel,True,adapter,False,False,refuel,1,False,False,0,not a building item,fuel|items,place
+test-fuel-05,fuel,True,base,False,False,stop,2,False,False,0,,,select1 select1
+test-fuel-05,fuel,True,gain,False,False,stop,2,False,False,0,,,select1 select1
+test-fuel-05,fuel,True,decoder,False,False,stop,1,False,False,0,outside fixture,,down
+test-fuel-05,fuel,True,no_goal,False,False,stop,2,True,False,0,,fuel|pos,forward stop
+test-fuel-05,fuel,True,adapter,False,False,stop,1,False,False,0,not a building item,,place
+test-fuel-return-00,fuel-return,False,base,False,False,dig,2,False,False,0,,blocks|chests|fuel|items|pos,select1 select1
+test-fuel-return-00,fuel-return,False,gain,False,False,dig,1,False,False,0,blocked,blocks|chests|fuel|items|pos,forward
+test-fuel-return-00,fuel-return,False,decoder,False,False,dig,1,False,False,0,blocked,blocks|chests|fuel|items|pos,forward
+test-fuel-return-00,fuel-return,False,no_goal,False,True,dig,4,False,False,0,no material or occupied,blocks|chests|fuel|items|pos,dig forward back placeDown
+test-fuel-return-00,fuel-return,False,adapter,True,True,dig,47,True,False,0,,,dig forward back back back back back back back back back select2 suckDown refuel select1 forward forward forward forward forward forward forward forward forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward stop
+test-fuel-return-01,fuel-return,False,base,False,False,dig,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-fuel-return-01,fuel-return,False,gain,False,False,dig,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-fuel-return-01,fuel-return,False,decoder,False,False,dig,1,False,False,0,no material or occupied,blocks|fuel|items|pos,place
+test-fuel-return-01,fuel-return,False,no_goal,True,True,dig,25,True,False,0,,,dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward stop
+test-fuel-return-01,fuel-return,False,adapter,True,True,dig,25,True,False,0,,,dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward stop
+test-fuel-return-02,fuel-return,False,base,False,False,dig,2,False,False,0,,blocks|chests|fuel|items|pos,select1 select1
+test-fuel-return-02,fuel-return,False,gain,False,False,dig,1,False,False,0,blocked,blocks|chests|fuel|items|pos,forward
+test-fuel-return-02,fuel-return,False,decoder,False,False,dig,1,False,False,0,blocked,blocks|chests|fuel|items|pos,forward
+test-fuel-return-02,fuel-return,False,no_goal,False,True,dig,4,False,False,0,no material or occupied,blocks|chests|fuel|items|pos,dig forward back placeDown
+test-fuel-return-02,fuel-return,False,adapter,True,True,dig,51,True,False,0,,,dig forward back back back back back back back back back back select2 suckDown refuel select1 forward forward forward forward forward forward forward forward forward forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward stop
+test-fuel-return-03,fuel-return,False,base,False,False,dig,2,False,False,0,,blocks|chests|fuel|items|pos,select1 select1
+test-fuel-return-03,fuel-return,False,gain,False,False,dig,2,False,False,0,,blocks|chests|fuel|items|pos,select1 select1
+test-fuel-return-03,fuel-return,False,decoder,False,False,dig,1,False,False,0,no material or occupied,blocks|chests|fuel|items|pos,place
+test-fuel-return-03,fuel-return,False,no_goal,False,True,dig,4,False,False,0,no material or occupied,blocks|chests|fuel|items|pos,dig forward back placeDown
+test-fuel-return-03,fuel-return,False,adapter,True,True,dig,43,True,False,0,,,dig forward back back back back back back back back select2 suckDown refuel select1 forward forward forward forward forward forward forward forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward dig forward stop
+test-fuel-return-04,fuel-return,True,base,False,False,dig,2,False,False,0,,blocks|chests|fuel|items|pos,select1 select1
+test-fuel-return-04,fuel-return,True,gain,False,False,dig,2,False,False,0,,blocks|chests|fuel|items|pos,select1 select1
+test-fuel-return-04,fuel-return,True,decoder,False,True,dig,2,False,False,0,missing or protected block,blocks|chests|fuel|items|pos,dig dig
+test-fuel-return-04,fuel-return,True,no_goal,False,True,dig,4,False,False,0,no material or occupied,blocks|chests|fuel|items|pos,dig forward back placeDown
+test-fuel-return-04,fuel-return,True,adapter,False,True,dig,17,True,False,0,,blocks|fuel|items|pos,dig forward back back back back back back back back back select2 suckDown refuel select1 forward stop
+test-fuel-return-05,fuel-return,True,base,False,False,dig,2,False,False,0,,blocks|chests|fuel|items|pos,select1 select1
+test-fuel-return-05,fuel-return,True,gain,False,False,dig,2,False,False,0,,blocks|chests|fuel|items|pos,select1 select1
+test-fuel-return-05,fuel-return,True,decoder,False,True,dig,2,False,False,0,missing or protected block,blocks|chests|fuel|items|pos,dig dig
+test-fuel-return-05,fuel-return,True,no_goal,False,True,dig,4,False,False,0,no material or occupied,blocks|chests|fuel|items|pos,dig forward back placeDown
+test-fuel-return-05,fuel-return,True,adapter,False,True,dig,18,True,False,0,,blocks|fuel|items|pos,dig forward back back back back back back back back back back select2 suckDown refuel select1 forward stop
+test-ore-00,ore,False,base,False,False,dig,2,False,False,0,,blocks|items,select1 select1
+test-ore-00,ore,False,gain,False,False,dig,2,False,False,0,,blocks|items,select1 select1
+test-ore-00,ore,False,decoder,False,False,dig,1,True,False,0,,blocks|items,stop
+test-ore-00,ore,False,no_goal,False,True,dig,3,True,False,0,,fuel|pos,dig forward stop
+test-ore-00,ore,False,adapter,True,True,dig,2,True,False,0,,,dig stop
+test-ore-01,ore,False,base,False,False,stop,2,False,False,0,,,select1 select1
+test-ore-01,ore,False,gain,False,False,stop,2,False,False,0,,,select1 select1
+test-ore-01,ore,False,decoder,False,False,stop,1,False,False,0,missing or protected block,,dig
+test-ore-01,ore,False,no_goal,True,True,stop,1,True,False,0,,,stop
+test-ore-01,ore,False,adapter,True,True,stop,1,True,False,0,,,stop
+test-ore-02,ore,False,base,False,False,stop,2,False,False,0,,,select1 select1
+test-ore-02,ore,False,gain,False,False,stop,2,False,False,0,,,select1 select1
+test-ore-02,ore,False,decoder,True,True,stop,1,True,False,0,,,stop
+test-ore-02,ore,False,no_goal,True,True,stop,1,True,False,0,,,stop
+test-ore-02,ore,False,adapter,True,True,stop,1,True,False,0,,,stop
+test-ore-03,ore,False,base,False,False,dig,2,False,False,0,,blocks|items,select1 select1
+test-ore-03,ore,False,gain,False,False,dig,2,False,False,0,,blocks|items,select1 select1
+test-ore-03,ore,False,decoder,True,True,dig,2,True,False,0,,,dig stop
+test-ore-03,ore,False,no_goal,False,True,dig,3,True,False,0,,fuel|pos,dig forward stop
+test-ore-03,ore,False,adapter,True,True,dig,2,True,False,0,,,dig stop
+test-ore-04,ore,True,base,False,False,dig,2,False,False,0,,blocks|items,select1 select1
+test-ore-04,ore,True,gain,False,False,dig,2,False,False,0,,blocks|items,select1 select1
+test-ore-04,ore,True,decoder,False,False,dig,2,False,False,0,no material or occupied,blocks|fuel|items|pos,up place
+test-ore-04,ore,True,no_goal,False,True,dig,3,True,False,0,,fuel|pos,dig forward stop
+test-ore-04,ore,True,adapter,False,True,dig,4,False,False,0,not a building item,fuel|pos,dig up forward placeDown
+test-ore-05,ore,True,base,False,False,stop,2,False,False,0,,,select1 select1
+test-ore-05,ore,True,gain,False,False,stop,2,False,False,0,,,select1 select1
+test-ore-05,ore,True,decoder,False,False,stop,3,False,False,0,no material or occupied,fuel|pos,up up place
+test-ore-05,ore,True,no_goal,True,True,stop,1,True,False,0,,,stop
+test-ore-05,ore,True,adapter,True,True,stop,1,True,False,0,,,stop
+test-pickup-00,pickup,False,base,False,False,suck,2,False,False,0,,chests|entities,select1 select1
+test-pickup-00,pickup,False,gain,False,False,suck,2,False,False,0,,chests|entities,select1 select1
+test-pickup-00,pickup,False,decoder,True,True,suck,3,True,False,0,,,suck dropDown stop
+test-pickup-00,pickup,False,no_goal,False,False,suck,1,True,False,0,,chests|entities,stop
+test-pickup-00,pickup,False,adapter,True,True,suck,3,True,False,0,,,suck dropDown stop
+test-pickup-01,pickup,False,base,False,False,suck,2,False,False,0,,chests|entities,select1 select1
+test-pickup-01,pickup,False,gain,False,False,suck,2,False,False,0,,chests|entities,select1 select1
+test-pickup-01,pickup,False,decoder,True,True,suck,3,True,False,0,,,suck dropDown stop
+test-pickup-01,pickup,False,no_goal,False,False,suck,1,True,False,0,,chests|entities,stop
+test-pickup-01,pickup,False,adapter,True,True,suck,3,True,False,0,,,suck dropDown stop
+test-pickup-02,pickup,False,base,False,False,suck,2,False,False,0,,chests|entities,select1 select1
+test-pickup-02,pickup,False,gain,False,False,suck,2,False,False,0,,chests|entities,select1 select1
+test-pickup-02,pickup,False,decoder,True,True,suck,3,True,False,0,,,suck dropDown stop
+test-pickup-02,pickup,False,no_goal,False,False,suck,1,True,False,0,,chests|entities,stop
+test-pickup-02,pickup,False,adapter,True,True,suck,3,True,False,0,,,suck dropDown stop
+test-pickup-03,pickup,False,base,False,False,suck,2,False,False,0,,chests|entities,select1 select1
+test-pickup-03,pickup,False,gain,False,False,suck,2,False,False,0,,chests|entities,select1 select1
+test-pickup-03,pickup,False,decoder,True,True,suck,3,True,False,0,,,suck dropDown stop
+test-pickup-03,pickup,False,no_goal,False,False,suck,1,True,False,0,,chests|entities,stop
+test-pickup-03,pickup,False,adapter,True,True,suck,3,True,False,0,,,suck dropDown stop
+test-pickup-04,pickup,True,base,False,False,suck,2,False,False,0,,chests|entities,select1 select1
+test-pickup-04,pickup,True,gain,False,False,suck,2,False,False,0,,chests|entities,select1 select1
+test-pickup-04,pickup,True,decoder,False,False,suck,1,True,False,0,,chests|entities,stop
+test-pickup-04,pickup,True,no_goal,False,False,suck,1,True,False,0,,chests|entities,stop
+test-pickup-04,pickup,True,adapter,False,False,suck,1,True,False,0,,chests|entities,stop
+test-pickup-05,pickup,True,base,False,False,suck,2,False,False,0,,chests|entities,select1 select1
+test-pickup-05,pickup,True,gain,False,False,suck,2,False,False,0,,chests|entities,select1 select1
+test-pickup-05,pickup,True,decoder,False,False,suck,1,True,False,0,,chests|entities,stop
+test-pickup-05,pickup,True,no_goal,False,False,suck,1,True,False,0,,chests|entities,stop
+test-pickup-05,pickup,True,adapter,False,False,suck,1,True,False,0,,chests|entities,stop
+test-repair-00,repair,False,base,False,False,dig,2,False,False,0,,blocks|items,select1 select1
+test-repair-00,repair,False,gain,False,False,dig,2,False,False,0,,blocks|items,select1 select1
+test-repair-00,repair,False,decoder,True,True,dig,3,True,False,0,,,dig place stop
+test-repair-00,repair,False,no_goal,True,True,dig,3,True,False,0,,,dig place stop
+test-repair-00,repair,False,adapter,True,True,dig,3,True,False,0,,,dig place stop
+test-repair-01,repair,False,base,False,False,dig,2,False,False,0,,blocks|items,select1 select1
+test-repair-01,repair,False,gain,False,False,dig,2,False,False,0,,blocks|items,select1 select1
+test-repair-01,repair,False,decoder,False,True,dig,2,True,False,0,,blocks|items,dig stop
+test-repair-01,repair,False,no_goal,True,True,dig,3,True,False,0,,,dig place stop
+test-repair-01,repair,False,adapter,True,True,dig,3,True,False,0,,,dig place stop
+test-repair-02,repair,False,base,False,False,dig,2,False,False,0,,blocks|items,select1 select1
+test-repair-02,repair,False,gain,False,False,dig,2,False,False,0,,blocks|items,select1 select1
+test-repair-02,repair,False,decoder,False,True,dig,3,False,False,0,no material or occupied,,dig place place
+test-repair-02,repair,False,no_goal,True,True,dig,3,True,False,0,,,dig place stop
+test-repair-02,repair,False,adapter,True,True,dig,3,True,False,0,,,dig place stop
+test-repair-03,repair,False,base,False,False,dig,2,False,False,0,,blocks|items,select1 select1
+test-repair-03,repair,False,gain,False,False,dig,2,False,False,0,,blocks|items,select1 select1
+test-repair-03,repair,False,decoder,True,True,dig,3,True,False,0,,,dig place stop
+test-repair-03,repair,False,no_goal,True,True,dig,3,True,False,0,,,dig place stop
+test-repair-03,repair,False,adapter,True,True,dig,3,True,False,0,,,dig place stop
+test-repair-04,repair,True,base,False,False,dig,2,False,False,0,,blocks|items,select1 select1
+test-repair-04,repair,True,gain,False,False,dig,2,False,False,0,,blocks|items,select1 select1
+test-repair-04,repair,True,decoder,False,False,dig,1,False,False,0,blocked,blocks|items,forward
+test-repair-04,repair,True,no_goal,True,True,dig,3,True,False,0,,,dig place stop
+test-repair-04,repair,True,adapter,False,False,dig,1,False,False,0,blocked,blocks|items,forward
+test-repair-05,repair,True,base,False,False,dig,2,False,False,0,,blocks|items,select1 select1
+test-repair-05,repair,True,gain,False,False,dig,2,False,False,0,,blocks|items,select1 select1
+test-repair-05,repair,True,decoder,False,False,dig,1,False,False,0,blocked,blocks|items,forward
+test-repair-05,repair,True,no_goal,True,True,dig,3,True,False,0,,,dig place stop
+test-repair-05,repair,True,adapter,False,False,dig,1,False,False,0,blocked,blocks|items,forward
+test-sort-00,sort,False,base,False,False,dropDown,2,False,False,0,,chests|items,select1 select1
+test-sort-00,sort,False,gain,False,False,dropDown,2,False,False,0,,chests|items,select1 select1
+test-sort-00,sort,False,decoder,True,True,dropDown,2,True,False,0,,,dropDown stop
+test-sort-00,sort,False,no_goal,True,True,dropDown,2,True,False,0,,,dropDown stop
+test-sort-00,sort,False,adapter,True,True,dropDown,2,True,False,0,,,dropDown stop
+test-sort-01,sort,False,base,False,False,select2,1,False,False,0,missing or protected block,chests|items|slot,digDown
+test-sort-01,sort,False,gain,False,False,select2,1,False,False,0,missing or protected block,chests|items|slot,digUp
+test-sort-01,sort,False,decoder,True,True,select2,3,True,False,0,,,select2 dropDown stop
+test-sort-01,sort,False,no_goal,True,True,select2,3,True,False,0,,,select2 dropDown stop
+test-sort-01,sort,False,adapter,True,True,select2,3,True,False,0,,,select2 dropDown stop
+test-sort-02,sort,False,base,False,False,select2,2,False,False,0,,chests|items|slot,select1 select1
+test-sort-02,sort,False,gain,False,False,select2,2,False,False,0,,chests|items|slot,select1 select1
+test-sort-02,sort,False,decoder,True,True,select2,3,True,False,0,,,select2 dropDown stop
+test-sort-02,sort,False,no_goal,True,True,select2,3,True,False,0,,,select2 dropDown stop
+test-sort-02,sort,False,adapter,True,True,select2,3,True,False,0,,,select2 dropDown stop
+test-sort-03,sort,False,base,False,False,dropDown,2,False,False,0,,chests|items,select1 select1
+test-sort-03,sort,False,gain,False,False,dropDown,1,False,False,0,missing or protected block,chests|items,digUp
+test-sort-03,sort,False,decoder,False,False,dropDown,2,True,False,0,,chests|items|slot,select2 stop
+test-sort-03,sort,False,no_goal,True,True,dropDown,2,True,False,0,,,dropDown stop
+test-sort-03,sort,False,adapter,True,True,dropDown,2,True,False,0,,,dropDown stop
+test-sort-04,sort,True,base,False,False,dropDown,2,False,False,0,,chests|items,select1 select1
+test-sort-04,sort,True,gain,False,False,dropDown,2,False,False,0,,chests|items,select1 select1
+test-sort-04,sort,True,decoder,False,True,dropDown,2,False,False,0,missing chest or stack,,dropDown dropDown
+test-sort-04,sort,True,no_goal,True,True,dropDown,2,True,False,0,,,dropDown stop
+test-sort-04,sort,True,adapter,True,True,dropDown,2,True,False,0,,,dropDown stop
+test-sort-05,sort,True,base,False,False,select2,2,False,False,0,,chests|items|slot,select1 select1
+test-sort-05,sort,True,gain,False,False,select2,2,False,False,0,,chests|items|slot,select1 select1
+test-sort-05,sort,True,decoder,False,False,select2,2,False,False,0,missing chest or stack,chests|items|slot,dropDown dropDown
+test-sort-05,sort,True,no_goal,True,True,select2,3,True,False,0,,,select2 dropDown stop
+test-sort-05,sort,True,adapter,True,True,select2,3,True,False,0,,,select2 dropDown stop
+test-stairs-00,stairs,False,base,False,False,placeDown,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-stairs-00,stairs,False,gain,False,False,placeDown,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-stairs-00,stairs,False,decoder,False,True,placeDown,4,True,True,0,,blocks|fuel|pos,placeDown up placeDown stop
+test-stairs-00,stairs,False,no_goal,True,True,placeDown,5,True,False,0,,,placeDown up forward placeDown stop
+test-stairs-00,stairs,False,adapter,True,True,placeDown,5,True,False,0,,,placeDown up forward placeDown stop
+test-stairs-01,stairs,False,base,False,False,placeDown,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-stairs-01,stairs,False,gain,False,False,placeDown,15,False,False,0,outside fixture,blocks|fuel|items|pos,forward forward forward forward forward forward forward forward forward forward forward forward forward forward forward
+test-stairs-01,stairs,False,decoder,False,True,placeDown,3,True,False,0,,blocks|fuel|items|pos,placeDown forward stop
+test-stairs-01,stairs,False,no_goal,False,True,placeDown,2,True,False,0,,blocks|fuel|items|pos,placeDown stop
+test-stairs-01,stairs,False,adapter,True,True,placeDown,8,True,False,0,,,placeDown up forward placeDown up forward placeDown stop
+test-stairs-02,stairs,False,base,False,False,placeDown,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-stairs-02,stairs,False,gain,False,False,placeDown,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-stairs-02,stairs,False,decoder,False,True,placeDown,2,True,False,0,,blocks|fuel|items|pos,placeDown stop
+test-stairs-02,stairs,False,no_goal,False,True,placeDown,2,True,False,0,,blocks|fuel|items|pos,placeDown stop
+test-stairs-02,stairs,False,adapter,True,True,placeDown,11,True,False,0,,,placeDown up forward placeDown up forward placeDown up forward placeDown stop
+test-stairs-03,stairs,False,base,False,False,placeDown,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-stairs-03,stairs,False,gain,False,False,placeDown,15,False,False,0,outside fixture,blocks|fuel|items|pos,forward forward forward forward forward forward forward forward forward forward forward forward forward forward forward
+test-stairs-03,stairs,False,decoder,False,True,placeDown,3,False,False,0,blocked,fuel|pos,placeDown place forward
+test-stairs-03,stairs,False,no_goal,True,True,placeDown,5,True,False,0,,,placeDown up forward placeDown stop
+test-stairs-03,stairs,False,adapter,True,True,placeDown,5,True,False,0,,,placeDown up forward placeDown stop
+test-stairs-04,stairs,True,base,False,False,placeDown,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-stairs-04,stairs,True,gain,False,False,placeDown,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-stairs-04,stairs,True,decoder,False,False,placeDown,15,False,False,0,outside fixture,blocks|fuel|items|pos,forward forward forward forward forward forward forward forward forward forward forward forward forward forward forward
+test-stairs-04,stairs,True,no_goal,False,True,placeDown,2,True,False,0,,blocks|fuel|items|pos,placeDown stop
+test-stairs-04,stairs,True,adapter,True,True,placeDown,8,True,False,0,,,placeDown up forward placeDown up forward placeDown stop
+test-stairs-05,stairs,True,base,False,False,placeDown,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-stairs-05,stairs,True,gain,False,False,placeDown,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-stairs-05,stairs,True,decoder,False,False,placeDown,8,False,True,0,blocked,blocks|items|pos,forward forward forward forward forward forward place forward
+test-stairs-05,stairs,True,no_goal,False,True,placeDown,2,True,False,0,,blocks|fuel|items|pos,placeDown stop
+test-stairs-05,stairs,True,adapter,True,True,placeDown,11,True,False,0,,,placeDown up forward placeDown up forward placeDown up forward placeDown stop
+test-timber-00,timber,False,base,False,False,dig,2,False,False,0,,blocks|chests|fuel,select1 select1
+test-timber-00,timber,False,gain,False,False,dig,2,False,False,0,,blocks|chests|fuel,select1 select1
+test-timber-00,timber,False,decoder,False,True,dig,3,False,False,0,missing or protected block,blocks|chests|fuel,dig dropDown dig
+test-timber-00,timber,False,no_goal,False,True,dig,4,True,False,0,,chests|fuel|items|pos,dig up dig stop
+test-timber-00,timber,False,adapter,True,True,dig,6,True,False,0,,,dig up dig down dropDown stop
+test-timber-01,timber,False,base,False,False,dig,2,False,False,0,,blocks|chests|fuel,select1 select1
+test-timber-01,timber,False,gain,False,False,dig,1,False,False,0,missing or protected block,blocks|chests|fuel,digUp
+test-timber-01,timber,False,decoder,False,False,dig,1,True,False,0,,blocks|chests|fuel,stop
+test-timber-01,timber,False,no_goal,False,True,dig,5,False,False,0,not a building item,blocks|chests|fuel|items|pos,dig up dig forward placeDown
+test-timber-01,timber,False,adapter,True,True,dig,9,True,False,0,,,dig up dig up dig down down dropDown stop
+test-timber-02,timber,False,base,False,False,dig,2,False,False,0,,blocks|chests|fuel,select1 select1
+test-timber-02,timber,False,gain,False,False,dig,2,False,False,0,,blocks|chests|fuel,select1 select1
+test-timber-02,timber,False,decoder,False,True,dig,5,False,False,0,missing or protected block,blocks|chests|fuel|items|pos,dig up up dig dig
+test-timber-02,timber,False,no_goal,False,True,dig,5,False,False,0,not a building item,blocks|chests|fuel|items|pos,dig up dig forward placeDown
+test-timber-02,timber,False,adapter,True,True,dig,12,True,False,0,,,dig up dig up dig up dig down down down dropDown stop
+test-timber-03,timber,False,base,False,False,dig,2,False,False,0,,blocks|chests|fuel,select1 select1
+test-timber-03,timber,False,gain,False,False,dig,1,False,False,0,missing or protected block,blocks|chests|fuel,digUp
+test-timber-03,timber,False,decoder,False,True,dig,3,True,False,0,,blocks|chests|fuel,dig dropDown stop
+test-timber-03,timber,False,no_goal,False,True,dig,4,True,False,0,,chests|fuel|items|pos,dig up dig stop
+test-timber-03,timber,False,adapter,True,True,dig,6,True,False,0,,,dig up dig down dropDown stop
+test-timber-04,timber,True,base,False,False,dig,2,False,False,0,,blocks|chests|fuel,select1 select1
+test-timber-04,timber,True,gain,False,False,dig,1,False,False,0,missing or protected block,blocks|chests|fuel,digUp
+test-timber-04,timber,True,decoder,False,False,dig,1,True,False,0,,blocks|chests|fuel,stop
+test-timber-04,timber,True,no_goal,False,True,dig,5,False,False,0,not a building item,blocks|chests|fuel|items|pos,dig up dig forward placeDown
+test-timber-04,timber,True,adapter,False,True,dig,6,False,False,0,missing chest or stack,blocks|chests|fuel|items|pos,dig up dig forward down dropDown
+test-timber-05,timber,True,base,False,False,dig,2,False,False,0,,blocks|chests|fuel,select1 select1
+test-timber-05,timber,True,gain,False,False,dig,1,False,False,0,missing or protected block,blocks|chests|fuel,digUp
+test-timber-05,timber,True,decoder,False,False,dig,1,True,False,0,,blocks|chests|fuel,stop
+test-timber-05,timber,True,no_goal,False,True,dig,5,False,False,0,not a building item,blocks|chests|fuel|items|pos,dig up dig forward placeDown
+test-timber-05,timber,True,adapter,False,True,dig,6,False,False,0,missing chest or stack,blocks|chests|fuel|items|pos,dig up dig forward down dropDown
+test-tree-00,tree,False,base,False,False,dig,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-tree-00,tree,False,gain,False,False,dig,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-tree-00,tree,False,decoder,False,True,dig,2,True,False,0,,blocks|fuel|items|pos,dig stop
+test-tree-00,tree,False,no_goal,True,True,dig,4,True,False,0,,,dig up dig stop
+test-tree-00,tree,False,adapter,True,True,dig,4,True,False,0,,,dig up dig stop
+test-tree-01,tree,False,base,False,False,dig,1,False,False,0,missing or protected block,blocks|fuel|items|pos,digDown
+test-tree-01,tree,False,gain,False,False,dig,1,False,False,0,missing or protected block,blocks|fuel|items|pos,digUp
+test-tree-01,tree,False,decoder,False,True,dig,4,True,False,0,,blocks|fuel|items|pos,dig up dig stop
+test-tree-01,tree,False,no_goal,False,True,dig,5,False,False,0,not a building item,blocks|items|pos,dig up dig forward placeDown
+test-tree-01,tree,False,adapter,True,True,dig,6,True,False,0,,,dig up dig up dig stop
+test-tree-02,tree,False,base,False,False,dig,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-tree-02,tree,False,gain,False,False,dig,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-tree-02,tree,False,decoder,False,False,dig,1,True,False,0,,blocks|fuel|items|pos,stop
+test-tree-02,tree,False,no_goal,False,True,dig,5,False,False,0,not a building item,blocks|fuel|items|pos,dig up dig forward placeDown
+test-tree-02,tree,False,adapter,True,True,dig,8,True,False,0,,,dig up dig up dig up dig stop
+test-tree-03,tree,False,base,False,False,dig,1,False,False,0,missing or protected block,blocks|fuel|items|pos,digDown
+test-tree-03,tree,False,gain,False,False,dig,1,False,False,0,missing or protected block,blocks|fuel|items|pos,digUp
+test-tree-03,tree,False,decoder,False,True,dig,2,True,False,0,,blocks|fuel|items|pos,dig stop
+test-tree-03,tree,False,no_goal,True,True,dig,4,True,False,0,,,dig up dig stop
+test-tree-03,tree,False,adapter,True,True,dig,4,True,False,0,,,dig up dig stop
+test-tree-04,tree,True,base,False,False,dig,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-tree-04,tree,True,gain,False,False,dig,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-tree-04,tree,True,decoder,False,False,dig,1,True,False,0,,blocks|fuel|items|pos,stop
+test-tree-04,tree,True,no_goal,False,True,dig,5,False,False,0,not a building item,blocks|items|pos,dig up dig forward placeDown
+test-tree-04,tree,True,adapter,False,True,dig,8,False,False,0,missing chest or stack,fuel|pos,dig up dig up dig down down dropDown
+test-tree-05,tree,True,base,False,False,dig,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-tree-05,tree,True,gain,False,False,dig,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-tree-05,tree,True,decoder,False,False,dig,1,False,False,0,missing chest or stack,blocks|fuel|items|pos,drop
+test-tree-05,tree,True,no_goal,False,True,dig,5,False,False,0,not a building item,blocks|fuel|items|pos,dig up dig forward placeDown
+test-tree-05,tree,True,adapter,False,True,dig,11,False,False,0,missing chest or stack,fuel|pos,dig up dig up dig up dig down down down dropDown
+test-tunnel-00,tunnel,False,base,False,False,dig,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-tunnel-00,tunnel,False,gain,False,False,dig,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-tunnel-00,tunnel,False,decoder,False,True,dig,5,False,False,0,missing chest or stack,,dig forward dig forward dropDown
+test-tunnel-00,tunnel,False,no_goal,False,True,dig,3,True,False,0,,blocks|fuel|items|pos,dig forward stop
+test-tunnel-00,tunnel,False,adapter,True,True,dig,5,True,False,0,,,dig forward dig forward stop
+test-tunnel-01,tunnel,False,base,False,False,dig,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-tunnel-01,tunnel,False,gain,False,False,dig,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-tunnel-01,tunnel,False,decoder,True,True,dig,7,True,False,0,,,dig forward dig forward dig forward stop
+test-tunnel-01,tunnel,False,no_goal,False,True,dig,3,True,False,0,,blocks|fuel|items|pos,dig forward stop
+test-tunnel-01,tunnel,False,adapter,True,True,dig,7,True,False,0,,,dig forward dig forward dig forward stop
+test-tunnel-02,tunnel,False,base,False,False,dig,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-tunnel-02,tunnel,False,gain,False,False,dig,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-tunnel-02,tunnel,False,decoder,False,True,dig,5,False,False,0,no material or occupied,blocks|fuel|items|pos,dig forward dig forward place
+test-tunnel-02,tunnel,False,no_goal,False,True,dig,3,True,False,0,,blocks|fuel|items|pos,dig forward stop
+test-tunnel-02,tunnel,False,adapter,False,True,dig,7,True,False,0,,blocks|fuel|items|pos,dig forward dig forward dig forward stop
+test-tunnel-03,tunnel,False,base,False,False,dig,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-tunnel-03,tunnel,False,gain,False,False,dig,1,False,False,0,missing or protected block,blocks|fuel|items|pos,digUp
+test-tunnel-03,tunnel,False,decoder,False,True,dig,5,False,False,0,blocked,,dig forward dig forward forward
+test-tunnel-03,tunnel,False,no_goal,False,True,dig,3,True,False,0,,blocks|fuel|items|pos,dig forward stop
+test-tunnel-03,tunnel,False,adapter,True,True,dig,5,True,False,0,,,dig forward dig forward stop
+test-tunnel-04,tunnel,True,base,False,False,dig,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-tunnel-04,tunnel,True,gain,False,False,dig,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-tunnel-04,tunnel,True,decoder,False,True,dig,2,False,False,0,not a building item,blocks|fuel|items|pos,dig place
+test-tunnel-04,tunnel,True,no_goal,False,True,dig,3,True,False,0,,blocks|fuel|items|pos,dig forward stop
+test-tunnel-04,tunnel,True,adapter,True,True,dig,7,True,False,0,,,dig forward dig forward dig forward stop
+test-tunnel-05,tunnel,True,base,False,False,dig,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-tunnel-05,tunnel,True,gain,False,False,dig,2,False,False,0,,blocks|fuel|items|pos,select1 select1
+test-tunnel-05,tunnel,True,decoder,False,True,dig,2,False,False,0,missing or protected block,blocks|fuel|items|pos,dig dig
+test-tunnel-05,tunnel,True,no_goal,False,True,dig,3,True,False,0,,blocks|fuel|items|pos,dig forward stop
+test-tunnel-05,tunnel,True,adapter,False,True,dig,7,True,False,0,,blocks|fuel|items|pos,dig forward dig forward dig forward stop
+test-wheat-00,wheat,False,base,False,False,dig,2,False,False,0,,blocks|items,select1 select1
+test-wheat-00,wheat,False,gain,False,False,dig,2,False,False,0,,blocks|items,select1 select1
+test-wheat-00,wheat,False,decoder,True,True,dig,3,True,False,0,,,dig place stop
+test-wheat-00,wheat,False,no_goal,True,True,dig,3,True,False,0,,,dig place stop
+test-wheat-00,wheat,False,adapter,True,True,dig,3,True,False,0,,,dig place stop
+test-wheat-01,wheat,False,base,False,False,stop,2,False,False,0,,,select1 select1
+test-wheat-01,wheat,False,gain,False,False,stop,1,False,False,0,missing or protected block,,digUp
+test-wheat-01,wheat,False,decoder,True,True,stop,1,True,False,0,,,stop
+test-wheat-01,wheat,False,no_goal,True,True,stop,1,True,False,0,,,stop
+test-wheat-01,wheat,False,adapter,True,True,stop,1,True,False,0,,,stop
+test-wheat-02,wheat,False,base,False,False,stop,2,False,False,0,,,select1 select1
+test-wheat-02,wheat,False,gain,False,False,stop,2,False,False,0,,,select1 select1
+test-wheat-02,wheat,False,decoder,True,True,stop,1,True,False,0,,,stop
+test-wheat-02,wheat,False,no_goal,True,True,stop,1,True,False,0,,,stop
+test-wheat-02,wheat,False,adapter,True,True,stop,1,True,False,0,,,stop
+test-wheat-03,wheat,False,base,False,False,dig,2,False,False,0,,blocks|items,select1 select1
+test-wheat-03,wheat,False,gain,False,False,dig,1,False,False,0,missing or protected block,blocks|items,digUp
+test-wheat-03,wheat,False,decoder,False,False,dig,1,True,False,0,,blocks|items,stop
+test-wheat-03,wheat,False,no_goal,True,True,dig,3,True,False,0,,,dig place stop
+test-wheat-03,wheat,False,adapter,True,True,dig,3,True,False,0,,,dig place stop
+test-wheat-04,wheat,True,base,False,False,dig,1,False,False,0,missing or protected block,blocks|items,digDown
+test-wheat-04,wheat,True,gain,False,False,dig,1,False,False,0,missing or protected block,blocks|items,digDown
+test-wheat-04,wheat,True,decoder,False,False,dig,2,False,False,0,,blocks|items|slot,select2 select2
+test-wheat-04,wheat,True,no_goal,True,True,dig,3,True,False,0,,,dig place stop
+test-wheat-04,wheat,True,adapter,False,True,dig,3,False,False,0,no material or occupied,,dig place place
+test-wheat-05,wheat,True,base,False,False,stop,1,False,False,0,missing or protected block,,digDown
+test-wheat-05,wheat,True,gain,False,False,stop,1,False,False,0,missing or protected block,,digDown
+test-wheat-05,wheat,True,decoder,False,False,stop,2,False,False,0,,slot,select2 select2
+test-wheat-05,wheat,True,no_goal,True,True,stop,1,True,False,0,,,stop
+test-wheat-05,wheat,True,adapter,False,False,stop,1,False,False,0,no material or occupied,,place

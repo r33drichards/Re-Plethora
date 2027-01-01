@@ -1,0 +1,419 @@
+{
+  "training_rows": 55818,
+  "previous_passes": 305,
+  "models": {
+    "unified": {
+      "training_correct": 55818,
+      "paths_unchanged": 305,
+      "first_changes": []
+    },
+    "both-1901": {
+      "training_correct": 55818,
+      "paths_unchanged": 302,
+      "first_changes": [
+        {
+          "id": "blind-column-01-column",
+          "family": "column",
+          "decision": 1,
+          "parent": "place",
+          "candidate": "forward"
+        },
+        {
+          "id": "blind-column-05-column",
+          "family": "column",
+          "decision": 1,
+          "parent": "place",
+          "candidate": "forward"
+        },
+        {
+          "id": "blind-blocked-03-blocked",
+          "family": "blocked",
+          "decision": 1,
+          "parent": "forward",
+          "candidate": "stop"
+        }
+      ]
+    },
+    "both-1902": {
+      "training_correct": 55818,
+      "paths_unchanged": 299,
+      "first_changes": [
+        {
+          "id": "blind-column-00-column",
+          "family": "column",
+          "decision": 1,
+          "parent": "place",
+          "candidate": "forward"
+        },
+        {
+          "id": "blind-column-02-column",
+          "family": "column",
+          "decision": 1,
+          "parent": "place",
+          "candidate": "forward"
+        },
+        {
+          "id": "blind-column-04-column",
+          "family": "column",
+          "decision": 1,
+          "parent": "place",
+          "candidate": "forward"
+        },
+        {
+          "id": "blind-column-01-column",
+          "family": "column",
+          "decision": 1,
+          "parent": "place",
+          "candidate": "forward"
+        },
+        {
+          "id": "blind-column-05-column",
+          "family": "column",
+          "decision": 1,
+          "parent": "place",
+          "candidate": "forward"
+        },
+        {
+          "id": "blind-blocked-03-blocked",
+          "family": "blocked",
+          "decision": 1,
+          "parent": "forward",
+          "candidate": "stop"
+        }
+      ]
+    },
+    "both-1903": {
+      "training_correct": 55818,
+      "paths_unchanged": 302,
+      "first_changes": [
+        {
+          "id": "blind-column-01-column",
+          "family": "column",
+          "decision": 1,
+          "parent": "place",
+          "candidate": "forward"
+        },
+        {
+          "id": "blind-column-05-column",
+          "family": "column",
+          "decision": 1,
+          "parent": "place",
+          "candidate": "forward"
+        },
+        {
+          "id": "blind-blocked-03-blocked",
+          "family": "blocked",
+          "decision": 1,
+          "parent": "forward",
+          "candidate": "stop"
+        }
+      ]
+    },
+    "layout-1901": {
+      "training_correct": 55818,
+      "paths_unchanged": 304,
+      "first_changes": [
+        {
+          "id": "blind-column-05-column",
+          "family": "column",
+          "decision": 7,
+          "parent": "place",
+          "candidate": "forward"
+        }
+      ]
+    },
+    "layout-1902": {
+      "training_correct": 55818,
+      "paths_unchanged": 303,
+      "first_changes": [
+        {
+          "id": "blind-column-01-column",
+          "family": "column",
+          "decision": 5,
+          "parent": "place",
+          "candidate": "forward"
+        },
+        {
+          "id": "blind-column-05-column",
+          "family": "column",
+          "decision": 7,
+          "parent": "place",
+          "candidate": "forward"
+        }
+      ]
+    },
+    "layout-1903": {
+      "training_correct": 55818,
+      "paths_unchanged": 297,
+      "first_changes": [
+        {
+          "id": "blind-stairs-00-stairs",
+          "family": "stairs",
+          "decision": 2,
+          "parent": "up",
+          "candidate": "forward"
+        },
+        {
+          "id": "blind-stairs-02-stairs",
+          "family": "stairs",
+          "decision": 2,
+          "parent": "up",
+          "candidate": "forward"
+        },
+        {
+          "id": "blind-stairs-04-stairs",
+          "family": "stairs",
+          "decision": 2,
+          "parent": "up",
+          "candidate": "forward"
+        },
+        {
+          "id": "intent-bridge-00-stairs",
+          "family": "stairs",
+          "decision": 2,
+          "parent": "up",
+          "candidate": "forward"
+        },
+        {
+          "id": "intent-bridge-02-stairs",
+          "family": "stairs",
+          "decision": 2,
+          "parent": "up",
+          "candidate": "forward"
+        },
+        {
+          "id": "intent-bridge-04-stairs",
+          "family": "stairs",
+          "decision": 2,
+          "parent": "up",
+          "candidate": "forward"
+        },
+        {
+          "id": "blind-column-01-column",
+          "family": "column",
+          "decision": 5,
+          "parent": "place",
+          "candidate": "forward"
+        },
+        {
+          "id": "blind-column-05-column",
+          "family": "column",
+          "decision": 7,
+          "parent": "place",
+          "candidate": "forward"
+        }
+      ]
+    },
+    "replay-1901": {
+      "training_correct": 55818,
+      "paths_unchanged": 303,
+      "first_changes": [
+        {
+          "id": "blind-stairs-00-stairs",
+          "family": "stairs",
+          "decision": 2,
+          "parent": "up",
+          "candidate": "forward"
+        },
+        {
+          "id": "intent-bridge-00-stairs",
+          "family": "stairs",
+          "decision": 2,
+          "parent": "up",
+          "candidate": "forward"
+        }
+      ]
+    },
+    "replay-1902": {
+      "training_correct": 55818,
+      "paths_unchanged": 301,
+      "first_changes": [
+        {
+          "id": "blind-stairs-00-stairs",
+          "family": "stairs",
+          "decision": 2,
+          "parent": "up",
+          "candidate": "forward"
+        },
+        {
+          "id": "intent-bridge-00-stairs",
+          "family": "stairs",
+          "decision": 2,
+          "parent": "up",
+          "candidate": "forward"
+        },
+        {
+          "id": "blind-column-01-column",
+          "family": "column",
+          "decision": 5,
+          "parent": "place",
+          "candidate": "forward"
+        },
+        {
+          "id": "blind-column-05-column",
+          "family": "column",
+          "decision": 7,
+          "parent": "place",
+          "candidate": "forward"
+        }
+      ]
+    },
+    "replay-1903": {
+      "training_correct": 55818,
+      "paths_unchanged": 298,
+      "first_changes": [
+        {
+          "id": "blind-stairs-00-stairs",
+          "family": "stairs",
+          "decision": 2,
+          "parent": "up",
+          "candidate": "forward"
+        },
+        {
+          "id": "blind-stairs-02-stairs",
+          "family": "stairs",
+          "decision": 2,
+          "parent": "up",
+          "candidate": "forward"
+        },
+        {
+          "id": "blind-stairs-04-stairs",
+          "family": "stairs",
+          "decision": 2,
+          "parent": "up",
+          "candidate": "forward"
+        },
+        {
+          "id": "intent-bridge-00-stairs",
+          "family": "stairs",
+          "decision": 2,
+          "parent": "up",
+          "candidate": "forward"
+        },
+        {
+          "id": "intent-bridge-02-stairs",
+          "family": "stairs",
+          "decision": 2,
+          "parent": "up",
+          "candidate": "forward"
+        },
+        {
+          "id": "intent-bridge-04-stairs",
+          "family": "stairs",
+          "decision": 2,
+          "parent": "up",
+          "candidate": "forward"
+        },
+        {
+          "id": "blind-column-05-column",
+          "family": "column",
+          "decision": 7,
+          "parent": "place",
+          "candidate": "forward"
+        }
+      ]
+    },
+    "wording-1901": {
+      "training_correct": 55818,
+      "paths_unchanged": 302,
+      "first_changes": [
+        {
+          "id": "blind-column-01-column",
+          "family": "column",
+          "decision": 1,
+          "parent": "place",
+          "candidate": "forward"
+        },
+        {
+          "id": "blind-column-05-column",
+          "family": "column",
+          "decision": 1,
+          "parent": "place",
+          "candidate": "forward"
+        },
+        {
+          "id": "blind-blocked-03-blocked",
+          "family": "blocked",
+          "decision": 1,
+          "parent": "forward",
+          "candidate": "stop"
+        }
+      ]
+    },
+    "wording-1902": {
+      "training_correct": 55818,
+      "paths_unchanged": 299,
+      "first_changes": [
+        {
+          "id": "blind-column-00-column",
+          "family": "column",
+          "decision": 1,
+          "parent": "place",
+          "candidate": "forward"
+        },
+        {
+          "id": "blind-column-02-column",
+          "family": "column",
+          "decision": 1,
+          "parent": "place",
+          "candidate": "forward"
+        },
+        {
+          "id": "blind-column-04-column",
+          "family": "column",
+          "decision": 1,
+          "parent": "place",
+          "candidate": "forward"
+        },
+        {
+          "id": "blind-column-01-column",
+          "family": "column",
+          "decision": 1,
+          "parent": "place",
+          "candidate": "forward"
+        },
+        {
+          "id": "blind-column-05-column",
+          "family": "column",
+          "decision": 1,
+          "parent": "place",
+          "candidate": "forward"
+        },
+        {
+          "id": "blind-blocked-03-blocked",
+          "family": "blocked",
+          "decision": 1,
+          "parent": "forward",
+          "candidate": "stop"
+        }
+      ]
+    },
+    "wording-1903": {
+      "training_correct": 55818,
+      "paths_unchanged": 302,
+      "first_changes": [
+        {
+          "id": "blind-column-01-column",
+          "family": "column",
+          "decision": 1,
+          "parent": "place",
+          "candidate": "forward"
+        },
+        {
+          "id": "blind-column-05-column",
+          "family": "column",
+          "decision": 1,
+          "parent": "place",
+          "candidate": "forward"
+        },
+        {
+          "id": "blind-blocked-03-blocked",
+          "family": "blocked",
+          "decision": 1,
+          "parent": "forward",
+          "candidate": "stop"
+        }
+      ]
+    }
+  }
+}

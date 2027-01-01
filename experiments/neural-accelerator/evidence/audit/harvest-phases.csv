@@ -1,0 +1,8 @@
+phase,start_ms,end_ms,elapsed_ms
+load_and_scan,0,946,946
+bind,946,7466,6520
+predict_validate,7466,10145,2679
+mine,10145,193014,182869
+pickup,193014,193722,708
+return,193722,200209,6487
+unload,200209,201692,1483

@@ -1,0 +1,128 @@
+{
+    "schema_version": 1,
+    "id": "afb786d4-aae7-4f89-b7db-35e685235e75",
+    "task_name": "generalization",
+    "trial_name": "generalization__xeVB4Ra",
+    "trial_uri": "file:///workspace/neural-accelerator/deps/mc-harbor-v10live-1/jobs/generalization/generalization__xeVB4Ra",
+    "task_id": {
+        "path": "/workspace/neural-accelerator/deps/mc-harbor-v10live-1/tasks/generalization"
+    },
+    "source": null,
+    "task_checksum": "e103c54387336bcb03e01f66dab7126e949758ce4298bb0e21d2c7cc9b401297",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "/workspace/neural-accelerator/deps/mc-harbor-v10live-1/tasks/generalization",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "generalization__xeVB4Ra",
+        "trials_dir": "/workspace/neural-accelerator/deps/mc-harbor-v10live-1/jobs/generalization",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "turtlebench.v10.live:LiveAgent",
+            "import_path": null,
+            "model_name": null,
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "47bfabc7-ee35-4df2-a968-cbad67d19c7b",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "turtlebench-v10-comparison",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "v9": 0.38878143133462284,
+            "v10": 0.4081237911025145
+        }
+    },
+    "verifier_environment_mode": "shared",
+    "exception_info": null,
+    "started_at": "2026-12-31T15:00:31.891669Z",
+    "finished_at": "2026-12-31T15:08:38.360693Z",
+    "environment_setup": {
+        "started_at": "2026-12-31T15:00:32.042461Z",
+        "finished_at": "2026-12-31T15:00:37.649509Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-31T15:00:37.649661Z",
+        "finished_at": "2026-12-31T15:00:37.649771Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-31T15:00:37.649878Z",
+        "finished_at": "2026-12-31T15:08:22.039608Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-31T15:08:22.693144Z",
+        "finished_at": "2026-12-31T15:08:26.497801Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

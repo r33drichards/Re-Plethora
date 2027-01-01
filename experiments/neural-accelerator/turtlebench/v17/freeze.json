@@ -1,0 +1,1824 @@
+{
+  "candidates": [
+    {
+      "boundaries": {
+        "bound": 84,
+        "compiled": 98,
+        "exact": 43
+      },
+      "bytes": 4710900,
+      "dev": {
+        "by_category": {
+          "compare": 2,
+          "compound": 6,
+          "difference": 6,
+          "elision": 7,
+          "mixed": 4,
+          "near": 6,
+          "repeated": 7,
+          "sum": 3
+        },
+        "complete": 41,
+        "conflicts": 18,
+        "job_correct": 466,
+        "passed": 466,
+        "routes": {
+          "bound": 62,
+          "framed": 196,
+          "slots": 42,
+          "spatial": 8,
+          "v8": 716
+        },
+        "test_last": 7
+      },
+      "earlier": {
+        "by_category": {
+          "compare": 16,
+          "compound": 30,
+          "difference": 28,
+          "elision": 32,
+          "mixed": 28,
+          "near": 25,
+          "repeated": 29,
+          "sum": 28
+        },
+        "complete": 216,
+        "job_correct": 951,
+        "passed": 951,
+        "routes": {
+          "bound": 246,
+          "framed": 778
+        }
+      },
+      "eligible": true,
+      "legacy": 2822,
+      "retained": 2822,
+      "training": {
+        "boundary_weight": 0.65,
+        "classes": 58,
+        "curve": [
+          {
+            "boundary_loss": 0.016975730657577515,
+            "loss": 0.04284277185797691,
+            "region_accuracy": 0.9937499761581421,
+            "step": 300,
+            "tag_accuracy": 0.987500011920929,
+            "tag_loss": 0.03180854767560959
+          },
+          {
+            "boundary_loss": 0.011492584832012653,
+            "loss": 0.0316682830452919,
+            "region_accuracy": 0.996874988079071,
+            "step": 600,
+            "tag_accuracy": 0.9906250238418579,
+            "tag_loss": 0.024198103696107864
+          },
+          {
+            "boundary_loss": 0.004854520782828331,
+            "loss": 0.02383793704211712,
+            "region_accuracy": 0.9984375238418579,
+            "step": 900,
+            "tag_accuracy": 0.9937499761581421,
+            "tag_loss": 0.020682498812675476
+          },
+          {
+            "boundary_loss": 0.008688829839229584,
+            "loss": 0.01250420417636633,
+            "region_accuracy": 0.996874988079071,
+            "step": 1200,
+            "tag_accuracy": 0.996874988079071,
+            "tag_loss": 0.0068564647808671
+          },
+          {
+            "boundary_loss": 0.00710629066452384,
+            "loss": 0.013234620913863182,
+            "region_accuracy": 0.996874988079071,
+            "step": 1500,
+            "tag_accuracy": 0.995312511920929,
+            "tag_loss": 0.008615531958639622
+          },
+          {
+            "boundary_loss": 0.0021321990061551332,
+            "loss": 0.006240081042051315,
+            "region_accuracy": 0.9984375238418579,
+            "step": 1800,
+            "tag_accuracy": 1.0,
+            "tag_loss": 0.004854151513427496
+          },
+          {
+            "boundary_loss": 0.004689094144850969,
+            "loss": 0.007144072093069553,
+            "region_accuracy": 0.9984375238418579,
+            "step": 2100,
+            "tag_accuracy": 0.9984375238418579,
+            "tag_loss": 0.004096161108464003
+          },
+          {
+            "loss": 0.024280140176415443,
+            "slot_accuracy": 1.0,
+            "slot_step": 200
+          },
+          {
+            "loss": 0.004720771685242653,
+            "slot_accuracy": 1.0,
+            "slot_step": 400
+          },
+          {
+            "loss": 0.005003280937671661,
+            "slot_accuracy": 1.0,
+            "slot_step": 600
+          },
+          {
+            "loss": 0.006015073508024216,
+            "slot_accuracy": 1.0,
+            "slot_step": 800
+          }
+        ],
+        "examples": 16000,
+        "head": "gold",
+        "mask_probability": 0.1,
+        "parameters": 39312,
+        "radius": 2,
+        "sampling": "uniform",
+        "sha256": "9f39c6210a6b9c47bfffe62e60f1752adb7fa1771e8807420b3550b0b1df3af1",
+        "slot_examples": 30216,
+        "steps": 2100,
+        "tokens": 847936,
+        "training": {
+          "training-1.jsonl.gz": "5d859351391f6c3e28d28ffc5e5956b6de2fe56c23409fef48060bcce39365fd"
+        },
+        "version": 17,
+        "vocabulary": 320,
+        "width": 80
+      },
+      "version": 17,
+      "weights": "9f39c6210a6b9c47bfffe62e60f1752adb7fa1771e8807420b3550b0b1df3af1"
+    },
+    {
+      "boundaries": {
+        "bound": 184,
+        "compiled": 184,
+        "exact": 140
+      },
+      "bytes": 4801247,
+      "dev": {
+        "by_category": {
+          "compare": 10,
+          "compound": 10,
+          "difference": 17,
+          "elision": 12,
+          "mixed": 6,
+          "near": 12,
+          "repeated": 16,
+          "sum": 10
+        },
+        "complete": 93,
+        "conflicts": 46,
+        "job_correct": 590,
+        "passed": 590,
+        "routes": {
+          "bound": 32,
+          "framed": 368,
+          "slots": 24,
+          "v8": 600
+        },
+        "test_last": 12
+      },
+      "earlier": {
+        "by_category": {
+          "compare": 32,
+          "compound": 32,
+          "difference": 32,
+          "elision": 32,
+          "mixed": 32,
+          "near": 32,
+          "repeated": 32,
+          "sum": 32
+        },
+        "complete": 256,
+        "job_correct": 1024,
+        "passed": 1024,
+        "routes": {
+          "bound": 94,
+          "framed": 930
+        }
+      },
+      "eligible": true,
+      "legacy": 2822,
+      "retained": 2822,
+      "training": {
+        "boundary_weight": 0.75,
+        "classes": 58,
+        "curve": [
+          {
+            "boundary_loss": 0.008953722193837166,
+            "loss": 0.028451379388570786,
+            "region_accuracy": 0.9984375238418579,
+            "step": 300,
+            "tag_accuracy": 0.9921875,
+            "tag_loss": 0.021736087277531624
+          },
+          {
+            "boundary_loss": 0.0015924994368106127,
+            "loss": 0.016073737293481827,
+            "region_accuracy": 1.0,
+            "step": 600,
+            "tag_accuracy": 0.995312511920929,
+            "tag_loss": 0.014879363588988781
+          },
+          {
+            "boundary_loss": 0.005429735407233238,
+            "loss": 0.013999292626976967,
+            "region_accuracy": 0.9984375238418579,
+            "step": 900,
+            "tag_accuracy": 0.996874988079071,
+            "tag_loss": 0.009926990605890751
+          },
+          {
+            "boundary_loss": 0.005034227855503559,
+            "loss": 0.011849546805024147,
+            "region_accuracy": 0.9984375238418579,
+            "step": 1200,
+            "tag_accuracy": 0.996874988079071,
+            "tag_loss": 0.008073875680565834
+          },
+          {
+            "boundary_loss": 0.002827931195497513,
+            "loss": 0.009590376168489456,
+            "region_accuracy": 0.9984375238418579,
+            "step": 1500,
+            "tag_accuracy": 0.996874988079071,
+            "tag_loss": 0.0074694277718663216
+          },
+          {
+            "boundary_loss": 0.0027704413514584303,
+            "loss": 0.008103656582534313,
+            "region_accuracy": 0.9984375238418579,
+            "step": 1800,
+            "tag_accuracy": 0.996874988079071,
+            "tag_loss": 0.006025825627148151
+          },
+          {
+            "boundary_loss": 0.005576233379542828,
+            "loss": 0.016520271077752113,
+            "region_accuracy": 0.9984375238418579,
+            "step": 2100,
+            "tag_accuracy": 0.995312511920929,
+            "tag_loss": 0.012338096275925636
+          },
+          {
+            "boundary_loss": 0.00023458947543986142,
+            "loss": 0.003450709395110607,
+            "region_accuracy": 1.0,
+            "step": 2400,
+            "tag_accuracy": 0.9984375238418579,
+            "tag_loss": 0.003274767193943262
+          },
+          {
+            "boundary_loss": 0.0005182881141081452,
+            "loss": 0.0057584973983466625,
+            "region_accuracy": 1.0,
+            "step": 2700,
+            "tag_accuracy": 0.9984375238418579,
+            "tag_loss": 0.005369781516492367
+          },
+          {
+            "boundary_loss": 0.00031860239687375724,
+            "loss": 0.0028092844877392054,
+            "region_accuracy": 1.0,
+            "step": 2800,
+            "tag_accuracy": 1.0,
+            "tag_loss": 0.0025703327264636755
+          },
+          {
+            "loss": 0.03137252852320671,
+            "slot_accuracy": 1.0,
+            "slot_step": 200
+          },
+          {
+            "loss": 0.006234410218894482,
+            "slot_accuracy": 1.0,
+            "slot_step": 400
+          },
+          {
+            "loss": 0.0081576993688941,
+            "slot_accuracy": 1.0,
+            "slot_step": 600
+          },
+          {
+            "loss": 0.006781667470932007,
+            "slot_accuracy": 1.0,
+            "slot_step": 800
+          }
+        ],
+        "examples": 28000,
+        "head": "gold",
+        "mask_probability": 0.12,
+        "parameters": 61696,
+        "radius": 3,
+        "sampling": "uniform",
+        "sha256": "564954bac3bcd3748c31a994ac3ccee0febc4bd9b8b0daaafe0669ba6765de02",
+        "slot_examples": 52800,
+        "steps": 2800,
+        "tokens": 1551106,
+        "training": {
+          "training-1.jsonl.gz": "5d859351391f6c3e28d28ffc5e5956b6de2fe56c23409fef48060bcce39365fd",
+          "training-2.jsonl.gz": "a27dbc566031f6249d9b47b9400ba707ead12be9c6981829b5d09b29781a492f"
+        },
+        "version": 18,
+        "vocabulary": 373,
+        "width": 96
+      },
+      "version": 18,
+      "weights": "564954bac3bcd3748c31a994ac3ccee0febc4bd9b8b0daaafe0669ba6765de02"
+    },
+    {
+      "boundaries": {
+        "bound": 364,
+        "compiled": 364,
+        "exact": 176
+      },
+      "bytes": 4805579,
+      "dev": {
+        "by_category": {
+          "compare": 24,
+          "compound": 20,
+          "difference": 23,
+          "elision": 24,
+          "mixed": 16,
+          "near": 20,
+          "repeated": 24,
+          "sum": 22
+        },
+        "complete": 173,
+        "conflicts": 86,
+        "job_correct": 812,
+        "passed": 812,
+        "routes": {
+          "bound": 16,
+          "framed": 728,
+          "slots": 24,
+          "v8": 256
+        },
+        "test_last": 44
+      },
+      "earlier": {
+        "by_category": {
+          "compare": 32,
+          "compound": 32,
+          "difference": 32,
+          "elision": 32,
+          "mixed": 32,
+          "near": 32,
+          "repeated": 32,
+          "sum": 32
+        },
+        "complete": 256,
+        "job_correct": 1024,
+        "passed": 1024,
+        "routes": {
+          "bound": 38,
+          "framed": 986
+        }
+      },
+      "eligible": true,
+      "legacy": 2822,
+      "retained": 2822,
+      "training": {
+        "boundary_weight": 0.85,
+        "classes": 58,
+        "curve": [
+          {
+            "boundary_loss": 0.011391674168407917,
+            "loss": 0.04103846102952957,
+            "region_accuracy": 0.995312511920929,
+            "step": 300,
+            "tag_accuracy": 0.9937499761581421,
+            "tag_loss": 0.031355537474155426
+          },
+          {
+            "boundary_loss": 0.007288081105798483,
+            "loss": 0.01935778185725212,
+            "region_accuracy": 0.996874988079071,
+            "step": 600,
+            "tag_accuracy": 0.9906250238418579,
+            "tag_loss": 0.013162912800908089
+          },
+          {
+            "boundary_loss": 0.0034600545186549425,
+            "loss": 0.021958421915769577,
+            "region_accuracy": 0.9984375238418579,
+            "step": 900,
+            "tag_accuracy": 0.9937499761581421,
+            "tag_loss": 0.019017376005649567
+          },
+          {
+            "boundary_loss": 0.003133874386548996,
+            "loss": 0.0192458163946867,
+            "region_accuracy": 1.0,
+            "step": 1200,
+            "tag_accuracy": 0.995312511920929,
+            "tag_loss": 0.016582023352384567
+          },
+          {
+            "boundary_loss": 0.0019177921349182725,
+            "loss": 0.006725540850311518,
+            "region_accuracy": 1.0,
+            "step": 1500,
+            "tag_accuracy": 0.996874988079071,
+            "tag_loss": 0.005095417611300945
+          },
+          {
+            "boundary_loss": 0.0060475170612335205,
+            "loss": 0.017494942992925644,
+            "region_accuracy": 0.9984375238418579,
+            "step": 1800,
+            "tag_accuracy": 0.9937499761581421,
+            "tag_loss": 0.012354552745819092
+          },
+          {
+            "boundary_loss": 0.004423900507390499,
+            "loss": 0.0261879600584507,
+            "region_accuracy": 0.9984375238418579,
+            "step": 2100,
+            "tag_accuracy": 0.989062488079071,
+            "tag_loss": 0.022427644580602646
+          },
+          {
+            "boundary_loss": 0.0017671659588813782,
+            "loss": 0.00834881141781807,
+            "region_accuracy": 1.0,
+            "step": 2400,
+            "tag_accuracy": 0.9984375238418579,
+            "tag_loss": 0.006846720818430185
+          },
+          {
+            "boundary_loss": 0.0009803265566006303,
+            "loss": 0.002960389945656061,
+            "region_accuracy": 1.0,
+            "step": 2700,
+            "tag_accuracy": 1.0,
+            "tag_loss": 0.002127112355083227
+          },
+          {
+            "boundary_loss": 0.002142264973372221,
+            "loss": 0.004926110152155161,
+            "region_accuracy": 0.9984375238418579,
+            "step": 3000,
+            "tag_accuracy": 0.9984375238418579,
+            "tag_loss": 0.0031051847618073225
+          },
+          {
+            "boundary_loss": 0.005271672736853361,
+            "loss": 0.02030789852142334,
+            "region_accuracy": 0.9984375238418579,
+            "step": 3200,
+            "tag_accuracy": 0.995312511920929,
+            "tag_loss": 0.01582697592675686
+          },
+          {
+            "loss": 0.06779472529888153,
+            "slot_accuracy": 0.99609375,
+            "slot_step": 200
+          },
+          {
+            "loss": 0.0415954664349556,
+            "slot_accuracy": 0.9921875,
+            "slot_step": 400
+          },
+          {
+            "loss": 0.024159077554941177,
+            "slot_accuracy": 0.99609375,
+            "slot_step": 600
+          },
+          {
+            "loss": 0.0562455840408802,
+            "slot_accuracy": 0.9921875,
+            "slot_step": 800
+          }
+        ],
+        "examples": 40000,
+        "head": "corrupt",
+        "mask_probability": 0.12,
+        "parameters": 62704,
+        "radius": 3,
+        "sampling": "uniform",
+        "sha256": "a91fe06bc971b01bc5365458db13856c9007cf5d00fba7c28821c0adb3002aa6",
+        "slot_examples": 113556,
+        "steps": 3200,
+        "tokens": 2292882,
+        "training": {
+          "training-1.jsonl.gz": "5d859351391f6c3e28d28ffc5e5956b6de2fe56c23409fef48060bcce39365fd",
+          "training-2.jsonl.gz": "a27dbc566031f6249d9b47b9400ba707ead12be9c6981829b5d09b29781a492f",
+          "training-3.jsonl.gz": "ad6143e32ecb89f49d70e7ccfe2d38e21aff287b96bb0dcdcc5ed85d849bf9a4"
+        },
+        "version": 19,
+        "vocabulary": 394,
+        "width": 96
+      },
+      "version": 19,
+      "weights": "a91fe06bc971b01bc5365458db13856c9007cf5d00fba7c28821c0adb3002aa6"
+    },
+    {
+      "boundaries": {
+        "bound": 326,
+        "compiled": 326,
+        "exact": 162
+      },
+      "bytes": 4842443,
+      "dev": {
+        "by_category": {
+          "compare": 24,
+          "compound": 22,
+          "difference": 8,
+          "elision": 24,
+          "mixed": 16,
+          "near": 24,
+          "repeated": 24,
+          "sum": 24
+        },
+        "complete": 166,
+        "conflicts": 82,
+        "job_correct": 797,
+        "passed": 797,
+        "routes": {
+          "bound": 32,
+          "framed": 652,
+          "slots": 26,
+          "spatial": 8,
+          "v8": 306
+        },
+        "test_last": 42
+      },
+      "earlier": {
+        "by_category": {
+          "compare": 32,
+          "compound": 32,
+          "difference": 32,
+          "elision": 32,
+          "mixed": 32,
+          "near": 32,
+          "repeated": 32,
+          "sum": 32
+        },
+        "complete": 256,
+        "job_correct": 1024,
+        "passed": 1024,
+        "routes": {
+          "bound": 112,
+          "framed": 912
+        }
+      },
+      "eligible": true,
+      "legacy": 2822,
+      "retained": 2822,
+      "training": {
+        "boundary_weight": 1.15,
+        "classes": 58,
+        "curve": [
+          {
+            "boundary_loss": 0.010221997275948524,
+            "loss": 0.02697739005088806,
+            "region_accuracy": 0.995312511920929,
+            "step": 300,
+            "tag_accuracy": 0.996874988079071,
+            "tag_loss": 0.015222093090415001
+          },
+          {
+            "boundary_loss": 0.009761554189026356,
+            "loss": 0.020995113998651505,
+            "region_accuracy": 0.9984375238418579,
+            "step": 600,
+            "tag_accuracy": 0.9984375238418579,
+            "tag_loss": 0.009769326075911522
+          },
+          {
+            "boundary_loss": 0.015306602232158184,
+            "loss": 0.03281199187040329,
+            "region_accuracy": 0.996874988079071,
+            "step": 900,
+            "tag_accuracy": 0.996874988079071,
+            "tag_loss": 0.015209399163722992
+          },
+          {
+            "boundary_loss": 0.0018189646070823073,
+            "loss": 0.014362146146595478,
+            "region_accuracy": 1.0,
+            "step": 1200,
+            "tag_accuracy": 0.995312511920929,
+            "tag_loss": 0.012270336970686913
+          },
+          {
+            "boundary_loss": 0.003107537515461445,
+            "loss": 0.009508094750344753,
+            "region_accuracy": 0.9984375238418579,
+            "step": 1500,
+            "tag_accuracy": 0.9984375238418579,
+            "tag_loss": 0.00593442702665925
+          },
+          {
+            "boundary_loss": 0.0023388750851154327,
+            "loss": 0.008751295506954193,
+            "region_accuracy": 0.9984375238418579,
+            "step": 1800,
+            "tag_accuracy": 0.9984375238418579,
+            "tag_loss": 0.006061588879674673
+          },
+          {
+            "boundary_loss": 0.0003671132435556501,
+            "loss": 0.006101238075643778,
+            "region_accuracy": 1.0,
+            "step": 2100,
+            "tag_accuracy": 0.996874988079071,
+            "tag_loss": 0.005679057911038399
+          },
+          {
+            "boundary_loss": 0.000579607323743403,
+            "loss": 0.008858746849000454,
+            "region_accuracy": 1.0,
+            "step": 2400,
+            "tag_accuracy": 0.9984375238418579,
+            "tag_loss": 0.008192198351025581
+          },
+          {
+            "boundary_loss": 0.0012823421275243163,
+            "loss": 0.003333090804517269,
+            "region_accuracy": 1.0,
+            "step": 2700,
+            "tag_accuracy": 1.0,
+            "tag_loss": 0.0018583973869681358
+          },
+          {
+            "boundary_loss": 0.0029994999058544636,
+            "loss": 0.008582302369177341,
+            "region_accuracy": 0.9984375238418579,
+            "step": 3000,
+            "tag_accuracy": 0.996874988079071,
+            "tag_loss": 0.005132877267897129
+          },
+          {
+            "boundary_loss": 0.00048519321717321873,
+            "loss": 0.005315922200679779,
+            "region_accuracy": 1.0,
+            "step": 3300,
+            "tag_accuracy": 0.996874988079071,
+            "tag_loss": 0.004757950082421303
+          },
+          {
+            "loss": 0.04193135350942612,
+            "slot_accuracy": 1.0,
+            "slot_step": 200
+          },
+          {
+            "loss": 0.009119216352701187,
+            "slot_accuracy": 1.0,
+            "slot_step": 400
+          },
+          {
+            "loss": 0.001051520463079214,
+            "slot_accuracy": 1.0,
+            "slot_step": 600
+          },
+          {
+            "loss": 0.008740680292248726,
+            "slot_accuracy": 1.0,
+            "slot_step": 800
+          }
+        ],
+        "examples": 40000,
+        "head": "gold",
+        "mask_probability": 0.15,
+        "parameters": 71920,
+        "radius": 4,
+        "sampling": "edges",
+        "sha256": "a9a7707fab5f644dac99c25717287c5b6c37640b09995c26a04f871005252cb3",
+        "slot_examples": 75704,
+        "steps": 3300,
+        "tokens": 2292882,
+        "training": {
+          "training-1.jsonl.gz": "5d859351391f6c3e28d28ffc5e5956b6de2fe56c23409fef48060bcce39365fd",
+          "training-2.jsonl.gz": "a27dbc566031f6249d9b47b9400ba707ead12be9c6981829b5d09b29781a492f",
+          "training-3.jsonl.gz": "ad6143e32ecb89f49d70e7ccfe2d38e21aff287b96bb0dcdcc5ed85d849bf9a4"
+        },
+        "version": 20,
+        "vocabulary": 394,
+        "width": 96
+      },
+      "version": 20,
+      "weights": "a9a7707fab5f644dac99c25717287c5b6c37640b09995c26a04f871005252cb3"
+    },
+    {
+      "boundaries": {
+        "bound": 425,
+        "compiled": 432,
+        "exact": 284
+      },
+      "bytes": 4811163,
+      "dev": {
+        "by_category": {
+          "compare": 26,
+          "compound": 22,
+          "difference": 28,
+          "elision": 26,
+          "mixed": 30,
+          "near": 28,
+          "repeated": 26,
+          "sum": 26
+        },
+        "complete": 212,
+        "conflicts": 106,
+        "job_correct": 899,
+        "passed": 899,
+        "routes": {
+          "framed": 864,
+          "spatial": 8,
+          "v8": 152
+        },
+        "test_last": 50
+      },
+      "earlier": {
+        "by_category": {
+          "compare": 32,
+          "compound": 32,
+          "difference": 32,
+          "elision": 32,
+          "mixed": 32,
+          "near": 32,
+          "repeated": 32,
+          "sum": 32
+        },
+        "complete": 256,
+        "job_correct": 1024,
+        "passed": 1024,
+        "routes": {
+          "bound": 20,
+          "framed": 1004
+        }
+      },
+      "eligible": true,
+      "legacy": 2822,
+      "retained": 2822,
+      "training": {
+        "boundary_weight": 0.85,
+        "classes": 58,
+        "curve": [
+          {
+            "boundary_loss": 0.03429732471704483,
+            "loss": 0.05488601326942444,
+            "region_accuracy": 0.987500011920929,
+            "step": 300,
+            "tag_accuracy": 0.9906250238418579,
+            "tag_loss": 0.025733286514878273
+          },
+          {
+            "boundary_loss": 0.015910273417830467,
+            "loss": 0.03116450272500515,
+            "region_accuracy": 0.9937499761581421,
+            "step": 600,
+            "tag_accuracy": 0.9937499761581421,
+            "tag_loss": 0.017640769481658936
+          },
+          {
+            "boundary_loss": 0.009461385197937489,
+            "loss": 0.029714049771428108,
+            "region_accuracy": 0.996874988079071,
+            "step": 900,
+            "tag_accuracy": 0.9921875,
+            "tag_loss": 0.021671872586011887
+          },
+          {
+            "boundary_loss": 0.016233891248703003,
+            "loss": 0.03772832080721855,
+            "region_accuracy": 0.995312511920929,
+            "step": 1200,
+            "tag_accuracy": 0.9937499761581421,
+            "tag_loss": 0.02392951399087906
+          },
+          {
+            "boundary_loss": 0.0030225608497858047,
+            "loss": 0.019658569246530533,
+            "region_accuracy": 1.0,
+            "step": 1500,
+            "tag_accuracy": 0.9937499761581421,
+            "tag_loss": 0.017089392989873886
+          },
+          {
+            "boundary_loss": 0.005113907158374786,
+            "loss": 0.013415692374110222,
+            "region_accuracy": 0.9984375238418579,
+            "step": 1800,
+            "tag_accuracy": 0.996874988079071,
+            "tag_loss": 0.009068870916962624
+          },
+          {
+            "boundary_loss": 0.007936901412904263,
+            "loss": 0.012973249889910221,
+            "region_accuracy": 0.9984375238418579,
+            "step": 2100,
+            "tag_accuracy": 0.995312511920929,
+            "tag_loss": 0.006226883269846439
+          },
+          {
+            "boundary_loss": 0.02146526798605919,
+            "loss": 0.027622561901807785,
+            "region_accuracy": 0.9937499761581421,
+            "step": 2400,
+            "tag_accuracy": 0.995312511920929,
+            "tag_loss": 0.00937708280980587
+          },
+          {
+            "boundary_loss": 0.0024831173941493034,
+            "loss": 0.01201917789876461,
+            "region_accuracy": 0.9984375238418579,
+            "step": 2700,
+            "tag_accuracy": 0.9984375238418579,
+            "tag_loss": 0.009908528067171574
+          },
+          {
+            "boundary_loss": 0.0015032219234853983,
+            "loss": 0.014728132635354996,
+            "region_accuracy": 1.0,
+            "step": 3000,
+            "tag_accuracy": 0.9937499761581421,
+            "tag_loss": 0.013450393453240395
+          },
+          {
+            "boundary_loss": 0.005193602293729782,
+            "loss": 0.009860614314675331,
+            "region_accuracy": 1.0,
+            "step": 3300,
+            "tag_accuracy": 0.9984375238418579,
+            "tag_loss": 0.005446052644401789
+          },
+          {
+            "boundary_loss": 0.015675533562898636,
+            "loss": 0.023621387779712677,
+            "region_accuracy": 0.995312511920929,
+            "step": 3400,
+            "tag_accuracy": 0.9984375238418579,
+            "tag_loss": 0.010297184810042381
+          },
+          {
+            "loss": 0.07807411998510361,
+            "slot_accuracy": 0.9921875,
+            "slot_step": 200
+          },
+          {
+            "loss": 0.018238209187984467,
+            "slot_accuracy": 0.99609375,
+            "slot_step": 400
+          },
+          {
+            "loss": 0.017792779952287674,
+            "slot_accuracy": 0.99609375,
+            "slot_step": 600
+          },
+          {
+            "loss": 0.01885038986802101,
+            "slot_accuracy": 0.99609375,
+            "slot_step": 800
+          }
+        ],
+        "examples": 52000,
+        "head": "corrupt",
+        "mask_probability": 0.12,
+        "parameters": 64000,
+        "radius": 3,
+        "sampling": "uniform",
+        "sha256": "37cc7269584b51f58204d1242d2d853e58c44c72e14589a86314678b7e9c6561",
+        "slot_examples": 147372,
+        "steps": 3400,
+        "tokens": 3065788,
+        "training": {
+          "training-1.jsonl.gz": "5d859351391f6c3e28d28ffc5e5956b6de2fe56c23409fef48060bcce39365fd",
+          "training-2.jsonl.gz": "a27dbc566031f6249d9b47b9400ba707ead12be9c6981829b5d09b29781a492f",
+          "training-3.jsonl.gz": "ad6143e32ecb89f49d70e7ccfe2d38e21aff287b96bb0dcdcc5ed85d849bf9a4",
+          "training-4.jsonl.gz": "f22c2027b7cca8e08bf5f983f9be502826f5df0e25a293a5dd9372c137d7a905"
+        },
+        "version": 21,
+        "vocabulary": 421,
+        "width": 96
+      },
+      "version": 21,
+      "weights": "37cc7269584b51f58204d1242d2d853e58c44c72e14589a86314678b7e9c6561"
+    },
+    {
+      "boundaries": {
+        "bound": 458,
+        "compiled": 458,
+        "exact": 309
+      },
+      "bytes": 4848027,
+      "dev": {
+        "by_category": {
+          "compare": 29,
+          "compound": 28,
+          "difference": 31,
+          "elision": 26,
+          "mixed": 30,
+          "near": 24,
+          "repeated": 30,
+          "sum": 27
+        },
+        "complete": 225,
+        "conflicts": 111,
+        "job_correct": 951,
+        "passed": 952,
+        "routes": {
+          "bound": 2,
+          "framed": 916,
+          "slots": 6,
+          "spatial": 8,
+          "v8": 92
+        },
+        "test_last": 56
+      },
+      "earlier": {
+        "by_category": {
+          "compare": 32,
+          "compound": 32,
+          "difference": 32,
+          "elision": 32,
+          "mixed": 32,
+          "near": 32,
+          "repeated": 32,
+          "sum": 32
+        },
+        "complete": 256,
+        "job_correct": 1024,
+        "passed": 1024,
+        "routes": {
+          "bound": 6,
+          "framed": 1018
+        }
+      },
+      "eligible": true,
+      "legacy": 2822,
+      "retained": 2822,
+      "training": {
+        "boundary_weight": 1.1,
+        "classes": 58,
+        "curve": [
+          {
+            "boundary_loss": 0.008135644719004631,
+            "loss": 0.03748998045921326,
+            "region_accuracy": 0.9984375238418579,
+            "step": 300,
+            "tag_accuracy": 0.984375,
+            "tag_loss": 0.02854076959192753
+          },
+          {
+            "boundary_loss": 0.015091140754520893,
+            "loss": 0.036549780517816544,
+            "region_accuracy": 0.996874988079071,
+            "step": 600,
+            "tag_accuracy": 0.9921875,
+            "tag_loss": 0.019949525594711304
+          },
+          {
+            "boundary_loss": 0.005246800370514393,
+            "loss": 0.01708914525806904,
+            "region_accuracy": 0.996874988079071,
+            "step": 900,
+            "tag_accuracy": 0.996874988079071,
+            "tag_loss": 0.011317664757370949
+          },
+          {
+            "boundary_loss": 0.011517344042658806,
+            "loss": 0.020452240481972694,
+            "region_accuracy": 0.996874988079071,
+            "step": 1200,
+            "tag_accuracy": 0.9984375238418579,
+            "tag_loss": 0.0077831619419157505
+          },
+          {
+            "boundary_loss": 0.006054822355508804,
+            "loss": 0.029175754636526108,
+            "region_accuracy": 0.9984375238418579,
+            "step": 1500,
+            "tag_accuracy": 0.9937499761581421,
+            "tag_loss": 0.022515449672937393
+          },
+          {
+            "boundary_loss": 0.00047703561722300947,
+            "loss": 0.004924183711409569,
+            "region_accuracy": 1.0,
+            "step": 1800,
+            "tag_accuracy": 0.9984375238418579,
+            "tag_loss": 0.004399444442242384
+          },
+          {
+            "boundary_loss": 0.030640628188848495,
+            "loss": 0.0577605739235878,
+            "region_accuracy": 0.995312511920929,
+            "step": 2100,
+            "tag_accuracy": 0.9906250238418579,
+            "tag_loss": 0.024055885151028633
+          },
+          {
+            "boundary_loss": 0.010154129937291145,
+            "loss": 0.012107931077480316,
+            "region_accuracy": 0.995312511920929,
+            "step": 2400,
+            "tag_accuracy": 1.0,
+            "tag_loss": 0.000938387296628207
+          },
+          {
+            "boundary_loss": 0.010988123714923859,
+            "loss": 0.014185813255608082,
+            "region_accuracy": 0.9937499761581421,
+            "step": 2700,
+            "tag_accuracy": 0.9984375238418579,
+            "tag_loss": 0.0020988769829273224
+          },
+          {
+            "boundary_loss": 0.0015310811577364802,
+            "loss": 0.003157414961606264,
+            "region_accuracy": 1.0,
+            "step": 3000,
+            "tag_accuracy": 1.0,
+            "tag_loss": 0.0014732255367562175
+          },
+          {
+            "boundary_loss": 0.00036620558239519596,
+            "loss": 0.004792897962033749,
+            "region_accuracy": 1.0,
+            "step": 3300,
+            "tag_accuracy": 0.996874988079071,
+            "tag_loss": 0.004390071611851454
+          },
+          {
+            "boundary_loss": 0.0006063252803869545,
+            "loss": 0.007897676900029182,
+            "region_accuracy": 1.0,
+            "step": 3600,
+            "tag_accuracy": 0.9937499761581421,
+            "tag_loss": 0.007230718620121479
+          },
+          {
+            "loss": 0.08839647471904755,
+            "slot_accuracy": 0.99609375,
+            "slot_step": 200
+          },
+          {
+            "loss": 0.02872992306947708,
+            "slot_accuracy": 0.99609375,
+            "slot_step": 400
+          },
+          {
+            "loss": 0.01138325221836567,
+            "slot_accuracy": 1.0,
+            "slot_step": 600
+          },
+          {
+            "loss": 0.01904841512441635,
+            "slot_accuracy": 1.0,
+            "slot_step": 800
+          }
+        ],
+        "examples": 52000,
+        "head": "corrupt",
+        "mask_probability": 0.12,
+        "parameters": 73216,
+        "radius": 4,
+        "sampling": "edges",
+        "sha256": "487f0c9a5a82c496755e53fcc4c33497cbcc2e8f16759a909cf88e80c69b4ae6",
+        "slot_examples": 147372,
+        "steps": 3600,
+        "tokens": 3065788,
+        "training": {
+          "training-1.jsonl.gz": "5d859351391f6c3e28d28ffc5e5956b6de2fe56c23409fef48060bcce39365fd",
+          "training-2.jsonl.gz": "a27dbc566031f6249d9b47b9400ba707ead12be9c6981829b5d09b29781a492f",
+          "training-3.jsonl.gz": "ad6143e32ecb89f49d70e7ccfe2d38e21aff287b96bb0dcdcc5ed85d849bf9a4",
+          "training-4.jsonl.gz": "f22c2027b7cca8e08bf5f983f9be502826f5df0e25a293a5dd9372c137d7a905"
+        },
+        "version": 22,
+        "vocabulary": 421,
+        "width": 96
+      },
+      "version": 22,
+      "weights": "487f0c9a5a82c496755e53fcc4c33497cbcc2e8f16759a909cf88e80c69b4ae6"
+    },
+    {
+      "boundaries": {
+        "bound": 469,
+        "compiled": 474,
+        "exact": 350
+      },
+      "bytes": 4875325,
+      "dev": {
+        "by_category": {
+          "compare": 32,
+          "compound": 16,
+          "difference": 32,
+          "elision": 31,
+          "mixed": 30,
+          "near": 26,
+          "repeated": 32,
+          "sum": 30
+        },
+        "complete": 229,
+        "conflicts": 113,
+        "job_correct": 942,
+        "passed": 942,
+        "routes": {
+          "bound": 12,
+          "framed": 948,
+          "slots": 4,
+          "v8": 60
+        },
+        "test_last": 61
+      },
+      "earlier": {
+        "by_category": {
+          "compare": 32,
+          "compound": 32,
+          "difference": 32,
+          "elision": 32,
+          "mixed": 32,
+          "near": 32,
+          "repeated": 32,
+          "sum": 32
+        },
+        "complete": 256,
+        "job_correct": 1024,
+        "passed": 1024,
+        "routes": {
+          "bound": 108,
+          "framed": 916
+        }
+      },
+      "eligible": true,
+      "legacy": 2822,
+      "retained": 2822,
+      "training": {
+        "boundary_weight": 0.6,
+        "classes": 58,
+        "curve": [
+          {
+            "boundary_loss": 0.01232211198657751,
+            "loss": 0.02880840003490448,
+            "region_accuracy": 0.996874988079071,
+            "step": 300,
+            "tag_accuracy": 0.9921875,
+            "tag_loss": 0.02141513302922249
+          },
+          {
+            "boundary_loss": 0.0062604136765003204,
+            "loss": 0.033679839223623276,
+            "region_accuracy": 0.996874988079071,
+            "step": 600,
+            "tag_accuracy": 0.9906250238418579,
+            "tag_loss": 0.029923591762781143
+          },
+          {
+            "boundary_loss": 0.008972222916781902,
+            "loss": 0.01557033509016037,
+            "region_accuracy": 0.996874988079071,
+            "step": 900,
+            "tag_accuracy": 0.995312511920929,
+            "tag_loss": 0.010187000967562199
+          },
+          {
+            "boundary_loss": 0.007847040891647339,
+            "loss": 0.031216492876410484,
+            "region_accuracy": 0.996874988079071,
+            "step": 1200,
+            "tag_accuracy": 0.995312511920929,
+            "tag_loss": 0.02650826796889305
+          },
+          {
+            "boundary_loss": 0.009944295510649681,
+            "loss": 0.014352516271173954,
+            "region_accuracy": 0.9984375238418579,
+            "step": 1500,
+            "tag_accuracy": 0.996874988079071,
+            "tag_loss": 0.008385938592255116
+          },
+          {
+            "boundary_loss": 0.023881815373897552,
+            "loss": 0.02019413374364376,
+            "region_accuracy": 0.9937499761581421,
+            "step": 1800,
+            "tag_accuracy": 0.9984375238418579,
+            "tag_loss": 0.005865043960511684
+          },
+          {
+            "boundary_loss": 0.027360523119568825,
+            "loss": 0.047323159873485565,
+            "region_accuracy": 0.9921875,
+            "step": 2100,
+            "tag_accuracy": 0.9859374761581421,
+            "tag_loss": 0.03090684674680233
+          },
+          {
+            "boundary_loss": 0.0018049476202577353,
+            "loss": 0.02994946762919426,
+            "region_accuracy": 1.0,
+            "step": 2400,
+            "tag_accuracy": 0.9921875,
+            "tag_loss": 0.028866499662399292
+          },
+          {
+            "boundary_loss": 0.002831429010257125,
+            "loss": 0.010760548524558544,
+            "region_accuracy": 1.0,
+            "step": 2700,
+            "tag_accuracy": 0.996874988079071,
+            "tag_loss": 0.009061691351234913
+          },
+          {
+            "boundary_loss": 0.006869865115731955,
+            "loss": 0.01992287114262581,
+            "region_accuracy": 0.9984375238418579,
+            "step": 3000,
+            "tag_accuracy": 0.9921875,
+            "tag_loss": 0.015800952911376953
+          },
+          {
+            "boundary_loss": 0.0014863566029816866,
+            "loss": 0.009288208559155464,
+            "region_accuracy": 1.0,
+            "step": 3300,
+            "tag_accuracy": 0.995312511920929,
+            "tag_loss": 0.008396394550800323
+          },
+          {
+            "boundary_loss": 0.004359695129096508,
+            "loss": 0.009384332224726677,
+            "region_accuracy": 0.9984375238418579,
+            "step": 3500,
+            "tag_accuracy": 0.996874988079071,
+            "tag_loss": 0.006768514867872
+          },
+          {
+            "loss": 0.022155513986945152,
+            "slot_accuracy": 1.0,
+            "slot_step": 200
+          },
+          {
+            "loss": 0.005874342285096645,
+            "slot_accuracy": 1.0,
+            "slot_step": 400
+          },
+          {
+            "loss": 0.006850230973213911,
+            "slot_accuracy": 1.0,
+            "slot_step": 600
+          },
+          {
+            "loss": 0.008521963842213154,
+            "slot_accuracy": 1.0,
+            "slot_step": 800
+          }
+        ],
+        "examples": 52000,
+        "head": "gold",
+        "mask_probability": 0.08,
+        "parameters": 80040,
+        "radius": 3,
+        "sampling": "roles",
+        "sha256": "89bd637a47db486d55af0b6f3ccc6a36c1457d1af579425cea7c8989b974225b",
+        "slot_examples": 98248,
+        "steps": 3500,
+        "tokens": 3065788,
+        "training": {
+          "training-1.jsonl.gz": "5d859351391f6c3e28d28ffc5e5956b6de2fe56c23409fef48060bcce39365fd",
+          "training-2.jsonl.gz": "a27dbc566031f6249d9b47b9400ba707ead12be9c6981829b5d09b29781a492f",
+          "training-3.jsonl.gz": "ad6143e32ecb89f49d70e7ccfe2d38e21aff287b96bb0dcdcc5ed85d849bf9a4",
+          "training-4.jsonl.gz": "f22c2027b7cca8e08bf5f983f9be502826f5df0e25a293a5dd9372c137d7a905"
+        },
+        "version": 23,
+        "vocabulary": 421,
+        "width": 112
+      },
+      "version": 23,
+      "weights": "89bd637a47db486d55af0b6f3ccc6a36c1457d1af579425cea7c8989b974225b"
+    },
+    {
+      "boundaries": {
+        "bound": 431,
+        "compiled": 437,
+        "exact": 243
+      },
+      "bytes": 4925501,
+      "dev": {
+        "by_category": {
+          "compare": 24,
+          "compound": 29,
+          "difference": 28,
+          "elision": 26,
+          "mixed": 22,
+          "near": 23,
+          "repeated": 27,
+          "sum": 24
+        },
+        "complete": 203,
+        "conflicts": 95,
+        "job_correct": 923,
+        "passed": 924,
+        "routes": {
+          "bound": 8,
+          "framed": 874,
+          "slots": 8,
+          "spatial": 8,
+          "v8": 126
+        },
+        "test_last": 48
+      },
+      "earlier": {
+        "by_category": {
+          "compare": 32,
+          "compound": 32,
+          "difference": 32,
+          "elision": 32,
+          "mixed": 32,
+          "near": 32,
+          "repeated": 32,
+          "sum": 32
+        },
+        "complete": 256,
+        "job_correct": 1024,
+        "passed": 1024,
+        "routes": {
+          "bound": 16,
+          "framed": 1008
+        }
+      },
+      "eligible": true,
+      "legacy": 2822,
+      "retained": 2822,
+      "training": {
+        "boundary_weight": 0.75,
+        "classes": 58,
+        "curve": [
+          {
+            "boundary_loss": 0.01908412203192711,
+            "loss": 0.058487843722105026,
+            "region_accuracy": 0.996874988079071,
+            "step": 300,
+            "tag_accuracy": 0.987500011920929,
+            "tag_loss": 0.04417475312948227
+          },
+          {
+            "boundary_loss": 0.005623141769319773,
+            "loss": 0.015202798880636692,
+            "region_accuracy": 0.996874988079071,
+            "step": 600,
+            "tag_accuracy": 0.996874988079071,
+            "tag_loss": 0.01098544243723154
+          },
+          {
+            "boundary_loss": 0.008408470079302788,
+            "loss": 0.0247268658131361,
+            "region_accuracy": 0.9984375238418579,
+            "step": 900,
+            "tag_accuracy": 0.9937499761581421,
+            "tag_loss": 0.018420513719320297
+          },
+          {
+            "boundary_loss": 0.00501332338899374,
+            "loss": 0.012999740429222584,
+            "region_accuracy": 0.9984375238418579,
+            "step": 1200,
+            "tag_accuracy": 0.996874988079071,
+            "tag_loss": 0.009239748120307922
+          },
+          {
+            "boundary_loss": 0.0012325416319072247,
+            "loss": 0.011097569018602371,
+            "region_accuracy": 1.0,
+            "step": 1500,
+            "tag_accuracy": 0.9937499761581421,
+            "tag_loss": 0.010173162445425987
+          },
+          {
+            "boundary_loss": 0.001528085907921195,
+            "loss": 0.014326888136565685,
+            "region_accuracy": 1.0,
+            "step": 1800,
+            "tag_accuracy": 0.9984375238418579,
+            "tag_loss": 0.013180823996663094
+          },
+          {
+            "boundary_loss": 0.015042468905448914,
+            "loss": 0.03188006579875946,
+            "region_accuracy": 0.996874988079071,
+            "step": 2100,
+            "tag_accuracy": 0.996874988079071,
+            "tag_loss": 0.020598215982317924
+          },
+          {
+            "boundary_loss": 0.010843463242053986,
+            "loss": 0.010772831737995148,
+            "region_accuracy": 0.9984375238418579,
+            "step": 2400,
+            "tag_accuracy": 0.9984375238418579,
+            "tag_loss": 0.002640233840793371
+          },
+          {
+            "boundary_loss": 0.0005312383873388171,
+            "loss": 0.002991775283589959,
+            "region_accuracy": 1.0,
+            "step": 2700,
+            "tag_accuracy": 0.9984375238418579,
+            "tag_loss": 0.002593346405774355
+          },
+          {
+            "boundary_loss": 0.004312812350690365,
+            "loss": 0.005826015491038561,
+            "region_accuracy": 0.995312511920929,
+            "step": 3000,
+            "tag_accuracy": 0.9984375238418579,
+            "tag_loss": 0.0025914062280207872
+          },
+          {
+            "boundary_loss": 0.005388910882174969,
+            "loss": 0.005213914439082146,
+            "region_accuracy": 0.996874988079071,
+            "step": 3300,
+            "tag_accuracy": 1.0,
+            "tag_loss": 0.0011722312774509192
+          },
+          {
+            "boundary_loss": 0.01063118688762188,
+            "loss": 0.0095213046297431,
+            "region_accuracy": 0.9984375238418579,
+            "step": 3600,
+            "tag_accuracy": 1.0,
+            "tag_loss": 0.001547914813272655
+          },
+          {
+            "boundary_loss": 0.0017347254324704409,
+            "loss": 0.0050842538475990295,
+            "region_accuracy": 1.0,
+            "step": 3800,
+            "tag_accuracy": 0.9984375238418579,
+            "tag_loss": 0.0037832099478691816
+          },
+          {
+            "loss": 0.08436533063650131,
+            "slot_accuracy": 0.9921875,
+            "slot_step": 200
+          },
+          {
+            "loss": 0.030005622655153275,
+            "slot_accuracy": 0.99609375,
+            "slot_step": 400
+          },
+          {
+            "loss": 0.024252263829112053,
+            "slot_accuracy": 1.0,
+            "slot_step": 600
+          },
+          {
+            "loss": 0.00938439927995205,
+            "slot_accuracy": 1.0,
+            "slot_step": 800
+          }
+        ],
+        "examples": 52000,
+        "head": "corrupt",
+        "mask_probability": 0.08,
+        "parameters": 92584,
+        "radius": 4,
+        "sampling": "uniform",
+        "sha256": "09408fafeba00a769b740607f0b2d6dbd176b5050d83f7d834fcaf97ba6be5ce",
+        "slot_examples": 147372,
+        "steps": 3800,
+        "tokens": 3065788,
+        "training": {
+          "training-1.jsonl.gz": "5d859351391f6c3e28d28ffc5e5956b6de2fe56c23409fef48060bcce39365fd",
+          "training-2.jsonl.gz": "a27dbc566031f6249d9b47b9400ba707ead12be9c6981829b5d09b29781a492f",
+          "training-3.jsonl.gz": "ad6143e32ecb89f49d70e7ccfe2d38e21aff287b96bb0dcdcc5ed85d849bf9a4",
+          "training-4.jsonl.gz": "f22c2027b7cca8e08bf5f983f9be502826f5df0e25a293a5dd9372c137d7a905"
+        },
+        "version": 24,
+        "vocabulary": 421,
+        "width": 112
+      },
+      "version": 24,
+      "weights": "09408fafeba00a769b740607f0b2d6dbd176b5050d83f7d834fcaf97ba6be5ce"
+    },
+    {
+      "boundaries": {
+        "bound": 308,
+        "compiled": 308,
+        "exact": 220
+      },
+      "bytes": 4774299,
+      "dev": {
+        "by_category": {
+          "compare": 20,
+          "compound": 6,
+          "difference": 28,
+          "elision": 6,
+          "mixed": 26,
+          "near": 28,
+          "repeated": 26,
+          "sum": 26
+        },
+        "complete": 166,
+        "conflicts": 83,
+        "job_correct": 773,
+        "passed": 773,
+        "routes": {
+          "bound": 64,
+          "framed": 616,
+          "spatial": 8,
+          "v8": 336
+        },
+        "test_last": 36
+      },
+      "earlier": {
+        "by_category": {
+          "compare": 32,
+          "compound": 32,
+          "difference": 32,
+          "elision": 32,
+          "mixed": 32,
+          "near": 32,
+          "repeated": 32,
+          "sum": 32
+        },
+        "complete": 256,
+        "job_correct": 1024,
+        "passed": 1024,
+        "routes": {
+          "bound": 288,
+          "framed": 736
+        }
+      },
+      "eligible": true,
+      "legacy": 2822,
+      "retained": 2822,
+      "training": {
+        "boundary_weight": 1.0,
+        "classes": 58,
+        "curve": [
+          {
+            "boundary_loss": 0.020752135664224625,
+            "loss": 0.046003662049770355,
+            "region_accuracy": 0.9906250238418579,
+            "step": 300,
+            "tag_accuracy": 0.9921875,
+            "tag_loss": 0.02525152824819088
+          },
+          {
+            "boundary_loss": 0.03040529415011406,
+            "loss": 0.048569321632385254,
+            "region_accuracy": 0.9921875,
+            "step": 600,
+            "tag_accuracy": 0.9937499761581421,
+            "tag_loss": 0.018164029344916344
+          },
+          {
+            "boundary_loss": 0.03338178992271423,
+            "loss": 0.04912829399108887,
+            "region_accuracy": 0.989062488079071,
+            "step": 900,
+            "tag_accuracy": 0.9937499761581421,
+            "tag_loss": 0.015746504068374634
+          },
+          {
+            "boundary_loss": 0.027978092432022095,
+            "loss": 0.05659761279821396,
+            "region_accuracy": 0.9921875,
+            "step": 1200,
+            "tag_accuracy": 0.9937499761581421,
+            "tag_loss": 0.028619522228837013
+          },
+          {
+            "boundary_loss": 0.014379328116774559,
+            "loss": 0.02819008007645607,
+            "region_accuracy": 0.995312511920929,
+            "step": 1500,
+            "tag_accuracy": 0.9937499761581421,
+            "tag_loss": 0.013810751028358936
+          },
+          {
+            "boundary_loss": 0.011065693572163582,
+            "loss": 0.01753069832921028,
+            "region_accuracy": 0.996874988079071,
+            "step": 1800,
+            "tag_accuracy": 0.9984375238418579,
+            "tag_loss": 0.006465003825724125
+          },
+          {
+            "boundary_loss": 0.012807672843337059,
+            "loss": 0.021034540608525276,
+            "region_accuracy": 0.9937499761581421,
+            "step": 2100,
+            "tag_accuracy": 0.996874988079071,
+            "tag_loss": 0.008226867765188217
+          },
+          {
+            "boundary_loss": 0.02375403791666031,
+            "loss": 0.04724419116973877,
+            "region_accuracy": 0.9937499761581421,
+            "step": 2400,
+            "tag_accuracy": 0.9937499761581421,
+            "tag_loss": 0.02349015139043331
+          },
+          {
+            "boundary_loss": 0.018837355077266693,
+            "loss": 0.03321261703968048,
+            "region_accuracy": 0.9921875,
+            "step": 2700,
+            "tag_accuracy": 0.9937499761581421,
+            "tag_loss": 0.014375263825058937
+          },
+          {
+            "boundary_loss": 0.02598036453127861,
+            "loss": 0.04659128934144974,
+            "region_accuracy": 0.9937499761581421,
+            "step": 3000,
+            "tag_accuracy": 0.9937499761581421,
+            "tag_loss": 0.020610924810171127
+          },
+          {
+            "boundary_loss": 0.016993040218949318,
+            "loss": 0.03863567113876343,
+            "region_accuracy": 0.9937499761581421,
+            "step": 3100,
+            "tag_accuracy": 0.9906250238418579,
+            "tag_loss": 0.02164263278245926
+          },
+          {
+            "loss": 0.03417980298399925,
+            "slot_accuracy": 1.0,
+            "slot_step": 200
+          },
+          {
+            "loss": 0.0022521454375237226,
+            "slot_accuracy": 1.0,
+            "slot_step": 400
+          },
+          {
+            "loss": 0.0037131812423467636,
+            "slot_accuracy": 1.0,
+            "slot_step": 600
+          },
+          {
+            "loss": 0.006673862226307392,
+            "slot_accuracy": 1.0,
+            "slot_step": 800
+          }
+        ],
+        "examples": 52000,
+        "head": "gold",
+        "mask_probability": 0.14,
+        "parameters": 54784,
+        "radius": 2,
+        "sampling": "edges",
+        "sha256": "29464b6a1b66cd1f6131c866eb190582cca682ea6fa994d7678876ef1d7a60da",
+        "slot_examples": 98248,
+        "steps": 3100,
+        "tokens": 3065788,
+        "training": {
+          "training-1.jsonl.gz": "5d859351391f6c3e28d28ffc5e5956b6de2fe56c23409fef48060bcce39365fd",
+          "training-2.jsonl.gz": "a27dbc566031f6249d9b47b9400ba707ead12be9c6981829b5d09b29781a492f",
+          "training-3.jsonl.gz": "ad6143e32ecb89f49d70e7ccfe2d38e21aff287b96bb0dcdcc5ed85d849bf9a4",
+          "training-4.jsonl.gz": "f22c2027b7cca8e08bf5f983f9be502826f5df0e25a293a5dd9372c137d7a905"
+        },
+        "version": 25,
+        "vocabulary": 421,
+        "width": 96
+      },
+      "version": 25,
+      "weights": "29464b6a1b66cd1f6131c866eb190582cca682ea6fa994d7678876ef1d7a60da"
+    }
+  ],
+  "challenger": "v23",
+  "challenger_sha256": "89bd637a47db486d55af0b6f3ccc6a36c1457d1af579425cea7c8989b974225b",
+  "checkpoint_sha256": "9f39c6210a6b9c47bfffe62e60f1752adb7fa1771e8807420b3550b0b1df3af1",
+  "exclusion": {
+    "dev": 512,
+    "overlaps": 0,
+    "training": 52000
+  },
+  "progress": [
+    {
+      "gain": 52,
+      "leader": 18,
+      "streak": 0,
+      "version": 18
+    },
+    {
+      "gain": 80,
+      "leader": 19,
+      "streak": 0,
+      "version": 19
+    },
+    {
+      "gain": 0,
+      "leader": 19,
+      "streak": 1,
+      "version": 20
+    },
+    {
+      "gain": 39,
+      "leader": 21,
+      "streak": 0,
+      "version": 21
+    },
+    {
+      "gain": 13,
+      "leader": 22,
+      "streak": 0,
+      "version": 22
+    },
+    {
+      "gain": 4,
+      "leader": 23,
+      "streak": 0,
+      "version": 23
+    },
+    {
+      "gain": 0,
+      "leader": 23,
+      "streak": 1,
+      "version": 24
+    },
+    {
+      "gain": 0,
+      "leader": 23,
+      "streak": 2,
+      "version": 25
+    }
+  ],
+  "sha256": {
+    "../v11/binding.py": "721a9c7a475700fdc182deb8bfc37a2df20585754db71caf845f454515345e47",
+    "../v11/challenger.npz": "c7d4955236b4a8c8e500940648b7d0257fbfaa79bb4383b95ac6191d107cd04e",
+    "../v11/curriculum.py": "c457a74be21a5aad74de53be3faaf960c52222c4cdc8cf55881b6ee45bc2947f",
+    "../v11/development.jsonl.gz": "4301f7f48a81a641e0cca5e62338319c4ffbd0dd8688a2c094360f7715e267a1",
+    "../v11/fit.py": "0753cf62b7f8310b290433e9f773a2a17a4aa3c4bed39631862d9853ea0637c5",
+    "../v11/freeze.json": "4b424699eb8aa63d1f8050a9a3543373b222d64275bbdd63ea53a2d6f10bb619",
+    "../v11/language.py": "5410596922677d8ddc35567e143099b6d47cbc9c3542a572e3853232bf551b0b",
+    "../v11/policy.py": "a0be91eef440578d31aa6f086e8352889d3b57b8806e2ce9c56613dcb2671025",
+    "PROTOCOL.md": "bee3ee184d0612628203ed830a423e4cc69c112dd39d6b8d24a3dcd7c72be8bc",
+    "decisions.json.gz": "0ebc058723ba993ab28565caf55217dfe7f12e93f1431a170754de35bd71724f",
+    "development.jsonl.gz": "0fb6ad1f122a0d54c740521a3e37d5d39178905e0509b3a04e9e84b35a0d4392",
+    "development.py": "9546dff2087b896249ab19fe26158b114e2816195d2e57f9b45ba2555c437a4d",
+    "fit.py": "d171af17cadfd05f2b8a570d3ea9ac1f9ae1b00a316cd458ab4a81266a127693",
+    "frame.py": "3aecebe847cbe6347b8474a97a732477b2417140d87e3a4e2b651da98ad153ef",
+    "language.py": "0e0cb70c62d3e089c2600f4f18c4e674483be76c226ce482498a8f1ecd6a036b",
+    "measure.py": "7d027c89a842bd197d1389dc3b51fad28a847be28d4a8b1b20c72eb6ef23b96c",
+    "policy.py": "69ecb2f85ee93357f7acc88a0be974e082ac46183486bd4650a557bfb56d577c",
+    "port/boundary-goal.txt": "7b33bf8a77ca6af3fe0971266aff3b6691bb19862dbadd49f58ceb1fada82201",
+    "port/export.py": "1e7e1ee66539ca65a6ddd154371703830574c6287190a2966aa21fc38d9cc23a",
+    "port/frame.lua": "5813e75cc060584d112d4261055e8e61e0c1d12ee3c0a1194cc3d1ab6e5f8b90",
+    "sealed/manifest.json": "15ab7cc1b659d601a8f20d89515cbe27341665333a1c0f568e43296ee335bdf7",
+    "select.py": "e0b97c2bca25005ca1a56a1f55a6f4ddd1dcea1b75c02d70f617b7a6a3c66fa6",
+    "train.sh": "34794913cf10f7baf073556370fbbca9fe3e19f360ad084719e7ea15e88da567",
+    "training-1.jsonl.gz": "5d859351391f6c3e28d28ffc5e5956b6de2fe56c23409fef48060bcce39365fd",
+    "training-2.jsonl.gz": "a27dbc566031f6249d9b47b9400ba707ead12be9c6981829b5d09b29781a492f",
+    "training-3.jsonl.gz": "ad6143e32ecb89f49d70e7ccfe2d38e21aff287b96bb0dcdcc5ed85d849bf9a4",
+    "training-4.jsonl.gz": "f22c2027b7cca8e08bf5f983f9be502826f5df0e25a293a5dd9372c137d7a905"
+  },
+  "v14": {
+    "dev": {
+      "by_category": {
+        "compare": 2,
+        "compound": 6,
+        "difference": 6,
+        "elision": 6,
+        "mixed": 4,
+        "near": 2,
+        "repeated": 7
+      },
+      "complete": 33,
+      "conflicts": 15,
+      "job_correct": 425,
+      "passed": 428,
+      "routes": {
+        "bound": 136,
+        "slots": 88,
+        "spatial": 24,
+        "v8": 776
+      },
+      "test_last": 6
+    },
+    "earlier": {
+      "by_category": {
+        "compare": 32,
+        "compound": 32,
+        "difference": 32,
+        "elision": 32,
+        "mixed": 32,
+        "near": 32,
+        "repeated": 32,
+        "sum": 32
+      },
+      "complete": 256,
+      "job_correct": 1024,
+      "passed": 1024,
+      "routes": {
+        "bound": 1024
+      }
+    },
+    "version": 14,
+    "weights": "c7d4955236b4a8c8e500940648b7d0257fbfaa79bb4383b95ac6191d107cd04e"
+  },
+  "winner": "v23"
+}

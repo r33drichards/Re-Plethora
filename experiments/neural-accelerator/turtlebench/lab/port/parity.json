@@ -1,0 +1,18 @@
+{
+  "actions_matched": 677,
+  "decisions": {
+    "conditional": 382,
+    "direct": 86,
+    "general": 209
+  },
+  "episodes": {
+    "archived": 24,
+    "development": 24,
+    "matched": 58,
+    "v8live": 48
+  },
+  "max_branch_error": 2.2214930988639914e-06,
+  "max_confidence_error": 4.913803944850414e-07,
+  "max_logit_error": 1.870069374376726e-05,
+  "method": "Cobalt and PyTorch use identical observations and pooled Python TACT vectors. All routes, jobs, branch indices and argmax actions must agree. Absolute tolerance on branch probabilities, action confidences and logits is 0.001. Separate live tests exercise the in-game encoder."
+}

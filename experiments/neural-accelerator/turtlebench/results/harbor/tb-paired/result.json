@@ -1,0 +1,166 @@
+{
+    "schema_version": 1,
+    "id": "6c365965-aa32-4439-aee4-ac47aaf545fa",
+    "started_at": "2026-12-29T23:55:14.354045",
+    "updated_at": "2026-12-30T00:01:40.942503",
+    "finished_at": "2026-12-30T00:01:40.942503",
+    "n_total_trials": 17,
+    "stats": {
+        "n_completed_trials": 17,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "tact-turtle__tasks": {
+                "n_trials": 17,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "adapter": 0.7450980392156863,
+                        "base": 0.0,
+                        "decoder": 0.29411764705882354,
+                        "gain": 0.0,
+                        "no_goal": 0.40196078431372545
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "adapter": {
+                        "0.6666666666666666": [
+                            "beacon__9rEwxrS",
+                            "bridge__ZsPtRSh",
+                            "carrots__HixdSzU",
+                            "column__Wu6DuUt",
+                            "fuel-return__TWrJR3d",
+                            "pickup__sXT9wyX",
+                            "repair__JJeefFD",
+                            "timber__aRR2eGX",
+                            "tree__dcTjuwB",
+                            "tunnel__mSGWVu8",
+                            "wheat__JpiWSLT"
+                        ],
+                        "1.0": [
+                            "blocked__8wVCnxi",
+                            "delivery__gMgBHvc",
+                            "sort__RmwRjK8",
+                            "stairs__TKCQvQK"
+                        ],
+                        "0.5": [
+                            "fuel__XvNT5Nu"
+                        ],
+                        "0.8333333333333334": [
+                            "ore__KuFb6FL"
+                        ]
+                    },
+                    "base": {
+                        "0.0": [
+                            "beacon__9rEwxrS",
+                            "blocked__8wVCnxi",
+                            "bridge__ZsPtRSh",
+                            "carrots__HixdSzU",
+                            "column__Wu6DuUt",
+                            "delivery__gMgBHvc",
+                            "fuel__XvNT5Nu",
+                            "fuel-return__TWrJR3d",
+                            "ore__KuFb6FL",
+                            "pickup__sXT9wyX",
+                            "repair__JJeefFD",
+                            "sort__RmwRjK8",
+                            "stairs__TKCQvQK",
+                            "timber__aRR2eGX",
+                            "tree__dcTjuwB",
+                            "tunnel__mSGWVu8",
+                            "wheat__JpiWSLT"
+                        ]
+                    },
+                    "decoder": {
+                        "0.0": [
+                            "beacon__9rEwxrS",
+                            "fuel-return__TWrJR3d",
+                            "stairs__TKCQvQK",
+                            "timber__aRR2eGX",
+                            "tree__dcTjuwB"
+                        ],
+                        "0.3333333333333333": [
+                            "blocked__8wVCnxi",
+                            "bridge__ZsPtRSh",
+                            "column__Wu6DuUt",
+                            "ore__KuFb6FL",
+                            "repair__JJeefFD"
+                        ],
+                        "0.5": [
+                            "carrots__HixdSzU",
+                            "delivery__gMgBHvc",
+                            "fuel__XvNT5Nu",
+                            "sort__RmwRjK8",
+                            "wheat__JpiWSLT"
+                        ],
+                        "0.6666666666666666": [
+                            "pickup__sXT9wyX"
+                        ],
+                        "0.16666666666666666": [
+                            "tunnel__mSGWVu8"
+                        ]
+                    },
+                    "gain": {
+                        "0.0": [
+                            "beacon__9rEwxrS",
+                            "blocked__8wVCnxi",
+                            "bridge__ZsPtRSh",
+                            "carrots__HixdSzU",
+                            "column__Wu6DuUt",
+                            "delivery__gMgBHvc",
+                            "fuel__XvNT5Nu",
+                            "fuel-return__TWrJR3d",
+                            "ore__KuFb6FL",
+                            "pickup__sXT9wyX",
+                            "repair__JJeefFD",
+                            "sort__RmwRjK8",
+                            "stairs__TKCQvQK",
+                            "timber__aRR2eGX",
+                            "tree__dcTjuwB",
+                            "tunnel__mSGWVu8",
+                            "wheat__JpiWSLT"
+                        ]
+                    },
+                    "no_goal": {
+                        "0.0": [
+                            "beacon__9rEwxrS",
+                            "bridge__ZsPtRSh",
+                            "column__Wu6DuUt",
+                            "fuel__XvNT5Nu",
+                            "pickup__sXT9wyX",
+                            "timber__aRR2eGX",
+                            "tunnel__mSGWVu8"
+                        ],
+                        "0.5": [
+                            "blocked__8wVCnxi",
+                            "ore__KuFb6FL"
+                        ],
+                        "1.0": [
+                            "carrots__HixdSzU",
+                            "delivery__gMgBHvc",
+                            "repair__JJeefFD",
+                            "sort__RmwRjK8",
+                            "wheat__JpiWSLT"
+                        ],
+                        "0.16666666666666666": [
+                            "fuel-return__TWrJR3d"
+                        ],
+                        "0.3333333333333333": [
+                            "stairs__TKCQvQK",
+                            "tree__dcTjuwB"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

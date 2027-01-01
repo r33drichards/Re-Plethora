@@ -1,0 +1,274 @@
+{
+  "oracle": [
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 3,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1000,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "barrel"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            0,
+            {
+              "apple": 2
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 3,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1017,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "bricks"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            0,
+            {
+              "jungle_log": 3
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 3,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1034,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            0,
+            {
+              "apple": 4
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 3,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1051,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            0,
+            {
+              "mangrove_log": 2
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 3,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1068,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            0,
+            {
+              "apple": 3
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 3,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1085,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            0,
+            -1,
+            0,
+            "chest"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            0,
+            {
+              "acacia_log": 4
+            }
+          ]
+        ]
+      }
+    }
+  ]
+}

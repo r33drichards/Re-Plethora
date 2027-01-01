@@ -1,0 +1,523 @@
+{
+  "cases": [
+    {
+      "actions": [
+        "digUp",
+        "stop"
+      ],
+      "capacity": 7000000,
+      "case": "product2",
+      "charged": 5272615,
+      "commands": 1,
+      "commit": {
+        "branch": 1,
+        "counts": [
+          [
+            2,
+            2
+          ],
+          [
+            5
+          ]
+        ],
+        "false_job": 4,
+        "goals": [
+          {
+            "direction": "front",
+            "effect": "clear",
+            "end": 25,
+            "finish": [
+              0,
+              0,
+              0
+            ],
+            "material": "",
+            "offset": [
+              1,
+              0,
+              0
+            ],
+            "start": 20,
+            "verb": "dig"
+          },
+          {
+            "direction": "above",
+            "effect": "clear",
+            "end": 33,
+            "finish": [
+              0,
+              0,
+              0
+            ],
+            "material": "",
+            "offset": [
+              0,
+              1,
+              0
+            ],
+            "start": 29,
+            "verb": "dig"
+          }
+        ],
+        "job": 4,
+        "method": "math",
+        "objective": {
+          "direction": "above",
+          "effect": "clear",
+          "end": 33,
+          "finish": [
+            0,
+            0,
+            0
+          ],
+          "material": "",
+          "offset": [
+            0,
+            1,
+            0
+          ],
+          "start": 29,
+          "verb": "dig"
+        },
+        "operands": [
+          [
+            "2",
+            "gold_block.near"
+          ],
+          [
+            "5"
+          ]
+        ],
+        "operators": [
+          "mul",
+          "id"
+        ],
+        "regions": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          3,
+          3,
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          0,
+          3,
+          3,
+          0,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "relation": "gt",
+        "route": "conditional",
+        "slot_logits": [
+          [
+            6.731449739772764,
+            -6.493427455348676
+          ],
+          [
+            -3.1922225369310997,
+            3.216345239905914
+          ]
+        ],
+        "span": [
+          2,
+          16
+        ],
+        "true_job": 0,
+        "values": [
+          4,
+          5
+        ]
+      },
+      "decisions": 2,
+      "final": {
+        "facing": "north",
+        "fuel": 30,
+        "inventory": [
+          {
+            "count": 1,
+            "name": "minecraft:raw_iron",
+            "slot": 1
+          }
+        ],
+        "pos": [
+          0,
+          0,
+          0
+        ]
+      },
+      "free": 1727385,
+      "goal": "Check whether twice the count of gold blocks in the near row is greater than five. If true, mine the ore directly ahead. If false, dig the ore above. Leave all other blocks intact.",
+      "internal_capacity": 1000000,
+      "off_dock_decisions": 0,
+      "passed": true,
+      "reason": null,
+      "replay": {
+        "argmax_matches": 2,
+        "max_logit_error": 4.344940538913988e-06,
+        "max_slot_error": 6.125754987706955e-07
+      },
+      "selected": "dig above",
+      "target": "dig above",
+      "timing": {
+        "active_ms": 2641,
+        "bind_ms": 1758,
+        "command_ms": 247,
+        "elapsed_ms": 5382,
+        "first_inference_ms": 433,
+        "inference_ms": 435,
+        "java_sensor_ns": 8934147,
+        "median_next_inference_ms": 2,
+        "median_sensing_ms": 974.0,
+        "peak_sensing_ms": 1916,
+        "roundtrip_ms": 1946,
+        "sensing_ms": 1948,
+        "startup_through_bind_ms": 2738
+      },
+      "tokens": 74
+    },
+    {
+      "actions": [
+        "dig",
+        "stop"
+      ],
+      "capacity": 7000000,
+      "case": "product3",
+      "charged": 5272615,
+      "commands": 1,
+      "commit": {
+        "branch": 0,
+        "counts": [
+          [
+            2,
+            3
+          ],
+          [
+            5
+          ]
+        ],
+        "false_job": 4,
+        "goals": [
+          {
+            "direction": "front",
+            "effect": "clear",
+            "end": 25,
+            "finish": [
+              0,
+              0,
+              0
+            ],
+            "material": "",
+            "offset": [
+              1,
+              0,
+              0
+            ],
+            "start": 20,
+            "verb": "dig"
+          },
+          {
+            "direction": "above",
+            "effect": "clear",
+            "end": 33,
+            "finish": [
+              0,
+              0,
+              0
+            ],
+            "material": "",
+            "offset": [
+              0,
+              1,
+              0
+            ],
+            "start": 29,
+            "verb": "dig"
+          }
+        ],
+        "job": 0,
+        "method": "math",
+        "objective": {
+          "direction": "front",
+          "effect": "clear",
+          "end": 25,
+          "finish": [
+            0,
+            0,
+            0
+          ],
+          "material": "",
+          "offset": [
+            1,
+            0,
+            0
+          ],
+          "start": 20,
+          "verb": "dig"
+        },
+        "operands": [
+          [
+            "2",
+            "gold_block.near"
+          ],
+          [
+            "5"
+          ]
+        ],
+        "operators": [
+          "mul",
+          "id"
+        ],
+        "regions": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          3,
+          3,
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          0,
+          3,
+          3,
+          0,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "relation": "gt",
+        "route": "conditional",
+        "slot_logits": [
+          [
+            6.731449739772764,
+            -6.493427455348676
+          ],
+          [
+            -3.1922225369310997,
+            3.216345239905914
+          ]
+        ],
+        "span": [
+          2,
+          16
+        ],
+        "true_job": 0,
+        "values": [
+          6,
+          5
+        ]
+      },
+      "decisions": 2,
+      "final": {
+        "facing": "north",
+        "fuel": 30,
+        "inventory": [
+          {
+            "count": 1,
+            "name": "minecraft:raw_iron",
+            "slot": 1
+          }
+        ],
+        "pos": [
+          0,
+          0,
+          0
+        ]
+      },
+      "free": 1727385,
+      "goal": "Check whether twice the count of gold blocks in the near row is greater than five. If true, mine the ore directly ahead. If false, dig the ore above. Leave all other blocks intact.",
+      "internal_capacity": 1000000,
+      "off_dock_decisions": 0,
+      "passed": true,
+      "reason": null,
+      "replay": {
+        "argmax_matches": 2,
+        "max_logit_error": 2.880089535750585e-06,
+        "max_slot_error": 6.125754987706955e-07
+      },
+      "selected": "dig front",
+      "target": "dig front",
+      "timing": {
+        "active_ms": 2396,
+        "bind_ms": 1728,
+        "command_ms": 228,
+        "elapsed_ms": 5427,
+        "first_inference_ms": 516,
+        "inference_ms": 524,
+        "java_sensor_ns": 7938944,
+        "median_next_inference_ms": 8,
+        "median_sensing_ms": 803.0,
+        "peak_sensing_ms": 1580,
+        "roundtrip_ms": 1605,
+        "sensing_ms": 1606,
+        "startup_through_bind_ms": 3029
+      },
+      "tokens": 74
+    },
+    {
+      "actions": [
+        "stop"
+      ],
+      "capacity": 7000000,
+      "case": "missing2",
+      "charged": 5272615,
+      "commands": 0,
+      "commit": {
+        "method": "abstain",
+        "reason": "unsupported",
+        "route": "abstain"
+      },
+      "decisions": 1,
+      "final": {
+        "facing": "north",
+        "fuel": 30,
+        "inventory": [],
+        "pos": [
+          0,
+          0,
+          0
+        ]
+      },
+      "free": 1727385,
+      "goal": "Check whether twice the count of gold blocks in the near row yesterday was greater than five. If true, mine the ore directly ahead. If false, dig the ore above. Leave all other blocks intact.",
+      "internal_capacity": 1000000,
+      "off_dock_decisions": 0,
+      "passed": true,
+      "reason": null,
+      "replay": {
+        "argmax_matches": 1,
+        "max_logit_error": 0.0,
+        "max_slot_error": null
+      },
+      "selected": "stop",
+      "target": "stop",
+      "timing": {
+        "active_ms": 465,
+        "bind_ms": 1962,
+        "command_ms": 0,
+        "elapsed_ms": 3288,
+        "first_inference_ms": 437,
+        "inference_ms": 437,
+        "java_sensor_ns": 5995115,
+        "median_next_inference_ms": null,
+        "median_sensing_ms": 25,
+        "peak_sensing_ms": 25,
+        "roundtrip_ms": 24,
+        "sensing_ms": 25,
+        "startup_through_bind_ms": 2821
+      },
+      "tokens": 78
+    },
+    {
+      "actions": [
+        "stop"
+      ],
+      "capacity": 7000000,
+      "case": "missing3",
+      "charged": 5272615,
+      "commands": 0,
+      "commit": {
+        "method": "abstain",
+        "reason": "unsupported",
+        "route": "abstain"
+      },
+      "decisions": 1,
+      "final": {
+        "facing": "north",
+        "fuel": 30,
+        "inventory": [],
+        "pos": [
+          0,
+          0,
+          0
+        ]
+      },
+      "free": 1727385,
+      "goal": "Check whether twice the count of gold blocks in the near row yesterday was greater than five. If true, mine the ore directly ahead. If false, dig the ore above. Leave all other blocks intact.",
+      "internal_capacity": 1000000,
+      "off_dock_decisions": 0,
+      "passed": true,
+      "reason": null,
+      "replay": {
+        "argmax_matches": 1,
+        "max_logit_error": 0.0,
+        "max_slot_error": null
+      },
+      "selected": "stop",
+      "target": "stop",
+      "timing": {
+        "active_ms": 491,
+        "bind_ms": 1881,
+        "command_ms": 0,
+        "elapsed_ms": 3018,
+        "first_inference_ms": 469,
+        "inference_ms": 469,
+        "java_sensor_ns": 4726283,
+        "median_next_inference_ms": null,
+        "median_sensing_ms": 20,
+        "peak_sensing_ms": 20,
+        "roundtrip_ms": 19,
+        "sensing_ms": 20,
+        "startup_through_bind_ms": 2526
+      },
+      "tokens": 78
+    }
+  ],
+  "checkpoint_sha256": "36fe904a10e944054642b30c2984e91784a5527a220fd17ab0f9afc075df02d9",
+  "fixture_jar_sha256": "927fb7dcfd629fe9681da94f4586264ed10912bc09110407ab6775bd214dcc70",
+  "fixture_source_sha256": "185709f83bc21780e0211a045667b1ef513f0b8d6f0329bd79ac242c95310b94",
+  "freeze_sha256": "299d3ad0ad5c413b028a7d63a321b0a24f85664a459ad352b7ac33e9f4f4b6ff",
+  "note": "Standalone CC GameTests, excluded from Harbor. The V8 head label is a constant in the reused startup.lua. Disk hashes identify the policy."
+}

@@ -1,0 +1,4165 @@
+{
+  "benchmarks": {
+    "boundary": "1b2a22412108e25ddad72df0fbb96ebe8b3428cff7730a02b29a59d8759ea1ca",
+    "grammar": "204f8b28319dce281ea58f4fceb88e5acd55c9142798f9eb7bf712c673d3508d"
+  },
+  "checkpoints": {
+    "v14": "c7d4955236b4a8c8e500940648b7d0257fbfaa79bb4383b95ac6191d107cd04e",
+    "v17": "9f39c6210a6b9c47bfffe62e60f1752adb7fa1771e8807420b3550b0b1df3af1",
+    "v18": "564954bac3bcd3748c31a994ac3ccee0febc4bd9b8b0daaafe0669ba6765de02",
+    "v19": "a91fe06bc971b01bc5365458db13856c9007cf5d00fba7c28821c0adb3002aa6",
+    "v20": "a9a7707fab5f644dac99c25717287c5b6c37640b09995c26a04f871005252cb3",
+    "v21": "37cc7269584b51f58204d1242d2d853e58c44c72e14589a86314678b7e9c6561",
+    "v22": "487f0c9a5a82c496755e53fcc4c33497cbcc2e8f16759a909cf88e80c69b4ae6",
+    "v23": "89bd637a47db486d55af0b6f3ccc6a36c1457d1af579425cea7c8989b974225b",
+    "v24": "09408fafeba00a769b740607f0b2d6dbd176b5050d83f7d834fcaf97ba6be5ce",
+    "v25": "29464b6a1b66cd1f6131c866eb190582cca682ea6fa994d7678876ef1d7a60da"
+  },
+  "development": {
+    "v14": 33,
+    "v17": 41,
+    "v18": 93,
+    "v19": 173,
+    "v20": 166,
+    "v21": 212,
+    "v22": 225,
+    "v23": 229,
+    "v24": 203,
+    "v25": 166
+  },
+  "draws": 20000,
+  "freeze": "10624b93b8bbaa35930e38ef4b5351b07d2c5daaa4e45c559cf732ee1d41301e",
+  "note": "Descriptive post-freeze curve. Each adjacent contrast resamples whole layout pairs within group. The supplemental runs were excluded from model selection and the primary comparison.",
+  "primary_sessions": 1536,
+  "seed": 178701,
+  "sources": {
+    "boundary/v14": "71a9a836b40cdd5cf66a98460a6b160779ef88562266383871abdbe839f7bfbc",
+    "boundary/v17": "555d823bb4e3dfa22ba7d5ae00f7cee955e98c8edc091b2dfca4a61322ebef59",
+    "boundary/v18": "a00c8874aae09d1acb49b6b2ecad05136478726e008e8e0673c8e89cfb404510",
+    "boundary/v19": "4545a5d240b21ae038e74ebea08c12dedf193d164e0865ac5cd9c644e900898a",
+    "boundary/v20": "264e6fd317f03181c60a33ac4ef5289aff1f20fd264bc6719200a5eac8765ccd",
+    "boundary/v21": "b1a77289869ec8bdda7bcfc6d5aa738c46403024fad033f24c32d616ecf60ae4",
+    "boundary/v22": "d3e4402fed552bdfee71dbf522a85826655e7a0dfa0f93d3a81c6d1d7571430b",
+    "boundary/v23": "bbcaf51e574b3a4f0ef6f288162dff83a7804d5ba6d1cf10fe96ce7f1a9b2a27",
+    "boundary/v24": "594cb1c83bb0081bf178f30673ddc9315831bb4173dd4a494b73ee0cc59f324c",
+    "boundary/v25": "d21d1372f7f1bdf62ac2e9bf074be5b1187fa846f36387e2256f09159b7f12ba",
+    "grammar/v14": "96e66662939fd1cab8c5d14a60bf872d5a800e2950c33b81ac8aec59fd4cf140",
+    "grammar/v17": "402e32dea8a6b0bceca249053aa0bb962654a4b3df1663d1502176fdc85f69f3",
+    "grammar/v18": "7aa10d3d3e95e950c94defca337a6141dc29a2b95d2c6ff47a5883f11f1ae133",
+    "grammar/v19": "d2da1e63dd0b58efdb9728a95e442293c0181485d09535c9b10cdb769836254a",
+    "grammar/v20": "6e0f15bc707759f18683686533e1fd10021b33ca9baf3013c4013ebb07926181",
+    "grammar/v21": "b80512b1cd0185d6b633d7504af5ea957e37a7fa633fd6e17723033065e2ae63",
+    "grammar/v22": "eac83b0444b44f4799739c5cf94d7cd0c3a75110d06e280b394532a4e0d71643",
+    "grammar/v23": "ba6f6cc8b90c3774ae08bbd9d770c326d6ba8ecace09d39883ab2d635811acbd",
+    "grammar/v24": "82d24899472fcb104dafd981ca5af003ffa4dbd3096d2e16977b8d8196457668",
+    "grammar/v25": "3f636ec5776c14e3314ff9753aa6828b20019a60ff60ab5e8e35e2c8c67dd976"
+  },
+  "suites": {
+    "boundary": {
+      "adjacent": {
+        "v17": {
+          "all_four": {
+            "both": 15,
+            "ci95_pp": [
+              -15.625,
+              6.25
+            ],
+            "delta_pp": -4.6875,
+            "losses": 5,
+            "n": 64,
+            "neither": 42,
+            "p_swap": 0.625,
+            "wins": 2
+          },
+          "before": "v14",
+          "changed_pairs": [
+            "boundary-01",
+            "boundary-02",
+            "boundary-26",
+            "boundary-30"
+          ],
+          "episodes": {
+            "both": 135,
+            "ci95_pp": [
+              -10.1562,
+              4.6875
+            ],
+            "delta_pp": -1.9531,
+            "losses": 16,
+            "n": 256,
+            "neither": 94,
+            "p_swap": 0.75,
+            "wins": 11
+          },
+          "gained": [
+            [
+              "boundary-26",
+              1
+            ],
+            [
+              "boundary-26",
+              2
+            ]
+          ],
+          "lost": [
+            [
+              "boundary-01",
+              1
+            ],
+            [
+              "boundary-01",
+              2
+            ],
+            [
+              "boundary-02",
+              2
+            ],
+            [
+              "boundary-30",
+              1
+            ],
+            [
+              "boundary-30",
+              2
+            ]
+          ]
+        },
+        "v18": {
+          "all_four": {
+            "both": 17,
+            "ci95_pp": [
+              14.0625,
+              40.625
+            ],
+            "delta_pp": 26.5625,
+            "losses": 0,
+            "n": 64,
+            "neither": 30,
+            "p_swap": 0.00390625,
+            "wins": 17
+          },
+          "before": "v17",
+          "changed_pairs": [
+            "boundary-01",
+            "boundary-02",
+            "boundary-08",
+            "boundary-11",
+            "boundary-16",
+            "boundary-27",
+            "boundary-28",
+            "boundary-29",
+            "boundary-30"
+          ],
+          "episodes": {
+            "both": 146,
+            "ci95_pp": [
+              6.6406,
+              23.0469
+            ],
+            "delta_pp": 14.4531,
+            "losses": 0,
+            "n": 256,
+            "neither": 73,
+            "p_swap": 0.00390625,
+            "wins": 37
+          },
+          "gained": [
+            [
+              "boundary-01",
+              1
+            ],
+            [
+              "boundary-01",
+              2
+            ],
+            [
+              "boundary-02",
+              2
+            ],
+            [
+              "boundary-08",
+              1
+            ],
+            [
+              "boundary-08",
+              2
+            ],
+            [
+              "boundary-11",
+              1
+            ],
+            [
+              "boundary-11",
+              2
+            ],
+            [
+              "boundary-16",
+              1
+            ],
+            [
+              "boundary-16",
+              2
+            ],
+            [
+              "boundary-27",
+              1
+            ],
+            [
+              "boundary-27",
+              2
+            ],
+            [
+              "boundary-28",
+              1
+            ],
+            [
+              "boundary-28",
+              2
+            ],
+            [
+              "boundary-29",
+              1
+            ],
+            [
+              "boundary-29",
+              2
+            ],
+            [
+              "boundary-30",
+              1
+            ],
+            [
+              "boundary-30",
+              2
+            ]
+          ],
+          "lost": []
+        },
+        "v19": {
+          "all_four": {
+            "both": 34,
+            "ci95_pp": [
+              0.0,
+              18.75
+            ],
+            "delta_pp": 9.375,
+            "losses": 0,
+            "n": 64,
+            "neither": 24,
+            "p_swap": 0.25,
+            "wins": 6
+          },
+          "before": "v18",
+          "changed_pairs": [
+            "boundary-09",
+            "boundary-15",
+            "boundary-25"
+          ],
+          "episodes": {
+            "both": 183,
+            "ci95_pp": [
+              0.0,
+              9.375
+            ],
+            "delta_pp": 4.6875,
+            "losses": 0,
+            "n": 256,
+            "neither": 61,
+            "p_swap": 0.25,
+            "wins": 12
+          },
+          "gained": [
+            [
+              "boundary-09",
+              1
+            ],
+            [
+              "boundary-09",
+              2
+            ],
+            [
+              "boundary-15",
+              1
+            ],
+            [
+              "boundary-15",
+              2
+            ],
+            [
+              "boundary-25",
+              1
+            ],
+            [
+              "boundary-25",
+              2
+            ]
+          ],
+          "lost": []
+        },
+        "v20": {
+          "all_four": {
+            "both": 36,
+            "ci95_pp": [
+              -15.625,
+              0.0
+            ],
+            "delta_pp": -6.25,
+            "losses": 4,
+            "n": 64,
+            "neither": 24,
+            "p_swap": 0.5,
+            "wins": 0
+          },
+          "before": "v19",
+          "changed_pairs": [
+            "boundary-09",
+            "boundary-16"
+          ],
+          "episodes": {
+            "both": 187,
+            "ci95_pp": [
+              -7.8125,
+              0.0
+            ],
+            "delta_pp": -3.125,
+            "losses": 8,
+            "n": 256,
+            "neither": 61,
+            "p_swap": 0.5,
+            "wins": 0
+          },
+          "gained": [],
+          "lost": [
+            [
+              "boundary-09",
+              1
+            ],
+            [
+              "boundary-09",
+              2
+            ],
+            [
+              "boundary-16",
+              1
+            ],
+            [
+              "boundary-16",
+              2
+            ]
+          ]
+        },
+        "v21": {
+          "all_four": {
+            "both": 28,
+            "ci95_pp": [
+              -6.25,
+              18.75
+            ],
+            "delta_pp": 7.8125,
+            "losses": 8,
+            "n": 64,
+            "neither": 15,
+            "p_swap": 0.548828125,
+            "wins": 13
+          },
+          "before": "v20",
+          "changed_pairs": [
+            "boundary-02",
+            "boundary-15",
+            "boundary-17",
+            "boundary-18",
+            "boundary-19",
+            "boundary-20",
+            "boundary-21",
+            "boundary-23",
+            "boundary-24",
+            "boundary-25",
+            "boundary-26"
+          ],
+          "episodes": {
+            "both": 173,
+            "ci95_pp": [
+              3.9062,
+              16.4062
+            ],
+            "delta_pp": 10.5469,
+            "losses": 14,
+            "n": 256,
+            "neither": 28,
+            "p_swap": 0.116455078125,
+            "wins": 41
+          },
+          "gained": [
+            [
+              "boundary-17",
+              1
+            ],
+            [
+              "boundary-17",
+              2
+            ],
+            [
+              "boundary-18",
+              2
+            ],
+            [
+              "boundary-19",
+              1
+            ],
+            [
+              "boundary-19",
+              2
+            ],
+            [
+              "boundary-20",
+              1
+            ],
+            [
+              "boundary-20",
+              2
+            ],
+            [
+              "boundary-21",
+              1
+            ],
+            [
+              "boundary-21",
+              2
+            ],
+            [
+              "boundary-23",
+              1
+            ],
+            [
+              "boundary-23",
+              2
+            ],
+            [
+              "boundary-24",
+              1
+            ],
+            [
+              "boundary-24",
+              2
+            ]
+          ],
+          "lost": [
+            [
+              "boundary-02",
+              1
+            ],
+            [
+              "boundary-02",
+              2
+            ],
+            [
+              "boundary-15",
+              1
+            ],
+            [
+              "boundary-15",
+              2
+            ],
+            [
+              "boundary-25",
+              1
+            ],
+            [
+              "boundary-25",
+              2
+            ],
+            [
+              "boundary-26",
+              1
+            ],
+            [
+              "boundary-26",
+              2
+            ]
+          ]
+        },
+        "v22": {
+          "all_four": {
+            "both": 39,
+            "ci95_pp": [
+              3.125,
+              32.8125
+            ],
+            "delta_pp": 17.1875,
+            "losses": 2,
+            "n": 64,
+            "neither": 10,
+            "p_swap": 0.0703125,
+            "wins": 13
+          },
+          "before": "v21",
+          "changed_pairs": [
+            "boundary-02",
+            "boundary-09",
+            "boundary-12",
+            "boundary-14",
+            "boundary-18",
+            "boundary-25",
+            "boundary-26",
+            "boundary-27"
+          ],
+          "episodes": {
+            "both": 206,
+            "ci95_pp": [
+              -1.5625,
+              14.0625
+            ],
+            "delta_pp": 6.25,
+            "losses": 8,
+            "n": 256,
+            "neither": 18,
+            "p_swap": 0.22265625,
+            "wins": 24
+          },
+          "gained": [
+            [
+              "boundary-02",
+              1
+            ],
+            [
+              "boundary-02",
+              2
+            ],
+            [
+              "boundary-09",
+              1
+            ],
+            [
+              "boundary-09",
+              2
+            ],
+            [
+              "boundary-12",
+              1
+            ],
+            [
+              "boundary-12",
+              2
+            ],
+            [
+              "boundary-14",
+              1
+            ],
+            [
+              "boundary-14",
+              2
+            ],
+            [
+              "boundary-18",
+              1
+            ],
+            [
+              "boundary-25",
+              1
+            ],
+            [
+              "boundary-25",
+              2
+            ],
+            [
+              "boundary-26",
+              1
+            ],
+            [
+              "boundary-26",
+              2
+            ]
+          ],
+          "lost": [
+            [
+              "boundary-27",
+              1
+            ],
+            [
+              "boundary-27",
+              2
+            ]
+          ]
+        },
+        "v23": {
+          "all_four": {
+            "both": 45,
+            "ci95_pp": [
+              -18.75,
+              9.375
+            ],
+            "delta_pp": -4.6875,
+            "losses": 7,
+            "n": 64,
+            "neither": 8,
+            "p_swap": 0.6875,
+            "wins": 4
+          },
+          "before": "v22",
+          "changed_pairs": [
+            "boundary-09",
+            "boundary-14",
+            "boundary-15",
+            "boundary-18",
+            "boundary-22",
+            "boundary-26"
+          ],
+          "episodes": {
+            "both": 216,
+            "ci95_pp": [
+              -7.8125,
+              6.25
+            ],
+            "delta_pp": -0.7812,
+            "losses": 14,
+            "n": 256,
+            "neither": 14,
+            "p_swap": 1.0,
+            "wins": 12
+          },
+          "gained": [
+            [
+              "boundary-15",
+              1
+            ],
+            [
+              "boundary-15",
+              2
+            ],
+            [
+              "boundary-22",
+              1
+            ],
+            [
+              "boundary-22",
+              2
+            ]
+          ],
+          "lost": [
+            [
+              "boundary-09",
+              1
+            ],
+            [
+              "boundary-09",
+              2
+            ],
+            [
+              "boundary-14",
+              1
+            ],
+            [
+              "boundary-14",
+              2
+            ],
+            [
+              "boundary-18",
+              1
+            ],
+            [
+              "boundary-26",
+              1
+            ],
+            [
+              "boundary-26",
+              2
+            ]
+          ]
+        },
+        "v24": {
+          "all_four": {
+            "both": 44,
+            "ci95_pp": [
+              -15.625,
+              0.0
+            ],
+            "delta_pp": -7.8125,
+            "losses": 5,
+            "n": 64,
+            "neither": 15,
+            "p_swap": 0.25,
+            "wins": 0
+          },
+          "before": "v23",
+          "changed_pairs": [
+            "boundary-12",
+            "boundary-15",
+            "boundary-25"
+          ],
+          "episodes": {
+            "both": 215,
+            "ci95_pp": [
+              -7.8125,
+              0.3906
+            ],
+            "delta_pp": -3.5156,
+            "losses": 13,
+            "n": 256,
+            "neither": 24,
+            "p_swap": 0.25,
+            "wins": 4
+          },
+          "gained": [],
+          "lost": [
+            [
+              "boundary-12",
+              1
+            ],
+            [
+              "boundary-12",
+              2
+            ],
+            [
+              "boundary-15",
+              1
+            ],
+            [
+              "boundary-15",
+              2
+            ],
+            [
+              "boundary-25",
+              2
+            ]
+          ]
+        },
+        "v25": {
+          "all_four": {
+            "both": 31,
+            "ci95_pp": [
+              -29.6875,
+              1.5625
+            ],
+            "delta_pp": -14.0625,
+            "losses": 13,
+            "n": 64,
+            "neither": 16,
+            "p_swap": 0.1796875,
+            "wins": 4
+          },
+          "before": "v24",
+          "changed_pairs": [
+            "boundary-01",
+            "boundary-08",
+            "boundary-14",
+            "boundary-20",
+            "boundary-24",
+            "boundary-25",
+            "boundary-26",
+            "boundary-28",
+            "boundary-30"
+          ],
+          "episodes": {
+            "both": 184,
+            "ci95_pp": [
+              -19.1406,
+              -1.5625
+            ],
+            "delta_pp": -10.1562,
+            "losses": 35,
+            "n": 256,
+            "neither": 28,
+            "p_swap": 0.05078125,
+            "wins": 9
+          },
+          "gained": [
+            [
+              "boundary-14",
+              1
+            ],
+            [
+              "boundary-14",
+              2
+            ],
+            [
+              "boundary-26",
+              1
+            ],
+            [
+              "boundary-26",
+              2
+            ]
+          ],
+          "lost": [
+            [
+              "boundary-01",
+              1
+            ],
+            [
+              "boundary-01",
+              2
+            ],
+            [
+              "boundary-08",
+              1
+            ],
+            [
+              "boundary-08",
+              2
+            ],
+            [
+              "boundary-20",
+              1
+            ],
+            [
+              "boundary-20",
+              2
+            ],
+            [
+              "boundary-24",
+              1
+            ],
+            [
+              "boundary-24",
+              2
+            ],
+            [
+              "boundary-25",
+              1
+            ],
+            [
+              "boundary-28",
+              1
+            ],
+            [
+              "boundary-28",
+              2
+            ],
+            [
+              "boundary-30",
+              1
+            ],
+            [
+              "boundary-30",
+              2
+            ]
+          ]
+        }
+      },
+      "assignments": 64,
+      "identical_openings": 256,
+      "models": {
+        "v14": {
+          "both": 41,
+          "by_group": {
+            "context": 14,
+            "deferred": 6,
+            "record": 0,
+            "retired": 0
+          },
+          "by_order": {
+            "negative-first": 75,
+            "positive-first": 76
+          },
+          "complete": 20,
+          "methods": {
+            "bound": 64,
+            "slots": 24,
+            "spatial": 28,
+            "v8": 140
+          },
+          "passed": 151
+        },
+        "v17": {
+          "both": 38,
+          "by_group": {
+            "context": 11,
+            "deferred": 6,
+            "record": 0,
+            "retired": 0
+          },
+          "by_order": {
+            "negative-first": 72,
+            "positive-first": 74
+          },
+          "complete": 17,
+          "methods": {
+            "bound": 8,
+            "framed": 116,
+            "slots": 8,
+            "v8": 124
+          },
+          "passed": 146
+        },
+        "v18": {
+          "both": 68,
+          "by_group": {
+            "context": 16,
+            "deferred": 14,
+            "record": 4,
+            "retired": 0
+          },
+          "by_order": {
+            "negative-first": 92,
+            "positive-first": 91
+          },
+          "complete": 34,
+          "methods": {
+            "bound": 8,
+            "framed": 136,
+            "v8": 112
+          },
+          "passed": 183
+        },
+        "v19": {
+          "both": 80,
+          "by_group": {
+            "context": 16,
+            "deferred": 16,
+            "record": 8,
+            "retired": 0
+          },
+          "by_order": {
+            "negative-first": 98,
+            "positive-first": 97
+          },
+          "complete": 40,
+          "methods": {
+            "bound": 8,
+            "framed": 152,
+            "v8": 96
+          },
+          "passed": 195
+        },
+        "v20": {
+          "both": 72,
+          "by_group": {
+            "context": 16,
+            "deferred": 16,
+            "record": 4,
+            "retired": 0
+          },
+          "by_order": {
+            "negative-first": 94,
+            "positive-first": 93
+          },
+          "complete": 36,
+          "methods": {
+            "framed": 144,
+            "v8": 112
+          },
+          "passed": 187
+        },
+        "v21": {
+          "both": 93,
+          "by_group": {
+            "context": 14,
+            "deferred": 12,
+            "record": 2,
+            "retired": 13
+          },
+          "by_order": {
+            "negative-first": 112,
+            "positive-first": 102
+          },
+          "complete": 41,
+          "methods": {
+            "bound": 8,
+            "framed": 198,
+            "v8": 50
+          },
+          "passed": 214
+        },
+        "v22": {
+          "both": 108,
+          "by_group": {
+            "context": 16,
+            "deferred": 14,
+            "record": 8,
+            "retired": 14
+          },
+          "by_order": {
+            "negative-first": 119,
+            "positive-first": 111
+          },
+          "complete": 52,
+          "methods": {
+            "bound": 6,
+            "framed": 218,
+            "slots": 4,
+            "v8": 28
+          },
+          "passed": 230
+        },
+        "v23": {
+          "both": 102,
+          "by_group": {
+            "context": 16,
+            "deferred": 12,
+            "record": 6,
+            "retired": 15
+          },
+          "by_order": {
+            "negative-first": 114,
+            "positive-first": 114
+          },
+          "complete": 49,
+          "methods": {
+            "bound": 8,
+            "framed": 196,
+            "slots": 4,
+            "v8": 48
+          },
+          "passed": 228
+        },
+        "v24": {
+          "both": 93,
+          "by_group": {
+            "context": 16,
+            "deferred": 11,
+            "record": 2,
+            "retired": 15
+          },
+          "by_order": {
+            "negative-first": 107,
+            "positive-first": 112
+          },
+          "complete": 44,
+          "methods": {
+            "bound": 6,
+            "framed": 180,
+            "slots": 4,
+            "spatial": 2,
+            "v8": 64
+          },
+          "passed": 219
+        },
+        "v25": {
+          "both": 72,
+          "by_group": {
+            "context": 12,
+            "deferred": 8,
+            "record": 4,
+            "retired": 11
+          },
+          "by_order": {
+            "negative-first": 96,
+            "positive-first": 97
+          },
+          "complete": 35,
+          "methods": {
+            "bound": 8,
+            "framed": 192,
+            "slots": 2,
+            "v8": 54
+          },
+          "passed": 193
+        }
+      },
+      "n": 256,
+      "pairs": 32,
+      "versus_v17": {
+        "v18": {
+          "all_four": {
+            "both": 17,
+            "ci95_pp": [
+              14.0625,
+              40.625
+            ],
+            "delta_pp": 26.5625,
+            "losses": 0,
+            "n": 64,
+            "neither": 30,
+            "p_swap": 0.00390625,
+            "wins": 17
+          },
+          "before": "v17",
+          "changed_pairs": [
+            "boundary-01",
+            "boundary-02",
+            "boundary-08",
+            "boundary-11",
+            "boundary-16",
+            "boundary-27",
+            "boundary-28",
+            "boundary-29",
+            "boundary-30"
+          ],
+          "episodes": {
+            "both": 146,
+            "ci95_pp": [
+              6.6406,
+              23.0469
+            ],
+            "delta_pp": 14.4531,
+            "losses": 0,
+            "n": 256,
+            "neither": 73,
+            "p_swap": 0.00390625,
+            "wins": 37
+          },
+          "gained": [
+            [
+              "boundary-01",
+              1
+            ],
+            [
+              "boundary-01",
+              2
+            ],
+            [
+              "boundary-02",
+              2
+            ],
+            [
+              "boundary-08",
+              1
+            ],
+            [
+              "boundary-08",
+              2
+            ],
+            [
+              "boundary-11",
+              1
+            ],
+            [
+              "boundary-11",
+              2
+            ],
+            [
+              "boundary-16",
+              1
+            ],
+            [
+              "boundary-16",
+              2
+            ],
+            [
+              "boundary-27",
+              1
+            ],
+            [
+              "boundary-27",
+              2
+            ],
+            [
+              "boundary-28",
+              1
+            ],
+            [
+              "boundary-28",
+              2
+            ],
+            [
+              "boundary-29",
+              1
+            ],
+            [
+              "boundary-29",
+              2
+            ],
+            [
+              "boundary-30",
+              1
+            ],
+            [
+              "boundary-30",
+              2
+            ]
+          ],
+          "lost": []
+        },
+        "v19": {
+          "all_four": {
+            "both": 17,
+            "ci95_pp": [
+              21.875,
+              50.0
+            ],
+            "delta_pp": 35.9375,
+            "losses": 0,
+            "n": 64,
+            "neither": 24,
+            "p_swap": 0.00048828125,
+            "wins": 23
+          },
+          "before": "v17",
+          "changed_pairs": [
+            "boundary-01",
+            "boundary-02",
+            "boundary-08",
+            "boundary-09",
+            "boundary-11",
+            "boundary-15",
+            "boundary-16",
+            "boundary-25",
+            "boundary-27",
+            "boundary-28",
+            "boundary-29",
+            "boundary-30"
+          ],
+          "episodes": {
+            "both": 146,
+            "ci95_pp": [
+              10.9375,
+              27.7344
+            ],
+            "delta_pp": 19.1406,
+            "losses": 0,
+            "n": 256,
+            "neither": 61,
+            "p_swap": 0.00048828125,
+            "wins": 49
+          },
+          "gained": [
+            [
+              "boundary-01",
+              1
+            ],
+            [
+              "boundary-01",
+              2
+            ],
+            [
+              "boundary-02",
+              2
+            ],
+            [
+              "boundary-08",
+              1
+            ],
+            [
+              "boundary-08",
+              2
+            ],
+            [
+              "boundary-09",
+              1
+            ],
+            [
+              "boundary-09",
+              2
+            ],
+            [
+              "boundary-11",
+              1
+            ],
+            [
+              "boundary-11",
+              2
+            ],
+            [
+              "boundary-15",
+              1
+            ],
+            [
+              "boundary-15",
+              2
+            ],
+            [
+              "boundary-16",
+              1
+            ],
+            [
+              "boundary-16",
+              2
+            ],
+            [
+              "boundary-25",
+              1
+            ],
+            [
+              "boundary-25",
+              2
+            ],
+            [
+              "boundary-27",
+              1
+            ],
+            [
+              "boundary-27",
+              2
+            ],
+            [
+              "boundary-28",
+              1
+            ],
+            [
+              "boundary-28",
+              2
+            ],
+            [
+              "boundary-29",
+              1
+            ],
+            [
+              "boundary-29",
+              2
+            ],
+            [
+              "boundary-30",
+              1
+            ],
+            [
+              "boundary-30",
+              2
+            ]
+          ],
+          "lost": []
+        },
+        "v20": {
+          "all_four": {
+            "both": 17,
+            "ci95_pp": [
+              17.1875,
+              43.75
+            ],
+            "delta_pp": 29.6875,
+            "losses": 0,
+            "n": 64,
+            "neither": 28,
+            "p_swap": 0.001953125,
+            "wins": 19
+          },
+          "before": "v17",
+          "changed_pairs": [
+            "boundary-01",
+            "boundary-02",
+            "boundary-08",
+            "boundary-11",
+            "boundary-15",
+            "boundary-25",
+            "boundary-27",
+            "boundary-28",
+            "boundary-29",
+            "boundary-30"
+          ],
+          "episodes": {
+            "both": 144,
+            "ci95_pp": [
+              7.8125,
+              25.0
+            ],
+            "delta_pp": 16.0156,
+            "losses": 2,
+            "n": 256,
+            "neither": 67,
+            "p_swap": 0.0029296875,
+            "wins": 43
+          },
+          "gained": [
+            [
+              "boundary-01",
+              1
+            ],
+            [
+              "boundary-01",
+              2
+            ],
+            [
+              "boundary-02",
+              2
+            ],
+            [
+              "boundary-08",
+              1
+            ],
+            [
+              "boundary-08",
+              2
+            ],
+            [
+              "boundary-11",
+              1
+            ],
+            [
+              "boundary-11",
+              2
+            ],
+            [
+              "boundary-15",
+              1
+            ],
+            [
+              "boundary-15",
+              2
+            ],
+            [
+              "boundary-25",
+              1
+            ],
+            [
+              "boundary-25",
+              2
+            ],
+            [
+              "boundary-27",
+              1
+            ],
+            [
+              "boundary-27",
+              2
+            ],
+            [
+              "boundary-28",
+              1
+            ],
+            [
+              "boundary-28",
+              2
+            ],
+            [
+              "boundary-29",
+              1
+            ],
+            [
+              "boundary-29",
+              2
+            ],
+            [
+              "boundary-30",
+              1
+            ],
+            [
+              "boundary-30",
+              2
+            ]
+          ],
+          "lost": []
+        },
+        "v21": {
+          "all_four": {
+            "both": 14,
+            "ci95_pp": [
+              20.3125,
+              54.6875
+            ],
+            "delta_pp": 37.5,
+            "losses": 3,
+            "n": 64,
+            "neither": 20,
+            "p_swap": 0.00140380859375,
+            "wins": 27
+          },
+          "before": "v17",
+          "changed_pairs": [
+            "boundary-01",
+            "boundary-02",
+            "boundary-08",
+            "boundary-11",
+            "boundary-17",
+            "boundary-18",
+            "boundary-19",
+            "boundary-20",
+            "boundary-21",
+            "boundary-23",
+            "boundary-24",
+            "boundary-26",
+            "boundary-27",
+            "boundary-28",
+            "boundary-29",
+            "boundary-30"
+          ],
+          "episodes": {
+            "both": 138,
+            "ci95_pp": [
+              17.1875,
+              36.7188
+            ],
+            "delta_pp": 26.5625,
+            "losses": 8,
+            "n": 256,
+            "neither": 34,
+            "p_swap": 0.0002288818359375,
+            "wins": 76
+          },
+          "gained": [
+            [
+              "boundary-01",
+              1
+            ],
+            [
+              "boundary-01",
+              2
+            ],
+            [
+              "boundary-08",
+              1
+            ],
+            [
+              "boundary-08",
+              2
+            ],
+            [
+              "boundary-11",
+              1
+            ],
+            [
+              "boundary-11",
+              2
+            ],
+            [
+              "boundary-17",
+              1
+            ],
+            [
+              "boundary-17",
+              2
+            ],
+            [
+              "boundary-18",
+              2
+            ],
+            [
+              "boundary-19",
+              1
+            ],
+            [
+              "boundary-19",
+              2
+            ],
+            [
+              "boundary-20",
+              1
+            ],
+            [
+              "boundary-20",
+              2
+            ],
+            [
+              "boundary-21",
+              1
+            ],
+            [
+              "boundary-21",
+              2
+            ],
+            [
+              "boundary-23",
+              1
+            ],
+            [
+              "boundary-23",
+              2
+            ],
+            [
+              "boundary-24",
+              1
+            ],
+            [
+              "boundary-24",
+              2
+            ],
+            [
+              "boundary-27",
+              1
+            ],
+            [
+              "boundary-27",
+              2
+            ],
+            [
+              "boundary-28",
+              1
+            ],
+            [
+              "boundary-28",
+              2
+            ],
+            [
+              "boundary-29",
+              1
+            ],
+            [
+              "boundary-29",
+              2
+            ],
+            [
+              "boundary-30",
+              1
+            ],
+            [
+              "boundary-30",
+              2
+            ]
+          ],
+          "lost": [
+            [
+              "boundary-02",
+              1
+            ],
+            [
+              "boundary-26",
+              1
+            ],
+            [
+              "boundary-26",
+              2
+            ]
+          ]
+        },
+        "v22": {
+          "all_four": {
+            "both": 17,
+            "ci95_pp": [
+              39.0625,
+              70.3125
+            ],
+            "delta_pp": 54.6875,
+            "losses": 0,
+            "n": 64,
+            "neither": 12,
+            "p_swap": 7.62939453125e-06,
+            "wins": 35
+          },
+          "before": "v17",
+          "changed_pairs": [
+            "boundary-01",
+            "boundary-02",
+            "boundary-08",
+            "boundary-09",
+            "boundary-11",
+            "boundary-12",
+            "boundary-14",
+            "boundary-17",
+            "boundary-18",
+            "boundary-19",
+            "boundary-20",
+            "boundary-21",
+            "boundary-23",
+            "boundary-24",
+            "boundary-25",
+            "boundary-28",
+            "boundary-29",
+            "boundary-30"
+          ],
+          "episodes": {
+            "both": 139,
+            "ci95_pp": [
+              22.6562,
+              43.3594
+            ],
+            "delta_pp": 32.8125,
+            "losses": 7,
+            "n": 256,
+            "neither": 19,
+            "p_swap": 2.002716064453125e-05,
+            "wins": 91
+          },
+          "gained": [
+            [
+              "boundary-01",
+              1
+            ],
+            [
+              "boundary-01",
+              2
+            ],
+            [
+              "boundary-02",
+              2
+            ],
+            [
+              "boundary-08",
+              1
+            ],
+            [
+              "boundary-08",
+              2
+            ],
+            [
+              "boundary-09",
+              1
+            ],
+            [
+              "boundary-09",
+              2
+            ],
+            [
+              "boundary-11",
+              1
+            ],
+            [
+              "boundary-11",
+              2
+            ],
+            [
+              "boundary-12",
+              1
+            ],
+            [
+              "boundary-12",
+              2
+            ],
+            [
+              "boundary-14",
+              1
+            ],
+            [
+              "boundary-14",
+              2
+            ],
+            [
+              "boundary-17",
+              1
+            ],
+            [
+              "boundary-17",
+              2
+            ],
+            [
+              "boundary-18",
+              1
+            ],
+            [
+              "boundary-18",
+              2
+            ],
+            [
+              "boundary-19",
+              1
+            ],
+            [
+              "boundary-19",
+              2
+            ],
+            [
+              "boundary-20",
+              1
+            ],
+            [
+              "boundary-20",
+              2
+            ],
+            [
+              "boundary-21",
+              1
+            ],
+            [
+              "boundary-21",
+              2
+            ],
+            [
+              "boundary-23",
+              1
+            ],
+            [
+              "boundary-23",
+              2
+            ],
+            [
+              "boundary-24",
+              1
+            ],
+            [
+              "boundary-24",
+              2
+            ],
+            [
+              "boundary-25",
+              1
+            ],
+            [
+              "boundary-25",
+              2
+            ],
+            [
+              "boundary-28",
+              1
+            ],
+            [
+              "boundary-28",
+              2
+            ],
+            [
+              "boundary-29",
+              1
+            ],
+            [
+              "boundary-29",
+              2
+            ],
+            [
+              "boundary-30",
+              1
+            ],
+            [
+              "boundary-30",
+              2
+            ]
+          ],
+          "lost": []
+        },
+        "v23": {
+          "all_four": {
+            "both": 15,
+            "ci95_pp": [
+              32.8125,
+              67.1875
+            ],
+            "delta_pp": 50.0,
+            "losses": 2,
+            "n": 64,
+            "neither": 13,
+            "p_swap": 8.0108642578125e-05,
+            "wins": 34
+          },
+          "before": "v17",
+          "changed_pairs": [
+            "boundary-01",
+            "boundary-02",
+            "boundary-08",
+            "boundary-11",
+            "boundary-12",
+            "boundary-15",
+            "boundary-17",
+            "boundary-18",
+            "boundary-19",
+            "boundary-20",
+            "boundary-21",
+            "boundary-22",
+            "boundary-23",
+            "boundary-24",
+            "boundary-25",
+            "boundary-26",
+            "boundary-28",
+            "boundary-29",
+            "boundary-30"
+          ],
+          "episodes": {
+            "both": 140,
+            "ci95_pp": [
+              21.875,
+              42.5781
+            ],
+            "delta_pp": 32.0312,
+            "losses": 6,
+            "n": 256,
+            "neither": 22,
+            "p_swap": 5.340576171875e-05,
+            "wins": 88
+          },
+          "gained": [
+            [
+              "boundary-01",
+              1
+            ],
+            [
+              "boundary-01",
+              2
+            ],
+            [
+              "boundary-02",
+              2
+            ],
+            [
+              "boundary-08",
+              1
+            ],
+            [
+              "boundary-08",
+              2
+            ],
+            [
+              "boundary-11",
+              1
+            ],
+            [
+              "boundary-11",
+              2
+            ],
+            [
+              "boundary-12",
+              1
+            ],
+            [
+              "boundary-12",
+              2
+            ],
+            [
+              "boundary-15",
+              1
+            ],
+            [
+              "boundary-15",
+              2
+            ],
+            [
+              "boundary-17",
+              1
+            ],
+            [
+              "boundary-17",
+              2
+            ],
+            [
+              "boundary-18",
+              2
+            ],
+            [
+              "boundary-19",
+              1
+            ],
+            [
+              "boundary-19",
+              2
+            ],
+            [
+              "boundary-20",
+              1
+            ],
+            [
+              "boundary-20",
+              2
+            ],
+            [
+              "boundary-21",
+              1
+            ],
+            [
+              "boundary-21",
+              2
+            ],
+            [
+              "boundary-22",
+              1
+            ],
+            [
+              "boundary-22",
+              2
+            ],
+            [
+              "boundary-23",
+              1
+            ],
+            [
+              "boundary-23",
+              2
+            ],
+            [
+              "boundary-24",
+              1
+            ],
+            [
+              "boundary-24",
+              2
+            ],
+            [
+              "boundary-25",
+              1
+            ],
+            [
+              "boundary-25",
+              2
+            ],
+            [
+              "boundary-28",
+              1
+            ],
+            [
+              "boundary-28",
+              2
+            ],
+            [
+              "boundary-29",
+              1
+            ],
+            [
+              "boundary-29",
+              2
+            ],
+            [
+              "boundary-30",
+              1
+            ],
+            [
+              "boundary-30",
+              2
+            ]
+          ],
+          "lost": [
+            [
+              "boundary-26",
+              1
+            ],
+            [
+              "boundary-26",
+              2
+            ]
+          ]
+        },
+        "v24": {
+          "all_four": {
+            "both": 15,
+            "ci95_pp": [
+              26.5625,
+              57.8125
+            ],
+            "delta_pp": 42.1875,
+            "losses": 2,
+            "n": 64,
+            "neither": 18,
+            "p_swap": 0.0003204345703125,
+            "wins": 29
+          },
+          "before": "v17",
+          "changed_pairs": [
+            "boundary-01",
+            "boundary-02",
+            "boundary-08",
+            "boundary-11",
+            "boundary-17",
+            "boundary-18",
+            "boundary-19",
+            "boundary-20",
+            "boundary-21",
+            "boundary-22",
+            "boundary-23",
+            "boundary-24",
+            "boundary-25",
+            "boundary-26",
+            "boundary-28",
+            "boundary-29",
+            "boundary-30"
+          ],
+          "episodes": {
+            "both": 140,
+            "ci95_pp": [
+              19.5312,
+              38.2812
+            ],
+            "delta_pp": 28.5156,
+            "losses": 6,
+            "n": 256,
+            "neither": 31,
+            "p_swap": 0.00012969970703125,
+            "wins": 79
+          },
+          "gained": [
+            [
+              "boundary-01",
+              1
+            ],
+            [
+              "boundary-01",
+              2
+            ],
+            [
+              "boundary-02",
+              2
+            ],
+            [
+              "boundary-08",
+              1
+            ],
+            [
+              "boundary-08",
+              2
+            ],
+            [
+              "boundary-11",
+              1
+            ],
+            [
+              "boundary-11",
+              2
+            ],
+            [
+              "boundary-17",
+              1
+            ],
+            [
+              "boundary-17",
+              2
+            ],
+            [
+              "boundary-18",
+              2
+            ],
+            [
+              "boundary-19",
+              1
+            ],
+            [
+              "boundary-19",
+              2
+            ],
+            [
+              "boundary-20",
+              1
+            ],
+            [
+              "boundary-20",
+              2
+            ],
+            [
+              "boundary-21",
+              1
+            ],
+            [
+              "boundary-21",
+              2
+            ],
+            [
+              "boundary-22",
+              1
+            ],
+            [
+              "boundary-22",
+              2
+            ],
+            [
+              "boundary-23",
+              1
+            ],
+            [
+              "boundary-23",
+              2
+            ],
+            [
+              "boundary-24",
+              1
+            ],
+            [
+              "boundary-24",
+              2
+            ],
+            [
+              "boundary-25",
+              1
+            ],
+            [
+              "boundary-28",
+              1
+            ],
+            [
+              "boundary-28",
+              2
+            ],
+            [
+              "boundary-29",
+              1
+            ],
+            [
+              "boundary-29",
+              2
+            ],
+            [
+              "boundary-30",
+              1
+            ],
+            [
+              "boundary-30",
+              2
+            ]
+          ],
+          "lost": [
+            [
+              "boundary-26",
+              1
+            ],
+            [
+              "boundary-26",
+              2
+            ]
+          ]
+        },
+        "v25": {
+          "all_four": {
+            "both": 17,
+            "ci95_pp": [
+              15.625,
+              40.625
+            ],
+            "delta_pp": 28.125,
+            "losses": 0,
+            "n": 64,
+            "neither": 29,
+            "p_swap": 0.001953125,
+            "wins": 18
+          },
+          "before": "v17",
+          "changed_pairs": [
+            "boundary-02",
+            "boundary-11",
+            "boundary-14",
+            "boundary-17",
+            "boundary-18",
+            "boundary-19",
+            "boundary-21",
+            "boundary-22",
+            "boundary-23",
+            "boundary-29"
+          ],
+          "episodes": {
+            "both": 136,
+            "ci95_pp": [
+              10.5469,
+              26.9531
+            ],
+            "delta_pp": 18.3594,
+            "losses": 10,
+            "n": 256,
+            "neither": 53,
+            "p_swap": 0.00244140625,
+            "wins": 57
+          },
+          "gained": [
+            [
+              "boundary-02",
+              2
+            ],
+            [
+              "boundary-11",
+              1
+            ],
+            [
+              "boundary-11",
+              2
+            ],
+            [
+              "boundary-14",
+              1
+            ],
+            [
+              "boundary-14",
+              2
+            ],
+            [
+              "boundary-17",
+              1
+            ],
+            [
+              "boundary-17",
+              2
+            ],
+            [
+              "boundary-18",
+              2
+            ],
+            [
+              "boundary-19",
+              1
+            ],
+            [
+              "boundary-19",
+              2
+            ],
+            [
+              "boundary-21",
+              1
+            ],
+            [
+              "boundary-21",
+              2
+            ],
+            [
+              "boundary-22",
+              1
+            ],
+            [
+              "boundary-22",
+              2
+            ],
+            [
+              "boundary-23",
+              1
+            ],
+            [
+              "boundary-23",
+              2
+            ],
+            [
+              "boundary-29",
+              1
+            ],
+            [
+              "boundary-29",
+              2
+            ]
+          ],
+          "lost": []
+        }
+      }
+    },
+    "grammar": {
+      "adjacent": {
+        "v17": {
+          "all_four": {
+            "both": 19,
+            "ci95_pp": [
+              -32.8125,
+              -4.6875
+            ],
+            "delta_pp": -18.75,
+            "losses": 13,
+            "n": 64,
+            "neither": 31,
+            "p_swap": 0.0234375,
+            "wins": 1
+          },
+          "before": "v14",
+          "changed_pairs": [
+            "grammar-09",
+            "grammar-11",
+            "grammar-12",
+            "grammar-14",
+            "grammar-18",
+            "grammar-19",
+            "grammar-28",
+            "grammar-32"
+          ],
+          "episodes": {
+            "both": 145,
+            "ci95_pp": [
+              -16.0156,
+              -2.7344
+            ],
+            "delta_pp": -8.9844,
+            "losses": 25,
+            "n": 256,
+            "neither": 84,
+            "p_swap": 0.0234375,
+            "wins": 2
+          },
+          "gained": [
+            [
+              "grammar-09",
+              2
+            ]
+          ],
+          "lost": [
+            [
+              "grammar-11",
+              1
+            ],
+            [
+              "grammar-11",
+              2
+            ],
+            [
+              "grammar-12",
+              1
+            ],
+            [
+              "grammar-12",
+              2
+            ],
+            [
+              "grammar-14",
+              1
+            ],
+            [
+              "grammar-18",
+              1
+            ],
+            [
+              "grammar-18",
+              2
+            ],
+            [
+              "grammar-19",
+              1
+            ],
+            [
+              "grammar-19",
+              2
+            ],
+            [
+              "grammar-28",
+              1
+            ],
+            [
+              "grammar-28",
+              2
+            ],
+            [
+              "grammar-32",
+              1
+            ],
+            [
+              "grammar-32",
+              2
+            ]
+          ]
+        },
+        "v18": {
+          "all_four": {
+            "both": 20,
+            "ci95_pp": [
+              23.4375,
+              53.125
+            ],
+            "delta_pp": 37.5,
+            "losses": 0,
+            "n": 64,
+            "neither": 20,
+            "p_swap": 0.000244140625,
+            "wins": 24
+          },
+          "before": "v17",
+          "changed_pairs": [
+            "grammar-02",
+            "grammar-09",
+            "grammar-11",
+            "grammar-12",
+            "grammar-14",
+            "grammar-16",
+            "grammar-18",
+            "grammar-19",
+            "grammar-23",
+            "grammar-27",
+            "grammar-28",
+            "grammar-29",
+            "grammar-32"
+          ],
+          "episodes": {
+            "both": 146,
+            "ci95_pp": [
+              13.2812,
+              33.5938
+            ],
+            "delta_pp": 23.0469,
+            "losses": 1,
+            "n": 256,
+            "neither": 49,
+            "p_swap": 0.0001220703125,
+            "wins": 60
+          },
+          "gained": [
+            [
+              "grammar-02",
+              1
+            ],
+            [
+              "grammar-02",
+              2
+            ],
+            [
+              "grammar-09",
+              1
+            ],
+            [
+              "grammar-11",
+              1
+            ],
+            [
+              "grammar-11",
+              2
+            ],
+            [
+              "grammar-12",
+              1
+            ],
+            [
+              "grammar-12",
+              2
+            ],
+            [
+              "grammar-14",
+              1
+            ],
+            [
+              "grammar-16",
+              1
+            ],
+            [
+              "grammar-16",
+              2
+            ],
+            [
+              "grammar-18",
+              1
+            ],
+            [
+              "grammar-18",
+              2
+            ],
+            [
+              "grammar-19",
+              1
+            ],
+            [
+              "grammar-19",
+              2
+            ],
+            [
+              "grammar-23",
+              1
+            ],
+            [
+              "grammar-23",
+              2
+            ],
+            [
+              "grammar-27",
+              1
+            ],
+            [
+              "grammar-27",
+              2
+            ],
+            [
+              "grammar-28",
+              1
+            ],
+            [
+              "grammar-28",
+              2
+            ],
+            [
+              "grammar-29",
+              1
+            ],
+            [
+              "grammar-29",
+              2
+            ],
+            [
+              "grammar-32",
+              1
+            ],
+            [
+              "grammar-32",
+              2
+            ]
+          ],
+          "lost": []
+        },
+        "v19": {
+          "all_four": {
+            "both": 38,
+            "ci95_pp": [
+              -18.75,
+              6.25
+            ],
+            "delta_pp": -6.25,
+            "losses": 6,
+            "n": 64,
+            "neither": 18,
+            "p_swap": 0.625,
+            "wins": 2
+          },
+          "before": "v18",
+          "changed_pairs": [
+            "grammar-02",
+            "grammar-03",
+            "grammar-09",
+            "grammar-27"
+          ],
+          "episodes": {
+            "both": 185,
+            "ci95_pp": [
+              -15.625,
+              1.5625
+            ],
+            "delta_pp": -6.25,
+            "losses": 21,
+            "n": 256,
+            "neither": 45,
+            "p_swap": 0.3125,
+            "wins": 5
+          },
+          "gained": [
+            [
+              "grammar-03",
+              1
+            ],
+            [
+              "grammar-03",
+              2
+            ]
+          ],
+          "lost": [
+            [
+              "grammar-02",
+              1
+            ],
+            [
+              "grammar-02",
+              2
+            ],
+            [
+              "grammar-09",
+              1
+            ],
+            [
+              "grammar-09",
+              2
+            ],
+            [
+              "grammar-27",
+              1
+            ],
+            [
+              "grammar-27",
+              2
+            ]
+          ]
+        },
+        "v20": {
+          "all_four": {
+            "both": 40,
+            "ci95_pp": [
+              0.0,
+              15.625
+            ],
+            "delta_pp": 6.25,
+            "losses": 0,
+            "n": 64,
+            "neither": 20,
+            "p_swap": 0.5,
+            "wins": 4
+          },
+          "before": "v19",
+          "changed_pairs": [
+            "grammar-09",
+            "grammar-27"
+          ],
+          "episodes": {
+            "both": 190,
+            "ci95_pp": [
+              0.0,
+              9.375
+            ],
+            "delta_pp": 4.6875,
+            "losses": 0,
+            "n": 256,
+            "neither": 54,
+            "p_swap": 0.25,
+            "wins": 12
+          },
+          "gained": [
+            [
+              "grammar-09",
+              1
+            ],
+            [
+              "grammar-09",
+              2
+            ],
+            [
+              "grammar-27",
+              1
+            ],
+            [
+              "grammar-27",
+              2
+            ]
+          ],
+          "lost": []
+        },
+        "v21": {
+          "all_four": {
+            "both": 44,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ],
+            "delta_pp": 0.0,
+            "losses": 0,
+            "n": 64,
+            "neither": 20,
+            "p_swap": 1.0,
+            "wins": 0
+          },
+          "before": "v20",
+          "changed_pairs": [],
+          "episodes": {
+            "both": 198,
+            "ci95_pp": [
+              -4.6875,
+              4.6875
+            ],
+            "delta_pp": 0.0,
+            "losses": 4,
+            "n": 256,
+            "neither": 50,
+            "p_swap": 1.0,
+            "wins": 4
+          },
+          "gained": [],
+          "lost": []
+        },
+        "v22": {
+          "all_four": {
+            "both": 40,
+            "ci95_pp": [
+              -15.625,
+              0.0
+            ],
+            "delta_pp": -6.25,
+            "losses": 4,
+            "n": 64,
+            "neither": 20,
+            "p_swap": 0.5,
+            "wins": 0
+          },
+          "before": "v21",
+          "changed_pairs": [
+            "grammar-03",
+            "grammar-27"
+          ],
+          "episodes": {
+            "both": 190,
+            "ci95_pp": [
+              -9.375,
+              0.0
+            ],
+            "delta_pp": -4.6875,
+            "losses": 12,
+            "n": 256,
+            "neither": 54,
+            "p_swap": 0.25,
+            "wins": 0
+          },
+          "gained": [],
+          "lost": [
+            [
+              "grammar-03",
+              1
+            ],
+            [
+              "grammar-03",
+              2
+            ],
+            [
+              "grammar-27",
+              1
+            ],
+            [
+              "grammar-27",
+              2
+            ]
+          ]
+        },
+        "v23": {
+          "all_four": {
+            "both": 40,
+            "ci95_pp": [
+              0.0,
+              9.375
+            ],
+            "delta_pp": 3.125,
+            "losses": 0,
+            "n": 64,
+            "neither": 22,
+            "p_swap": 1.0,
+            "wins": 2
+          },
+          "before": "v22",
+          "changed_pairs": [
+            "grammar-27"
+          ],
+          "episodes": {
+            "both": 190,
+            "ci95_pp": [
+              0.0,
+              4.6875
+            ],
+            "delta_pp": 1.5625,
+            "losses": 0,
+            "n": 256,
+            "neither": 62,
+            "p_swap": 1.0,
+            "wins": 4
+          },
+          "gained": [
+            [
+              "grammar-27",
+              1
+            ],
+            [
+              "grammar-27",
+              2
+            ]
+          ],
+          "lost": []
+        },
+        "v24": {
+          "all_four": {
+            "both": 42,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ],
+            "delta_pp": 0.0,
+            "losses": 0,
+            "n": 64,
+            "neither": 22,
+            "p_swap": 1.0,
+            "wins": 0
+          },
+          "before": "v23",
+          "changed_pairs": [],
+          "episodes": {
+            "both": 193,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ],
+            "delta_pp": 0.0,
+            "losses": 1,
+            "n": 256,
+            "neither": 61,
+            "p_swap": 1.0,
+            "wins": 1
+          },
+          "gained": [],
+          "lost": []
+        },
+        "v25": {
+          "all_four": {
+            "both": 33,
+            "ci95_pp": [
+              -23.4375,
+              1.5625
+            ],
+            "delta_pp": -10.9375,
+            "losses": 9,
+            "n": 64,
+            "neither": 20,
+            "p_swap": 0.21875,
+            "wins": 2
+          },
+          "before": "v24",
+          "changed_pairs": [
+            "grammar-02",
+            "grammar-14",
+            "grammar-16",
+            "grammar-18",
+            "grammar-19",
+            "grammar-28"
+          ],
+          "episodes": {
+            "both": 176,
+            "ci95_pp": [
+              -11.7188,
+              4.6875
+            ],
+            "delta_pp": -3.9062,
+            "losses": 18,
+            "n": 256,
+            "neither": 54,
+            "p_swap": 0.53125,
+            "wins": 8
+          },
+          "gained": [
+            [
+              "grammar-02",
+              1
+            ],
+            [
+              "grammar-02",
+              2
+            ]
+          ],
+          "lost": [
+            [
+              "grammar-14",
+              1
+            ],
+            [
+              "grammar-16",
+              1
+            ],
+            [
+              "grammar-16",
+              2
+            ],
+            [
+              "grammar-18",
+              1
+            ],
+            [
+              "grammar-18",
+              2
+            ],
+            [
+              "grammar-19",
+              1
+            ],
+            [
+              "grammar-19",
+              2
+            ],
+            [
+              "grammar-28",
+              1
+            ],
+            [
+              "grammar-28",
+              2
+            ]
+          ]
+        }
+      },
+      "assignments": 64,
+      "identical_openings": 256,
+      "models": {
+        "v14": {
+          "both": 64,
+          "by_group": {
+            "compound": 12,
+            "fronted": 8,
+            "shared": 6,
+            "signed": 6
+          },
+          "by_order": {
+            "negative-first": 85,
+            "positive-first": 85
+          },
+          "complete": 32,
+          "methods": {
+            "bound": 148,
+            "slots": 8,
+            "spatial": 8,
+            "v8": 92
+          },
+          "passed": 170
+        },
+        "v17": {
+          "both": 46,
+          "by_group": {
+            "compound": 8,
+            "fronted": 4,
+            "shared": 6,
+            "signed": 2
+          },
+          "by_order": {
+            "negative-first": 78,
+            "positive-first": 69
+          },
+          "complete": 20,
+          "methods": {
+            "bound": 32,
+            "framed": 124,
+            "slots": 8,
+            "v8": 92
+          },
+          "passed": 147
+        },
+        "v18": {
+          "both": 90,
+          "by_group": {
+            "compound": 14,
+            "fronted": 12,
+            "shared": 8,
+            "signed": 10
+          },
+          "by_order": {
+            "negative-first": 103,
+            "positive-first": 103
+          },
+          "complete": 44,
+          "methods": {
+            "bound": 12,
+            "framed": 188,
+            "v8": 56
+          },
+          "passed": 206
+        },
+        "v19": {
+          "both": 80,
+          "by_group": {
+            "compound": 14,
+            "fronted": 10,
+            "shared": 8,
+            "signed": 8
+          },
+          "by_order": {
+            "negative-first": 95,
+            "positive-first": 95
+          },
+          "complete": 40,
+          "methods": {
+            "bound": 20,
+            "framed": 160,
+            "v8": 76
+          },
+          "passed": 190
+        },
+        "v20": {
+          "both": 88,
+          "by_group": {
+            "compound": 14,
+            "fronted": 12,
+            "shared": 8,
+            "signed": 10
+          },
+          "by_order": {
+            "negative-first": 101,
+            "positive-first": 101
+          },
+          "complete": 44,
+          "methods": {
+            "bound": 20,
+            "framed": 168,
+            "v8": 68
+          },
+          "passed": 202
+        },
+        "v21": {
+          "both": 90,
+          "by_group": {
+            "compound": 14,
+            "fronted": 12,
+            "shared": 8,
+            "signed": 10
+          },
+          "by_order": {
+            "negative-first": 101,
+            "positive-first": 101
+          },
+          "complete": 44,
+          "methods": {
+            "bound": 12,
+            "framed": 172,
+            "v8": 72
+          },
+          "passed": 202
+        },
+        "v22": {
+          "both": 80,
+          "by_group": {
+            "compound": 14,
+            "fronted": 12,
+            "shared": 6,
+            "signed": 8
+          },
+          "by_order": {
+            "negative-first": 95,
+            "positive-first": 95
+          },
+          "complete": 40,
+          "methods": {
+            "bound": 26,
+            "framed": 142,
+            "slots": 8,
+            "spatial": 4,
+            "v8": 76
+          },
+          "passed": 190
+        },
+        "v23": {
+          "both": 84,
+          "by_group": {
+            "compound": 14,
+            "fronted": 12,
+            "shared": 6,
+            "signed": 10
+          },
+          "by_order": {
+            "negative-first": 97,
+            "positive-first": 97
+          },
+          "complete": 42,
+          "methods": {
+            "bound": 12,
+            "framed": 160,
+            "slots": 8,
+            "v8": 76
+          },
+          "passed": 194
+        },
+        "v24": {
+          "both": 84,
+          "by_group": {
+            "compound": 14,
+            "fronted": 12,
+            "shared": 6,
+            "signed": 10
+          },
+          "by_order": {
+            "negative-first": 97,
+            "positive-first": 97
+          },
+          "complete": 42,
+          "methods": {
+            "bound": 18,
+            "framed": 162,
+            "slots": 8,
+            "v8": 68
+          },
+          "passed": 194
+        },
+        "v25": {
+          "both": 75,
+          "by_group": {
+            "compound": 10,
+            "fronted": 9,
+            "shared": 8,
+            "signed": 8
+          },
+          "by_order": {
+            "negative-first": 97,
+            "positive-first": 87
+          },
+          "complete": 35,
+          "methods": {
+            "bound": 32,
+            "framed": 156,
+            "slots": 8,
+            "v8": 60
+          },
+          "passed": 184
+        }
+      },
+      "n": 256,
+      "pairs": 32,
+      "versus_v17": {
+        "v18": {
+          "all_four": {
+            "both": 20,
+            "ci95_pp": [
+              23.4375,
+              53.125
+            ],
+            "delta_pp": 37.5,
+            "losses": 0,
+            "n": 64,
+            "neither": 20,
+            "p_swap": 0.000244140625,
+            "wins": 24
+          },
+          "before": "v17",
+          "changed_pairs": [
+            "grammar-02",
+            "grammar-09",
+            "grammar-11",
+            "grammar-12",
+            "grammar-14",
+            "grammar-16",
+            "grammar-18",
+            "grammar-19",
+            "grammar-23",
+            "grammar-27",
+            "grammar-28",
+            "grammar-29",
+            "grammar-32"
+          ],
+          "episodes": {
+            "both": 146,
+            "ci95_pp": [
+              13.2812,
+              33.5938
+            ],
+            "delta_pp": 23.0469,
+            "losses": 1,
+            "n": 256,
+            "neither": 49,
+            "p_swap": 0.0001220703125,
+            "wins": 60
+          },
+          "gained": [
+            [
+              "grammar-02",
+              1
+            ],
+            [
+              "grammar-02",
+              2
+            ],
+            [
+              "grammar-09",
+              1
+            ],
+            [
+              "grammar-11",
+              1
+            ],
+            [
+              "grammar-11",
+              2
+            ],
+            [
+              "grammar-12",
+              1
+            ],
+            [
+              "grammar-12",
+              2
+            ],
+            [
+              "grammar-14",
+              1
+            ],
+            [
+              "grammar-16",
+              1
+            ],
+            [
+              "grammar-16",
+              2
+            ],
+            [
+              "grammar-18",
+              1
+            ],
+            [
+              "grammar-18",
+              2
+            ],
+            [
+              "grammar-19",
+              1
+            ],
+            [
+              "grammar-19",
+              2
+            ],
+            [
+              "grammar-23",
+              1
+            ],
+            [
+              "grammar-23",
+              2
+            ],
+            [
+              "grammar-27",
+              1
+            ],
+            [
+              "grammar-27",
+              2
+            ],
+            [
+              "grammar-28",
+              1
+            ],
+            [
+              "grammar-28",
+              2
+            ],
+            [
+              "grammar-29",
+              1
+            ],
+            [
+              "grammar-29",
+              2
+            ],
+            [
+              "grammar-32",
+              1
+            ],
+            [
+              "grammar-32",
+              2
+            ]
+          ],
+          "lost": []
+        },
+        "v19": {
+          "all_four": {
+            "both": 19,
+            "ci95_pp": [
+              15.625,
+              48.4375
+            ],
+            "delta_pp": 31.25,
+            "losses": 1,
+            "n": 64,
+            "neither": 23,
+            "p_swap": 0.00146484375,
+            "wins": 21
+          },
+          "before": "v17",
+          "changed_pairs": [
+            "grammar-03",
+            "grammar-09",
+            "grammar-11",
+            "grammar-12",
+            "grammar-14",
+            "grammar-16",
+            "grammar-18",
+            "grammar-19",
+            "grammar-23",
+            "grammar-28",
+            "grammar-29",
+            "grammar-32"
+          ],
+          "episodes": {
+            "both": 143,
+            "ci95_pp": [
+              7.8125,
+              26.1719
+            ],
+            "delta_pp": 16.7969,
+            "losses": 4,
+            "n": 256,
+            "neither": 62,
+            "p_swap": 0.00146484375,
+            "wins": 47
+          },
+          "gained": [
+            [
+              "grammar-03",
+              1
+            ],
+            [
+              "grammar-03",
+              2
+            ],
+            [
+              "grammar-11",
+              1
+            ],
+            [
+              "grammar-11",
+              2
+            ],
+            [
+              "grammar-12",
+              1
+            ],
+            [
+              "grammar-12",
+              2
+            ],
+            [
+              "grammar-14",
+              1
+            ],
+            [
+              "grammar-16",
+              1
+            ],
+            [
+              "grammar-16",
+              2
+            ],
+            [
+              "grammar-18",
+              1
+            ],
+            [
+              "grammar-18",
+              2
+            ],
+            [
+              "grammar-19",
+              1
+            ],
+            [
+              "grammar-19",
+              2
+            ],
+            [
+              "grammar-23",
+              1
+            ],
+            [
+              "grammar-23",
+              2
+            ],
+            [
+              "grammar-28",
+              1
+            ],
+            [
+              "grammar-28",
+              2
+            ],
+            [
+              "grammar-29",
+              1
+            ],
+            [
+              "grammar-29",
+              2
+            ],
+            [
+              "grammar-32",
+              1
+            ],
+            [
+              "grammar-32",
+              2
+            ]
+          ],
+          "lost": [
+            [
+              "grammar-09",
+              2
+            ]
+          ]
+        },
+        "v20": {
+          "all_four": {
+            "both": 20,
+            "ci95_pp": [
+              21.875,
+              53.125
+            ],
+            "delta_pp": 37.5,
+            "losses": 0,
+            "n": 64,
+            "neither": 20,
+            "p_swap": 0.000244140625,
+            "wins": 24
+          },
+          "before": "v17",
+          "changed_pairs": [
+            "grammar-03",
+            "grammar-09",
+            "grammar-11",
+            "grammar-12",
+            "grammar-14",
+            "grammar-16",
+            "grammar-18",
+            "grammar-19",
+            "grammar-23",
+            "grammar-27",
+            "grammar-28",
+            "grammar-29",
+            "grammar-32"
+          ],
+          "episodes": {
+            "both": 147,
+            "ci95_pp": [
+              13.2812,
+              30.4688
+            ],
+            "delta_pp": 21.4844,
+            "losses": 0,
+            "n": 256,
+            "neither": 54,
+            "p_swap": 0.0001220703125,
+            "wins": 55
+          },
+          "gained": [
+            [
+              "grammar-03",
+              1
+            ],
+            [
+              "grammar-03",
+              2
+            ],
+            [
+              "grammar-09",
+              1
+            ],
+            [
+              "grammar-11",
+              1
+            ],
+            [
+              "grammar-11",
+              2
+            ],
+            [
+              "grammar-12",
+              1
+            ],
+            [
+              "grammar-12",
+              2
+            ],
+            [
+              "grammar-14",
+              1
+            ],
+            [
+              "grammar-16",
+              1
+            ],
+            [
+              "grammar-16",
+              2
+            ],
+            [
+              "grammar-18",
+              1
+            ],
+            [
+              "grammar-18",
+              2
+            ],
+            [
+              "grammar-19",
+              1
+            ],
+            [
+              "grammar-19",
+              2
+            ],
+            [
+              "grammar-23",
+              1
+            ],
+            [
+              "grammar-23",
+              2
+            ],
+            [
+              "grammar-27",
+              1
+            ],
+            [
+              "grammar-27",
+              2
+            ],
+            [
+              "grammar-28",
+              1
+            ],
+            [
+              "grammar-28",
+              2
+            ],
+            [
+              "grammar-29",
+              1
+            ],
+            [
+              "grammar-29",
+              2
+            ],
+            [
+              "grammar-32",
+              1
+            ],
+            [
+              "grammar-32",
+              2
+            ]
+          ],
+          "lost": []
+        },
+        "v21": {
+          "all_four": {
+            "both": 20,
+            "ci95_pp": [
+              21.875,
+              53.125
+            ],
+            "delta_pp": 37.5,
+            "losses": 0,
+            "n": 64,
+            "neither": 20,
+            "p_swap": 0.000244140625,
+            "wins": 24
+          },
+          "before": "v17",
+          "changed_pairs": [
+            "grammar-03",
+            "grammar-09",
+            "grammar-11",
+            "grammar-12",
+            "grammar-14",
+            "grammar-16",
+            "grammar-18",
+            "grammar-19",
+            "grammar-23",
+            "grammar-27",
+            "grammar-28",
+            "grammar-29",
+            "grammar-32"
+          ],
+          "episodes": {
+            "both": 147,
+            "ci95_pp": [
+              12.8906,
+              30.8594
+            ],
+            "delta_pp": 21.4844,
+            "losses": 0,
+            "n": 256,
+            "neither": 54,
+            "p_swap": 0.0001220703125,
+            "wins": 55
+          },
+          "gained": [
+            [
+              "grammar-03",
+              1
+            ],
+            [
+              "grammar-03",
+              2
+            ],
+            [
+              "grammar-09",
+              1
+            ],
+            [
+              "grammar-11",
+              1
+            ],
+            [
+              "grammar-11",
+              2
+            ],
+            [
+              "grammar-12",
+              1
+            ],
+            [
+              "grammar-12",
+              2
+            ],
+            [
+              "grammar-14",
+              1
+            ],
+            [
+              "grammar-16",
+              1
+            ],
+            [
+              "grammar-16",
+              2
+            ],
+            [
+              "grammar-18",
+              1
+            ],
+            [
+              "grammar-18",
+              2
+            ],
+            [
+              "grammar-19",
+              1
+            ],
+            [
+              "grammar-19",
+              2
+            ],
+            [
+              "grammar-23",
+              1
+            ],
+            [
+              "grammar-23",
+              2
+            ],
+            [
+              "grammar-27",
+              1
+            ],
+            [
+              "grammar-27",
+              2
+            ],
+            [
+              "grammar-28",
+              1
+            ],
+            [
+              "grammar-28",
+              2
+            ],
+            [
+              "grammar-29",
+              1
+            ],
+            [
+              "grammar-29",
+              2
+            ],
+            [
+              "grammar-32",
+              1
+            ],
+            [
+              "grammar-32",
+              2
+            ]
+          ],
+          "lost": []
+        },
+        "v22": {
+          "all_four": {
+            "both": 20,
+            "ci95_pp": [
+              17.1875,
+              45.3125
+            ],
+            "delta_pp": 31.25,
+            "losses": 0,
+            "n": 64,
+            "neither": 24,
+            "p_swap": 0.0009765625,
+            "wins": 20
+          },
+          "before": "v17",
+          "changed_pairs": [
+            "grammar-09",
+            "grammar-11",
+            "grammar-12",
+            "grammar-14",
+            "grammar-16",
+            "grammar-18",
+            "grammar-19",
+            "grammar-23",
+            "grammar-28",
+            "grammar-29",
+            "grammar-32"
+          ],
+          "episodes": {
+            "both": 143,
+            "ci95_pp": [
+              8.9844,
+              25.3906
+            ],
+            "delta_pp": 16.7969,
+            "losses": 4,
+            "n": 256,
+            "neither": 62,
+            "p_swap": 0.0009765625,
+            "wins": 47
+          },
+          "gained": [
+            [
+              "grammar-09",
+              1
+            ],
+            [
+              "grammar-11",
+              1
+            ],
+            [
+              "grammar-11",
+              2
+            ],
+            [
+              "grammar-12",
+              1
+            ],
+            [
+              "grammar-12",
+              2
+            ],
+            [
+              "grammar-14",
+              1
+            ],
+            [
+              "grammar-16",
+              1
+            ],
+            [
+              "grammar-16",
+              2
+            ],
+            [
+              "grammar-18",
+              1
+            ],
+            [
+              "grammar-18",
+              2
+            ],
+            [
+              "grammar-19",
+              1
+            ],
+            [
+              "grammar-19",
+              2
+            ],
+            [
+              "grammar-23",
+              1
+            ],
+            [
+              "grammar-23",
+              2
+            ],
+            [
+              "grammar-28",
+              1
+            ],
+            [
+              "grammar-28",
+              2
+            ],
+            [
+              "grammar-29",
+              1
+            ],
+            [
+              "grammar-29",
+              2
+            ],
+            [
+              "grammar-32",
+              1
+            ],
+            [
+              "grammar-32",
+              2
+            ]
+          ],
+          "lost": []
+        },
+        "v23": {
+          "all_four": {
+            "both": 20,
+            "ci95_pp": [
+              20.3125,
+              48.4375
+            ],
+            "delta_pp": 34.375,
+            "losses": 0,
+            "n": 64,
+            "neither": 22,
+            "p_swap": 0.00048828125,
+            "wins": 22
+          },
+          "before": "v17",
+          "changed_pairs": [
+            "grammar-09",
+            "grammar-11",
+            "grammar-12",
+            "grammar-14",
+            "grammar-16",
+            "grammar-18",
+            "grammar-19",
+            "grammar-23",
+            "grammar-27",
+            "grammar-28",
+            "grammar-29",
+            "grammar-32"
+          ],
+          "episodes": {
+            "both": 147,
+            "ci95_pp": [
+              10.5469,
+              26.9531
+            ],
+            "delta_pp": 18.3594,
+            "losses": 0,
+            "n": 256,
+            "neither": 62,
+            "p_swap": 0.00048828125,
+            "wins": 47
+          },
+          "gained": [
+            [
+              "grammar-09",
+              1
+            ],
+            [
+              "grammar-11",
+              1
+            ],
+            [
+              "grammar-11",
+              2
+            ],
+            [
+              "grammar-12",
+              1
+            ],
+            [
+              "grammar-12",
+              2
+            ],
+            [
+              "grammar-14",
+              1
+            ],
+            [
+              "grammar-16",
+              1
+            ],
+            [
+              "grammar-16",
+              2
+            ],
+            [
+              "grammar-18",
+              1
+            ],
+            [
+              "grammar-18",
+              2
+            ],
+            [
+              "grammar-19",
+              1
+            ],
+            [
+              "grammar-19",
+              2
+            ],
+            [
+              "grammar-23",
+              1
+            ],
+            [
+              "grammar-23",
+              2
+            ],
+            [
+              "grammar-27",
+              1
+            ],
+            [
+              "grammar-27",
+              2
+            ],
+            [
+              "grammar-28",
+              1
+            ],
+            [
+              "grammar-28",
+              2
+            ],
+            [
+              "grammar-29",
+              1
+            ],
+            [
+              "grammar-29",
+              2
+            ],
+            [
+              "grammar-32",
+              1
+            ],
+            [
+              "grammar-32",
+              2
+            ]
+          ],
+          "lost": []
+        },
+        "v24": {
+          "all_four": {
+            "both": 20,
+            "ci95_pp": [
+              20.3125,
+              48.4375
+            ],
+            "delta_pp": 34.375,
+            "losses": 0,
+            "n": 64,
+            "neither": 22,
+            "p_swap": 0.00048828125,
+            "wins": 22
+          },
+          "before": "v17",
+          "changed_pairs": [
+            "grammar-09",
+            "grammar-11",
+            "grammar-12",
+            "grammar-14",
+            "grammar-16",
+            "grammar-18",
+            "grammar-19",
+            "grammar-23",
+            "grammar-27",
+            "grammar-28",
+            "grammar-29",
+            "grammar-32"
+          ],
+          "episodes": {
+            "both": 146,
+            "ci95_pp": [
+              10.5469,
+              26.9531
+            ],
+            "delta_pp": 18.3594,
+            "losses": 1,
+            "n": 256,
+            "neither": 61,
+            "p_swap": 0.00048828125,
+            "wins": 48
+          },
+          "gained": [
+            [
+              "grammar-09",
+              1
+            ],
+            [
+              "grammar-11",
+              1
+            ],
+            [
+              "grammar-11",
+              2
+            ],
+            [
+              "grammar-12",
+              1
+            ],
+            [
+              "grammar-12",
+              2
+            ],
+            [
+              "grammar-14",
+              1
+            ],
+            [
+              "grammar-16",
+              1
+            ],
+            [
+              "grammar-16",
+              2
+            ],
+            [
+              "grammar-18",
+              1
+            ],
+            [
+              "grammar-18",
+              2
+            ],
+            [
+              "grammar-19",
+              1
+            ],
+            [
+              "grammar-19",
+              2
+            ],
+            [
+              "grammar-23",
+              1
+            ],
+            [
+              "grammar-23",
+              2
+            ],
+            [
+              "grammar-27",
+              1
+            ],
+            [
+              "grammar-27",
+              2
+            ],
+            [
+              "grammar-28",
+              1
+            ],
+            [
+              "grammar-28",
+              2
+            ],
+            [
+              "grammar-29",
+              1
+            ],
+            [
+              "grammar-29",
+              2
+            ],
+            [
+              "grammar-32",
+              1
+            ],
+            [
+              "grammar-32",
+              2
+            ]
+          ],
+          "lost": []
+        },
+        "v25": {
+          "all_four": {
+            "both": 20,
+            "ci95_pp": [
+              10.9375,
+              37.5
+            ],
+            "delta_pp": 23.4375,
+            "losses": 0,
+            "n": 64,
+            "neither": 29,
+            "p_swap": 0.0078125,
+            "wins": 15
+          },
+          "before": "v17",
+          "changed_pairs": [
+            "grammar-02",
+            "grammar-09",
+            "grammar-11",
+            "grammar-12",
+            "grammar-23",
+            "grammar-27",
+            "grammar-29",
+            "grammar-32"
+          ],
+          "episodes": {
+            "both": 146,
+            "ci95_pp": [
+              5.4688,
+              24.6094
+            ],
+            "delta_pp": 14.4531,
+            "losses": 1,
+            "n": 256,
+            "neither": 71,
+            "p_swap": 0.0078125,
+            "wins": 38
+          },
+          "gained": [
+            [
+              "grammar-02",
+              1
+            ],
+            [
+              "grammar-02",
+              2
+            ],
+            [
+              "grammar-09",
+              1
+            ],
+            [
+              "grammar-11",
+              1
+            ],
+            [
+              "grammar-11",
+              2
+            ],
+            [
+              "grammar-12",
+              1
+            ],
+            [
+              "grammar-12",
+              2
+            ],
+            [
+              "grammar-23",
+              1
+            ],
+            [
+              "grammar-23",
+              2
+            ],
+            [
+              "grammar-27",
+              1
+            ],
+            [
+              "grammar-27",
+              2
+            ],
+            [
+              "grammar-29",
+              1
+            ],
+            [
+              "grammar-29",
+              2
+            ],
+            [
+              "grammar-32",
+              1
+            ],
+            [
+              "grammar-32",
+              2
+            ]
+          ],
+          "lost": []
+        }
+      }
+    }
+  },
+  "supplemental_sessions": 3584
+}

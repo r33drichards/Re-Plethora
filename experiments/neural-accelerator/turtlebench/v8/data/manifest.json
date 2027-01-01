@@ -1,0 +1,158 @@
+{
+  "files": {
+    "dev.jsonl.gz": "72d4e83ff960125ba6dad3f635bb624d407fb2b96235cdfaba450db55440f500",
+    "general.json.gz": "67f87396eadf85aa38c419a27f678eb2561388b5886d70e70a6527dd45bb2e5e",
+    "train.jsonl.gz": "369d158caf65f7295408d35f20ce950595555164a00ddb6441ed5e311838eb45"
+  },
+  "general_prompts": 4310,
+  "generator": "394d661dab715e1add985ffa5c64b9b4687823d8347b2717437af36bf938ac7f",
+  "new_exclusions": {
+    "contrast": [
+      0,
+      0,
+      0
+    ],
+    "rules": [
+      0,
+      0,
+      0
+    ],
+    "sealed": [
+      0,
+      0,
+      0
+    ],
+    "transfer": [
+      0,
+      0,
+      0
+    ]
+  },
+  "new_seal": "3131881a95b11b2dae4706ee0b45842cc5721dd77b551f476ee692329ad2c614",
+  "old_exclusions": {
+    "contrast": [
+      0,
+      0,
+      0
+    ],
+    "rules": [
+      0,
+      0,
+      0
+    ],
+    "sealed": [
+      0,
+      0,
+      0
+    ],
+    "transfer": [
+      0,
+      0,
+      0
+    ]
+  },
+  "overlap_fields": [
+    "geometry",
+    "initial_197_bits",
+    "normalized_text"
+  ],
+  "seed": 8137,
+  "splits": {
+    "dev": {
+      "stages": {
+        "direct": {
+          "attempts": 120,
+          "domain": {
+            "build": 26,
+            "farm": 30,
+            "ore": 31,
+            "walk": 33
+          },
+          "groups": 120,
+          "jobs": 34,
+          "requests": 480,
+          "unique_text": 478
+        },
+        "mixed": {
+          "attempts": 189,
+          "domain": {
+            "build": 29,
+            "farm": 42,
+            "ore": 63,
+            "walk": 46
+          },
+          "groups": 180,
+          "jobs": 34,
+          "requests": 1440,
+          "unique_text": 720
+        },
+        "simple": {
+          "attempts": 140,
+          "domain": {
+            "build": 35,
+            "farm": 32,
+            "ore": 40,
+            "walk": 33
+          },
+          "groups": 140,
+          "jobs": 34,
+          "requests": 1120,
+          "unique_text": 560
+        }
+      },
+      "unique": [
+        438,
+        119,
+        1758
+      ]
+    },
+    "train": {
+      "stages": {
+        "direct": {
+          "attempts": 1796,
+          "domain": {
+            "build": 370,
+            "farm": 441,
+            "ore": 437,
+            "walk": 352
+          },
+          "groups": 1600,
+          "jobs": 34,
+          "requests": 6400,
+          "unique_text": 6157
+        },
+        "mixed": {
+          "attempts": 2092,
+          "domain": {
+            "build": 424,
+            "farm": 486,
+            "ore": 489,
+            "walk": 401
+          },
+          "groups": 1800,
+          "jobs": 34,
+          "requests": 14400,
+          "unique_text": 7200
+        },
+        "simple": {
+          "attempts": 1792,
+          "domain": {
+            "build": 365,
+            "farm": 428,
+            "ore": 446,
+            "walk": 361
+          },
+          "groups": 1600,
+          "jobs": 34,
+          "requests": 12800,
+          "unique_text": 6400
+        }
+      },
+      "unique": [
+        4836,
+        169,
+        19757
+      ]
+    }
+  }
+}

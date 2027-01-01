@@ -1,0 +1,127 @@
+{
+    "schema_version": 1,
+    "id": "522a630f-3b2f-4164-b99c-c713f1ef6630",
+    "task_name": "tunnel",
+    "trial_name": "tunnel__ZH6cnpn",
+    "trial_uri": "file:///workspace/neural-accelerator/deps/harbor-jobs/tb-oracle/tunnel__ZH6cnpn",
+    "task_id": {
+        "path": "turtlebench/tasks/tunnel"
+    },
+    "source": "tasks",
+    "task_checksum": "1f9b6a97a08be14082171905a279585c2dd546935b74bd5d1b31f14ce6453367",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "turtlebench/tasks/tunnel",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "tasks"
+        },
+        "trial_name": "tunnel__ZH6cnpn",
+        "trials_dir": "deps/harbor-jobs/tb-oracle",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "oracle",
+            "import_path": null,
+            "model_name": null,
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "1ca2d6f3-e078-4e7f-ae8d-e7ad84bd8fe0",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "oracle",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "oracle": 1.0
+        }
+    },
+    "verifier_environment_mode": "shared",
+    "exception_info": null,
+    "started_at": "2026-12-30T04:56:31.990917Z",
+    "finished_at": "2026-12-30T04:57:29.367163Z",
+    "environment_setup": {
+        "started_at": "2026-12-30T04:56:32.007257Z",
+        "finished_at": "2026-12-30T04:56:49.232550Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-30T04:56:49.232592Z",
+        "finished_at": "2026-12-30T04:56:49.232646Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-30T04:56:49.232743Z",
+        "finished_at": "2026-12-30T04:56:58.565065Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-30T04:57:03.913986Z",
+        "finished_at": "2026-12-30T04:57:15.110478Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

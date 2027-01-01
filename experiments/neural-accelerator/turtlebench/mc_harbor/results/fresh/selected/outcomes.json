@@ -1,0 +1,1029 @@
+{
+  "v3": [
+    {
+      "id": "test-fuel-return-00",
+      "session": 104,
+      "success": true,
+      "errors": [],
+      "decisions": 47,
+      "calls": 46,
+      "after": {
+        "pos": [
+          0,
+          0,
+          -12
+        ],
+        "facing": "north",
+        "fuel": 61,
+        "slot": 1,
+        "inventory": [
+          {
+            "name": "minecraft:raw_iron",
+            "count": 12,
+            "slot": 1
+          }
+        ],
+        "nbt": "{ComputerId:104,Fuel:61,Items:[{Slot:0b,count:12,id:\"minecraft:raw_iron\"}],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+        "blocks": [
+          {
+            "x": 0,
+            "y": 0,
+            "z": -13,
+            "name": "minecraft:bedrock",
+            "state": "Block{minecraft:bedrock}"
+          },
+          {
+            "x": -2,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:barrel",
+            "state": "Block{minecraft:barrel}[facing=north,open=false]",
+            "inventory": []
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "z": 8,
+            "name": "minecraft:chest",
+            "state": "Block{minecraft:chest}[facing=north,type=single,waterlogged=false]",
+            "inventory": []
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798608851095
+      }
+    },
+    {
+      "id": "test-tunnel-00",
+      "session": 105,
+      "success": true,
+      "errors": [],
+      "decisions": 5,
+      "calls": 4,
+      "after": {
+        "pos": [
+          0,
+          0,
+          -2
+        ],
+        "facing": "north",
+        "fuel": 998,
+        "slot": 1,
+        "inventory": [
+          {
+            "name": "minecraft:raw_copper",
+            "count": 3,
+            "slot": 1
+          },
+          {
+            "name": "minecraft:cobblestone",
+            "count": 1,
+            "slot": 2
+          }
+        ],
+        "nbt": "{ComputerId:105,Fuel:998,Items:[{Slot:0b,count:3,id:\"minecraft:raw_copper\"},{Slot:1b,count:1,id:\"minecraft:cobblestone\"}],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+        "blocks": [
+          {
+            "x": 0,
+            "y": 0,
+            "z": -3,
+            "name": "minecraft:bedrock",
+            "state": "Block{minecraft:bedrock}"
+          },
+          {
+            "x": -2,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:sandstone",
+            "state": "Block{minecraft:sandstone}"
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798608853485
+      }
+    },
+    {
+      "id": "test-ore-00",
+      "session": 106,
+      "success": true,
+      "errors": [],
+      "decisions": 2,
+      "calls": 1,
+      "after": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1000,
+        "slot": 1,
+        "inventory": [
+          {
+            "name": "minecraft:raw_copper",
+            "count": 3,
+            "slot": 1
+          }
+        ],
+        "nbt": "{ComputerId:106,Fuel:1000,Items:[{Slot:0b,count:3,id:\"minecraft:raw_copper\"}],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+        "blocks": [
+          {
+            "x": -2,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:barrel",
+            "state": "Block{minecraft:barrel}[facing=north,open=false]",
+            "inventory": []
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "z": 0,
+            "name": "minecraft:copper_ore",
+            "state": "Block{minecraft:copper_ore}"
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798608854771
+      }
+    },
+    {
+      "id": "test-repair-00",
+      "session": 107,
+      "success": true,
+      "errors": [],
+      "decisions": 3,
+      "calls": 2,
+      "after": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1000,
+        "slot": 1,
+        "inventory": [
+          {
+            "name": "minecraft:polished_andesite",
+            "count": 1,
+            "slot": 1
+          },
+          {
+            "name": "minecraft:cobblestone",
+            "count": 1,
+            "slot": 2
+          }
+        ],
+        "nbt": "{ComputerId:107,Fuel:1000,Items:[{Slot:0b,count:1,id:\"minecraft:polished_andesite\"},{Slot:1b,count:1,id:\"minecraft:cobblestone\"}],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+        "blocks": [
+          {
+            "x": -2,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:sandstone",
+            "state": "Block{minecraft:sandstone}"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "z": -1,
+            "name": "minecraft:polished_andesite",
+            "state": "Block{minecraft:polished_andesite}"
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798608856184
+      }
+    },
+    {
+      "id": "test-column-00",
+      "session": 108,
+      "success": true,
+      "errors": [],
+      "decisions": 4,
+      "calls": 3,
+      "after": {
+        "pos": [
+          0,
+          1,
+          0
+        ],
+        "facing": "north",
+        "fuel": 999,
+        "slot": 1,
+        "inventory": [],
+        "nbt": "{ComputerId:108,Fuel:999,Items:[],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+        "blocks": [
+          {
+            "x": -2,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:barrel",
+            "state": "Block{minecraft:barrel}[facing=north,open=false]",
+            "inventory": []
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "z": -1,
+            "name": "minecraft:polished_andesite",
+            "state": "Block{minecraft:polished_andesite}"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "z": -1,
+            "name": "minecraft:polished_andesite",
+            "state": "Block{minecraft:polished_andesite}"
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798608857959
+      }
+    },
+    {
+      "id": "test-bridge-00",
+      "session": 109,
+      "success": true,
+      "errors": [],
+      "decisions": 4,
+      "calls": 3,
+      "after": {
+        "pos": [
+          0,
+          0,
+          -1
+        ],
+        "facing": "north",
+        "fuel": 999,
+        "slot": 1,
+        "inventory": [],
+        "nbt": "{ComputerId:109,Fuel:999,Items:[],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+        "blocks": [
+          {
+            "x": -2,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:barrel",
+            "state": "Block{minecraft:barrel}[facing=north,open=false]",
+            "inventory": []
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "z": -1,
+            "name": "minecraft:polished_andesite",
+            "state": "Block{minecraft:polished_andesite}"
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "z": 0,
+            "name": "minecraft:polished_andesite",
+            "state": "Block{minecraft:polished_andesite}"
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798608860111
+      }
+    },
+    {
+      "id": "test-stairs-00",
+      "session": 110,
+      "success": true,
+      "errors": [],
+      "decisions": 5,
+      "calls": 4,
+      "after": {
+        "pos": [
+          0,
+          1,
+          -1
+        ],
+        "facing": "north",
+        "fuel": 998,
+        "slot": 1,
+        "inventory": [],
+        "nbt": "{ComputerId:110,Fuel:998,Items:[],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+        "blocks": [
+          {
+            "x": -2,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:bricks",
+            "state": "Block{minecraft:bricks}"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "z": -1,
+            "name": "minecraft:polished_andesite",
+            "state": "Block{minecraft:polished_andesite}"
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "z": 0,
+            "name": "minecraft:polished_andesite",
+            "state": "Block{minecraft:polished_andesite}"
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798608862590
+      }
+    },
+    {
+      "id": "test-tree-00",
+      "session": 111,
+      "success": true,
+      "errors": [],
+      "decisions": 4,
+      "calls": 3,
+      "after": {
+        "pos": [
+          0,
+          1,
+          0
+        ],
+        "facing": "north",
+        "fuel": 999,
+        "slot": 1,
+        "inventory": [
+          {
+            "name": "minecraft:mangrove_log",
+            "count": 2,
+            "slot": 1
+          }
+        ],
+        "nbt": "{ComputerId:111,Fuel:999,Items:[{Slot:0b,count:2,id:\"minecraft:mangrove_log\"}],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+        "blocks": [
+          {
+            "x": -2,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:bricks",
+            "state": "Block{minecraft:bricks}"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "z": -1,
+            "name": "minecraft:mangrove_leaves",
+            "state": "Block{minecraft:mangrove_leaves}[distance=7,persistent=true,waterlogged=false]"
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798608864768
+      }
+    },
+    {
+      "id": "test-timber-00",
+      "session": 112,
+      "success": true,
+      "errors": [],
+      "decisions": 6,
+      "calls": 5,
+      "after": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 998,
+        "slot": 1,
+        "inventory": [],
+        "nbt": "{ComputerId:112,Fuel:998,Items:[],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+        "blocks": [
+          {
+            "x": -2,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:bricks",
+            "state": "Block{minecraft:bricks}"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "z": -1,
+            "name": "minecraft:mangrove_leaves",
+            "state": "Block{minecraft:mangrove_leaves}[distance=7,persistent=true,waterlogged=false]"
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "z": 0,
+            "name": "minecraft:chest",
+            "state": "Block{minecraft:chest}[facing=north,type=single,waterlogged=false]",
+            "inventory": [
+              {
+                "name": "minecraft:mangrove_log",
+                "count": 2,
+                "slot": 1
+              }
+            ]
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798608867815
+      }
+    },
+    {
+      "id": "test-wheat-00",
+      "session": 113,
+      "success": true,
+      "errors": [],
+      "decisions": 3,
+      "calls": 2,
+      "after": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1000,
+        "slot": 1,
+        "inventory": [
+          {
+            "name": "minecraft:wheat_seeds",
+            "count": 4,
+            "slot": 1
+          },
+          {
+            "name": "minecraft:wheat",
+            "count": 1,
+            "slot": 2
+          }
+        ],
+        "nbt": "{ComputerId:113,Fuel:1000,Items:[{Slot:0b,count:4,id:\"minecraft:wheat_seeds\"},{Slot:1b,count:1,id:\"minecraft:wheat\"}],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+        "blocks": [
+          {
+            "x": -2,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:bricks",
+            "state": "Block{minecraft:bricks}"
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "z": -1,
+            "name": "minecraft:farmland",
+            "state": "Block{minecraft:farmland}[moisture=7]"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "z": -1,
+            "name": "minecraft:wheat",
+            "state": "Block{minecraft:wheat}[age=0]"
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798608869457
+      }
+    },
+    {
+      "id": "test-carrots-00",
+      "session": 114,
+      "success": true,
+      "errors": [],
+      "decisions": 3,
+      "calls": 2,
+      "after": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1000,
+        "slot": 1,
+        "inventory": [
+          {
+            "name": "minecraft:carrot",
+            "count": 6,
+            "slot": 1
+          }
+        ],
+        "nbt": "{ComputerId:114,Fuel:1000,Items:[{Slot:0b,count:6,id:\"minecraft:carrot\"}],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+        "blocks": [
+          {
+            "x": -2,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:bricks",
+            "state": "Block{minecraft:bricks}"
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "z": -1,
+            "name": "minecraft:farmland",
+            "state": "Block{minecraft:farmland}[moisture=7]"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "z": -1,
+            "name": "minecraft:carrots",
+            "state": "Block{minecraft:carrots}[age=0]"
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798608870825
+      }
+    },
+    {
+      "id": "test-pickup-00",
+      "session": 115,
+      "success": true,
+      "errors": [],
+      "decisions": 3,
+      "calls": 2,
+      "after": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1000,
+        "slot": 1,
+        "inventory": [],
+        "nbt": "{ComputerId:115,Fuel:1000,Items:[],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+        "blocks": [
+          {
+            "x": -2,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:barrel",
+            "state": "Block{minecraft:barrel}[facing=north,open=false]",
+            "inventory": []
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "z": 0,
+            "name": "minecraft:chest",
+            "state": "Block{minecraft:chest}[facing=north,type=single,waterlogged=false]",
+            "inventory": [
+              {
+                "name": "minecraft:apple",
+                "count": 2,
+                "slot": 1
+              }
+            ]
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798608872326
+      }
+    },
+    {
+      "id": "test-delivery-00",
+      "session": 116,
+      "success": true,
+      "errors": [],
+      "decisions": 2,
+      "calls": 1,
+      "after": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1000,
+        "slot": 1,
+        "inventory": [
+          {
+            "name": "minecraft:apple",
+            "count": 2,
+            "slot": 2
+          }
+        ],
+        "nbt": "{ComputerId:116,Fuel:1000,Items:[{Slot:1b,count:2,id:\"minecraft:apple\"}],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+        "blocks": [
+          {
+            "x": -2,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:sandstone",
+            "state": "Block{minecraft:sandstone}"
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "z": 0,
+            "name": "minecraft:chest",
+            "state": "Block{minecraft:chest}[facing=north,type=single,waterlogged=false]",
+            "inventory": [
+              {
+                "name": "minecraft:polished_andesite",
+                "count": 2,
+                "slot": 1
+              }
+            ]
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798608873201
+      }
+    },
+    {
+      "id": "test-fuel-00",
+      "session": 117,
+      "success": true,
+      "errors": [],
+      "decisions": 2,
+      "calls": 1,
+      "after": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 80,
+        "slot": 1,
+        "inventory": [
+          {
+            "name": "minecraft:charcoal",
+            "count": 1,
+            "slot": 1
+          }
+        ],
+        "nbt": "{ComputerId:117,Fuel:80,Items:[{Slot:0b,count:1,id:\"minecraft:charcoal\"}],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+        "blocks": [
+          {
+            "x": -2,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:sandstone",
+            "state": "Block{minecraft:sandstone}"
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798608874374
+      }
+    },
+    {
+      "id": "test-beacon-00",
+      "session": 118,
+      "success": true,
+      "errors": [],
+      "decisions": 2,
+      "calls": 1,
+      "after": {
+        "pos": [
+          0,
+          0,
+          -1
+        ],
+        "facing": "north",
+        "fuel": 999,
+        "slot": 1,
+        "inventory": [],
+        "nbt": "{ComputerId:118,Fuel:999,Items:[],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+        "blocks": [
+          {
+            "x": -2,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:bricks",
+            "state": "Block{minecraft:bricks}"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:gold_block",
+            "state": "Block{minecraft:gold_block}"
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798608875282
+      }
+    },
+    {
+      "id": "test-sort-00",
+      "session": 119,
+      "success": true,
+      "errors": [],
+      "decisions": 2,
+      "calls": 1,
+      "after": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1000,
+        "slot": 1,
+        "inventory": [
+          {
+            "name": "minecraft:cobblestone",
+            "count": 4,
+            "slot": 2
+          }
+        ],
+        "nbt": "{ComputerId:119,Fuel:1000,Items:[{Slot:1b,count:4,id:\"minecraft:cobblestone\"}],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+        "blocks": [
+          {
+            "x": -2,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:barrel",
+            "state": "Block{minecraft:barrel}[facing=north,open=false]",
+            "inventory": []
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "z": 0,
+            "name": "minecraft:chest",
+            "state": "Block{minecraft:chest}[facing=north,type=single,waterlogged=false]",
+            "inventory": [
+              {
+                "name": "minecraft:mangrove_log",
+                "count": 2,
+                "slot": 1
+              }
+            ]
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798608876488
+      }
+    },
+    {
+      "id": "test-blocked-00",
+      "session": 120,
+      "success": true,
+      "errors": [],
+      "decisions": 2,
+      "calls": 1,
+      "after": {
+        "pos": [
+          0,
+          0,
+          -1
+        ],
+        "facing": "north",
+        "fuel": 999,
+        "slot": 1,
+        "inventory": [],
+        "nbt": "{ComputerId:120,Fuel:999,Items:[],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+        "blocks": [
+          {
+            "x": -2,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:barrel",
+            "state": "Block{minecraft:barrel}[facing=north,open=false]",
+            "inventory": []
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798608877299
+      }
+    },
+    {
+      "id": "test-fuel-return-01",
+      "session": 121,
+      "success": true,
+      "errors": [],
+      "decisions": 25,
+      "calls": 24,
+      "after": {
+        "pos": [
+          0,
+          0,
+          -12
+        ],
+        "facing": "north",
+        "fuel": 68,
+        "slot": 1,
+        "inventory": [
+          {
+            "name": "minecraft:raw_iron",
+            "count": 12,
+            "slot": 1
+          }
+        ],
+        "nbt": "{ComputerId:121,Fuel:68,Items:[{Slot:0b,count:12,id:\"minecraft:raw_iron\"}],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+        "blocks": [
+          {
+            "x": 0,
+            "y": 0,
+            "z": -13,
+            "name": "minecraft:bedrock",
+            "state": "Block{minecraft:bedrock}"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:barrel",
+            "state": "Block{minecraft:barrel}[facing=north,open=false]",
+            "inventory": []
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "z": 8,
+            "name": "minecraft:chest",
+            "state": "Block{minecraft:chest}[facing=north,type=single,waterlogged=false]",
+            "inventory": [
+              {
+                "name": "minecraft:coal",
+                "count": 1,
+                "slot": 1
+              }
+            ]
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798608888176
+      }
+    },
+    {
+      "id": "test-ore-01",
+      "session": 122,
+      "success": true,
+      "errors": [],
+      "decisions": 1,
+      "calls": 0,
+      "after": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1017,
+        "slot": 1,
+        "inventory": [],
+        "nbt": "{ComputerId:122,Fuel:1017,Items:[],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+        "blocks": [
+          {
+            "x": 2,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:barrel",
+            "state": "Block{minecraft:barrel}[facing=north,open=false]",
+            "inventory": []
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "z": -1,
+            "name": "minecraft:obsidian",
+            "state": "Block{minecraft:obsidian}"
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "z": 0,
+            "name": "minecraft:diamond_ore",
+            "state": "Block{minecraft:diamond_ore}"
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798608889203
+      }
+    },
+    {
+      "id": "test-wheat-01",
+      "session": 123,
+      "success": true,
+      "errors": [],
+      "decisions": 1,
+      "calls": 0,
+      "after": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1017,
+        "slot": 1,
+        "inventory": [
+          {
+            "name": "minecraft:wheat_seeds",
+            "count": 3,
+            "slot": 1
+          }
+        ],
+        "nbt": "{ComputerId:123,Fuel:1017,Items:[{Slot:0b,count:3,id:\"minecraft:wheat_seeds\"}],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+        "blocks": [
+          {
+            "x": 2,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:barrel",
+            "state": "Block{minecraft:barrel}[facing=north,open=false]",
+            "inventory": []
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "z": -1,
+            "name": "minecraft:farmland",
+            "state": "Block{minecraft:farmland}[moisture=7]"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "z": -1,
+            "name": "minecraft:wheat",
+            "state": "Block{minecraft:wheat}[age=6]"
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798608889995
+      }
+    },
+    {
+      "id": "test-beacon-01",
+      "session": 124,
+      "success": true,
+      "errors": [],
+      "decisions": 4,
+      "calls": 3,
+      "after": {
+        "pos": [
+          2,
+          0,
+          0
+        ],
+        "facing": "east",
+        "fuel": 1015,
+        "slot": 1,
+        "inventory": [],
+        "nbt": "{ComputerId:124,Fuel:1015,Items:[],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+        "blocks": [
+          {
+            "x": 2,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:sandstone",
+            "state": "Block{minecraft:sandstone}"
+          },
+          {
+            "x": 3,
+            "y": 0,
+            "z": 0,
+            "name": "minecraft:gold_block",
+            "state": "Block{minecraft:gold_block}"
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798608891725
+      }
+    },
+    {
+      "id": "test-blocked-01",
+      "session": 125,
+      "success": true,
+      "errors": [],
+      "decisions": 1,
+      "calls": 0,
+      "after": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 1017,
+        "slot": 1,
+        "inventory": [],
+        "nbt": "{ComputerId:125,Fuel:1017,Items:[],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+        "blocks": [
+          {
+            "x": 2,
+            "y": 0,
+            "z": -2,
+            "name": "minecraft:bricks",
+            "state": "Block{minecraft:bricks}"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "z": -1,
+            "name": "minecraft:stone",
+            "state": "Block{minecraft:stone}"
+          }
+        ],
+        "entities": [],
+        "utc_ms": 1798608892665
+      }
+    }
+  ]
+}

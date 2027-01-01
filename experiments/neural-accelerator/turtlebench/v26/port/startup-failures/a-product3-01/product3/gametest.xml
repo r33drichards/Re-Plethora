@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><testsuite><testsuite time="51.761" timestamp="2027-01-01T19:53:33.395829801Z"><testcase classname="fabric-gametest-api-v1:empty" name="onboard.trial" time="13.764"><failure message="(-11065397, -60, 458602) net.minecraft.class_4512: Onboard episode failed"/></testcase></testsuite></testsuite>

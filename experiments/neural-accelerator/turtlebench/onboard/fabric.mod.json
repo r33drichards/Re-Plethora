@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"onboardtrial","version":"1.0.0","name":"Onboard adapter GameTest","environment":"server","entrypoints":{"fabric-gametest":["dev.crabcraft.onboard.Onboard"]},"depends":{"neuralaccelerator":"*","fabric-gametest-api-v1":"*"}}

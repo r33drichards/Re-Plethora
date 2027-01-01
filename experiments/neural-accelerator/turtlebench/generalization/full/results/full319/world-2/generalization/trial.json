@@ -1,0 +1,129 @@
+{
+    "schema_version": 1,
+    "id": "3f21487a-9a52-4ff2-b7d4-cbf9938e502c",
+    "task_name": "generalization",
+    "trial_name": "generalization__Y928LjY",
+    "trial_uri": "file:///workspace/neural-accelerator/deps/mc-harbor-full319-2/jobs/generalization/generalization__Y928LjY",
+    "task_id": {
+        "path": "/workspace/neural-accelerator/deps/mc-harbor-full319-2/tasks/generalization"
+    },
+    "source": null,
+    "task_checksum": "0f4f699ee3cf4bb7ff1ed1492e0cfd45dea5b1d513f938389fa349b5d4d9261b",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "/workspace/neural-accelerator/deps/mc-harbor-full319-2/tasks/generalization",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "generalization__Y928LjY",
+        "trials_dir": "/workspace/neural-accelerator/deps/mc-harbor-full319-2/jobs/generalization",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "turtlebench.generalization.live.agent:ValidationAgent",
+            "import_path": null,
+            "model_name": null,
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "54589e44-485a-492d-91af-a13956a7b91b",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "minecraft-v4-generalization",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "both": 0.9746835443037974,
+            "v4": 0.9746835443037974,
+            "wording": 0.9746835443037974
+        }
+    },
+    "verifier_environment_mode": "shared",
+    "exception_info": null,
+    "started_at": "2026-12-30T15:26:57.922417Z",
+    "finished_at": "2026-12-30T15:49:05.648855Z",
+    "environment_setup": {
+        "started_at": "2026-12-30T15:27:00.687489Z",
+        "finished_at": "2026-12-30T15:27:56.403620Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-30T15:27:56.403892Z",
+        "finished_at": "2026-12-30T15:27:56.415520Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-30T15:27:56.415853Z",
+        "finished_at": "2026-12-30T15:48:12.474536Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-30T15:48:20.480448Z",
+        "finished_at": "2026-12-30T15:48:41.584939Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

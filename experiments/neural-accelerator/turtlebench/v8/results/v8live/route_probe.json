@@ -1,0 +1,672 @@
+{
+  "checkpoint_sha256": "f8e13febf308bf703f54303fdf7de9c2a2e4f7d2ea08a773d96b65a6c7513de0",
+  "method": "Offline first decisions after selection. Override only V8 route logits to force conditional decoding. Reuse learned spans, sensor reasoning and branch scores. Targets enter scoring only. Fallback emits no explicit job, direct offers one, conditional offers up to two. Both options requires both distinct target jobs. Movement matches direction only. Branch changes require two conditional decisions. Rules varies wording across states. Transfer fixes wording. No command execution or new success scores.",
+  "suites": {
+    "rules": {
+      "by_rule": {
+        "equal-halves": {
+          "changes": {
+            "changed_job": 16,
+            "gained_match": 6,
+            "lost_match": 0
+          },
+          "forced": {
+            "both_conditional": 8,
+            "both_options": 16,
+            "both_states_matched": 1,
+            "branch_changed": 4,
+            "choice_match": 6,
+            "choice_match_with_both": 6,
+            "conditional": 16,
+            "job_changed": 4,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 16
+          },
+          "observed": {
+            "both_conditional": 0,
+            "both_options": 0,
+            "both_states_matched": 0,
+            "branch_changed": 0,
+            "choice_match": 0,
+            "choice_match_with_both": 0,
+            "conditional": 0,
+            "job_changed": 0,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 0
+          }
+        },
+        "exclusive-or": {
+          "changes": {
+            "changed_job": 0,
+            "gained_match": 0,
+            "lost_match": 0
+          },
+          "forced": {
+            "both_conditional": 8,
+            "both_options": 10,
+            "both_states_matched": 3,
+            "branch_changed": 1,
+            "choice_match": 10,
+            "choice_match_with_both": 6,
+            "conditional": 16,
+            "job_changed": 4,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 14
+          },
+          "observed": {
+            "both_conditional": 8,
+            "both_options": 10,
+            "both_states_matched": 3,
+            "branch_changed": 1,
+            "choice_match": 10,
+            "choice_match_with_both": 6,
+            "conditional": 16,
+            "job_changed": 4,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 14
+          }
+        },
+        "lever": {
+          "changes": {
+            "changed_job": 16,
+            "gained_match": 8,
+            "lost_match": 0
+          },
+          "forced": {
+            "both_conditional": 8,
+            "both_options": 16,
+            "both_states_matched": 2,
+            "branch_changed": 2,
+            "choice_match": 8,
+            "choice_match_with_both": 8,
+            "conditional": 16,
+            "job_changed": 4,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 16
+          },
+          "observed": {
+            "both_conditional": 0,
+            "both_options": 0,
+            "both_states_matched": 0,
+            "branch_changed": 0,
+            "choice_match": 0,
+            "choice_match_with_both": 0,
+            "conditional": 0,
+            "job_changed": 0,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 0
+          }
+        },
+        "longest-run": {
+          "changes": {
+            "changed_job": 10,
+            "gained_match": 5,
+            "lost_match": 0
+          },
+          "forced": {
+            "both_conditional": 8,
+            "both_options": 11,
+            "both_states_matched": 1,
+            "branch_changed": 5,
+            "choice_match": 9,
+            "choice_match_with_both": 6,
+            "conditional": 16,
+            "job_changed": 1,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 14
+          },
+          "observed": {
+            "both_conditional": 2,
+            "both_options": 4,
+            "both_states_matched": 0,
+            "branch_changed": 1,
+            "choice_match": 4,
+            "choice_match_with_both": 3,
+            "conditional": 6,
+            "job_changed": 2,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 5
+          }
+        },
+        "majority": {
+          "changes": {
+            "changed_job": 1,
+            "gained_match": 0,
+            "lost_match": 0
+          },
+          "forced": {
+            "both_conditional": 8,
+            "both_options": 10,
+            "both_states_matched": 0,
+            "branch_changed": 4,
+            "choice_match": 6,
+            "choice_match_with_both": 5,
+            "conditional": 16,
+            "job_changed": 2,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 13
+          },
+          "observed": {
+            "both_conditional": 7,
+            "both_options": 10,
+            "both_states_matched": 0,
+            "branch_changed": 3,
+            "choice_match": 6,
+            "choice_match_with_both": 5,
+            "conditional": 15,
+            "job_changed": 2,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 12
+          }
+        },
+        "mirror": {
+          "changes": {
+            "changed_job": 16,
+            "gained_match": 9,
+            "lost_match": 0
+          },
+          "forced": {
+            "both_conditional": 8,
+            "both_options": 16,
+            "both_states_matched": 2,
+            "branch_changed": 3,
+            "choice_match": 9,
+            "choice_match_with_both": 9,
+            "conditional": 16,
+            "job_changed": 3,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 16
+          },
+          "observed": {
+            "both_conditional": 0,
+            "both_options": 0,
+            "both_states_matched": 0,
+            "branch_changed": 0,
+            "choice_match": 0,
+            "choice_match_with_both": 0,
+            "conditional": 0,
+            "job_changed": 0,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 0
+          }
+        },
+        "palette": {
+          "changes": {
+            "changed_job": 16,
+            "gained_match": 7,
+            "lost_match": 0
+          },
+          "forced": {
+            "both_conditional": 8,
+            "both_options": 11,
+            "both_states_matched": 1,
+            "branch_changed": 6,
+            "choice_match": 7,
+            "choice_match_with_both": 6,
+            "conditional": 16,
+            "job_changed": 3,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 14
+          },
+          "observed": {
+            "both_conditional": 0,
+            "both_options": 0,
+            "both_states_matched": 0,
+            "branch_changed": 0,
+            "choice_match": 0,
+            "choice_match_with_both": 0,
+            "conditional": 0,
+            "job_changed": 0,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 0
+          }
+        },
+        "path": {
+          "changes": {
+            "changed_job": 16,
+            "gained_match": 8,
+            "lost_match": 0
+          },
+          "forced": {
+            "both_conditional": 8,
+            "both_options": 16,
+            "both_states_matched": 3,
+            "branch_changed": 0,
+            "choice_match": 8,
+            "choice_match_with_both": 8,
+            "conditional": 16,
+            "job_changed": 6,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 16
+          },
+          "observed": {
+            "both_conditional": 0,
+            "both_options": 0,
+            "both_states_matched": 0,
+            "branch_changed": 0,
+            "choice_match": 0,
+            "choice_match_with_both": 0,
+            "conditional": 0,
+            "job_changed": 0,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 0
+          }
+        },
+        "ring-alternation": {
+          "changes": {
+            "changed_job": 16,
+            "gained_match": 7,
+            "lost_match": 0
+          },
+          "forced": {
+            "both_conditional": 8,
+            "both_options": 16,
+            "both_states_matched": 1,
+            "branch_changed": 3,
+            "choice_match": 7,
+            "choice_match_with_both": 7,
+            "conditional": 16,
+            "job_changed": 3,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 16
+          },
+          "observed": {
+            "both_conditional": 0,
+            "both_options": 0,
+            "both_states_matched": 0,
+            "branch_changed": 0,
+            "choice_match": 0,
+            "choice_match_with_both": 0,
+            "conditional": 0,
+            "job_changed": 0,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 0
+          }
+        },
+        "whole-batches": {
+          "changes": {
+            "changed_job": 16,
+            "gained_match": 10,
+            "lost_match": 0
+          },
+          "forced": {
+            "both_conditional": 8,
+            "both_options": 9,
+            "both_states_matched": 2,
+            "branch_changed": 1,
+            "choice_match": 10,
+            "choice_match_with_both": 7,
+            "conditional": 16,
+            "job_changed": 2,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 12
+          },
+          "observed": {
+            "both_conditional": 0,
+            "both_options": 0,
+            "both_states_matched": 0,
+            "branch_changed": 0,
+            "choice_match": 0,
+            "choice_match_with_both": 0,
+            "conditional": 0,
+            "job_changed": 0,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 0
+          }
+        }
+      },
+      "changes": {
+        "changed_job": 123,
+        "gained_match": 60,
+        "lost_match": 0
+      },
+      "forced": {
+        "both_conditional": 80,
+        "both_options": 131,
+        "both_states_matched": 16,
+        "branch_changed": 29,
+        "choice_match": 80,
+        "choice_match_with_both": 68,
+        "conditional": 160,
+        "job_changed": 32,
+        "n": 160,
+        "pairs": 80,
+        "target_offered": 147
+      },
+      "observed": {
+        "both_conditional": 17,
+        "both_options": 24,
+        "both_states_matched": 3,
+        "branch_changed": 5,
+        "choice_match": 20,
+        "choice_match_with_both": 14,
+        "conditional": 37,
+        "job_changed": 8,
+        "n": 160,
+        "pairs": 80,
+        "target_offered": 31
+      },
+      "source_sha256": "755eecbfed940d23d26e5bdfc60ba83f9ad915f715d526d7d6a8cb450185bed2"
+    },
+    "transfer": {
+      "by_rule": {
+        "boundary-count": {
+          "changes": {
+            "changed_job": 16,
+            "gained_match": 8,
+            "lost_match": 0
+          },
+          "forced": {
+            "both_conditional": 8,
+            "both_options": 16,
+            "both_states_matched": 0,
+            "branch_changed": 0,
+            "choice_match": 8,
+            "choice_match_with_both": 8,
+            "conditional": 16,
+            "job_changed": 0,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 16
+          },
+          "observed": {
+            "both_conditional": 0,
+            "both_options": 0,
+            "both_states_matched": 0,
+            "branch_changed": 0,
+            "choice_match": 0,
+            "choice_match_with_both": 0,
+            "conditional": 0,
+            "job_changed": 0,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 0
+          }
+        },
+        "column-matches": {
+          "changes": {
+            "changed_job": 16,
+            "gained_match": 9,
+            "lost_match": 0
+          },
+          "forced": {
+            "both_conditional": 8,
+            "both_options": 16,
+            "both_states_matched": 2,
+            "branch_changed": 3,
+            "choice_match": 9,
+            "choice_match_with_both": 9,
+            "conditional": 16,
+            "job_changed": 3,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 16
+          },
+          "observed": {
+            "both_conditional": 0,
+            "both_options": 0,
+            "both_states_matched": 0,
+            "branch_changed": 0,
+            "choice_match": 0,
+            "choice_match_with_both": 0,
+            "conditional": 0,
+            "job_changed": 0,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 0
+          }
+        },
+        "diagonal-count": {
+          "changes": {
+            "changed_job": 16,
+            "gained_match": 5,
+            "lost_match": 0
+          },
+          "forced": {
+            "both_conditional": 8,
+            "both_options": 10,
+            "both_states_matched": 1,
+            "branch_changed": 3,
+            "choice_match": 5,
+            "choice_match_with_both": 4,
+            "conditional": 16,
+            "job_changed": 3,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 13
+          },
+          "observed": {
+            "both_conditional": 0,
+            "both_options": 0,
+            "both_states_matched": 0,
+            "branch_changed": 0,
+            "choice_match": 0,
+            "choice_match_with_both": 0,
+            "conditional": 0,
+            "job_changed": 0,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 0
+          }
+        },
+        "edge-load": {
+          "changes": {
+            "changed_job": 16,
+            "gained_match": 8,
+            "lost_match": 0
+          },
+          "forced": {
+            "both_conditional": 8,
+            "both_options": 16,
+            "both_states_matched": 0,
+            "branch_changed": 0,
+            "choice_match": 8,
+            "choice_match_with_both": 8,
+            "conditional": 16,
+            "job_changed": 0,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 16
+          },
+          "observed": {
+            "both_conditional": 0,
+            "both_options": 0,
+            "both_states_matched": 0,
+            "branch_changed": 0,
+            "choice_match": 0,
+            "choice_match_with_both": 0,
+            "conditional": 0,
+            "job_changed": 0,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 0
+          }
+        },
+        "indexed-gold": {
+          "changes": {
+            "changed_job": 16,
+            "gained_match": 5,
+            "lost_match": 0
+          },
+          "forced": {
+            "both_conditional": 8,
+            "both_options": 8,
+            "both_states_matched": 0,
+            "branch_changed": 1,
+            "choice_match": 5,
+            "choice_match_with_both": 4,
+            "conditional": 16,
+            "job_changed": 1,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 12
+          },
+          "observed": {
+            "both_conditional": 0,
+            "both_options": 0,
+            "both_states_matched": 0,
+            "branch_changed": 0,
+            "choice_match": 0,
+            "choice_match_with_both": 0,
+            "conditional": 0,
+            "job_changed": 0,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 0
+          }
+        },
+        "net-stock": {
+          "changes": {
+            "changed_job": 10,
+            "gained_match": 5,
+            "lost_match": 0
+          },
+          "forced": {
+            "both_conditional": 8,
+            "both_options": 16,
+            "both_states_matched": 0,
+            "branch_changed": 0,
+            "choice_match": 8,
+            "choice_match_with_both": 8,
+            "conditional": 16,
+            "job_changed": 0,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 16
+          },
+          "observed": {
+            "both_conditional": 3,
+            "both_options": 6,
+            "both_states_matched": 0,
+            "branch_changed": 0,
+            "choice_match": 3,
+            "choice_match_with_both": 3,
+            "conditional": 6,
+            "job_changed": 0,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 6
+          }
+        },
+        "open-window": {
+          "changes": {
+            "changed_job": 14,
+            "gained_match": 6,
+            "lost_match": 0
+          },
+          "forced": {
+            "both_conditional": 8,
+            "both_options": 10,
+            "both_states_matched": 0,
+            "branch_changed": 0,
+            "choice_match": 6,
+            "choice_match_with_both": 5,
+            "conditional": 16,
+            "job_changed": 0,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 13
+          },
+          "observed": {
+            "both_conditional": 1,
+            "both_options": 0,
+            "both_states_matched": 0,
+            "branch_changed": 0,
+            "choice_match": 0,
+            "choice_match_with_both": 0,
+            "conditional": 2,
+            "job_changed": 0,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 1
+          }
+        },
+        "row-shift": {
+          "changes": {
+            "changed_job": 16,
+            "gained_match": 6,
+            "lost_match": 0
+          },
+          "forced": {
+            "both_conditional": 8,
+            "both_options": 10,
+            "both_states_matched": 0,
+            "branch_changed": 1,
+            "choice_match": 6,
+            "choice_match_with_both": 5,
+            "conditional": 16,
+            "job_changed": 1,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 13
+          },
+          "observed": {
+            "both_conditional": 0,
+            "both_options": 0,
+            "both_states_matched": 0,
+            "branch_changed": 0,
+            "choice_match": 0,
+            "choice_match_with_both": 0,
+            "conditional": 0,
+            "job_changed": 0,
+            "n": 16,
+            "pairs": 8,
+            "target_offered": 0
+          }
+        }
+      },
+      "changes": {
+        "changed_job": 120,
+        "gained_match": 52,
+        "lost_match": 0
+      },
+      "forced": {
+        "both_conditional": 64,
+        "both_options": 102,
+        "both_states_matched": 3,
+        "branch_changed": 8,
+        "choice_match": 55,
+        "choice_match_with_both": 51,
+        "conditional": 128,
+        "job_changed": 8,
+        "n": 128,
+        "pairs": 64,
+        "target_offered": 115
+      },
+      "observed": {
+        "both_conditional": 4,
+        "both_options": 6,
+        "both_states_matched": 0,
+        "branch_changed": 0,
+        "choice_match": 3,
+        "choice_match_with_both": 3,
+        "conditional": 8,
+        "job_changed": 0,
+        "n": 128,
+        "pairs": 64,
+        "target_offered": 7
+      },
+      "source_sha256": "0b9fb93c78c9fbce7dd3dfbf09dca8c1bbcb34ecfc84acdb5d13886a45406a4c"
+    }
+  }
+}

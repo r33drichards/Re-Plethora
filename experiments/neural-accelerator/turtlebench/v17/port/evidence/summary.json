@@ -1,0 +1,541 @@
+{
+  "cases": [
+    {
+      "actions": [
+        "dig",
+        "forward",
+        "back",
+        "back",
+        "back",
+        "back",
+        "back",
+        "back",
+        "back",
+        "back",
+        "back",
+        "select2",
+        "suckDown",
+        "refuel",
+        "select1",
+        "forward",
+        "forward",
+        "forward",
+        "forward",
+        "forward",
+        "forward",
+        "forward",
+        "forward",
+        "forward",
+        "dig",
+        "forward",
+        "dig",
+        "forward",
+        "dig",
+        "forward",
+        "dig",
+        "forward",
+        "dig",
+        "forward",
+        "dig",
+        "forward",
+        "dig",
+        "forward",
+        "dig",
+        "forward",
+        "dig",
+        "forward",
+        "dig",
+        "forward",
+        "dig",
+        "forward",
+        "stop"
+      ],
+      "capacity": 7000000,
+      "case": "fuel",
+      "charged": 4710900,
+      "commands": 46,
+      "commit": {
+        "route": "general"
+      },
+      "decisions": 47,
+      "final": {
+        "facing": "north",
+        "fuel": 61,
+        "inventory": [
+          {
+            "count": 12,
+            "name": "minecraft:raw_iron",
+            "slot": 1
+          }
+        ],
+        "pos": [
+          0,
+          0,
+          -12
+        ]
+      },
+      "free": 2289100,
+      "goal": "Mine the ore straight ahead to bedrock. Stop in the last cleared block. There is a fuel chest behind you.",
+      "internal_capacity": 1000000,
+      "off_dock_decisions": 43,
+      "passed": true,
+      "reason": null,
+      "replay": {
+        "argmax_matches": 47,
+        "max_logit_error": 0.05988889421483634,
+        "max_slot_error": null
+      },
+      "selected": null,
+      "target": "fuel return",
+      "timing": {
+        "active_ms": 25172,
+        "bind_ms": 2359,
+        "command_ms": 13713,
+        "elapsed_ms": 29359,
+        "first_inference_ms": 1219,
+        "inference_ms": 2769,
+        "java_sensor_ns": 102664087,
+        "median_next_inference_ms": 30.0,
+        "median_sensing_ms": 50,
+        "peak_sensing_ms": 4325,
+        "roundtrip_ms": 8426,
+        "sensing_ms": 8443,
+        "startup_through_bind_ms": 4186
+      },
+      "tokens": 45
+    },
+    {
+      "actions": [
+        "digUp",
+        "stop"
+      ],
+      "capacity": 7000000,
+      "case": "boundary2",
+      "charged": 4710900,
+      "commands": 1,
+      "commit": {
+        "branch": 1,
+        "counts": [
+          [
+            0
+          ],
+          [
+            3
+          ]
+        ],
+        "false_job": 4,
+        "goals": [
+          {
+            "direction": "front",
+            "effect": "clear",
+            "end": 43,
+            "finish": [
+              0,
+              0,
+              0
+            ],
+            "material": "",
+            "offset": [
+              1,
+              0,
+              0
+            ],
+            "start": 38,
+            "verb": "dig"
+          },
+          {
+            "direction": "above",
+            "effect": "clear",
+            "end": 35,
+            "finish": [
+              0,
+              0,
+              0
+            ],
+            "material": "",
+            "offset": [
+              0,
+              1,
+              0
+            ],
+            "start": 31,
+            "verb": "dig"
+          }
+        ],
+        "job": 4,
+        "method": "framed",
+        "objective": {
+          "direction": "above",
+          "effect": "clear",
+          "end": 35,
+          "finish": [
+            0,
+            0,
+            0
+          ],
+          "material": "",
+          "offset": [
+            0,
+            1,
+            0
+          ],
+          "start": 31,
+          "verb": "dig"
+        },
+        "operands": [
+          [
+            [
+              "gold_block.center",
+              1
+            ]
+          ],
+          [
+            [
+              "gold_block.total",
+              1
+            ]
+          ]
+        ],
+        "regions": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          0,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "relation": "gt",
+        "route": "conditional",
+        "slot_logits": [
+          [
+            -5.0418647145540945,
+            4.696431306759919
+          ],
+          [
+            5.289188826930046,
+            -4.527550768584287
+          ]
+        ],
+        "span": [
+          10,
+          29
+        ],
+        "true_job": 0,
+        "values": [
+          0,
+          3
+        ]
+      },
+      "decisions": 2,
+      "final": {
+        "facing": "north",
+        "fuel": 30,
+        "inventory": [
+          {
+            "count": 1,
+            "name": "minecraft:raw_iron",
+            "slot": 1
+          }
+        ],
+        "pos": [
+          0,
+          0,
+          0
+        ]
+      },
+      "free": 2289100,
+      "goal": "Consult the distant display once before mining. Check whether the number of gold blocks in the middle column is greater than the number of gold blocks on the right. Dig the ore above if false. Mine the ore directly ahead if true. Leave all other blocks alone.",
+      "internal_capacity": 1000000,
+      "off_dock_decisions": 0,
+      "passed": true,
+      "reason": null,
+      "replay": {
+        "argmax_matches": 2,
+        "max_logit_error": 4.344940538913988e-06,
+        "max_slot_error": 5.480947846692175e-07
+      },
+      "selected": "dig above",
+      "target": "dig above",
+      "timing": {
+        "active_ms": 3219,
+        "bind_ms": 6380,
+        "command_ms": 354,
+        "elapsed_ms": 10691,
+        "first_inference_ms": 516,
+        "inference_ms": 526,
+        "java_sensor_ns": 13264332,
+        "median_next_inference_ms": 10,
+        "median_sensing_ms": 1161.5,
+        "peak_sensing_ms": 2301,
+        "roundtrip_ms": 2322,
+        "sensing_ms": 2323,
+        "startup_through_bind_ms": 7470
+      },
+      "tokens": 95
+    },
+    {
+      "actions": [
+        "digUp",
+        "stop"
+      ],
+      "capacity": 7000000,
+      "case": "boundary3",
+      "charged": 4710900,
+      "commands": 1,
+      "commit": {
+        "branch": 1,
+        "counts": [
+          [
+            1
+          ],
+          [
+            3
+          ]
+        ],
+        "false_job": 4,
+        "goals": [
+          {
+            "direction": "front",
+            "effect": "clear",
+            "end": 43,
+            "finish": [
+              0,
+              0,
+              0
+            ],
+            "material": "",
+            "offset": [
+              1,
+              0,
+              0
+            ],
+            "start": 38,
+            "verb": "dig"
+          },
+          {
+            "direction": "above",
+            "effect": "clear",
+            "end": 35,
+            "finish": [
+              0,
+              0,
+              0
+            ],
+            "material": "",
+            "offset": [
+              0,
+              1,
+              0
+            ],
+            "start": 31,
+            "verb": "dig"
+          }
+        ],
+        "job": 4,
+        "method": "framed",
+        "objective": {
+          "direction": "above",
+          "effect": "clear",
+          "end": 35,
+          "finish": [
+            0,
+            0,
+            0
+          ],
+          "material": "",
+          "offset": [
+            0,
+            1,
+            0
+          ],
+          "start": 31,
+          "verb": "dig"
+        },
+        "operands": [
+          [
+            [
+              "gold_block.center",
+              1
+            ]
+          ],
+          [
+            [
+              "gold_block.total",
+              1
+            ]
+          ]
+        ],
+        "regions": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          0,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "relation": "gt",
+        "route": "conditional",
+        "slot_logits": [
+          [
+            -5.0418647145540945,
+            4.696431306759919
+          ],
+          [
+            5.289188826930046,
+            -4.527550768584287
+          ]
+        ],
+        "span": [
+          10,
+          29
+        ],
+        "true_job": 0,
+        "values": [
+          1,
+          3
+        ]
+      },
+      "decisions": 2,
+      "final": {
+        "facing": "north",
+        "fuel": 30,
+        "inventory": [
+          {
+            "count": 1,
+            "name": "minecraft:raw_iron",
+            "slot": 1
+          }
+        ],
+        "pos": [
+          0,
+          0,
+          0
+        ]
+      },
+      "free": 2289100,
+      "goal": "Consult the distant display once before mining. Check whether the number of gold blocks in the middle column is greater than the number of gold blocks on the right. Dig the ore above if false. Mine the ore directly ahead if true. Leave all other blocks alone.",
+      "internal_capacity": 1000000,
+      "off_dock_decisions": 0,
+      "passed": false,
+      "reason": null,
+      "replay": {
+        "argmax_matches": 2,
+        "max_logit_error": 4.344940538913988e-06,
+        "max_slot_error": 5.480947846692175e-07
+      },
+      "selected": "dig above",
+      "target": "dig front",
+      "timing": {
+        "active_ms": 12916,
+        "bind_ms": 5771,
+        "command_ms": 1224,
+        "elapsed_ms": 20246,
+        "first_inference_ms": 921,
+        "inference_ms": 922,
+        "java_sensor_ns": 36994596,
+        "median_next_inference_ms": 1,
+        "median_sensing_ms": 5375.5,
+        "peak_sensing_ms": 10675,
+        "roundtrip_ms": 10749,
+        "sensing_ms": 10751,
+        "startup_through_bind_ms": 7322
+      },
+      "tokens": 95
+    }
+  ],
+  "checkpoint_sha256": "9f39c6210a6b9c47bfffe62e60f1752adb7fa1771e8807420b3550b0b1df3af1",
+  "freeze_sha256": "10624b93b8bbaa35930e38ef4b5351b07d2c5daaa4e45c559cf732ee1d41301e",
+  "note": "Standalone CC GameTests, excluded from Harbor. The V8 head label is a constant in the reused startup.lua. Disk hashes identify the policy."
+}

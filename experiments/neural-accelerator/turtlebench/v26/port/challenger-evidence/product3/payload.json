@@ -1,0 +1,77 @@
+[
+  {
+    "path": "choice.lua",
+    "bytes": 9083,
+    "sha256": "05a333c616438ea0c5bcc319873589e22854449fff846c9205358884e7c7268f"
+  },
+  {
+    "path": "controllers.bin",
+    "bytes": 2678303,
+    "sha256": "216e71e2cee6e8d8cba3ea69d3492691d27f4bc6cded964d58924a3734dc877b"
+  },
+  {
+    "path": "features.lua",
+    "bytes": 4318,
+    "sha256": "87f8498a2d9979f10114216590af1e2341ea4f2b8230347edf9a3d616d98047d"
+  },
+  {
+    "path": "general.lua",
+    "bytes": 6210,
+    "sha256": "f32e14cac91d61d053a7e79503037b4d3e31440bc59fb978e67092aca9b6b126"
+  },
+  {
+    "path": "goal.txt",
+    "bytes": 180,
+    "sha256": "cf2db043cf3f053216fe3e7a674b408c93a234dfcce71a66e258a8863e020e9c"
+  },
+  {
+    "path": "hash.lua",
+    "bytes": 1654,
+    "sha256": "4e966cdfb74acc13916e02fc79864712a2b26c1f5f413fcd523dbcd8402768e1"
+  },
+  {
+    "path": "layout.lua",
+    "bytes": 38861,
+    "sha256": "e1217b16b1aee880a155d461a43159907c1ea02ef13266b4de0be1d35ee8c795"
+  },
+  {
+    "path": "model/LICENSE",
+    "bytes": 1073,
+    "sha256": "52d6c5a2ca05753e4d1b8b457d48eefcc1558bb74a5fd7268aa01b851e46f589"
+  },
+  {
+    "path": "model/gains.f32",
+    "bytes": 65536,
+    "sha256": "765ca621a8ae3b777688d6ffd73149fa81c7c1b12902f1ea2e86db01d008f9a2"
+  },
+  {
+    "path": "model/manifest.lua",
+    "bytes": 3459,
+    "sha256": "9a501d1c3735613029acb0a1f7a76ec36fe97d06d580314822924dcd9434d5dd"
+  },
+  {
+    "path": "model/tact.safetensors",
+    "bytes": 2397580,
+    "sha256": "7c8503f2db49b1ef489e256bb0e50823e1a540a6ac0f1b8a9160b758ccb70897"
+  },
+  {
+    "path": "model/tokenizer.bin",
+    "bytes": 26844,
+    "sha256": "a2ab9289c5da76e2cac10bdacb9414180e56803dbc5c8434afb846abeb4ebed3"
+  },
+  {
+    "path": "policy.lua",
+    "bytes": 3410,
+    "sha256": "65550e85d6f944635bdccd16fe8fba26893a80f0fa35045aa63deb10bd179b42"
+  },
+  {
+    "path": "program.lua",
+    "bytes": 27841,
+    "sha256": "c519bd2db7000b5660c4fd5a79c9bda9521122898c62fb36b505af070f44aa62"
+  },
+  {
+    "path": "tact.lua",
+    "bytes": 7443,
+    "sha256": "0269b0a8e4d5fcf393055f615281e071baf7ed21d297ad8257d9ba5ac49f2a98"
+  }
+]

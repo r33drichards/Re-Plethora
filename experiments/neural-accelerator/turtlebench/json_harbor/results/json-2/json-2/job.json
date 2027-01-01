@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "id": "e4bee711-f326-4933-be83-60e0e9e80f50",
+    "started_at": "2026-12-30T01:05:25.810452",
+    "updated_at": "2026-12-30T01:26:56.225521",
+    "finished_at": "2026-12-30T01:26:56.225521",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "tact-json-live__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "json": {
+                        "0.0": [
+                            "json-2__r45EUBh"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

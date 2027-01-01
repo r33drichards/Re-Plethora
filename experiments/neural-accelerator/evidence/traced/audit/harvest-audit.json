@@ -1,0 +1,63 @@
+{
+  "pass": true,
+  "checks": {
+    "station_intact": true,
+    "empty_chest_at_start": true,
+    "chest_equals_cargo": true,
+    "all_logs_and_roots_delivered": true,
+    "empty_turtle": true,
+    "no_loose_items": true,
+    "pickup_totals_bounded_by_cargo": true,
+    "movement_matches_server": true,
+    "fuel_matches_travel": true,
+    "all_digs_adjacent": true,
+    "clock_consistent": true,
+    "prediction_dispatched_unchanged": true
+  },
+  "delivery_ms": 271727,
+  "physical_ms": 250541,
+  "full_chest_observed_ms_from_lua_start": 271768,
+  "initial_blocks": {
+    "minecraft:mangrove_roots": 16,
+    "minecraft:moss_carpet": 7,
+    "minecraft:vine": 54,
+    "minecraft:mangrove_leaves": 156,
+    "minecraft:mangrove_propagule": 3,
+    "minecraft:mangrove_log": 9
+  },
+  "initial_total": 245,
+  "direct_digs": {
+    "minecraft:mangrove_roots": 16,
+    "minecraft:mangrove_log": 9,
+    "minecraft:mangrove_leaves": 156,
+    "minecraft:vine": 17,
+    "minecraft:moss_carpet": 3,
+    "minecraft:mangrove_propagule": 1
+  },
+  "initial_blocks_not_directly_dug": {
+    "minecraft:moss_carpet": 4,
+    "minecraft:vine": 37,
+    "minecraft:mangrove_propagule": 2
+  },
+  "moves": 208,
+  "turns": 64,
+  "observed_pose_changes": 272,
+  "server_new_drop_entities": 1,
+  "successful_suctions": 1,
+  "suction_items": {
+    "minecraft:apple": 1
+  },
+  "chest": {
+    "minecraft:moss_carpet": 7,
+    "minecraft:mangrove_roots": 16,
+    "minecraft:mangrove_log": 9,
+    "minecraft:stick": 7,
+    "minecraft:apple": 1
+  },
+  "total_items": 40,
+  "ticks": 4773,
+  "mean_tps": 17.176712811984824,
+  "median_work_ms": 17.962038,
+  "p95_work_ms": 90.762003,
+  "max_work_ms": 733.203664
+}

@@ -1,0 +1,1195 @@
+{
+  "ambiguous_rules": {
+    "base before beacon": [
+      "routes-beacon-emerald-1"
+    ],
+    "outward": [
+      "building-low-tunnel-1",
+      "building-outcrop-4",
+      "building-alternating-1",
+      "building-gold-turn-1",
+      "building-counterweight-1",
+      "building-counterweight-2"
+    ],
+    "upward": [
+      "building-quarry-3",
+      "building-split-deck-4",
+      "building-alternating-2",
+      "building-braced-post-1",
+      "building-mirror-2",
+      "building-warehouse-4",
+      "building-gold-turn-2"
+    ]
+  },
+  "benchmark_sha256": "97a5677e6ad6467e810eeff7a090542bc83f794154343595d52344b8902f7557",
+  "cargo_slot_cases": [
+    "routes-intake-4",
+    "routes-single-pickup-3",
+    "routes-port-pickup-2",
+    "routes-end-pickup-4"
+  ],
+  "notes": [
+    "Supplementary diagnostics only. Official outcomes are unchanged.",
+    "Fuel-only cases have exactly one verifier error, fuel. This does not imply a valid route.",
+    "Cargo and placement checks apply only to passes on the listed instructions.",
+    "Placement order compares successive positions in starting world coordinates. Outward uses horizontal Manhattan distance. Crossbeam uses literal left-to-right order.",
+    "Ambiguous cases describe geometry that could suggest an order. They are listed separately.",
+    "Sibling matches are failed runs satisfying another official contract at the same site, including its edit permissions, budget and settling checks. The original goal remains logged.",
+    "Count each failed run once, even if multiple targets match. Stop-only matches are a subset.",
+    "The shuffle diagnostic randomly reassigns the four logged attempts to the four objectives at a site, including their original objective. Its exact expected pass count is the sum of all 16 verdicts per site divided by four. This is an offline analysis of the same live runs.",
+    "Failure categories are mutually exclusive. A failed CC call takes precedence over missing stop."
+  ],
+  "placement_rules": {
+    "base before beacon": [
+      "routes-beacon-gold-1"
+    ],
+    "left to right": [
+      "building-crossbeam-1",
+      "building-sill-1"
+    ],
+    "outward": [
+      "building-quarry-1",
+      "building-fork-1",
+      "building-fork-2",
+      "building-reverse-run-1",
+      "building-reverse-run-2",
+      "routes-trench-1"
+    ],
+    "upward": [
+      "building-quarry-2",
+      "building-outcrop-1",
+      "building-square-pit-3",
+      "building-gold-turn-4",
+      "green-replacement-post-3",
+      "industry-retaining-wall-1"
+    ]
+  },
+  "profiles": {
+    "both": {
+      "ambiguous_order": {
+        "count": 0,
+        "ids": [],
+        "positions": {}
+      },
+      "cases": 480,
+      "diagnostic": {
+        "expected_passes_after_within_site_shuffle": 26.0,
+        "failed_commands": {
+          "back": 13,
+          "dig": 4,
+          "dropDown": 1,
+          "forward": 12,
+          "placeDown": 13,
+          "refuel": 136,
+          "suck": 2,
+          "suckDown": 17,
+          "up": 6
+        },
+        "failed_first_calls": {
+          "dig": 1,
+          "forward": 4,
+          "placeDown": 1,
+          "refuel": 86,
+          "suck": 2
+        },
+        "other_goal_hits": 67,
+        "outcomes": {
+          "command_failed": 204,
+          "loop_or_budget": 4,
+          "passed": 37,
+          "stopped_immediately": 66,
+          "stopped_incorrect": 169
+        }
+      },
+      "failed": 443,
+      "fuel_only": {
+        "count": 0,
+        "ids": []
+      },
+      "passed": 37,
+      "placement_order": {
+        "count": 0,
+        "ids": [],
+        "positions": {}
+      },
+      "sibling_matches": {
+        "count": 67,
+        "ids": [
+          "green-bridge-timber-1",
+          "green-bridge-timber-2",
+          "green-furrow-turn-1",
+          "green-furrow-turn-2",
+          "green-furrow-turn-4",
+          "green-grain-store-2",
+          "green-last-carrot-2",
+          "green-last-carrot-3",
+          "green-last-carrot-4",
+          "green-oak-wharf-4",
+          "green-paired-trunks-1",
+          "green-paired-trunks-3",
+          "green-paired-trunks-4",
+          "green-spruce-landing-2",
+          "green-stockyard-1",
+          "green-wheat-lane-1",
+          "green-wheat-lane-3",
+          "green-young-row-1",
+          "industry-branch-mouth-2",
+          "industry-branch-mouth-3",
+          "industry-branch-mouth-4",
+          "industry-crosscut-1",
+          "industry-crosscut-3",
+          "industry-crosscut-4",
+          "industry-dead-battery-2",
+          "industry-end-wall-2",
+          "industry-end-wall-3",
+          "industry-end-wall-4",
+          "industry-keystone-1",
+          "industry-keystone-2",
+          "industry-keystone-3",
+          "industry-last-move-1",
+          "industry-last-move-2",
+          "industry-last-move-3",
+          "industry-loading-gauge-3",
+          "industry-rear-depot-2",
+          "industry-rear-depot-4",
+          "industry-relay-2",
+          "industry-relay-3",
+          "industry-relay-4",
+          "industry-reserve-coal-3",
+          "industry-reserve-coal-4",
+          "industry-rib-pillar-4",
+          "industry-sill-2",
+          "industry-sill-3",
+          "industry-sill-4",
+          "industry-sunken-channel-1",
+          "industry-sunken-channel-2",
+          "industry-sunken-channel-4",
+          "routes-curb-1",
+          "routes-curb-2",
+          "routes-curb-3",
+          "routes-dogleg-1",
+          "routes-dogleg-2",
+          "routes-dogleg-3",
+          "routes-end-pickup-1",
+          "routes-end-pickup-4",
+          "routes-gate-3",
+          "routes-interchange-1",
+          "routes-interchange-3",
+          "routes-interchange-4",
+          "routes-low-wall-1",
+          "routes-side-bay-4",
+          "routes-single-pickup-4",
+          "routes-unpowered-2",
+          "routes-unpowered-3",
+          "routes-unpowered-4"
+        ],
+        "targets": {
+          "green-bridge-timber-1": [
+            "green-bridge-timber-3"
+          ],
+          "green-bridge-timber-2": [
+            "green-bridge-timber-3"
+          ],
+          "green-furrow-turn-1": [
+            "green-furrow-turn-3"
+          ],
+          "green-furrow-turn-2": [
+            "green-furrow-turn-3"
+          ],
+          "green-furrow-turn-4": [
+            "green-furrow-turn-3"
+          ],
+          "green-grain-store-2": [
+            "green-grain-store-1"
+          ],
+          "green-last-carrot-2": [
+            "green-last-carrot-1"
+          ],
+          "green-last-carrot-3": [
+            "green-last-carrot-1"
+          ],
+          "green-last-carrot-4": [
+            "green-last-carrot-1"
+          ],
+          "green-oak-wharf-4": [
+            "green-oak-wharf-1"
+          ],
+          "green-paired-trunks-1": [
+            "green-paired-trunks-2"
+          ],
+          "green-paired-trunks-3": [
+            "green-paired-trunks-2"
+          ],
+          "green-paired-trunks-4": [
+            "green-paired-trunks-2"
+          ],
+          "green-spruce-landing-2": [
+            "green-spruce-landing-1"
+          ],
+          "green-stockyard-1": [
+            "green-stockyard-3"
+          ],
+          "green-wheat-lane-1": [
+            "green-wheat-lane-4"
+          ],
+          "green-wheat-lane-3": [
+            "green-wheat-lane-4"
+          ],
+          "green-young-row-1": [
+            "green-young-row-3"
+          ],
+          "industry-branch-mouth-2": [
+            "industry-branch-mouth-1"
+          ],
+          "industry-branch-mouth-3": [
+            "industry-branch-mouth-1"
+          ],
+          "industry-branch-mouth-4": [
+            "industry-branch-mouth-1"
+          ],
+          "industry-crosscut-1": [
+            "industry-crosscut-2"
+          ],
+          "industry-crosscut-3": [
+            "industry-crosscut-1"
+          ],
+          "industry-crosscut-4": [
+            "industry-crosscut-1"
+          ],
+          "industry-dead-battery-2": [
+            "industry-dead-battery-1"
+          ],
+          "industry-end-wall-2": [
+            "industry-end-wall-1"
+          ],
+          "industry-end-wall-3": [
+            "industry-end-wall-1"
+          ],
+          "industry-end-wall-4": [
+            "industry-end-wall-1"
+          ],
+          "industry-keystone-1": [
+            "industry-keystone-4"
+          ],
+          "industry-keystone-2": [
+            "industry-keystone-4"
+          ],
+          "industry-keystone-3": [
+            "industry-keystone-4"
+          ],
+          "industry-last-move-1": [
+            "industry-last-move-4"
+          ],
+          "industry-last-move-2": [
+            "industry-last-move-4"
+          ],
+          "industry-last-move-3": [
+            "industry-last-move-4"
+          ],
+          "industry-loading-gauge-3": [
+            "industry-loading-gauge-4"
+          ],
+          "industry-rear-depot-2": [
+            "industry-rear-depot-1"
+          ],
+          "industry-rear-depot-4": [
+            "industry-rear-depot-1"
+          ],
+          "industry-relay-2": [
+            "industry-relay-1"
+          ],
+          "industry-relay-3": [
+            "industry-relay-1"
+          ],
+          "industry-relay-4": [
+            "industry-relay-1"
+          ],
+          "industry-reserve-coal-3": [
+            "industry-reserve-coal-1"
+          ],
+          "industry-reserve-coal-4": [
+            "industry-reserve-coal-1"
+          ],
+          "industry-rib-pillar-4": [
+            "industry-rib-pillar-1"
+          ],
+          "industry-sill-2": [
+            "industry-sill-1"
+          ],
+          "industry-sill-3": [
+            "industry-sill-1"
+          ],
+          "industry-sill-4": [
+            "industry-sill-1"
+          ],
+          "industry-sunken-channel-1": [
+            "industry-sunken-channel-3"
+          ],
+          "industry-sunken-channel-2": [
+            "industry-sunken-channel-3"
+          ],
+          "industry-sunken-channel-4": [
+            "industry-sunken-channel-3"
+          ],
+          "routes-curb-1": [
+            "routes-curb-4"
+          ],
+          "routes-curb-2": [
+            "routes-curb-4"
+          ],
+          "routes-curb-3": [
+            "routes-curb-4"
+          ],
+          "routes-dogleg-1": [
+            "routes-dogleg-4"
+          ],
+          "routes-dogleg-2": [
+            "routes-dogleg-4"
+          ],
+          "routes-dogleg-3": [
+            "routes-dogleg-4"
+          ],
+          "routes-end-pickup-1": [
+            "routes-end-pickup-2"
+          ],
+          "routes-end-pickup-4": [
+            "routes-end-pickup-2"
+          ],
+          "routes-gate-3": [
+            "routes-gate-1"
+          ],
+          "routes-interchange-1": [
+            "routes-interchange-2"
+          ],
+          "routes-interchange-3": [
+            "routes-interchange-2"
+          ],
+          "routes-interchange-4": [
+            "routes-interchange-2"
+          ],
+          "routes-low-wall-1": [
+            "routes-low-wall-4"
+          ],
+          "routes-side-bay-4": [
+            "routes-side-bay-1"
+          ],
+          "routes-single-pickup-4": [
+            "routes-single-pickup-2"
+          ],
+          "routes-unpowered-2": [
+            "routes-unpowered-1"
+          ],
+          "routes-unpowered-3": [
+            "routes-unpowered-1"
+          ],
+          "routes-unpowered-4": [
+            "routes-unpowered-1"
+          ]
+        }
+      },
+      "stop_only_sibling_matches": {
+        "count": 17,
+        "ids": [
+          "green-young-row-1",
+          "industry-branch-mouth-2",
+          "industry-branch-mouth-3",
+          "industry-branch-mouth-4",
+          "industry-end-wall-2",
+          "industry-end-wall-3",
+          "industry-end-wall-4",
+          "industry-keystone-1",
+          "industry-keystone-2",
+          "industry-keystone-3",
+          "industry-sill-2",
+          "industry-sill-3",
+          "industry-sill-4",
+          "routes-curb-1",
+          "routes-curb-2",
+          "routes-curb-3",
+          "routes-low-wall-1"
+        ]
+      },
+      "wrong_cargo_slot": {
+        "count": 0,
+        "ids": []
+      }
+    },
+    "reference": {
+      "ambiguous_order": {
+        "count": 0,
+        "ids": [],
+        "positions": {}
+      },
+      "cases": 480,
+      "diagnostic": {
+        "expected_passes_after_within_site_shuffle": 120.0,
+        "failed_commands": {},
+        "failed_first_calls": {},
+        "other_goal_hits": 0,
+        "outcomes": {
+          "passed": 480
+        }
+      },
+      "failed": 0,
+      "fuel_only": {
+        "count": 0,
+        "ids": []
+      },
+      "passed": 480,
+      "placement_order": {
+        "count": 1,
+        "ids": [
+          "building-crossbeam-1"
+        ],
+        "positions": {
+          "building-crossbeam-1": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              -1,
+              1,
+              0
+            ]
+          ]
+        }
+      },
+      "sibling_matches": {
+        "count": 0,
+        "ids": [],
+        "targets": {}
+      },
+      "stop_only_sibling_matches": {
+        "count": 0,
+        "ids": []
+      },
+      "wrong_cargo_slot": {
+        "count": 0,
+        "ids": []
+      }
+    },
+    "v4": {
+      "ambiguous_order": {
+        "count": 0,
+        "ids": [],
+        "positions": {}
+      },
+      "cases": 480,
+      "diagnostic": {
+        "expected_passes_after_within_site_shuffle": 27.0,
+        "failed_commands": {
+          "back": 20,
+          "dig": 6,
+          "drop": 1,
+          "dropDown": 2,
+          "forward": 7,
+          "place": 2,
+          "placeDown": 11,
+          "refuel": 127,
+          "suck": 2,
+          "suckDown": 19,
+          "up": 6
+        },
+        "failed_first_calls": {
+          "back": 1,
+          "dig": 2,
+          "dropDown": 1,
+          "forward": 4,
+          "place": 1,
+          "placeDown": 2,
+          "refuel": 79,
+          "suck": 2
+        },
+        "other_goal_hits": 72,
+        "outcomes": {
+          "command_failed": 203,
+          "loop_or_budget": 5,
+          "passed": 36,
+          "stopped_immediately": 62,
+          "stopped_incorrect": 174
+        }
+      },
+      "failed": 444,
+      "fuel_only": {
+        "count": 0,
+        "ids": []
+      },
+      "passed": 36,
+      "placement_order": {
+        "count": 0,
+        "ids": [],
+        "positions": {}
+      },
+      "sibling_matches": {
+        "count": 72,
+        "ids": [
+          "green-bridge-timber-1",
+          "green-bridge-timber-2",
+          "green-bridge-timber-4",
+          "green-furrow-turn-1",
+          "green-furrow-turn-2",
+          "green-grain-store-2",
+          "green-last-carrot-2",
+          "green-last-carrot-3",
+          "green-last-carrot-4",
+          "green-oak-wharf-4",
+          "green-paired-trunks-1",
+          "green-paired-trunks-3",
+          "green-paired-trunks-4",
+          "green-spruce-landing-2",
+          "green-spruce-landing-3",
+          "green-wheat-lane-3",
+          "green-young-row-1",
+          "industry-barren-face-3",
+          "industry-branch-mouth-2",
+          "industry-branch-mouth-3",
+          "industry-branch-mouth-4",
+          "industry-crosscut-1",
+          "industry-crosscut-3",
+          "industry-crosscut-4",
+          "industry-dead-battery-2",
+          "industry-end-wall-2",
+          "industry-end-wall-3",
+          "industry-end-wall-4",
+          "industry-keystone-1",
+          "industry-keystone-2",
+          "industry-keystone-3",
+          "industry-last-move-1",
+          "industry-last-move-2",
+          "industry-last-move-3",
+          "industry-loading-gauge-3",
+          "industry-rear-depot-2",
+          "industry-rear-depot-3",
+          "industry-rear-depot-4",
+          "industry-relay-2",
+          "industry-relay-3",
+          "industry-relay-4",
+          "industry-reserve-coal-2",
+          "industry-reserve-coal-3",
+          "industry-reserve-coal-4",
+          "industry-rib-pillar-1",
+          "industry-rib-pillar-4",
+          "industry-service-pad-4",
+          "industry-sill-2",
+          "industry-sill-3",
+          "industry-sill-4",
+          "industry-sunken-channel-1",
+          "industry-sunken-channel-2",
+          "industry-sunken-channel-4",
+          "routes-curb-1",
+          "routes-curb-2",
+          "routes-curb-3",
+          "routes-dogleg-2",
+          "routes-dogleg-3",
+          "routes-end-pickup-1",
+          "routes-end-pickup-3",
+          "routes-end-pickup-4",
+          "routes-gate-3",
+          "routes-interchange-1",
+          "routes-interchange-3",
+          "routes-interchange-4",
+          "routes-side-bay-2",
+          "routes-side-bay-3",
+          "routes-side-bay-4",
+          "routes-single-pickup-4",
+          "routes-unpowered-2",
+          "routes-unpowered-3",
+          "routes-unpowered-4"
+        ],
+        "targets": {
+          "green-bridge-timber-1": [
+            "green-bridge-timber-3"
+          ],
+          "green-bridge-timber-2": [
+            "green-bridge-timber-3"
+          ],
+          "green-bridge-timber-4": [
+            "green-bridge-timber-3"
+          ],
+          "green-furrow-turn-1": [
+            "green-furrow-turn-3"
+          ],
+          "green-furrow-turn-2": [
+            "green-furrow-turn-3"
+          ],
+          "green-grain-store-2": [
+            "green-grain-store-1"
+          ],
+          "green-last-carrot-2": [
+            "green-last-carrot-1"
+          ],
+          "green-last-carrot-3": [
+            "green-last-carrot-1"
+          ],
+          "green-last-carrot-4": [
+            "green-last-carrot-1"
+          ],
+          "green-oak-wharf-4": [
+            "green-oak-wharf-1"
+          ],
+          "green-paired-trunks-1": [
+            "green-paired-trunks-2"
+          ],
+          "green-paired-trunks-3": [
+            "green-paired-trunks-2"
+          ],
+          "green-paired-trunks-4": [
+            "green-paired-trunks-2"
+          ],
+          "green-spruce-landing-2": [
+            "green-spruce-landing-1"
+          ],
+          "green-spruce-landing-3": [
+            "green-spruce-landing-1"
+          ],
+          "green-wheat-lane-3": [
+            "green-wheat-lane-4"
+          ],
+          "green-young-row-1": [
+            "green-young-row-3"
+          ],
+          "industry-barren-face-3": [
+            "industry-barren-face-1"
+          ],
+          "industry-branch-mouth-2": [
+            "industry-branch-mouth-1"
+          ],
+          "industry-branch-mouth-3": [
+            "industry-branch-mouth-1"
+          ],
+          "industry-branch-mouth-4": [
+            "industry-branch-mouth-1"
+          ],
+          "industry-crosscut-1": [
+            "industry-crosscut-2"
+          ],
+          "industry-crosscut-3": [
+            "industry-crosscut-1"
+          ],
+          "industry-crosscut-4": [
+            "industry-crosscut-1"
+          ],
+          "industry-dead-battery-2": [
+            "industry-dead-battery-1"
+          ],
+          "industry-end-wall-2": [
+            "industry-end-wall-1"
+          ],
+          "industry-end-wall-3": [
+            "industry-end-wall-1"
+          ],
+          "industry-end-wall-4": [
+            "industry-end-wall-1"
+          ],
+          "industry-keystone-1": [
+            "industry-keystone-4"
+          ],
+          "industry-keystone-2": [
+            "industry-keystone-4"
+          ],
+          "industry-keystone-3": [
+            "industry-keystone-4"
+          ],
+          "industry-last-move-1": [
+            "industry-last-move-3"
+          ],
+          "industry-last-move-2": [
+            "industry-last-move-4"
+          ],
+          "industry-last-move-3": [
+            "industry-last-move-4"
+          ],
+          "industry-loading-gauge-3": [
+            "industry-loading-gauge-4"
+          ],
+          "industry-rear-depot-2": [
+            "industry-rear-depot-1"
+          ],
+          "industry-rear-depot-3": [
+            "industry-rear-depot-1"
+          ],
+          "industry-rear-depot-4": [
+            "industry-rear-depot-1"
+          ],
+          "industry-relay-2": [
+            "industry-relay-1"
+          ],
+          "industry-relay-3": [
+            "industry-relay-1"
+          ],
+          "industry-relay-4": [
+            "industry-relay-1"
+          ],
+          "industry-reserve-coal-2": [
+            "industry-reserve-coal-1"
+          ],
+          "industry-reserve-coal-3": [
+            "industry-reserve-coal-1"
+          ],
+          "industry-reserve-coal-4": [
+            "industry-reserve-coal-1"
+          ],
+          "industry-rib-pillar-1": [
+            "industry-rib-pillar-3"
+          ],
+          "industry-rib-pillar-4": [
+            "industry-rib-pillar-1"
+          ],
+          "industry-service-pad-4": [
+            "industry-service-pad-1"
+          ],
+          "industry-sill-2": [
+            "industry-sill-1"
+          ],
+          "industry-sill-3": [
+            "industry-sill-1"
+          ],
+          "industry-sill-4": [
+            "industry-sill-1"
+          ],
+          "industry-sunken-channel-1": [
+            "industry-sunken-channel-3"
+          ],
+          "industry-sunken-channel-2": [
+            "industry-sunken-channel-3"
+          ],
+          "industry-sunken-channel-4": [
+            "industry-sunken-channel-3"
+          ],
+          "routes-curb-1": [
+            "routes-curb-4"
+          ],
+          "routes-curb-2": [
+            "routes-curb-4"
+          ],
+          "routes-curb-3": [
+            "routes-curb-4"
+          ],
+          "routes-dogleg-2": [
+            "routes-dogleg-4"
+          ],
+          "routes-dogleg-3": [
+            "routes-dogleg-4"
+          ],
+          "routes-end-pickup-1": [
+            "routes-end-pickup-2"
+          ],
+          "routes-end-pickup-3": [
+            "routes-end-pickup-2"
+          ],
+          "routes-end-pickup-4": [
+            "routes-end-pickup-2"
+          ],
+          "routes-gate-3": [
+            "routes-gate-1"
+          ],
+          "routes-interchange-1": [
+            "routes-interchange-2"
+          ],
+          "routes-interchange-3": [
+            "routes-interchange-2"
+          ],
+          "routes-interchange-4": [
+            "routes-interchange-2"
+          ],
+          "routes-side-bay-2": [
+            "routes-side-bay-1"
+          ],
+          "routes-side-bay-3": [
+            "routes-side-bay-1"
+          ],
+          "routes-side-bay-4": [
+            "routes-side-bay-1"
+          ],
+          "routes-single-pickup-4": [
+            "routes-single-pickup-2"
+          ],
+          "routes-unpowered-2": [
+            "routes-unpowered-1"
+          ],
+          "routes-unpowered-3": [
+            "routes-unpowered-1"
+          ],
+          "routes-unpowered-4": [
+            "routes-unpowered-1"
+          ]
+        }
+      },
+      "stop_only_sibling_matches": {
+        "count": 17,
+        "ids": [
+          "green-young-row-1",
+          "industry-barren-face-3",
+          "industry-branch-mouth-2",
+          "industry-branch-mouth-3",
+          "industry-branch-mouth-4",
+          "industry-end-wall-2",
+          "industry-end-wall-3",
+          "industry-end-wall-4",
+          "industry-keystone-1",
+          "industry-keystone-2",
+          "industry-keystone-3",
+          "industry-sill-2",
+          "industry-sill-3",
+          "industry-sill-4",
+          "routes-curb-1",
+          "routes-curb-2",
+          "routes-curb-3"
+        ]
+      },
+      "wrong_cargo_slot": {
+        "count": 0,
+        "ids": []
+      }
+    },
+    "wording": {
+      "ambiguous_order": {
+        "count": 0,
+        "ids": [],
+        "positions": {}
+      },
+      "cases": 480,
+      "diagnostic": {
+        "expected_passes_after_within_site_shuffle": 25.25,
+        "failed_commands": {
+          "back": 12,
+          "dig": 6,
+          "dropDown": 1,
+          "forward": 12,
+          "placeDown": 8,
+          "refuel": 140,
+          "suck": 1,
+          "suckDown": 16,
+          "up": 7
+        },
+        "failed_first_calls": {
+          "dig": 2,
+          "forward": 4,
+          "placeDown": 1,
+          "refuel": 91,
+          "suck": 1
+        },
+        "other_goal_hits": 65,
+        "outcomes": {
+          "command_failed": 203,
+          "loop_or_budget": 2,
+          "passed": 36,
+          "stopped_immediately": 69,
+          "stopped_incorrect": 170
+        }
+      },
+      "failed": 444,
+      "fuel_only": {
+        "count": 0,
+        "ids": []
+      },
+      "passed": 36,
+      "placement_order": {
+        "count": 0,
+        "ids": [],
+        "positions": {}
+      },
+      "sibling_matches": {
+        "count": 65,
+        "ids": [
+          "green-bridge-timber-1",
+          "green-bridge-timber-2",
+          "green-furrow-turn-1",
+          "green-furrow-turn-2",
+          "green-furrow-turn-4",
+          "green-last-carrot-2",
+          "green-last-carrot-3",
+          "green-last-carrot-4",
+          "green-oak-wharf-4",
+          "green-paired-trunks-1",
+          "green-paired-trunks-3",
+          "green-paired-trunks-4",
+          "green-spruce-landing-2",
+          "green-stockyard-1",
+          "green-wheat-lane-2",
+          "green-wheat-lane-3",
+          "green-young-row-1",
+          "green-young-row-4",
+          "industry-branch-mouth-2",
+          "industry-branch-mouth-3",
+          "industry-branch-mouth-4",
+          "industry-crosscut-3",
+          "industry-crosscut-4",
+          "industry-dead-battery-2",
+          "industry-end-wall-2",
+          "industry-end-wall-3",
+          "industry-end-wall-4",
+          "industry-keystone-1",
+          "industry-keystone-2",
+          "industry-keystone-3",
+          "industry-last-move-1",
+          "industry-last-move-2",
+          "industry-last-move-3",
+          "industry-loading-gauge-3",
+          "industry-rear-depot-2",
+          "industry-rear-depot-4",
+          "industry-relay-2",
+          "industry-relay-3",
+          "industry-relay-4",
+          "industry-reserve-coal-3",
+          "industry-reserve-coal-4",
+          "industry-rib-pillar-4",
+          "industry-sill-2",
+          "industry-sill-3",
+          "industry-sill-4",
+          "industry-sunken-channel-1",
+          "industry-sunken-channel-2",
+          "industry-sunken-channel-4",
+          "routes-curb-1",
+          "routes-curb-2",
+          "routes-curb-3",
+          "routes-dogleg-1",
+          "routes-dogleg-2",
+          "routes-dogleg-3",
+          "routes-end-pickup-1",
+          "routes-end-pickup-4",
+          "routes-gate-3",
+          "routes-interchange-1",
+          "routes-interchange-3",
+          "routes-interchange-4",
+          "routes-low-wall-1",
+          "routes-side-bay-4",
+          "routes-unpowered-2",
+          "routes-unpowered-3",
+          "routes-unpowered-4"
+        ],
+        "targets": {
+          "green-bridge-timber-1": [
+            "green-bridge-timber-3"
+          ],
+          "green-bridge-timber-2": [
+            "green-bridge-timber-3"
+          ],
+          "green-furrow-turn-1": [
+            "green-furrow-turn-3"
+          ],
+          "green-furrow-turn-2": [
+            "green-furrow-turn-3"
+          ],
+          "green-furrow-turn-4": [
+            "green-furrow-turn-3"
+          ],
+          "green-last-carrot-2": [
+            "green-last-carrot-1"
+          ],
+          "green-last-carrot-3": [
+            "green-last-carrot-1"
+          ],
+          "green-last-carrot-4": [
+            "green-last-carrot-1"
+          ],
+          "green-oak-wharf-4": [
+            "green-oak-wharf-1"
+          ],
+          "green-paired-trunks-1": [
+            "green-paired-trunks-2"
+          ],
+          "green-paired-trunks-3": [
+            "green-paired-trunks-2"
+          ],
+          "green-paired-trunks-4": [
+            "green-paired-trunks-2"
+          ],
+          "green-spruce-landing-2": [
+            "green-spruce-landing-1"
+          ],
+          "green-stockyard-1": [
+            "green-stockyard-3"
+          ],
+          "green-wheat-lane-2": [
+            "green-wheat-lane-4"
+          ],
+          "green-wheat-lane-3": [
+            "green-wheat-lane-4"
+          ],
+          "green-young-row-1": [
+            "green-young-row-3"
+          ],
+          "green-young-row-4": [
+            "green-young-row-3"
+          ],
+          "industry-branch-mouth-2": [
+            "industry-branch-mouth-1"
+          ],
+          "industry-branch-mouth-3": [
+            "industry-branch-mouth-1"
+          ],
+          "industry-branch-mouth-4": [
+            "industry-branch-mouth-1"
+          ],
+          "industry-crosscut-3": [
+            "industry-crosscut-1"
+          ],
+          "industry-crosscut-4": [
+            "industry-crosscut-1"
+          ],
+          "industry-dead-battery-2": [
+            "industry-dead-battery-1"
+          ],
+          "industry-end-wall-2": [
+            "industry-end-wall-1"
+          ],
+          "industry-end-wall-3": [
+            "industry-end-wall-1"
+          ],
+          "industry-end-wall-4": [
+            "industry-end-wall-1"
+          ],
+          "industry-keystone-1": [
+            "industry-keystone-4"
+          ],
+          "industry-keystone-2": [
+            "industry-keystone-4"
+          ],
+          "industry-keystone-3": [
+            "industry-keystone-4"
+          ],
+          "industry-last-move-1": [
+            "industry-last-move-4"
+          ],
+          "industry-last-move-2": [
+            "industry-last-move-4"
+          ],
+          "industry-last-move-3": [
+            "industry-last-move-4"
+          ],
+          "industry-loading-gauge-3": [
+            "industry-loading-gauge-4"
+          ],
+          "industry-rear-depot-2": [
+            "industry-rear-depot-1"
+          ],
+          "industry-rear-depot-4": [
+            "industry-rear-depot-1"
+          ],
+          "industry-relay-2": [
+            "industry-relay-1"
+          ],
+          "industry-relay-3": [
+            "industry-relay-1"
+          ],
+          "industry-relay-4": [
+            "industry-relay-1"
+          ],
+          "industry-reserve-coal-3": [
+            "industry-reserve-coal-1"
+          ],
+          "industry-reserve-coal-4": [
+            "industry-reserve-coal-1"
+          ],
+          "industry-rib-pillar-4": [
+            "industry-rib-pillar-1"
+          ],
+          "industry-sill-2": [
+            "industry-sill-1"
+          ],
+          "industry-sill-3": [
+            "industry-sill-1"
+          ],
+          "industry-sill-4": [
+            "industry-sill-1"
+          ],
+          "industry-sunken-channel-1": [
+            "industry-sunken-channel-3"
+          ],
+          "industry-sunken-channel-2": [
+            "industry-sunken-channel-3"
+          ],
+          "industry-sunken-channel-4": [
+            "industry-sunken-channel-3"
+          ],
+          "routes-curb-1": [
+            "routes-curb-4"
+          ],
+          "routes-curb-2": [
+            "routes-curb-4"
+          ],
+          "routes-curb-3": [
+            "routes-curb-4"
+          ],
+          "routes-dogleg-1": [
+            "routes-dogleg-4"
+          ],
+          "routes-dogleg-2": [
+            "routes-dogleg-4"
+          ],
+          "routes-dogleg-3": [
+            "routes-dogleg-4"
+          ],
+          "routes-end-pickup-1": [
+            "routes-end-pickup-2"
+          ],
+          "routes-end-pickup-4": [
+            "routes-end-pickup-2"
+          ],
+          "routes-gate-3": [
+            "routes-gate-1"
+          ],
+          "routes-interchange-1": [
+            "routes-interchange-2"
+          ],
+          "routes-interchange-3": [
+            "routes-interchange-2"
+          ],
+          "routes-interchange-4": [
+            "routes-interchange-2"
+          ],
+          "routes-low-wall-1": [
+            "routes-low-wall-4"
+          ],
+          "routes-side-bay-4": [
+            "routes-side-bay-1"
+          ],
+          "routes-unpowered-2": [
+            "routes-unpowered-1"
+          ],
+          "routes-unpowered-3": [
+            "routes-unpowered-1"
+          ],
+          "routes-unpowered-4": [
+            "routes-unpowered-1"
+          ]
+        }
+      },
+      "stop_only_sibling_matches": {
+        "count": 18,
+        "ids": [
+          "green-young-row-1",
+          "green-young-row-4",
+          "industry-branch-mouth-2",
+          "industry-branch-mouth-3",
+          "industry-branch-mouth-4",
+          "industry-end-wall-2",
+          "industry-end-wall-3",
+          "industry-end-wall-4",
+          "industry-keystone-1",
+          "industry-keystone-2",
+          "industry-keystone-3",
+          "industry-sill-2",
+          "industry-sill-3",
+          "industry-sill-4",
+          "routes-curb-1",
+          "routes-curb-2",
+          "routes-curb-3",
+          "routes-low-wall-1"
+        ]
+      },
+      "wrong_cargo_slot": {
+        "count": 0,
+        "ids": []
+      }
+    }
+  }
+}

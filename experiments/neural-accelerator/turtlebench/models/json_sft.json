@@ -1,0 +1,196 @@
+{
+  "seed": 1703,
+  "epochs": 24,
+  "device": "cpu",
+  "torch": "2.8.0+cpu",
+  "history": [
+    {
+      "epoch": 1,
+      "exact_before_updates": 50227
+    },
+    {
+      "epoch": 2,
+      "exact_before_updates": 55778
+    },
+    {
+      "epoch": 3,
+      "exact_before_updates": 55809
+    },
+    {
+      "epoch": 4,
+      "exact_before_updates": 55810
+    },
+    {
+      "epoch": 5,
+      "exact_before_updates": 55813
+    },
+    {
+      "epoch": 6,
+      "exact_before_updates": 55815
+    },
+    {
+      "epoch": 7,
+      "exact_before_updates": 55816
+    },
+    {
+      "epoch": 8,
+      "exact_before_updates": 55816
+    },
+    {
+      "epoch": 9,
+      "exact_before_updates": 55816
+    },
+    {
+      "epoch": 10,
+      "exact_before_updates": 55817
+    },
+    {
+      "epoch": 11,
+      "exact_before_updates": 55818
+    },
+    {
+      "epoch": 12,
+      "exact_before_updates": 55818
+    },
+    {
+      "epoch": 13,
+      "exact_before_updates": 55818
+    },
+    {
+      "epoch": 14,
+      "exact_before_updates": 55818
+    },
+    {
+      "epoch": 15,
+      "exact_before_updates": 55818
+    },
+    {
+      "epoch": 16,
+      "exact_before_updates": 55818
+    },
+    {
+      "epoch": 17,
+      "exact_before_updates": 55818
+    },
+    {
+      "epoch": 18,
+      "exact_before_updates": 55818
+    },
+    {
+      "epoch": 19,
+      "exact_before_updates": 55818
+    },
+    {
+      "epoch": 20,
+      "exact_before_updates": 55818
+    },
+    {
+      "epoch": 21,
+      "exact_before_updates": 55818
+    },
+    {
+      "epoch": 22,
+      "exact_before_updates": 55818
+    },
+    {
+      "epoch": 23,
+      "exact_before_updates": 55818
+    },
+    {
+      "epoch": 24,
+      "exact_before_updates": 55818
+    }
+  ],
+  "frozen": "V4 goal encoder and first two linear layers with ReLU",
+  "trainable": 47385,
+  "positions": 15,
+  "tokens": [
+    3,
+    285,
+    301,
+    310,
+    315,
+    321,
+    322,
+    329,
+    338,
+    346,
+    355,
+    361,
+    368,
+    384,
+    389,
+    414,
+    416,
+    430,
+    450,
+    462,
+    508,
+    558,
+    595,
+    598,
+    650,
+    758,
+    1078,
+    1123,
+    2054,
+    2142,
+    2649,
+    2687,
+    3845,
+    4019,
+    4025,
+    4030,
+    4037,
+    4048,
+    4062
+  ],
+  "pieces": [
+    "</s>",
+    "ig",
+    "ck",
+    "se",
+    "re",
+    "le",
+    "ro",
+    "\":\"",
+    "turn",
+    "\",\"",
+    "name",
+    "lo",
+    "ct",
+    "arguments",
+    "\":{\"",
+    "\u2581[{\"",
+    "}}]",
+    "own",
+    "up",
+    "stop",
+    "ard",
+    "back",
+    "Up",
+    "for",
+    "down",
+    "\":1",
+    "\":2",
+    "place",
+    "\":{}}]",
+    "Left",
+    "su",
+    "Right",
+    "fuel",
+    "t",
+    "s",
+    "d",
+    "p",
+    "w",
+    "D"
+  ],
+  "train_exact": 55818,
+  "examples": 55818,
+  "sha256": {
+    "unified.npz": "903f1c4c7b04f4d1744123893134f4f947e10241aa79ebf826d498f7087ded98",
+    "v4.jsonl": "3b5af758487fd55a14efba73d28c93a8bdd12edb6e8430eda0112da1d8e2e478",
+    "json_sft.npz": "c3d3bfa02b60c8e361e8426b25a6b5f977cac1847691488420fe5db63d1cd133"
+  }
+}

@@ -1,0 +1,17 @@
+plugins {
+    id 'fabric-loom' version '1.11.8'
+}
+
+version = '0.1.0'
+group = 'dev.crabcraft'
+loom { serverOnlyMinecraftJar() }
+
+dependencies {
+    minecraft 'com.mojang:minecraft:1.21.1'
+    mappings loom.officialMojangMappings()
+    modImplementation 'net.fabricmc:fabric-loader:0.18.0'
+    modCompileOnly 'net.fabricmc.fabric-api:fabric-api-lookup-api-v1:1.6.72+7b3d111d19'
+    modCompileOnly files('deps/cc-public-api.jar')
+}
+
+java { toolchain.languageVersion = JavaLanguageVersion.of(21) }

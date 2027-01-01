@@ -1,0 +1,156 @@
+{
+  "attempts": [
+    {
+      "case": "product2",
+      "commands": 1,
+      "decisions": 2,
+      "elapsed_ms": 20920,
+      "evidence": "evidence/product2",
+      "mounted_utc_ms": 1798833099009,
+      "outcome": "passed",
+      "profile": "v26",
+      "reason": null
+    },
+    {
+      "case": "product3",
+      "commands": 0,
+      "decisions": 0,
+      "elapsed_ms": 4482,
+      "evidence": "startup-failures/a-product3-01/product3",
+      "mounted_utc_ms": 1798833259951,
+      "outcome": "startup_failed",
+      "profile": "v26",
+      "reason": "/disk/policy.lua:41: Too long without yielding"
+    },
+    {
+      "case": "missing2",
+      "commands": 0,
+      "decisions": 0,
+      "elapsed_ms": 6387,
+      "evidence": "startup-failures/a-missing2-01/missing2",
+      "mounted_utc_ms": 1798833430212,
+      "outcome": "startup_failed",
+      "profile": "v26",
+      "reason": "/disk/policy.lua:41: Too long without yielding"
+    },
+    {
+      "case": "product3",
+      "commands": 0,
+      "decisions": 0,
+      "elapsed_ms": 5855,
+      "evidence": "startup-failures/a-product3-02/product3",
+      "mounted_utc_ms": 1798833634496,
+      "outcome": "startup_failed",
+      "profile": "v26",
+      "reason": "/disk/policy.lua:41: Too long without yielding"
+    },
+    {
+      "case": "product3",
+      "commands": 1,
+      "decisions": 2,
+      "elapsed_ms": 10821,
+      "evidence": "evidence/product3",
+      "mounted_utc_ms": 1798834430810,
+      "outcome": "passed",
+      "profile": "v26",
+      "reason": null
+    },
+    {
+      "case": "missing2",
+      "commands": 0,
+      "decisions": 0,
+      "elapsed_ms": 6068,
+      "evidence": "startup-failures/a-missing2-02/missing2",
+      "mounted_utc_ms": 1798834572348,
+      "outcome": "startup_failed",
+      "profile": "v26",
+      "reason": "/disk/tact.lua:76: Too long without yielding"
+    },
+    {
+      "case": "missing2",
+      "commands": 0,
+      "decisions": 1,
+      "elapsed_ms": 4798,
+      "evidence": "evidence/missing2",
+      "mounted_utc_ms": 1798834652409,
+      "outcome": "passed",
+      "profile": "v26",
+      "reason": null
+    },
+    {
+      "case": "missing3",
+      "commands": 0,
+      "decisions": 1,
+      "elapsed_ms": 3629,
+      "evidence": "evidence/missing3",
+      "mounted_utc_ms": 1798834705134,
+      "outcome": "passed",
+      "profile": "v26",
+      "reason": null
+    },
+    {
+      "case": "product2",
+      "commands": 1,
+      "decisions": 2,
+      "elapsed_ms": 5382,
+      "evidence": "challenger-evidence/product2",
+      "mounted_utc_ms": 1798834742207,
+      "outcome": "passed",
+      "profile": "v31",
+      "reason": null
+    },
+    {
+      "case": "product3",
+      "commands": 1,
+      "decisions": 2,
+      "elapsed_ms": 5427,
+      "evidence": "challenger-evidence/product3",
+      "mounted_utc_ms": 1798834776532,
+      "outcome": "passed",
+      "profile": "v31",
+      "reason": null
+    },
+    {
+      "case": "missing2",
+      "commands": 0,
+      "decisions": 1,
+      "elapsed_ms": 3288,
+      "evidence": "challenger-evidence/missing2",
+      "mounted_utc_ms": 1798834810117,
+      "outcome": "passed",
+      "profile": "v31",
+      "reason": null
+    },
+    {
+      "case": "missing3",
+      "commands": 0,
+      "decisions": 1,
+      "elapsed_ms": 3018,
+      "evidence": "challenger-evidence/missing3",
+      "mounted_utc_ms": 1798834844719,
+      "outcome": "passed",
+      "profile": "v31",
+      "reason": null
+    }
+  ],
+  "launches": 12,
+  "loader": {
+    "v26": {
+      "charged_bytes": 5044918,
+      "controller_bytes": 2452475,
+      "controller_unpack_calls": 625024,
+      "new_reader_scalars": 39154
+    },
+    "v31": {
+      "charged_bytes": 5272615,
+      "controller_bytes": 2678303,
+      "controller_unpack_calls": 681481,
+      "new_reader_scalars": 95611
+    }
+  },
+  "note": "Repeat only recorded startup failures before sensing and inference. Each retry uses the same disk, mod, startup and fixture hashes.",
+  "outcomes": {
+    "passed": 8,
+    "startup_failed": 4
+  }
+}

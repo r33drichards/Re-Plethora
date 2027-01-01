@@ -1,0 +1,70 @@
+{
+  "fuel-return": [
+    "Get one block into that ore vein first. If you can't make it to bedrock on this tank, back up now for the one coal in the chest buried behind the start. Refuel, switch back to slot one and keep going straight. Stop in the last space you dug.",
+    "Break through the first ore and step in. Short on fuel for the rest? There's a chest under the floor back the way you came with a single coal. Go get it while you can, top up and reselect slot 1. Clear the whole row and park right against the bedrock."
+  ],
+  "tunnel": [
+    "Make a one-block passage straight ahead through the rock and ore. Step into each gap as you go and park just short of the bedrock.",
+    "Keep breaking what's in your way and stepping into its spot. Stay on this line and quit with bedrock right in your face."
+  ],
+  "ore": [
+    "Stay put and check the one block you're facing. Break it if it's ore, otherwise leave it be.",
+    "Can you grab the ore right in front of your nose? Skip it if that block isn't ore. No turning or stepping."
+  ],
+  "repair": [
+    "Patch that spot right in front of you. Knock out the old block and fit one from your current stack into the hole.",
+    "Swap out just the block you're facing for a fresh one from slot 1. Stay where you are."
+  ],
+  "column": [
+    "Use up the stack you've got selected to make a tower one block in front of you. Start at eye level and stop alongside the very top.",
+    "Put a block straight ahead, go up one and keep piling them on until the active slot is empty. Don't go up after the last one."
+  ],
+  "bridge": [
+    "Fill the gap below you with a flat walkway. Start right under your feet and work straight ahead until the selected stack runs out. Stay over the far end.",
+    "Make a crossing out of everything in your active slot. Lay the first block underneath, then go forward one between blocks without changing height. Stop on the final block."
+  ],
+  "stairs": [
+    "Make steps with the entire stack you're holding. Start with one underneath you. For each new step, go up one, then ahead one. Finish standing on the highest step.",
+    "I want a staircase going up in the direction you're facing. Set each selected block below you, climbing one before moving forward one between steps. Stay on the last step when you're out."
+  ],
+  "tree": [
+    "Take down the trunk in front starting at the base. Work your way up the side, leave the foliage alone and stay level with the highest log you removed.",
+    "Chop out the wood straight ahead one level at a time, going up from the bottom. Keep the leaves intact and stop beside the gap where the top log was."
+  ],
+  "timber": [
+    "Work up the tree in front from the base and cut every log, leaving the leaves alone. Come back down to your starting spot and stash all the wood in the chest under you.",
+    "Strip the trunk ahead from the bottom up without touching the canopy. Get back to ground level where you started and empty the whole haul into the chest beneath that spot."
+  ],
+  "wheat": [
+    "Is that wheat in front ready to cut? If it's fully grown, take it and sow a wheat seed in the same spot. Leave it growing otherwise.",
+    "Check the wheat you're facing. Only at growth stage 7 should you gather it and seed that same patch again."
+  ],
+  "carrots": [
+    "Pull up the carrots right in front only if they're fully grown. Put one carrot back in the same soil if you harvested them.",
+    "Check that carrot plant ahead. If it's reached stage 7, pick the crop and plant one carrot there again. Otherwise let it grow."
+  ],
+  "pickup": [
+    "Grab the whole pile lying right in front of you and stash it in the chest under your feet. Stay put.",
+    "From where you are, scoop up all the dropped stuff ahead and send it straight down into the chest."
+  ],
+  "delivery": [
+    "Empty your active slot into the chest next to you, either straight ahead or directly below. Hang on to everything else.",
+    "Look for a chest in front or underfoot and give it the entire stack you're holding. Leave your other slots alone."
+  ],
+  "fuel": [
+    "Check the gauge. If it reads less than 80, burn just one item from the active slot. At 80 or more, leave it alone.",
+    "Top up with one piece of the fuel you've selected only if you've got fewer than 80 units left. Otherwise skip it."
+  ],
+  "beacon": [
+    "Line yourself up facing the gold block and go straight toward it. Park with it right in front of you and leave it intact.",
+    "Find the gold marker, turn to face it and head straight over. Stop one block away, still looking at it. Don't break anything."
+  ],
+  "sort": [
+    "Put all the logs and nothing else in the chest under you. Keep the now-empty wood slot active.",
+    "Pick whichever slot holds the timber and send the lot down into the chest. Keep your other supplies and don't switch slots afterward."
+  ],
+  "blocked": [
+    "Take a single step straight ahead if the way is open and you've got fuel. Otherwise stay put. Don't break anything.",
+    "Can you go one space in the direction you're facing? Only do it if there's fuel and nothing in the way. No digging."
+  ]
+}

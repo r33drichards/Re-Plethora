@@ -1,0 +1,174 @@
+{
+  "passed": true,
+  "goal": "Mine the ore straight ahead to bedrock. Stop in the last cleared block. There is a fuel chest behind you.",
+  "reserve_aware": true,
+  "checks": {
+    "game_test_reported_success": true,
+    "exact_instruction": true,
+    "floppy_mounted": true,
+    "real_peripherals": true,
+    "initial_terrain": true,
+    "initial_turtle": true,
+    "exact_final_terrain": true,
+    "exact_final_turtle": true,
+    "coal_taken": true,
+    "no_loose_items": true,
+    "policy_stopped": true,
+    "all_actions_dispatched_unchanged": true,
+    "argmax": true,
+    "fresh_sensors": true,
+    "independent_state_match": true
+  },
+  "timing": {
+    "encoder_bind_ms": 1586,
+    "startup_through_bind_ms": 1973,
+    "active_through_stop_ms": 22085,
+    "total_through_stop_ms": 24065,
+    "last_command_ms_from_start": 23996,
+    "world_observation_interval_ms": 24718,
+    "sensing_ms": 6384,
+    "prediction_ms": 225,
+    "direct_command_ms": 15276
+  },
+  "capacity": 8388608,
+  "tokens": 45,
+  "decisions": 47,
+  "executed": 46,
+  "counts": {
+    "dig": 12,
+    "forward": 21,
+    "back": 9,
+    "select2": 1,
+    "suckDown": 1,
+    "refuel": 1,
+    "select1": 1,
+    "stop": 1
+  },
+  "off_dock_decisions": 43,
+  "final": {
+    "pos": [
+      0,
+      0,
+      -12
+    ],
+    "facing": "north",
+    "fuel": 61,
+    "slot": 1,
+    "inventory": [
+      {
+        "name": "minecraft:raw_iron",
+        "count": 12,
+        "slot": 1
+      }
+    ],
+    "nbt": "{ComputerId:42,Fuel:61,Items:[{Slot:0b,count:12,id:\"minecraft:raw_iron\"}],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+    "blocks": [
+      {
+        "x": 0,
+        "y": 0,
+        "z": -13,
+        "name": "minecraft:bedrock",
+        "state": "Block{minecraft:bedrock}"
+      },
+      {
+        "x": -2,
+        "y": 0,
+        "z": -2,
+        "name": "minecraft:barrel",
+        "state": "Block{minecraft:barrel}[facing=north,open=false]",
+        "inventory": []
+      },
+      {
+        "x": -1,
+        "y": 0,
+        "z": 0,
+        "name": "computercraft:disk_drive",
+        "state": "Block{computercraft:disk_drive}[facing=west,state=full]",
+        "inventory": [
+          {
+            "name": "computercraft:disk",
+            "count": 1,
+            "slot": 1
+          }
+        ]
+      },
+      {
+        "x": 0,
+        "y": -1,
+        "z": 8,
+        "name": "minecraft:chest",
+        "state": "Block{minecraft:chest}[facing=north,type=single,waterlogged=false]",
+        "inventory": []
+      }
+    ],
+    "entities": [],
+    "utc_ms": 1798608507085
+  },
+  "refueling": [
+    {
+      "ok": true,
+      "fuel": 1,
+      "action": "suckDown",
+      "slot": 2,
+      "step": 13,
+      "ms": 10419,
+      "start_ms": 1798608493295,
+      "event": "result",
+      "end_ms": 1798608493406,
+      "facing": "north",
+      "utc_ms": 1798608493406,
+      "inventory": [
+        [
+          1,
+          "minecraft:raw_iron",
+          1
+        ],
+        [
+          2,
+          "minecraft:coal",
+          1
+        ]
+      ],
+      "duration_ms": 111,
+      "pos": [
+        0,
+        0,
+        8
+      ]
+    },
+    {
+      "ok": true,
+      "fuel": 81,
+      "action": "refuel",
+      "slot": 2,
+      "step": 14,
+      "ms": 10819,
+      "start_ms": 1798608493547,
+      "event": "result",
+      "end_ms": 1798608493806,
+      "facing": "north",
+      "utc_ms": 1798608493806,
+      "inventory": [
+        [
+          1,
+          "minecraft:raw_iron",
+          1
+        ]
+      ],
+      "duration_ms": 259,
+      "pos": [
+        0,
+        0,
+        8
+      ]
+    }
+  ],
+  "benchmark": {
+    "mode": "fast",
+    "case": "fuel-return/test/0",
+    "world_seed": 0,
+    "configured_level_seed": 20260101,
+    "fixture_sha256": "59b3ded3db00d629b3fc6fc54adf0adeb04ef74125920b7e6d71a2299cd4ac8f",
+    "payload_sha256": "62fab4b9870618eae3de79c0a08771fc94b3be0c40acc166077d18cce819e0d0"
+  }
+}

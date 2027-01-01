@@ -1,0 +1,292 @@
+{
+  "oracle": [
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 5,
+      "end": {
+        "pos": [
+          0,
+          1,
+          -1
+        ],
+        "facing": "north",
+        "fuel": 998,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "bricks"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "polished_andesite"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "polished_andesite"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 8,
+      "end": {
+        "pos": [
+          0,
+          2,
+          -2
+        ],
+        "facing": "north",
+        "fuel": 1013,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            0,
+            -1,
+            0,
+            "glass"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "glass"
+          ],
+          [
+            0,
+            1,
+            -2,
+            "glass"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 11,
+      "end": {
+        "pos": [
+          0,
+          3,
+          -3
+        ],
+        "facing": "north",
+        "fuel": 1028,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "spruce_planks"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "spruce_planks"
+          ],
+          [
+            0,
+            1,
+            -2,
+            "spruce_planks"
+          ],
+          [
+            0,
+            2,
+            -3,
+            "spruce_planks"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 5,
+      "end": {
+        "pos": [
+          0,
+          1,
+          -1
+        ],
+        "facing": "north",
+        "fuel": 1049,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            0,
+            -1,
+            0,
+            "polished_andesite"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "polished_andesite"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 8,
+      "end": {
+        "pos": [
+          0,
+          2,
+          -2
+        ],
+        "facing": "north",
+        "fuel": 1064,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "sandstone"
+          ],
+          [
+            0,
+            -1,
+            0,
+            "glass"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "glass"
+          ],
+          [
+            0,
+            1,
+            -2,
+            "glass"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 11,
+      "end": {
+        "pos": [
+          0,
+          3,
+          -3
+        ],
+        "facing": "north",
+        "fuel": 1079,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            0,
+            -1,
+            0,
+            "spruce_planks"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "spruce_planks"
+          ],
+          [
+            0,
+            1,
+            -2,
+            "spruce_planks"
+          ],
+          [
+            0,
+            2,
+            -3,
+            "spruce_planks"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "bricks"
+          ]
+        ],
+        "entities": [],
+        "chests": []
+      }
+    }
+  ]
+}

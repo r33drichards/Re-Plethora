@@ -1,0 +1,310 @@
+{
+  "seed": 1256,
+  "architecture": "Frozen 512-wide TACT encoder mean pooled, centered and normalized, typed sensors, 128 and 80 ReLU units, 20 actions",
+  "features": 146,
+  "train_episodes": 936,
+  "teacher_steps": 3922,
+  "examples": 23532,
+  "dev_episodes": 136,
+  "dev_steps": 578,
+  "class_counts": {
+    "dig": 5388,
+    "forward": 5172,
+    "back": 900,
+    "select2": 282,
+    "suckDown": 174,
+    "refuel": 930,
+    "select1": 174,
+    "stop": 5616,
+    "place": 864,
+    "up": 1296,
+    "placeDown": 1296,
+    "dropDown": 756,
+    "down": 216,
+    "suck": 216,
+    "drop": 108,
+    "turnRight": 72,
+    "turnLeft": 72
+  },
+  "parameters": 96292,
+  "selected_by": "most complete dev episodes, latest epoch breaks ties",
+  "selected": {
+    "epoch": 45,
+    "train_correct": 23532,
+    "dev_correct": 578,
+    "dev_solved": 136
+  },
+  "dev_failures": [],
+  "history": [
+    {
+      "epoch": 1,
+      "train_correct": 23447,
+      "dev_correct": 574,
+      "dev_solved": 132
+    },
+    {
+      "epoch": 2,
+      "train_correct": 23480,
+      "dev_correct": 575,
+      "dev_solved": 133
+    },
+    {
+      "epoch": 3,
+      "train_correct": 23468,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 4,
+      "train_correct": 23520,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 5,
+      "train_correct": 23508,
+      "dev_correct": 577,
+      "dev_solved": 135
+    },
+    {
+      "epoch": 6,
+      "train_correct": 23532,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 7,
+      "train_correct": 23532,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 8,
+      "train_correct": 23532,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 9,
+      "train_correct": 23532,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 10,
+      "train_correct": 23496,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 11,
+      "train_correct": 23520,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 12,
+      "train_correct": 23532,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 13,
+      "train_correct": 23532,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 14,
+      "train_correct": 23532,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 15,
+      "train_correct": 23532,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 16,
+      "train_correct": 23496,
+      "dev_correct": 575,
+      "dev_solved": 133
+    },
+    {
+      "epoch": 17,
+      "train_correct": 23514,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 18,
+      "train_correct": 23520,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 19,
+      "train_correct": 23532,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 20,
+      "train_correct": 23532,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 21,
+      "train_correct": 23532,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 22,
+      "train_correct": 23532,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 23,
+      "train_correct": 23532,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 24,
+      "train_correct": 23532,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 25,
+      "train_correct": 23514,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 26,
+      "train_correct": 23532,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 27,
+      "train_correct": 23532,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 28,
+      "train_correct": 23532,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 29,
+      "train_correct": 23532,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 30,
+      "train_correct": 23532,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 31,
+      "train_correct": 23532,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 32,
+      "train_correct": 23532,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 33,
+      "train_correct": 23532,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 34,
+      "train_correct": 23532,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 35,
+      "train_correct": 23532,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 36,
+      "train_correct": 23532,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 37,
+      "train_correct": 23532,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 38,
+      "train_correct": 23496,
+      "dev_correct": 573,
+      "dev_solved": 131
+    },
+    {
+      "epoch": 39,
+      "train_correct": 23336,
+      "dev_correct": 576,
+      "dev_solved": 134
+    },
+    {
+      "epoch": 40,
+      "train_correct": 23363,
+      "dev_correct": 574,
+      "dev_solved": 132
+    },
+    {
+      "epoch": 41,
+      "train_correct": 23526,
+      "dev_correct": 577,
+      "dev_solved": 135
+    },
+    {
+      "epoch": 42,
+      "train_correct": 23532,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 43,
+      "train_correct": 23532,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 44,
+      "train_correct": 23532,
+      "dev_correct": 578,
+      "dev_solved": 136
+    },
+    {
+      "epoch": 45,
+      "train_correct": 23532,
+      "dev_correct": 578,
+      "dev_solved": 136
+    }
+  ]
+}

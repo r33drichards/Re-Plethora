@@ -1,0 +1,10 @@
+schema_version = "1.4"
+[metadata]
+category = "minecraft"
+family = "fuel-return"
+[agent]
+timeout_sec = 1800.0
+[verifier]
+timeout_sec = 90.0
+[environment]
+docker_image = "python:3.12-slim"

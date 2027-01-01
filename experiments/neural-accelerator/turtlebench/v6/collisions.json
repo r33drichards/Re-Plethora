@@ -1,0 +1,36 @@
+{
+  "train": {
+    "steps": 29440,
+    "sensors": {
+      "197": {
+        "distinct_keys": 21284,
+        "ambiguous_keys": 65,
+        "ambiguous_rows": 257,
+        "minimum_disagreements": 98
+      },
+      "330": {
+        "distinct_keys": 27746,
+        "ambiguous_keys": 4,
+        "ambiguous_rows": 8,
+        "minimum_disagreements": 4
+      }
+    }
+  },
+  "replay": {
+    "steps": 9303,
+    "sensors": {
+      "197": {
+        "distinct_keys": 677,
+        "ambiguous_keys": 0,
+        "ambiguous_rows": 0,
+        "minimum_disagreements": 0
+      },
+      "330": {
+        "distinct_keys": 1587,
+        "ambiguous_keys": 0,
+        "ambiguous_rows": 0,
+        "minimum_disagreements": 0
+      }
+    }
+  }
+}

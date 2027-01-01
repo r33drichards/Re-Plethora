@@ -1,0 +1,209 @@
+{
+  "criterion": "Selected cell change or occupancy and final position only. The Minecraft grader additionally checks the requested task, inventory, other cells and stopping.",
+  "suites": {
+    "blind": {
+      "v17": {
+        "dig": 12,
+        "framed": 48,
+        "misses": [],
+        "move": 18,
+        "passed": 44,
+        "place": 18,
+        "realized": 48,
+        "realized_but_failed": 4
+      },
+      "v23": {
+        "dig": 12,
+        "framed": 52,
+        "misses": [],
+        "move": 18,
+        "passed": 52,
+        "place": 22,
+        "realized": 52,
+        "realized_but_failed": 0
+      }
+    },
+    "boundary": {
+      "v17": {
+        "dig": 40,
+        "framed": 116,
+        "misses": [],
+        "move": 40,
+        "passed": 87,
+        "place": 36,
+        "realized": 116,
+        "realized_but_failed": 29
+      },
+      "v23": {
+        "dig": 78,
+        "framed": 196,
+        "misses": [],
+        "move": 64,
+        "passed": 196,
+        "place": 54,
+        "realized": 196,
+        "realized_but_failed": 0
+      }
+    },
+    "contrast": {
+      "v17": {
+        "misses": []
+      },
+      "v23": {
+        "misses": []
+      }
+    },
+    "grammar": {
+      "v17": {
+        "dig": 44,
+        "framed": 124,
+        "misses": [
+          {
+            "after": "air",
+            "before": "air",
+            "chosen": "move below",
+            "effect": false,
+            "expected": [
+              0,
+              -1,
+              0
+            ],
+            "id": "grammar-09-a-1",
+            "pose": false,
+            "position": [
+              0,
+              0,
+              -1
+            ],
+            "realized": false,
+            "target": [
+              0,
+              -1,
+              0
+            ]
+          },
+          {
+            "after": "air",
+            "before": "air",
+            "chosen": "move below",
+            "effect": false,
+            "expected": [
+              0,
+              -1,
+              0
+            ],
+            "id": "grammar-09-a-3",
+            "pose": false,
+            "position": [
+              0,
+              0,
+              -1
+            ],
+            "realized": false,
+            "target": [
+              0,
+              -1,
+              0
+            ]
+          }
+        ],
+        "move": 48,
+        "passed": 89,
+        "place": 32,
+        "realized": 122,
+        "realized_but_failed": 33
+      },
+      "v23": {
+        "dig": 56,
+        "framed": 160,
+        "misses": [],
+        "move": 56,
+        "passed": 160,
+        "place": 48,
+        "realized": 160,
+        "realized_but_failed": 0
+      }
+    },
+    "order": {
+      "v17": {
+        "dig": 20,
+        "framed": 138,
+        "misses": [],
+        "move": 64,
+        "passed": 138,
+        "place": 54,
+        "realized": 138,
+        "realized_but_failed": 0
+      },
+      "v23": {
+        "dig": 42,
+        "framed": 162,
+        "misses": [],
+        "move": 64,
+        "passed": 162,
+        "place": 56,
+        "realized": 162,
+        "realized_but_failed": 0
+      }
+    },
+    "original": {
+      "v17": {
+        "misses": []
+      },
+      "v23": {
+        "misses": []
+      }
+    },
+    "rules": {
+      "v17": {
+        "misses": []
+      },
+      "v23": {
+        "dig": 2,
+        "framed": 2,
+        "misses": [],
+        "passed": 0,
+        "realized": 2,
+        "realized_but_failed": 2
+      }
+    },
+    "sealed": {
+      "v17": {
+        "misses": []
+      },
+      "v23": {
+        "misses": []
+      }
+    },
+    "spatial": {
+      "v17": {
+        "dig": 70,
+        "framed": 220,
+        "misses": [],
+        "move": 70,
+        "passed": 200,
+        "place": 80,
+        "realized": 220,
+        "realized_but_failed": 20
+      },
+      "v23": {
+        "dig": 74,
+        "framed": 242,
+        "misses": [],
+        "move": 88,
+        "passed": 242,
+        "place": 80,
+        "realized": 242,
+        "realized_but_failed": 0
+      }
+    },
+    "transfer": {
+      "v17": {
+        "misses": []
+      },
+      "v23": {
+        "misses": []
+      }
+    }
+  }
+}

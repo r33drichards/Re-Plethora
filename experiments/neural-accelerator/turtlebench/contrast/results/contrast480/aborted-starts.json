@@ -1,0 +1,24 @@
+[
+  {
+    "completed_sessions": 0,
+    "exception": {
+      "exception_message": "/startup.lua:44: Too long without yielding",
+      "exception_type": "RuntimeError"
+    },
+    "server_sha256": "4315d878bbcaa51463653c7a09b0fd7ac37e945e85d4c8449da76e4b10ffa709",
+    "spec_sha256": "62580e4b5b6a7b3584be6a2ca06244f6a7e5d6a4f9b370586acc5f9f633c4387",
+    "trial_sha256": "cf44d8e101101417f2e53ea8f7565c72dfa2be282094b6325c5e6c1333b6d4b9",
+    "world": 3
+  },
+  {
+    "completed_sessions": 0,
+    "exception": {
+      "exception_message": "java.lang.IllegalArgumentException: Turtle timeout",
+      "exception_type": "RuntimeError"
+    },
+    "server_sha256": "b606ae10b59b6f91e502b55aad10f5784f42c8f3e687c0b89eaaabc383c7ddc7",
+    "spec_sha256": "9e9ed23d31828ff40618cd9ba4c65a56fbccddd38d79b49d9d3989875fd44d57",
+    "trial_sha256": "34375ad206a2d05b26b19bed9b6f29183854b9b7398c2677aa412c9b06219a4c",
+    "world": 4
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "replay": {
+    "ambiguous_full_inputs": 0,
+    "ambiguous_initial_inputs": 0,
+    "ambiguous_sensor_inputs": 21,
+    "distinct_inputs": 4062,
+    "distinct_sensor_vectors": 635,
+    "distinct_starts": 534,
+    "excluded_action_pairs": 594018,
+    "initial_rows": 7428,
+    "minimum_errors_with_text": 0,
+    "minimum_errors_without_text": 1338,
+    "minimum_opening_errors_with_text": 0,
+    "minimum_opening_errors_without_text": 666,
+    "teacher_rows": 55818
+  },
+  "train": {
+    "ambiguous_full_inputs": 65,
+    "ambiguous_initial_inputs": 11,
+    "ambiguous_sensor_inputs": 2210,
+    "distinct_inputs": 21284,
+    "distinct_sensor_vectors": 9202,
+    "distinct_starts": 4904,
+    "excluded_action_pairs": 304017,
+    "initial_rows": 6282,
+    "minimum_errors_with_text": 98,
+    "minimum_errors_without_text": 6081,
+    "minimum_opening_errors_with_text": 20,
+    "minimum_opening_errors_without_text": 3092,
+    "teacher_rows": 29440
+  },
+  "validation": {
+    "ambiguous_full_inputs": 24,
+    "ambiguous_initial_inputs": 12,
+    "ambiguous_sensor_inputs": 465,
+    "distinct_inputs": 4959,
+    "distinct_sensor_vectors": 2104,
+    "distinct_starts": 1146,
+    "excluded_action_pairs": 67935,
+    "initial_rows": 1584,
+    "minimum_errors_with_text": 88,
+    "minimum_errors_without_text": 1580,
+    "minimum_opening_errors_with_text": 55,
+    "minimum_opening_errors_without_text": 803,
+    "teacher_rows": 6729
+  }
+}

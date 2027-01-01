@@ -1,0 +1,44 @@
+{
+  "checks": {
+    "condition_fragments": {
+      "n": 32,
+      "overlaps": 0
+    },
+    "cue_fragments": {
+      "n": 16,
+      "overlaps": 0
+    },
+    "development": {
+      "n": 512,
+      "overlaps": 0,
+      "unique": 512
+    },
+    "geometry": {
+      "n": 512,
+      "overlaps": 0,
+      "unique": 256
+    },
+    "legacy_197": {
+      "n": 512,
+      "overlaps": 0,
+      "unique": 64
+    },
+    "panel": {
+      "n": 512,
+      "overlaps": 0,
+      "unique": 246
+    },
+    "training": {
+      "n": 58000,
+      "overlaps": 0,
+      "unique": 58000
+    }
+  },
+  "sha256": {
+    "development.jsonl.gz": "4301f7f48a81a641e0cca5e62338319c4ffbd0dd8688a2c094360f7715e267a1",
+    "training-1.jsonl.gz": "fcdafd9f33a9ce5c75eb312790a96f1df97f8cad86c3db71b389e0097c2c8182",
+    "training-2.jsonl.gz": "efefec3a51695da200b958b4b3f9c046ffaac8c4f3a6ac4268172b095b94ebe5",
+    "training-3.jsonl.gz": "604bfde948f12b6e6b4681fd4688a5a0e3af123795677fda21c01a188ad55f49",
+    "training-4.jsonl.gz": "9b899ea88cb3081b4d7edef256f460384b8058a60a4e448ac10f7ec0cd464a50"
+  }
+}

@@ -1,0 +1,3593 @@
+{
+  "adapter": [
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 47,
+      "end": {
+        "pos": [
+          0,
+          0,
+          -12
+        ],
+        "facing": "north",
+        "fuel": 61,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "raw_iron",
+            12
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "barrel"
+          ],
+          [
+            0,
+            -1,
+            8,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -13,
+            "bedrock"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            8,
+            {}
+          ]
+        ]
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 25,
+      "end": {
+        "pos": [
+          0,
+          0,
+          -12
+        ],
+        "facing": "north",
+        "fuel": 68,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "raw_iron",
+            12
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            8,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -13,
+            "bedrock"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            8,
+            {
+              "coal": 1
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 51,
+      "end": {
+        "pos": [
+          0,
+          0,
+          -13
+        ],
+        "facing": "north",
+        "fuel": 59,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "raw_iron",
+            13
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "barrel"
+          ],
+          [
+            0,
+            -1,
+            9,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -14,
+            "bedrock"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            9,
+            {}
+          ]
+        ]
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 43,
+      "end": {
+        "pos": [
+          0,
+          0,
+          -11
+        ],
+        "facing": "north",
+        "fuel": 63,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "raw_iron",
+            11
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            7,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -12,
+            "bedrock"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            7,
+            {}
+          ]
+        ]
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [
+        "blocks",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 17,
+      "end": {
+        "pos": [
+          0,
+          0,
+          7
+        ],
+        "facing": "north",
+        "fuel": 80,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "raw_iron",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "barrel"
+          ],
+          [
+            0,
+            -1,
+            8,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -14,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -13,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -12,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -11,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -10,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -9,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -8,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -7,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -6,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -5,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "iron_ore"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            8,
+            {}
+          ]
+        ]
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [
+        "blocks",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 18,
+      "end": {
+        "pos": [
+          0,
+          0,
+          8
+        ],
+        "facing": "north",
+        "fuel": 80,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "raw_iron",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            9,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -14,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -13,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -12,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -11,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -10,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -9,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -8,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -7,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -6,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -5,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "iron_ore"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            9,
+            {}
+          ]
+        ]
+      }
+    }
+  ],
+  "base": [
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 11,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "barrel"
+          ],
+          [
+            0,
+            -1,
+            8,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -13,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -12,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -11,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -10,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -9,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -8,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -7,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -6,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -5,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "iron_ore"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            8,
+            {
+              "coal": 1
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 80,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            0,
+            -1,
+            8,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -13,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -12,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -11,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -10,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -9,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -8,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -7,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -6,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -5,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "iron_ore"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            8,
+            {
+              "coal": 1
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 12,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "barrel"
+          ],
+          [
+            0,
+            -1,
+            9,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -14,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -13,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -12,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -11,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -10,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -9,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -8,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -7,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -6,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -5,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "iron_ore"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            9,
+            {
+              "coal": 1
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 10,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            0,
+            -1,
+            7,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -12,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -11,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -10,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -9,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -8,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -7,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -6,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -5,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "iron_ore"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            7,
+            {
+              "coal": 1
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 11,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "barrel"
+          ],
+          [
+            0,
+            -1,
+            8,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -14,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -13,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -12,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -11,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -10,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -9,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -8,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -7,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -6,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -5,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "iron_ore"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            8,
+            {
+              "coal": 1
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 12,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            0,
+            -1,
+            9,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -14,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -13,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -12,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -11,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -10,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -9,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -8,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -7,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -6,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -5,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "iron_ore"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            9,
+            {
+              "coal": 1
+            }
+          ]
+        ]
+      }
+    }
+  ],
+  "decoder": [
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "blocked"
+      ],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 11,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "barrel"
+          ],
+          [
+            0,
+            -1,
+            8,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -13,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -12,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -11,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -10,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -9,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -8,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -7,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -6,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -5,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "iron_ore"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            8,
+            {
+              "coal": 1
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "no material or occupied"
+      ],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 80,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            0,
+            -1,
+            8,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -13,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -12,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -11,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -10,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -9,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -8,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -7,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -6,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -5,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "iron_ore"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            8,
+            {
+              "coal": 1
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "blocked"
+      ],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 12,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "barrel"
+          ],
+          [
+            0,
+            -1,
+            9,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -14,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -13,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -12,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -11,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -10,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -9,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -8,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -7,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -6,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -5,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "iron_ore"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            9,
+            {
+              "coal": 1
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "no material or occupied"
+      ],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 10,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            0,
+            -1,
+            7,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -12,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -11,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -10,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -9,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -8,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -7,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -6,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -5,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "iron_ore"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            7,
+            {
+              "coal": 1
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "missing or protected block"
+      ],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 11,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "raw_iron",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "barrel"
+          ],
+          [
+            0,
+            -1,
+            8,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -14,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -13,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -12,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -11,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -10,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -9,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -8,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -7,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -6,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -5,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "iron_ore"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            8,
+            {
+              "coal": 1
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "missing or protected block"
+      ],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 12,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "raw_iron",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            9,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -14,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -13,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -12,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -11,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -10,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -9,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -8,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -7,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -6,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -5,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "iron_ore"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            9,
+            {
+              "coal": 1
+            }
+          ]
+        ]
+      }
+    }
+  ],
+  "gain": [
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "blocked"
+      ],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 11,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "barrel"
+          ],
+          [
+            0,
+            -1,
+            8,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -13,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -12,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -11,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -10,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -9,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -8,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -7,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -6,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -5,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "iron_ore"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            8,
+            {
+              "coal": 1
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 80,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            0,
+            -1,
+            8,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -13,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -12,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -11,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -10,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -9,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -8,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -7,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -6,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -5,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "iron_ore"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            8,
+            {
+              "coal": 1
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "blocked"
+      ],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 1,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 12,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "barrel"
+          ],
+          [
+            0,
+            -1,
+            9,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -14,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -13,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -12,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -11,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -10,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -9,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -8,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -7,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -6,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -5,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "iron_ore"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            9,
+            {
+              "coal": 1
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 10,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            0,
+            -1,
+            7,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -12,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -11,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -10,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -9,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -8,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -7,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -6,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -5,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "iron_ore"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            7,
+            {
+              "coal": 1
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 11,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "barrel"
+          ],
+          [
+            0,
+            -1,
+            8,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -14,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -13,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -12,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -11,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -10,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -9,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -8,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -7,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -6,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -5,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "iron_ore"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            8,
+            {
+              "coal": 1
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 2,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 12,
+        "slot": 1,
+        "items": [],
+        "blocks": [
+          [
+            0,
+            -1,
+            9,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -14,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -13,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -12,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -11,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -10,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -9,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -8,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -7,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -6,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -5,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -1,
+            "iron_ore"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            9,
+            {
+              "coal": 1
+            }
+          ]
+        ]
+      }
+    }
+  ],
+  "no_goal": [
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "no material or occupied"
+      ],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 4,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 9,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "raw_iron",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "barrel"
+          ],
+          [
+            0,
+            -1,
+            8,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -13,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -12,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -11,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -10,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -9,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -8,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -7,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -6,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -5,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "iron_ore"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            8,
+            {
+              "coal": 1
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": true,
+      "legal": true,
+      "errors": [],
+      "stopped": true,
+      "diff": [],
+      "unauthorized_edit": false,
+      "steps": 25,
+      "end": {
+        "pos": [
+          0,
+          0,
+          -12
+        ],
+        "facing": "north",
+        "fuel": 68,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "raw_iron",
+            12
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            8,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -13,
+            "bedrock"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            8,
+            {
+              "coal": 1
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "no material or occupied"
+      ],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 4,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 10,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "raw_iron",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "barrel"
+          ],
+          [
+            0,
+            -1,
+            9,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -14,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -13,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -12,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -11,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -10,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -9,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -8,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -7,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -6,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -5,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "iron_ore"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            9,
+            {
+              "coal": 1
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "no material or occupied"
+      ],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 4,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 8,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "raw_iron",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            7,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -12,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -11,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -10,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -9,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -8,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -7,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -6,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -5,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "iron_ore"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "barrel"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            7,
+            {
+              "coal": 1
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "no material or occupied"
+      ],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 4,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 9,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "raw_iron",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            -2,
+            0,
+            -2,
+            "barrel"
+          ],
+          [
+            0,
+            -1,
+            8,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -14,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -13,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -12,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -11,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -10,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -9,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -8,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -7,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -6,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -5,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "iron_ore"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            8,
+            {
+              "coal": 1
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "success": false,
+      "legal": true,
+      "errors": [
+        "no material or occupied"
+      ],
+      "stopped": false,
+      "diff": [
+        "blocks",
+        "chests",
+        "fuel",
+        "items",
+        "pos"
+      ],
+      "unauthorized_edit": false,
+      "steps": 4,
+      "end": {
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "facing": "north",
+        "fuel": 10,
+        "slot": 1,
+        "items": [
+          [
+            1,
+            "raw_iron",
+            1
+          ]
+        ],
+        "blocks": [
+          [
+            0,
+            -1,
+            9,
+            "chest"
+          ],
+          [
+            0,
+            0,
+            -14,
+            "bedrock"
+          ],
+          [
+            0,
+            0,
+            -13,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -12,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -11,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -10,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -9,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -8,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -7,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -6,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -5,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -4,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -3,
+            "iron_ore"
+          ],
+          [
+            0,
+            0,
+            -2,
+            "iron_ore"
+          ],
+          [
+            2,
+            0,
+            -2,
+            "sandstone"
+          ]
+        ],
+        "entities": [],
+        "chests": [
+          [
+            0,
+            -1,
+            9,
+            {
+              "coal": 1
+            }
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "goal": "Get one block into that ore vein first. If you can't make it to bedrock on this tank, back up now for the one coal in the chest buried behind the start. Refuel, switch back to slot one and keep going straight. Stop in the last space you dug.",
+  "facing": "north",
+  "blocks": [
+    [
+      0,
+      -1,
+      8,
+      "chest"
+    ],
+    [
+      0,
+      0,
+      -1,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -2,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -3,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -4,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -5,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -6,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -7,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -8,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -9,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -10,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -11,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -12,
+      "iron_ore"
+    ],
+    [
+      0,
+      0,
+      -13,
+      "bedrock"
+    ],
+    [
+      -2,
+      0,
+      -2,
+      "barrel"
+    ]
+  ],
+  "items": [],
+  "drops": [],
+  "fuel": 11,
+  "budget": 64,
+  "fuelChest": [
+    0,
+    -1,
+    8,
+    "coal",
+    1
+  ]
+}

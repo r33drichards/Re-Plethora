@@ -1,0 +1,4094 @@
+{
+  "benchmarks": {
+    "boundary": "1b2a22412108e25ddad72df0fbb96ebe8b3428cff7730a02b29a59d8759ea1ca",
+    "math": "16ae3e4bb15d95ab92cdfc48d7e5441a5f4e498b75bf0480d5d111900326a069"
+  },
+  "checkpoints": {
+    "v23": "89bd637a47db486d55af0b6f3ccc6a36c1457d1af579425cea7c8989b974225b",
+    "v26": "9ab841d0b47eeec4fb27c077b7fd4ce3104d4d40cf3657098d6ae59148605ead",
+    "v27": "49ff07c60116802e94f989fd02da7dcecbc29a8653f93fc0d6e2adb068dc5bda",
+    "v28": "5821309b60a6443931b9caea6da69289034abdbdacce1cf7af784fe2244899bb",
+    "v29": "bdfb9a96241a267134966aef9575f0d84b2a6d2e0fe03371157afbdbacb0b2c2",
+    "v30": "4616dcef649f678e9854e593e31b31275558f73ace718038cf21e55e0da2b30c",
+    "v31": "36fe904a10e944054642b30c2984e91784a5527a220fd17ab0f9afc075df02d9",
+    "v32": "b2a35d625a10afb5983306973419a18bc576bcebd0e9565d380dfeefe24d6515",
+    "v33": "5b359c949ea0c6fa8d82bc8fab4bde5cc52f708d7706f48a4181039547df617c"
+  },
+  "development": {
+    "v23": 45,
+    "v26": 170,
+    "v27": 212,
+    "v28": 242,
+    "v29": 248,
+    "v30": 244,
+    "v31": 256,
+    "v32": 209,
+    "v33": 228
+  },
+  "draws": 20000,
+  "freeze": "299d3ad0ad5c413b028a7d63a321b0a24f85664a459ad352b7ac33e9f4f4b6ff",
+  "note": "Descriptive post-freeze curve. Each adjacent contrast resamples whole layout pairs within group. The supplemental runs were excluded from model selection and the primary comparison.",
+  "primary_sessions": 1536,
+  "seed": 268701,
+  "sources": {
+    "boundary/v23": "b910c9182b193f045ddff03b6d607f30751c270f8c5f6cc205ae44757ac2b043",
+    "boundary/v26": "5319e69c4a00dd937ff44206a4437b1001f55dde512342d0efa8f89798c3a6c9",
+    "boundary/v27": "ed72ea8c919ad1d18910a5a52a962150cb20e4424baa574856ef7dd0e60b5195",
+    "boundary/v28": "0a79356ccb831d7fbd07abe7c212a6ba6ee618d2eb168a7a024a6e4127ce9024",
+    "boundary/v29": "765eaf37f46c1a8ff958002545494310fefe52e75ee1b730b2fdaee666d8a1d8",
+    "boundary/v30": "9ae175d402170b902dd973b6077ed82d96dc38610392f367a0dd99fec53bbbd9",
+    "boundary/v31": "2634c1754385965048c967ac8ec7972a6d3c64843524c470a208b96873b02cd9",
+    "boundary/v32": "4f5db1773687a87972a7d435e0af67ad4421ab7a2b4ed2db6fd1417b28e22db9",
+    "boundary/v33": "ceb8543c6c4c7a8109a326475483dfa14b31282ef1428d964373d71f2ba4df4e",
+    "math/v23": "29c3a8ec9a742e0a8acccd178859c9e9c9de94741dd1d268bc47a2aef91f472a",
+    "math/v26": "c1ddf71a00b4368db216c235a2c7fe060b4fc0cc9d89c46138279ed300d7c756",
+    "math/v27": "9e185128bed84e7bc576429a1884f3c7a4c2d9a1cdea51b36280d7bdb4445616",
+    "math/v28": "b1349ae9976a947bf1e4983f55d11675c7d355c0d82dd74c691ebe07cb5c7b8a",
+    "math/v29": "b7203079951f76f72ab5cd8c30ab47de45ae4c9057504e0478db17ef8d557f12",
+    "math/v30": "f2f5c7a6dc42108dc21081ca8591fa8729f0e1b13a359318b371722aa097afc4",
+    "math/v31": "d0976d5fb69f542858898897ee7d78d74ac41e30caff2601a133210ab1da16ed",
+    "math/v32": "36b8b84da030cf74ae89f40f7f91902862469461a42ce616545cba4c3a238cdb",
+    "math/v33": "bee296b88907c0fa96ba4297a6a7c43691dcd29dc0c15b9d2bc169f9fcdd55ef"
+  },
+  "suites": {
+    "boundary": {
+      "adjacent": {
+        "v26": {
+          "all_four": {
+            "both": 45,
+            "ci95_pp": [
+              -15.625,
+              0.0
+            ],
+            "delta_pp": -6.25,
+            "losses": 4,
+            "n": 64,
+            "neither": 15,
+            "p_swap": 0.5,
+            "wins": 0
+          },
+          "before": "v23",
+          "changed_pairs": [
+            "boundary-12",
+            "boundary-20"
+          ],
+          "episodes": {
+            "both": 208,
+            "ci95_pp": [
+              -17.1875,
+              0.0
+            ],
+            "delta_pp": -7.8125,
+            "losses": 20,
+            "n": 256,
+            "neither": 28,
+            "p_swap": 0.25,
+            "wins": 0
+          },
+          "gained": [],
+          "lost": [
+            [
+              "boundary-12",
+              1
+            ],
+            [
+              "boundary-12",
+              2
+            ],
+            [
+              "boundary-20",
+              1
+            ],
+            [
+              "boundary-20",
+              2
+            ]
+          ]
+        },
+        "v27": {
+          "all_four": {
+            "both": 45,
+            "ci95_pp": [
+              0.0,
+              9.375
+            ],
+            "delta_pp": 3.125,
+            "losses": 0,
+            "n": 64,
+            "neither": 17,
+            "p_swap": 1.0,
+            "wins": 2
+          },
+          "before": "v26",
+          "changed_pairs": [
+            "boundary-12"
+          ],
+          "episodes": {
+            "both": 208,
+            "ci95_pp": [
+              0.0,
+              10.9375
+            ],
+            "delta_pp": 4.6875,
+            "losses": 0,
+            "n": 256,
+            "neither": 36,
+            "p_swap": 0.5,
+            "wins": 12
+          },
+          "gained": [
+            [
+              "boundary-12",
+              1
+            ],
+            [
+              "boundary-12",
+              2
+            ]
+          ],
+          "lost": []
+        },
+        "v28": {
+          "all_four": {
+            "both": 45,
+            "ci95_pp": [
+              -9.375,
+              9.375
+            ],
+            "delta_pp": 0.0,
+            "losses": 2,
+            "n": 64,
+            "neither": 15,
+            "p_swap": 1.0,
+            "wins": 2
+          },
+          "before": "v27",
+          "changed_pairs": [
+            "boundary-20",
+            "boundary-25"
+          ],
+          "episodes": {
+            "both": 208,
+            "ci95_pp": [
+              -10.9375,
+              6.25
+            ],
+            "delta_pp": -1.5625,
+            "losses": 12,
+            "n": 256,
+            "neither": 28,
+            "p_swap": 1.0,
+            "wins": 8
+          },
+          "gained": [
+            [
+              "boundary-20",
+              1
+            ],
+            [
+              "boundary-20",
+              2
+            ]
+          ],
+          "lost": [
+            [
+              "boundary-25",
+              1
+            ],
+            [
+              "boundary-25",
+              2
+            ]
+          ]
+        },
+        "v29": {
+          "all_four": {
+            "both": 47,
+            "ci95_pp": [
+              0.0,
+              9.375
+            ],
+            "delta_pp": 3.125,
+            "losses": 0,
+            "n": 64,
+            "neither": 15,
+            "p_swap": 1.0,
+            "wins": 2
+          },
+          "before": "v28",
+          "changed_pairs": [
+            "boundary-25"
+          ],
+          "episodes": {
+            "both": 216,
+            "ci95_pp": [
+              0.0,
+              12.5
+            ],
+            "delta_pp": 4.6875,
+            "losses": 0,
+            "n": 256,
+            "neither": 28,
+            "p_swap": 0.5,
+            "wins": 12
+          },
+          "gained": [
+            [
+              "boundary-25",
+              1
+            ],
+            [
+              "boundary-25",
+              2
+            ]
+          ],
+          "lost": []
+        },
+        "v30": {
+          "all_four": {
+            "both": 25,
+            "ci95_pp": [
+              -53.125,
+              -21.875
+            ],
+            "delta_pp": -37.5,
+            "losses": 24,
+            "n": 64,
+            "neither": 15,
+            "p_swap": 0.00048828125,
+            "wins": 0
+          },
+          "before": "v29",
+          "changed_pairs": [
+            "boundary-06",
+            "boundary-08",
+            "boundary-11",
+            "boundary-12",
+            "boundary-15",
+            "boundary-19",
+            "boundary-20",
+            "boundary-21",
+            "boundary-22",
+            "boundary-24",
+            "boundary-29",
+            "boundary-31"
+          ],
+          "episodes": {
+            "both": 110,
+            "ci95_pp": [
+              -60.9375,
+              -31.25
+            ],
+            "delta_pp": -46.0938,
+            "losses": 118,
+            "n": 256,
+            "neither": 28,
+            "p_swap": 1.52587890625e-05,
+            "wins": 0
+          },
+          "gained": [],
+          "lost": [
+            [
+              "boundary-06",
+              1
+            ],
+            [
+              "boundary-06",
+              2
+            ],
+            [
+              "boundary-08",
+              1
+            ],
+            [
+              "boundary-08",
+              2
+            ],
+            [
+              "boundary-11",
+              1
+            ],
+            [
+              "boundary-11",
+              2
+            ],
+            [
+              "boundary-12",
+              1
+            ],
+            [
+              "boundary-12",
+              2
+            ],
+            [
+              "boundary-15",
+              1
+            ],
+            [
+              "boundary-15",
+              2
+            ],
+            [
+              "boundary-19",
+              1
+            ],
+            [
+              "boundary-19",
+              2
+            ],
+            [
+              "boundary-20",
+              1
+            ],
+            [
+              "boundary-20",
+              2
+            ],
+            [
+              "boundary-21",
+              1
+            ],
+            [
+              "boundary-21",
+              2
+            ],
+            [
+              "boundary-22",
+              1
+            ],
+            [
+              "boundary-22",
+              2
+            ],
+            [
+              "boundary-24",
+              1
+            ],
+            [
+              "boundary-24",
+              2
+            ],
+            [
+              "boundary-29",
+              1
+            ],
+            [
+              "boundary-29",
+              2
+            ],
+            [
+              "boundary-31",
+              1
+            ],
+            [
+              "boundary-31",
+              2
+            ]
+          ]
+        },
+        "v31": {
+          "all_four": {
+            "both": 23,
+            "ci95_pp": [
+              -6.25,
+              12.5
+            ],
+            "delta_pp": 3.125,
+            "losses": 2,
+            "n": 64,
+            "neither": 35,
+            "p_swap": 1.0,
+            "wins": 4
+          },
+          "before": "v30",
+          "changed_pairs": [
+            "boundary-06",
+            "boundary-20",
+            "boundary-25"
+          ],
+          "episodes": {
+            "both": 102,
+            "ci95_pp": [
+              -6.25,
+              12.5
+            ],
+            "delta_pp": 3.125,
+            "losses": 8,
+            "n": 256,
+            "neither": 130,
+            "p_swap": 1.0,
+            "wins": 16
+          },
+          "gained": [
+            [
+              "boundary-06",
+              1
+            ],
+            [
+              "boundary-06",
+              2
+            ],
+            [
+              "boundary-20",
+              1
+            ],
+            [
+              "boundary-20",
+              2
+            ]
+          ],
+          "lost": [
+            [
+              "boundary-25",
+              1
+            ],
+            [
+              "boundary-25",
+              2
+            ]
+          ]
+        },
+        "v32": {
+          "all_four": {
+            "both": 25,
+            "ci95_pp": [
+              15.625,
+              46.875
+            ],
+            "delta_pp": 31.25,
+            "losses": 2,
+            "n": 64,
+            "neither": 15,
+            "p_swap": 0.00634765625,
+            "wins": 22
+          },
+          "before": "v31",
+          "changed_pairs": [
+            "boundary-06",
+            "boundary-08",
+            "boundary-11",
+            "boundary-12",
+            "boundary-15",
+            "boundary-19",
+            "boundary-21",
+            "boundary-22",
+            "boundary-24",
+            "boundary-25",
+            "boundary-29",
+            "boundary-31"
+          ],
+          "episodes": {
+            "both": 110,
+            "ci95_pp": [
+              23.4375,
+              56.25
+            ],
+            "delta_pp": 39.8438,
+            "losses": 8,
+            "n": 256,
+            "neither": 28,
+            "p_swap": 0.0003662109375,
+            "wins": 110
+          },
+          "gained": [
+            [
+              "boundary-08",
+              1
+            ],
+            [
+              "boundary-08",
+              2
+            ],
+            [
+              "boundary-11",
+              1
+            ],
+            [
+              "boundary-11",
+              2
+            ],
+            [
+              "boundary-12",
+              1
+            ],
+            [
+              "boundary-12",
+              2
+            ],
+            [
+              "boundary-15",
+              1
+            ],
+            [
+              "boundary-15",
+              2
+            ],
+            [
+              "boundary-19",
+              1
+            ],
+            [
+              "boundary-19",
+              2
+            ],
+            [
+              "boundary-21",
+              1
+            ],
+            [
+              "boundary-21",
+              2
+            ],
+            [
+              "boundary-22",
+              1
+            ],
+            [
+              "boundary-22",
+              2
+            ],
+            [
+              "boundary-24",
+              1
+            ],
+            [
+              "boundary-24",
+              2
+            ],
+            [
+              "boundary-25",
+              1
+            ],
+            [
+              "boundary-25",
+              2
+            ],
+            [
+              "boundary-29",
+              1
+            ],
+            [
+              "boundary-29",
+              2
+            ],
+            [
+              "boundary-31",
+              1
+            ],
+            [
+              "boundary-31",
+              2
+            ]
+          ],
+          "lost": [
+            [
+              "boundary-06",
+              1
+            ],
+            [
+              "boundary-06",
+              2
+            ]
+          ]
+        },
+        "v33": {
+          "all_four": {
+            "both": 46,
+            "ci95_pp": [
+              -3.125,
+              9.375
+            ],
+            "delta_pp": 1.5625,
+            "losses": 1,
+            "n": 64,
+            "neither": 15,
+            "p_swap": 1.0,
+            "wins": 2
+          },
+          "before": "v32",
+          "changed_pairs": [
+            "boundary-06",
+            "boundary-18"
+          ],
+          "episodes": {
+            "both": 214,
+            "ci95_pp": [
+              -6.25,
+              9.375
+            ],
+            "delta_pp": 0.7812,
+            "losses": 6,
+            "n": 256,
+            "neither": 28,
+            "p_swap": 1.0,
+            "wins": 8
+          },
+          "gained": [
+            [
+              "boundary-06",
+              1
+            ],
+            [
+              "boundary-06",
+              2
+            ]
+          ],
+          "lost": [
+            [
+              "boundary-18",
+              2
+            ]
+          ]
+        }
+      },
+      "assignments": 64,
+      "identical_openings": 256,
+      "models": {
+        "v23": {
+          "both": 102,
+          "by_group": {
+            "context": 16,
+            "deferred": 12,
+            "record": 6,
+            "retired": 15
+          },
+          "by_order": {
+            "negative-first": 114,
+            "positive-first": 114
+          },
+          "complete": 49,
+          "methods": {
+            "bound": 8,
+            "framed": 196,
+            "slots": 4,
+            "v8": 48
+          },
+          "passed": 228
+        },
+        "v26": {
+          "both": 94,
+          "by_group": {
+            "context": 16,
+            "deferred": 12,
+            "record": 4,
+            "retired": 13
+          },
+          "by_order": {
+            "negative-first": 104,
+            "positive-first": 104
+          },
+          "complete": 45,
+          "methods": {
+            "abstain": 24,
+            "bound": 8,
+            "framed": 180,
+            "slots": 4,
+            "v8": 40
+          },
+          "passed": 208
+        },
+        "v27": {
+          "both": 98,
+          "by_group": {
+            "context": 16,
+            "deferred": 12,
+            "record": 6,
+            "retired": 13
+          },
+          "by_order": {
+            "negative-first": 110,
+            "positive-first": 110
+          },
+          "complete": 47,
+          "methods": {
+            "abstain": 8,
+            "bound": 8,
+            "framed": 188,
+            "slots": 4,
+            "v8": 48
+          },
+          "passed": 220
+        },
+        "v28": {
+          "both": 98,
+          "by_group": {
+            "context": 16,
+            "deferred": 10,
+            "record": 6,
+            "retired": 15
+          },
+          "by_order": {
+            "negative-first": 108,
+            "positive-first": 108
+          },
+          "complete": 47,
+          "methods": {
+            "abstain": 16,
+            "bound": 8,
+            "framed": 188,
+            "slots": 4,
+            "v8": 40
+          },
+          "passed": 216
+        },
+        "v29": {
+          "both": 102,
+          "by_group": {
+            "context": 16,
+            "deferred": 12,
+            "record": 6,
+            "retired": 15
+          },
+          "by_order": {
+            "negative-first": 114,
+            "positive-first": 114
+          },
+          "complete": 49,
+          "methods": {
+            "bound": 8,
+            "framed": 196,
+            "slots": 4,
+            "v8": 48
+          },
+          "passed": 228
+        },
+        "v30": {
+          "both": 51,
+          "by_group": {
+            "context": 12,
+            "deferred": 8,
+            "record": 0,
+            "retired": 5
+          },
+          "by_order": {
+            "negative-first": 54,
+            "positive-first": 56
+          },
+          "complete": 25,
+          "methods": {
+            "abstain": 136,
+            "bound": 8,
+            "framed": 94,
+            "v8": 18
+          },
+          "passed": 110
+        },
+        "v31": {
+          "both": 55,
+          "by_group": {
+            "context": 14,
+            "deferred": 6,
+            "record": 0,
+            "retired": 7
+          },
+          "by_order": {
+            "negative-first": 58,
+            "positive-first": 60
+          },
+          "complete": 27,
+          "methods": {
+            "abstain": 128,
+            "bound": 8,
+            "framed": 102,
+            "v8": 18
+          },
+          "passed": 118
+        },
+        "v32": {
+          "both": 98,
+          "by_group": {
+            "context": 14,
+            "deferred": 12,
+            "record": 6,
+            "retired": 15
+          },
+          "by_order": {
+            "negative-first": 110,
+            "positive-first": 110
+          },
+          "complete": 47,
+          "methods": {
+            "abstain": 8,
+            "bound": 8,
+            "framed": 188,
+            "slots": 4,
+            "v8": 48
+          },
+          "passed": 220
+        },
+        "v33": {
+          "both": 99,
+          "by_group": {
+            "context": 16,
+            "deferred": 12,
+            "record": 6,
+            "retired": 14
+          },
+          "by_order": {
+            "negative-first": 112,
+            "positive-first": 110
+          },
+          "complete": 48,
+          "methods": {
+            "abstain": 8,
+            "bound": 8,
+            "framed": 190,
+            "slots": 4,
+            "v8": 46
+          },
+          "passed": 222
+        }
+      },
+      "n": 256,
+      "pairs": 32,
+      "versus_v26": {
+        "v27": {
+          "all_four": {
+            "both": 45,
+            "ci95_pp": [
+              0.0,
+              9.375
+            ],
+            "delta_pp": 3.125,
+            "losses": 0,
+            "n": 64,
+            "neither": 17,
+            "p_swap": 1.0,
+            "wins": 2
+          },
+          "before": "v26",
+          "changed_pairs": [
+            "boundary-12"
+          ],
+          "episodes": {
+            "both": 208,
+            "ci95_pp": [
+              0.0,
+              10.9375
+            ],
+            "delta_pp": 4.6875,
+            "losses": 0,
+            "n": 256,
+            "neither": 36,
+            "p_swap": 0.5,
+            "wins": 12
+          },
+          "gained": [
+            [
+              "boundary-12",
+              1
+            ],
+            [
+              "boundary-12",
+              2
+            ]
+          ],
+          "lost": []
+        },
+        "v28": {
+          "all_four": {
+            "both": 43,
+            "ci95_pp": [
+              -6.25,
+              12.5
+            ],
+            "delta_pp": 3.125,
+            "losses": 2,
+            "n": 64,
+            "neither": 15,
+            "p_swap": 1.0,
+            "wins": 4
+          },
+          "before": "v26",
+          "changed_pairs": [
+            "boundary-12",
+            "boundary-20",
+            "boundary-25"
+          ],
+          "episodes": {
+            "both": 200,
+            "ci95_pp": [
+              -6.25,
+              12.5
+            ],
+            "delta_pp": 3.125,
+            "losses": 8,
+            "n": 256,
+            "neither": 32,
+            "p_swap": 1.0,
+            "wins": 16
+          },
+          "gained": [
+            [
+              "boundary-12",
+              1
+            ],
+            [
+              "boundary-12",
+              2
+            ],
+            [
+              "boundary-20",
+              1
+            ],
+            [
+              "boundary-20",
+              2
+            ]
+          ],
+          "lost": [
+            [
+              "boundary-25",
+              1
+            ],
+            [
+              "boundary-25",
+              2
+            ]
+          ]
+        },
+        "v29": {
+          "all_four": {
+            "both": 45,
+            "ci95_pp": [
+              0.0,
+              15.625
+            ],
+            "delta_pp": 6.25,
+            "losses": 0,
+            "n": 64,
+            "neither": 15,
+            "p_swap": 0.5,
+            "wins": 4
+          },
+          "before": "v26",
+          "changed_pairs": [
+            "boundary-12",
+            "boundary-20"
+          ],
+          "episodes": {
+            "both": 208,
+            "ci95_pp": [
+              0.0,
+              17.1875
+            ],
+            "delta_pp": 7.8125,
+            "losses": 0,
+            "n": 256,
+            "neither": 28,
+            "p_swap": 0.25,
+            "wins": 20
+          },
+          "gained": [
+            [
+              "boundary-12",
+              1
+            ],
+            [
+              "boundary-12",
+              2
+            ],
+            [
+              "boundary-20",
+              1
+            ],
+            [
+              "boundary-20",
+              2
+            ]
+          ],
+          "lost": []
+        },
+        "v30": {
+          "all_four": {
+            "both": 25,
+            "ci95_pp": [
+              -46.875,
+              -15.625
+            ],
+            "delta_pp": -31.25,
+            "losses": 20,
+            "n": 64,
+            "neither": 19,
+            "p_swap": 0.001953125,
+            "wins": 0
+          },
+          "before": "v26",
+          "changed_pairs": [
+            "boundary-06",
+            "boundary-08",
+            "boundary-11",
+            "boundary-15",
+            "boundary-19",
+            "boundary-21",
+            "boundary-22",
+            "boundary-24",
+            "boundary-29",
+            "boundary-31"
+          ],
+          "episodes": {
+            "both": 110,
+            "ci95_pp": [
+              -53.9062,
+              -23.4375
+            ],
+            "delta_pp": -38.2812,
+            "losses": 98,
+            "n": 256,
+            "neither": 48,
+            "p_swap": 0.0001220703125,
+            "wins": 0
+          },
+          "gained": [],
+          "lost": [
+            [
+              "boundary-06",
+              1
+            ],
+            [
+              "boundary-06",
+              2
+            ],
+            [
+              "boundary-08",
+              1
+            ],
+            [
+              "boundary-08",
+              2
+            ],
+            [
+              "boundary-11",
+              1
+            ],
+            [
+              "boundary-11",
+              2
+            ],
+            [
+              "boundary-15",
+              1
+            ],
+            [
+              "boundary-15",
+              2
+            ],
+            [
+              "boundary-19",
+              1
+            ],
+            [
+              "boundary-19",
+              2
+            ],
+            [
+              "boundary-21",
+              1
+            ],
+            [
+              "boundary-21",
+              2
+            ],
+            [
+              "boundary-22",
+              1
+            ],
+            [
+              "boundary-22",
+              2
+            ],
+            [
+              "boundary-24",
+              1
+            ],
+            [
+              "boundary-24",
+              2
+            ],
+            [
+              "boundary-29",
+              1
+            ],
+            [
+              "boundary-29",
+              2
+            ],
+            [
+              "boundary-31",
+              1
+            ],
+            [
+              "boundary-31",
+              2
+            ]
+          ]
+        },
+        "v31": {
+          "all_four": {
+            "both": 25,
+            "ci95_pp": [
+              -43.75,
+              -9.375
+            ],
+            "delta_pp": -28.125,
+            "losses": 20,
+            "n": 64,
+            "neither": 17,
+            "p_swap": 0.01171875,
+            "wins": 2
+          },
+          "before": "v26",
+          "changed_pairs": [
+            "boundary-08",
+            "boundary-11",
+            "boundary-15",
+            "boundary-19",
+            "boundary-20",
+            "boundary-21",
+            "boundary-22",
+            "boundary-24",
+            "boundary-25",
+            "boundary-29",
+            "boundary-31"
+          ],
+          "episodes": {
+            "both": 110,
+            "ci95_pp": [
+              -52.3438,
+              -17.9688
+            ],
+            "delta_pp": -35.1562,
+            "losses": 98,
+            "n": 256,
+            "neither": 40,
+            "p_swap": 0.00115966796875,
+            "wins": 8
+          },
+          "gained": [
+            [
+              "boundary-20",
+              1
+            ],
+            [
+              "boundary-20",
+              2
+            ]
+          ],
+          "lost": [
+            [
+              "boundary-08",
+              1
+            ],
+            [
+              "boundary-08",
+              2
+            ],
+            [
+              "boundary-11",
+              1
+            ],
+            [
+              "boundary-11",
+              2
+            ],
+            [
+              "boundary-15",
+              1
+            ],
+            [
+              "boundary-15",
+              2
+            ],
+            [
+              "boundary-19",
+              1
+            ],
+            [
+              "boundary-19",
+              2
+            ],
+            [
+              "boundary-21",
+              1
+            ],
+            [
+              "boundary-21",
+              2
+            ],
+            [
+              "boundary-22",
+              1
+            ],
+            [
+              "boundary-22",
+              2
+            ],
+            [
+              "boundary-24",
+              1
+            ],
+            [
+              "boundary-24",
+              2
+            ],
+            [
+              "boundary-25",
+              1
+            ],
+            [
+              "boundary-25",
+              2
+            ],
+            [
+              "boundary-29",
+              1
+            ],
+            [
+              "boundary-29",
+              2
+            ],
+            [
+              "boundary-31",
+              1
+            ],
+            [
+              "boundary-31",
+              2
+            ]
+          ]
+        },
+        "v32": {
+          "all_four": {
+            "both": 43,
+            "ci95_pp": [
+              -6.25,
+              12.5
+            ],
+            "delta_pp": 3.125,
+            "losses": 2,
+            "n": 64,
+            "neither": 15,
+            "p_swap": 1.0,
+            "wins": 4
+          },
+          "before": "v26",
+          "changed_pairs": [
+            "boundary-06",
+            "boundary-12",
+            "boundary-20"
+          ],
+          "episodes": {
+            "both": 200,
+            "ci95_pp": [
+              -6.25,
+              15.625
+            ],
+            "delta_pp": 4.6875,
+            "losses": 8,
+            "n": 256,
+            "neither": 28,
+            "p_swap": 0.625,
+            "wins": 20
+          },
+          "gained": [
+            [
+              "boundary-12",
+              1
+            ],
+            [
+              "boundary-12",
+              2
+            ],
+            [
+              "boundary-20",
+              1
+            ],
+            [
+              "boundary-20",
+              2
+            ]
+          ],
+          "lost": [
+            [
+              "boundary-06",
+              1
+            ],
+            [
+              "boundary-06",
+              2
+            ]
+          ]
+        },
+        "v33": {
+          "all_four": {
+            "both": 44,
+            "ci95_pp": [
+              -3.125,
+              14.0625
+            ],
+            "delta_pp": 4.6875,
+            "losses": 1,
+            "n": 64,
+            "neither": 15,
+            "p_swap": 0.5,
+            "wins": 4
+          },
+          "before": "v26",
+          "changed_pairs": [
+            "boundary-12",
+            "boundary-18",
+            "boundary-20"
+          ],
+          "episodes": {
+            "both": 202,
+            "ci95_pp": [
+              -3.9062,
+              15.625
+            ],
+            "delta_pp": 5.4688,
+            "losses": 6,
+            "n": 256,
+            "neither": 28,
+            "p_swap": 0.375,
+            "wins": 20
+          },
+          "gained": [
+            [
+              "boundary-12",
+              1
+            ],
+            [
+              "boundary-12",
+              2
+            ],
+            [
+              "boundary-20",
+              1
+            ],
+            [
+              "boundary-20",
+              2
+            ]
+          ],
+          "lost": [
+            [
+              "boundary-18",
+              2
+            ]
+          ]
+        }
+      }
+    },
+    "math": {
+      "adjacent": {
+        "v26": {
+          "all_four": {
+            "both": 1,
+            "ci95_pp": [
+              56.25,
+              85.9375
+            ],
+            "delta_pp": 71.875,
+            "losses": 1,
+            "n": 64,
+            "neither": 15,
+            "p_swap": 1.7881393432617188e-07,
+            "wins": 47
+          },
+          "before": "v23",
+          "changed_pairs": [
+            "math-01",
+            "math-02",
+            "math-03",
+            "math-04",
+            "math-05",
+            "math-07",
+            "math-08",
+            "math-09",
+            "math-10",
+            "math-11",
+            "math-12",
+            "math-13",
+            "math-14",
+            "math-15",
+            "math-16",
+            "math-17",
+            "math-18",
+            "math-19",
+            "math-21",
+            "math-22",
+            "math-24",
+            "math-25",
+            "math-26",
+            "math-27",
+            "math-31"
+          ],
+          "episodes": {
+            "both": 70,
+            "ci95_pp": [
+              28.9062,
+              57.8125
+            ],
+            "delta_pp": 43.75,
+            "losses": 12,
+            "n": 256,
+            "neither": 50,
+            "p_swap": 1.0162591934204102e-05,
+            "wins": 124
+          },
+          "gained": [
+            [
+              "math-01",
+              1
+            ],
+            [
+              "math-01",
+              2
+            ],
+            [
+              "math-02",
+              1
+            ],
+            [
+              "math-02",
+              2
+            ],
+            [
+              "math-03",
+              1
+            ],
+            [
+              "math-03",
+              2
+            ],
+            [
+              "math-04",
+              1
+            ],
+            [
+              "math-04",
+              2
+            ],
+            [
+              "math-05",
+              1
+            ],
+            [
+              "math-05",
+              2
+            ],
+            [
+              "math-07",
+              1
+            ],
+            [
+              "math-07",
+              2
+            ],
+            [
+              "math-09",
+              1
+            ],
+            [
+              "math-09",
+              2
+            ],
+            [
+              "math-10",
+              1
+            ],
+            [
+              "math-10",
+              2
+            ],
+            [
+              "math-11",
+              2
+            ],
+            [
+              "math-12",
+              1
+            ],
+            [
+              "math-12",
+              2
+            ],
+            [
+              "math-13",
+              1
+            ],
+            [
+              "math-13",
+              2
+            ],
+            [
+              "math-14",
+              1
+            ],
+            [
+              "math-14",
+              2
+            ],
+            [
+              "math-15",
+              1
+            ],
+            [
+              "math-15",
+              2
+            ],
+            [
+              "math-16",
+              1
+            ],
+            [
+              "math-16",
+              2
+            ],
+            [
+              "math-17",
+              1
+            ],
+            [
+              "math-17",
+              2
+            ],
+            [
+              "math-18",
+              1
+            ],
+            [
+              "math-18",
+              2
+            ],
+            [
+              "math-19",
+              1
+            ],
+            [
+              "math-19",
+              2
+            ],
+            [
+              "math-21",
+              1
+            ],
+            [
+              "math-21",
+              2
+            ],
+            [
+              "math-22",
+              1
+            ],
+            [
+              "math-22",
+              2
+            ],
+            [
+              "math-24",
+              1
+            ],
+            [
+              "math-24",
+              2
+            ],
+            [
+              "math-25",
+              1
+            ],
+            [
+              "math-25",
+              2
+            ],
+            [
+              "math-26",
+              1
+            ],
+            [
+              "math-26",
+              2
+            ],
+            [
+              "math-27",
+              1
+            ],
+            [
+              "math-27",
+              2
+            ],
+            [
+              "math-31",
+              1
+            ],
+            [
+              "math-31",
+              2
+            ]
+          ],
+          "lost": [
+            [
+              "math-08",
+              1
+            ]
+          ],
+          "supported_episodes": {
+            "both": 68,
+            "ci95_pp": [
+              26.0417,
+              57.2917
+            ],
+            "delta_pp": 42.7083,
+            "losses": 12,
+            "n": 192,
+            "neither": 18,
+            "p_swap": 0.0001506805419921875,
+            "wins": 94
+          },
+          "supported_four": {
+            "both": 1,
+            "ci95_pp": [
+              60.4167,
+              93.75
+            ],
+            "delta_pp": 79.1667,
+            "losses": 1,
+            "n": 48,
+            "neither": 7,
+            "p_swap": 2.86102294921875e-06,
+            "wins": 39
+          },
+          "unsupported_episodes": {
+            "both": 2,
+            "ci95_pp": [
+              12.5,
+              81.25
+            ],
+            "delta_pp": 46.875,
+            "losses": 0,
+            "n": 64,
+            "neither": 32,
+            "p_swap": 0.125,
+            "wins": 30
+          },
+          "unsupported_four": {
+            "both": 0,
+            "ci95_pp": [
+              12.5,
+              87.5
+            ],
+            "delta_pp": 50.0,
+            "losses": 0,
+            "n": 16,
+            "neither": 8,
+            "p_swap": 0.125,
+            "wins": 8
+          }
+        },
+        "v27": {
+          "all_four": {
+            "both": 48,
+            "ci95_pp": [
+              9.375,
+              35.9375
+            ],
+            "delta_pp": 21.875,
+            "losses": 0,
+            "n": 64,
+            "neither": 2,
+            "p_swap": 0.0078125,
+            "wins": 14
+          },
+          "before": "v26",
+          "changed_pairs": [
+            "math-06",
+            "math-08",
+            "math-11",
+            "math-20",
+            "math-23",
+            "math-28",
+            "math-30",
+            "math-32"
+          ],
+          "episodes": {
+            "both": 194,
+            "ci95_pp": [
+              8.5938,
+              34.375
+            ],
+            "delta_pp": 21.0938,
+            "losses": 0,
+            "n": 256,
+            "neither": 8,
+            "p_swap": 0.0078125,
+            "wins": 54
+          },
+          "gained": [
+            [
+              "math-06",
+              1
+            ],
+            [
+              "math-06",
+              2
+            ],
+            [
+              "math-08",
+              1
+            ],
+            [
+              "math-11",
+              1
+            ],
+            [
+              "math-20",
+              1
+            ],
+            [
+              "math-20",
+              2
+            ],
+            [
+              "math-23",
+              1
+            ],
+            [
+              "math-23",
+              2
+            ],
+            [
+              "math-28",
+              1
+            ],
+            [
+              "math-28",
+              2
+            ],
+            [
+              "math-30",
+              1
+            ],
+            [
+              "math-30",
+              2
+            ],
+            [
+              "math-32",
+              1
+            ],
+            [
+              "math-32",
+              2
+            ]
+          ],
+          "lost": [],
+          "supported_episodes": {
+            "both": 162,
+            "ci95_pp": [
+              4.1667,
+              29.1667
+            ],
+            "delta_pp": 15.625,
+            "losses": 0,
+            "n": 192,
+            "neither": 0,
+            "p_swap": 0.0625,
+            "wins": 30
+          },
+          "supported_four": {
+            "both": 40,
+            "ci95_pp": [
+              4.1667,
+              31.25
+            ],
+            "delta_pp": 16.6667,
+            "losses": 0,
+            "n": 48,
+            "neither": 0,
+            "p_swap": 0.0625,
+            "wins": 8
+          },
+          "unsupported_episodes": {
+            "both": 32,
+            "ci95_pp": [
+              12.5,
+              75.0
+            ],
+            "delta_pp": 37.5,
+            "losses": 0,
+            "n": 64,
+            "neither": 8,
+            "p_swap": 0.25,
+            "wins": 24
+          },
+          "unsupported_four": {
+            "both": 8,
+            "ci95_pp": [
+              12.5,
+              75.0
+            ],
+            "delta_pp": 37.5,
+            "losses": 0,
+            "n": 16,
+            "neither": 2,
+            "p_swap": 0.25,
+            "wins": 6
+          }
+        },
+        "v28": {
+          "all_four": {
+            "both": 48,
+            "ci95_pp": [
+              -37.5,
+              -9.375
+            ],
+            "delta_pp": -21.875,
+            "losses": 14,
+            "n": 64,
+            "neither": 2,
+            "p_swap": 0.015625,
+            "wins": 0
+          },
+          "before": "v27",
+          "changed_pairs": [
+            "math-05",
+            "math-06",
+            "math-10",
+            "math-16",
+            "math-22",
+            "math-23",
+            "math-30"
+          ],
+          "episodes": {
+            "both": 208,
+            "ci95_pp": [
+              -28.125,
+              -6.25
+            ],
+            "delta_pp": -15.625,
+            "losses": 40,
+            "n": 256,
+            "neither": 8,
+            "p_swap": 0.015625,
+            "wins": 0
+          },
+          "gained": [],
+          "lost": [
+            [
+              "math-05",
+              1
+            ],
+            [
+              "math-05",
+              2
+            ],
+            [
+              "math-06",
+              1
+            ],
+            [
+              "math-06",
+              2
+            ],
+            [
+              "math-10",
+              1
+            ],
+            [
+              "math-10",
+              2
+            ],
+            [
+              "math-16",
+              1
+            ],
+            [
+              "math-16",
+              2
+            ],
+            [
+              "math-22",
+              1
+            ],
+            [
+              "math-22",
+              2
+            ],
+            [
+              "math-23",
+              1
+            ],
+            [
+              "math-23",
+              2
+            ],
+            [
+              "math-30",
+              1
+            ],
+            [
+              "math-30",
+              2
+            ]
+          ],
+          "supported_episodes": {
+            "both": 160,
+            "ci95_pp": [
+              -29.1667,
+              -6.25
+            ],
+            "delta_pp": -16.6667,
+            "losses": 32,
+            "n": 192,
+            "neither": 0,
+            "p_swap": 0.03125,
+            "wins": 0
+          },
+          "supported_four": {
+            "both": 36,
+            "ci95_pp": [
+              -41.6667,
+              -8.3333
+            ],
+            "delta_pp": -25.0,
+            "losses": 12,
+            "n": 48,
+            "neither": 0,
+            "p_swap": 0.03125,
+            "wins": 0
+          },
+          "unsupported_episodes": {
+            "both": 48,
+            "ci95_pp": [
+              -37.5,
+              0.0
+            ],
+            "delta_pp": -12.5,
+            "losses": 8,
+            "n": 64,
+            "neither": 8,
+            "p_swap": 1.0,
+            "wins": 0
+          },
+          "unsupported_four": {
+            "both": 12,
+            "ci95_pp": [
+              -37.5,
+              0.0
+            ],
+            "delta_pp": -12.5,
+            "losses": 2,
+            "n": 16,
+            "neither": 2,
+            "p_swap": 1.0,
+            "wins": 0
+          }
+        },
+        "v29": {
+          "all_four": {
+            "both": 44,
+            "ci95_pp": [
+              -6.25,
+              25.0
+            ],
+            "delta_pp": 9.375,
+            "losses": 4,
+            "n": 64,
+            "neither": 6,
+            "p_swap": 0.453125,
+            "wins": 10
+          },
+          "before": "v28",
+          "changed_pairs": [
+            "math-05",
+            "math-06",
+            "math-10",
+            "math-16",
+            "math-17",
+            "math-22",
+            "math-32"
+          ],
+          "episodes": {
+            "both": 192,
+            "ci95_pp": [
+              -9.375,
+              14.0625
+            ],
+            "delta_pp": 3.125,
+            "losses": 16,
+            "n": 256,
+            "neither": 24,
+            "p_swap": 0.8125,
+            "wins": 24
+          },
+          "gained": [
+            [
+              "math-05",
+              1
+            ],
+            [
+              "math-05",
+              2
+            ],
+            [
+              "math-06",
+              1
+            ],
+            [
+              "math-06",
+              2
+            ],
+            [
+              "math-10",
+              1
+            ],
+            [
+              "math-10",
+              2
+            ],
+            [
+              "math-16",
+              1
+            ],
+            [
+              "math-16",
+              2
+            ],
+            [
+              "math-22",
+              1
+            ],
+            [
+              "math-22",
+              2
+            ]
+          ],
+          "lost": [
+            [
+              "math-17",
+              1
+            ],
+            [
+              "math-17",
+              2
+            ],
+            [
+              "math-32",
+              1
+            ],
+            [
+              "math-32",
+              2
+            ]
+          ],
+          "supported_episodes": {
+            "both": 152,
+            "ci95_pp": [
+              -4.1667,
+              22.9167
+            ],
+            "delta_pp": 8.3333,
+            "losses": 8,
+            "n": 192,
+            "neither": 8,
+            "p_swap": 0.40625,
+            "wins": 24
+          },
+          "supported_four": {
+            "both": 34,
+            "ci95_pp": [
+              0.0,
+              33.3333
+            ],
+            "delta_pp": 16.6667,
+            "losses": 2,
+            "n": 48,
+            "neither": 2,
+            "p_swap": 0.21875,
+            "wins": 10
+          },
+          "unsupported_episodes": {
+            "both": 40,
+            "ci95_pp": [
+              -37.5,
+              0.0
+            ],
+            "delta_pp": -12.5,
+            "losses": 8,
+            "n": 64,
+            "neither": 16,
+            "p_swap": 1.0,
+            "wins": 0
+          },
+          "unsupported_four": {
+            "both": 10,
+            "ci95_pp": [
+              -37.5,
+              0.0
+            ],
+            "delta_pp": -12.5,
+            "losses": 2,
+            "n": 16,
+            "neither": 4,
+            "p_swap": 1.0,
+            "wins": 0
+          }
+        },
+        "v30": {
+          "all_four": {
+            "both": 46,
+            "ci95_pp": [
+              -18.75,
+              9.375
+            ],
+            "delta_pp": -3.125,
+            "losses": 8,
+            "n": 64,
+            "neither": 4,
+            "p_swap": 1.0,
+            "wins": 6
+          },
+          "before": "v29",
+          "changed_pairs": [
+            "math-01",
+            "math-10",
+            "math-20",
+            "math-24",
+            "math-29",
+            "math-30",
+            "math-32"
+          ],
+          "episodes": {
+            "both": 188,
+            "ci95_pp": [
+              -15.625,
+              10.9375
+            ],
+            "delta_pp": -1.5625,
+            "losses": 28,
+            "n": 256,
+            "neither": 16,
+            "p_swap": 1.0,
+            "wins": 24
+          },
+          "gained": [
+            [
+              "math-29",
+              1
+            ],
+            [
+              "math-29",
+              2
+            ],
+            [
+              "math-30",
+              1
+            ],
+            [
+              "math-30",
+              2
+            ],
+            [
+              "math-32",
+              1
+            ],
+            [
+              "math-32",
+              2
+            ]
+          ],
+          "lost": [
+            [
+              "math-01",
+              1
+            ],
+            [
+              "math-01",
+              2
+            ],
+            [
+              "math-10",
+              1
+            ],
+            [
+              "math-10",
+              2
+            ],
+            [
+              "math-20",
+              1
+            ],
+            [
+              "math-20",
+              2
+            ],
+            [
+              "math-24",
+              1
+            ],
+            [
+              "math-24",
+              2
+            ]
+          ],
+          "supported_episodes": {
+            "both": 148,
+            "ci95_pp": [
+              -29.1667,
+              -2.0833
+            ],
+            "delta_pp": -14.5833,
+            "losses": 28,
+            "n": 192,
+            "neither": 16,
+            "p_swap": 0.125,
+            "wins": 0
+          },
+          "supported_four": {
+            "both": 36,
+            "ci95_pp": [
+              -33.3333,
+              -4.1667
+            ],
+            "delta_pp": -16.6667,
+            "losses": 8,
+            "n": 48,
+            "neither": 4,
+            "p_swap": 0.125,
+            "wins": 0
+          },
+          "unsupported_episodes": {
+            "both": 40,
+            "ci95_pp": [
+              12.5,
+              75.0
+            ],
+            "delta_pp": 37.5,
+            "losses": 0,
+            "n": 64,
+            "neither": 0,
+            "p_swap": 0.25,
+            "wins": 24
+          },
+          "unsupported_four": {
+            "both": 10,
+            "ci95_pp": [
+              12.5,
+              75.0
+            ],
+            "delta_pp": 37.5,
+            "losses": 0,
+            "n": 16,
+            "neither": 0,
+            "p_swap": 0.25,
+            "wins": 6
+          }
+        },
+        "v31": {
+          "all_four": {
+            "both": 50,
+            "ci95_pp": [
+              -6.25,
+              12.5
+            ],
+            "delta_pp": 3.125,
+            "losses": 2,
+            "n": 64,
+            "neither": 8,
+            "p_swap": 1.0,
+            "wins": 4
+          },
+          "before": "v30",
+          "changed_pairs": [
+            "math-17",
+            "math-20",
+            "math-25"
+          ],
+          "episodes": {
+            "both": 204,
+            "ci95_pp": [
+              -6.25,
+              9.375
+            ],
+            "delta_pp": 1.5625,
+            "losses": 8,
+            "n": 256,
+            "neither": 32,
+            "p_swap": 1.0,
+            "wins": 12
+          },
+          "gained": [
+            [
+              "math-17",
+              1
+            ],
+            [
+              "math-17",
+              2
+            ],
+            [
+              "math-20",
+              1
+            ],
+            [
+              "math-20",
+              2
+            ]
+          ],
+          "lost": [
+            [
+              "math-25",
+              1
+            ],
+            [
+              "math-25",
+              2
+            ]
+          ],
+          "supported_episodes": {
+            "both": 148,
+            "ci95_pp": [
+              0.0,
+              14.5833
+            ],
+            "delta_pp": 6.25,
+            "losses": 0,
+            "n": 192,
+            "neither": 32,
+            "p_swap": 0.5,
+            "wins": 12
+          },
+          "supported_four": {
+            "both": 36,
+            "ci95_pp": [
+              0.0,
+              20.8333
+            ],
+            "delta_pp": 8.3333,
+            "losses": 0,
+            "n": 48,
+            "neither": 8,
+            "p_swap": 0.5,
+            "wins": 4
+          },
+          "unsupported_episodes": {
+            "both": 56,
+            "ci95_pp": [
+              -37.5,
+              0.0
+            ],
+            "delta_pp": -12.5,
+            "losses": 8,
+            "n": 64,
+            "neither": 0,
+            "p_swap": 1.0,
+            "wins": 0
+          },
+          "unsupported_four": {
+            "both": 14,
+            "ci95_pp": [
+              -37.5,
+              0.0
+            ],
+            "delta_pp": -12.5,
+            "losses": 2,
+            "n": 16,
+            "neither": 0,
+            "p_swap": 1.0,
+            "wins": 0
+          }
+        },
+        "v32": {
+          "all_four": {
+            "both": 44,
+            "ci95_pp": [
+              -23.4375,
+              4.6875
+            ],
+            "delta_pp": -9.375,
+            "losses": 10,
+            "n": 64,
+            "neither": 6,
+            "p_swap": 0.3359375,
+            "wins": 4
+          },
+          "before": "v31",
+          "changed_pairs": [
+            "math-08",
+            "math-10",
+            "math-11",
+            "math-17",
+            "math-24",
+            "math-29",
+            "math-30",
+            "math-32"
+          ],
+          "episodes": {
+            "both": 178,
+            "ci95_pp": [
+              -21.0938,
+              7.0312
+            ],
+            "delta_pp": -7.0312,
+            "losses": 38,
+            "n": 256,
+            "neither": 20,
+            "p_swap": 0.453125,
+            "wins": 20
+          },
+          "gained": [
+            [
+              "math-10",
+              1
+            ],
+            [
+              "math-10",
+              2
+            ],
+            [
+              "math-24",
+              1
+            ],
+            [
+              "math-24",
+              2
+            ]
+          ],
+          "lost": [
+            [
+              "math-08",
+              1
+            ],
+            [
+              "math-11",
+              1
+            ],
+            [
+              "math-17",
+              1
+            ],
+            [
+              "math-17",
+              2
+            ],
+            [
+              "math-29",
+              1
+            ],
+            [
+              "math-29",
+              2
+            ],
+            [
+              "math-30",
+              1
+            ],
+            [
+              "math-30",
+              2
+            ],
+            [
+              "math-32",
+              1
+            ],
+            [
+              "math-32",
+              2
+            ]
+          ],
+          "supported_episodes": {
+            "both": 146,
+            "ci95_pp": [
+              -11.4583,
+              18.75
+            ],
+            "delta_pp": 3.125,
+            "losses": 14,
+            "n": 192,
+            "neither": 12,
+            "p_swap": 0.8125,
+            "wins": 20
+          },
+          "supported_four": {
+            "both": 36,
+            "ci95_pp": [
+              -14.5833,
+              14.5833
+            ],
+            "delta_pp": 0.0,
+            "losses": 4,
+            "n": 48,
+            "neither": 4,
+            "p_swap": 1.0,
+            "wins": 4
+          },
+          "unsupported_episodes": {
+            "both": 32,
+            "ci95_pp": [
+              -75.0,
+              -12.5
+            ],
+            "delta_pp": -37.5,
+            "losses": 24,
+            "n": 64,
+            "neither": 8,
+            "p_swap": 0.25,
+            "wins": 0
+          },
+          "unsupported_four": {
+            "both": 8,
+            "ci95_pp": [
+              -75.0,
+              -12.5
+            ],
+            "delta_pp": -37.5,
+            "losses": 6,
+            "n": 16,
+            "neither": 2,
+            "p_swap": 0.25,
+            "wins": 0
+          }
+        },
+        "v33": {
+          "all_four": {
+            "both": 43,
+            "ci95_pp": [
+              -9.375,
+              18.75
+            ],
+            "delta_pp": 4.6875,
+            "losses": 5,
+            "n": 64,
+            "neither": 8,
+            "p_swap": 0.6875,
+            "wins": 8
+          },
+          "before": "v32",
+          "changed_pairs": [
+            "math-01",
+            "math-08",
+            "math-11",
+            "math-22",
+            "math-25",
+            "math-26",
+            "math-31",
+            "math-32"
+          ],
+          "episodes": {
+            "both": 178,
+            "ci95_pp": [
+              -10.9375,
+              15.625
+            ],
+            "delta_pp": 2.3438,
+            "losses": 20,
+            "n": 256,
+            "neither": 32,
+            "p_swap": 0.828125,
+            "wins": 26
+          },
+          "gained": [
+            [
+              "math-01",
+              1
+            ],
+            [
+              "math-01",
+              2
+            ],
+            [
+              "math-08",
+              1
+            ],
+            [
+              "math-11",
+              1
+            ],
+            [
+              "math-25",
+              1
+            ],
+            [
+              "math-25",
+              2
+            ],
+            [
+              "math-32",
+              1
+            ],
+            [
+              "math-32",
+              2
+            ]
+          ],
+          "lost": [
+            [
+              "math-22",
+              1
+            ],
+            [
+              "math-26",
+              1
+            ],
+            [
+              "math-26",
+              2
+            ],
+            [
+              "math-31",
+              1
+            ],
+            [
+              "math-31",
+              2
+            ]
+          ],
+          "supported_episodes": {
+            "both": 162,
+            "ci95_pp": [
+              -3.125,
+              10.4167
+            ],
+            "delta_pp": 3.125,
+            "losses": 4,
+            "n": 192,
+            "neither": 16,
+            "p_swap": 0.625,
+            "wins": 10
+          },
+          "supported_four": {
+            "both": 39,
+            "ci95_pp": [
+              -2.0833,
+              16.6667
+            ],
+            "delta_pp": 6.25,
+            "losses": 1,
+            "n": 48,
+            "neither": 4,
+            "p_swap": 0.5,
+            "wins": 4
+          },
+          "unsupported_episodes": {
+            "both": 16,
+            "ci95_pp": [
+              -50.0,
+              50.0
+            ],
+            "delta_pp": 0.0,
+            "losses": 16,
+            "n": 64,
+            "neither": 16,
+            "p_swap": 1.0,
+            "wins": 16
+          },
+          "unsupported_four": {
+            "both": 4,
+            "ci95_pp": [
+              -50.0,
+              50.0
+            ],
+            "delta_pp": 0.0,
+            "losses": 4,
+            "n": 16,
+            "neither": 4,
+            "p_swap": 1.0,
+            "wins": 4
+          }
+        }
+      },
+      "assignments": 64,
+      "identical_openings": 256,
+      "models": {
+        "v23": {
+          "both": 5,
+          "by_group": {
+            "distance": 0,
+            "gap": 0,
+            "product": 2,
+            "unsupported": 0
+          },
+          "by_order": {
+            "negative-first": 40,
+            "positive-first": 42
+          },
+          "complete": 2,
+          "math": {
+            "detected": 0,
+            "false_alarm": 0,
+            "supported_complete": 2,
+            "supported_passed": 80,
+            "supported_stops": 0,
+            "unsupported_complete": 0,
+            "unsupported_passed": 2,
+            "unsupported_stops": 2
+          },
+          "methods": {
+            "bound": 16,
+            "framed": 112,
+            "slots": 8,
+            "v8": 120
+          },
+          "passed": 82
+        },
+        "v26": {
+          "both": 97,
+          "by_group": {
+            "distance": 12,
+            "gap": 15,
+            "product": 13,
+            "unsupported": 8
+          },
+          "by_order": {
+            "negative-first": 96,
+            "positive-first": 98
+          },
+          "complete": 48,
+          "math": {
+            "detected": 32,
+            "false_alarm": 30,
+            "supported_complete": 40,
+            "supported_passed": 162,
+            "supported_stops": 30,
+            "unsupported_complete": 8,
+            "unsupported_passed": 32,
+            "unsupported_stops": 32
+          },
+          "methods": {
+            "abstain": 62,
+            "framed": 16,
+            "math": 178
+          },
+          "passed": 194
+        },
+        "v27": {
+          "both": 124,
+          "by_group": {
+            "distance": 16,
+            "gap": 16,
+            "product": 16,
+            "unsupported": 14
+          },
+          "by_order": {
+            "negative-first": 124,
+            "positive-first": 124
+          },
+          "complete": 62,
+          "math": {
+            "detected": 56,
+            "false_alarm": 0,
+            "supported_complete": 48,
+            "supported_passed": 192,
+            "supported_stops": 0,
+            "unsupported_complete": 14,
+            "unsupported_passed": 56,
+            "unsupported_stops": 56
+          },
+          "methods": {
+            "abstain": 56,
+            "math": 200
+          },
+          "passed": 248
+        },
+        "v28": {
+          "both": 96,
+          "by_group": {
+            "distance": 12,
+            "gap": 12,
+            "product": 12,
+            "unsupported": 12
+          },
+          "by_order": {
+            "negative-first": 104,
+            "positive-first": 104
+          },
+          "complete": 48,
+          "math": {
+            "detected": 48,
+            "false_alarm": 16,
+            "supported_complete": 36,
+            "supported_passed": 160,
+            "supported_stops": 16,
+            "unsupported_complete": 12,
+            "unsupported_passed": 48,
+            "unsupported_stops": 48
+          },
+          "methods": {
+            "abstain": 64,
+            "framed": 8,
+            "math": 184
+          },
+          "passed": 208
+        },
+        "v29": {
+          "both": 108,
+          "by_group": {
+            "distance": 12,
+            "gap": 16,
+            "product": 16,
+            "unsupported": 10
+          },
+          "by_order": {
+            "negative-first": 108,
+            "positive-first": 108
+          },
+          "complete": 54,
+          "math": {
+            "detected": 40,
+            "false_alarm": 16,
+            "supported_complete": 44,
+            "supported_passed": 176,
+            "supported_stops": 16,
+            "unsupported_complete": 10,
+            "unsupported_passed": 40,
+            "unsupported_stops": 40
+          },
+          "methods": {
+            "abstain": 56,
+            "framed": 16,
+            "math": 184
+          },
+          "passed": 216
+        },
+        "v30": {
+          "both": 104,
+          "by_group": {
+            "distance": 8,
+            "gap": 14,
+            "product": 14,
+            "unsupported": 16
+          },
+          "by_order": {
+            "negative-first": 106,
+            "positive-first": 106
+          },
+          "complete": 52,
+          "math": {
+            "detected": 64,
+            "false_alarm": 40,
+            "supported_complete": 36,
+            "supported_passed": 148,
+            "supported_stops": 40,
+            "unsupported_complete": 16,
+            "unsupported_passed": 64,
+            "unsupported_stops": 64
+          },
+          "methods": {
+            "abstain": 104,
+            "math": 152
+          },
+          "passed": 212
+        },
+        "v31": {
+          "both": 108,
+          "by_group": {
+            "distance": 12,
+            "gap": 14,
+            "product": 14,
+            "unsupported": 14
+          },
+          "by_order": {
+            "negative-first": 108,
+            "positive-first": 108
+          },
+          "complete": 54,
+          "math": {
+            "detected": 56,
+            "false_alarm": 32,
+            "supported_complete": 40,
+            "supported_passed": 160,
+            "supported_stops": 32,
+            "unsupported_complete": 14,
+            "unsupported_passed": 56,
+            "unsupported_stops": 56
+          },
+          "methods": {
+            "abstain": 88,
+            "math": 168
+          },
+          "passed": 216
+        },
+        "v32": {
+          "both": 97,
+          "by_group": {
+            "distance": 12,
+            "gap": 15,
+            "product": 13,
+            "unsupported": 8
+          },
+          "by_order": {
+            "negative-first": 98,
+            "positive-first": 100
+          },
+          "complete": 48,
+          "math": {
+            "detected": 32,
+            "false_alarm": 22,
+            "supported_complete": 40,
+            "supported_passed": 166,
+            "supported_stops": 22,
+            "unsupported_complete": 8,
+            "unsupported_passed": 32,
+            "unsupported_stops": 32
+          },
+          "methods": {
+            "abstain": 54,
+            "framed": 16,
+            "math": 186
+          },
+          "passed": 198
+        },
+        "v33": {
+          "both": 102,
+          "by_group": {
+            "distance": 11,
+            "gap": 16,
+            "product": 16,
+            "unsupported": 8
+          },
+          "by_order": {
+            "negative-first": 102,
+            "positive-first": 102
+          },
+          "complete": 51,
+          "math": {
+            "detected": 32,
+            "false_alarm": 20,
+            "supported_complete": 43,
+            "supported_passed": 172,
+            "supported_stops": 20,
+            "unsupported_complete": 8,
+            "unsupported_passed": 32,
+            "unsupported_stops": 32
+          },
+          "methods": {
+            "abstain": 52,
+            "framed": 8,
+            "math": 188,
+            "v8": 8
+          },
+          "passed": 204
+        }
+      },
+      "n": 256,
+      "pairs": 32,
+      "versus_v26": {
+        "v27": {
+          "all_four": {
+            "both": 48,
+            "ci95_pp": [
+              9.375,
+              35.9375
+            ],
+            "delta_pp": 21.875,
+            "losses": 0,
+            "n": 64,
+            "neither": 2,
+            "p_swap": 0.0078125,
+            "wins": 14
+          },
+          "before": "v26",
+          "changed_pairs": [
+            "math-06",
+            "math-08",
+            "math-11",
+            "math-20",
+            "math-23",
+            "math-28",
+            "math-30",
+            "math-32"
+          ],
+          "episodes": {
+            "both": 194,
+            "ci95_pp": [
+              8.5938,
+              34.375
+            ],
+            "delta_pp": 21.0938,
+            "losses": 0,
+            "n": 256,
+            "neither": 8,
+            "p_swap": 0.0078125,
+            "wins": 54
+          },
+          "gained": [
+            [
+              "math-06",
+              1
+            ],
+            [
+              "math-06",
+              2
+            ],
+            [
+              "math-08",
+              1
+            ],
+            [
+              "math-11",
+              1
+            ],
+            [
+              "math-20",
+              1
+            ],
+            [
+              "math-20",
+              2
+            ],
+            [
+              "math-23",
+              1
+            ],
+            [
+              "math-23",
+              2
+            ],
+            [
+              "math-28",
+              1
+            ],
+            [
+              "math-28",
+              2
+            ],
+            [
+              "math-30",
+              1
+            ],
+            [
+              "math-30",
+              2
+            ],
+            [
+              "math-32",
+              1
+            ],
+            [
+              "math-32",
+              2
+            ]
+          ],
+          "lost": [],
+          "supported_episodes": {
+            "both": 162,
+            "ci95_pp": [
+              4.1667,
+              29.1667
+            ],
+            "delta_pp": 15.625,
+            "losses": 0,
+            "n": 192,
+            "neither": 0,
+            "p_swap": 0.0625,
+            "wins": 30
+          },
+          "supported_four": {
+            "both": 40,
+            "ci95_pp": [
+              4.1667,
+              31.25
+            ],
+            "delta_pp": 16.6667,
+            "losses": 0,
+            "n": 48,
+            "neither": 0,
+            "p_swap": 0.0625,
+            "wins": 8
+          },
+          "unsupported_episodes": {
+            "both": 32,
+            "ci95_pp": [
+              12.5,
+              75.0
+            ],
+            "delta_pp": 37.5,
+            "losses": 0,
+            "n": 64,
+            "neither": 8,
+            "p_swap": 0.25,
+            "wins": 24
+          },
+          "unsupported_four": {
+            "both": 8,
+            "ci95_pp": [
+              12.5,
+              75.0
+            ],
+            "delta_pp": 37.5,
+            "losses": 0,
+            "n": 16,
+            "neither": 2,
+            "p_swap": 0.25,
+            "wins": 6
+          }
+        },
+        "v28": {
+          "all_four": {
+            "both": 40,
+            "ci95_pp": [
+              -15.625,
+              15.625
+            ],
+            "delta_pp": 0.0,
+            "losses": 8,
+            "n": 64,
+            "neither": 8,
+            "p_swap": 1.0,
+            "wins": 8
+          },
+          "before": "v26",
+          "changed_pairs": [
+            "math-05",
+            "math-08",
+            "math-10",
+            "math-11",
+            "math-16",
+            "math-20",
+            "math-22",
+            "math-28",
+            "math-32"
+          ],
+          "episodes": {
+            "both": 174,
+            "ci95_pp": [
+              -7.8125,
+              19.5312
+            ],
+            "delta_pp": 5.4688,
+            "losses": 20,
+            "n": 256,
+            "neither": 28,
+            "p_swap": 0.533203125,
+            "wins": 34
+          },
+          "gained": [
+            [
+              "math-08",
+              1
+            ],
+            [
+              "math-11",
+              1
+            ],
+            [
+              "math-20",
+              1
+            ],
+            [
+              "math-20",
+              2
+            ],
+            [
+              "math-28",
+              1
+            ],
+            [
+              "math-28",
+              2
+            ],
+            [
+              "math-32",
+              1
+            ],
+            [
+              "math-32",
+              2
+            ]
+          ],
+          "lost": [
+            [
+              "math-05",
+              1
+            ],
+            [
+              "math-05",
+              2
+            ],
+            [
+              "math-10",
+              1
+            ],
+            [
+              "math-10",
+              2
+            ],
+            [
+              "math-16",
+              1
+            ],
+            [
+              "math-16",
+              2
+            ],
+            [
+              "math-22",
+              1
+            ],
+            [
+              "math-22",
+              2
+            ]
+          ],
+          "supported_episodes": {
+            "both": 142,
+            "ci95_pp": [
+              -15.625,
+              13.5417
+            ],
+            "delta_pp": -1.0417,
+            "losses": 20,
+            "n": 192,
+            "neither": 12,
+            "p_swap": 1.0,
+            "wins": 18
+          },
+          "supported_four": {
+            "both": 32,
+            "ci95_pp": [
+              -27.0833,
+              10.4167
+            ],
+            "delta_pp": -8.3333,
+            "losses": 8,
+            "n": 48,
+            "neither": 4,
+            "p_swap": 0.53125,
+            "wins": 4
+          },
+          "unsupported_episodes": {
+            "both": 32,
+            "ci95_pp": [
+              0.0,
+              62.5
+            ],
+            "delta_pp": 25.0,
+            "losses": 0,
+            "n": 64,
+            "neither": 16,
+            "p_swap": 0.5,
+            "wins": 16
+          },
+          "unsupported_four": {
+            "both": 8,
+            "ci95_pp": [
+              0.0,
+              62.5
+            ],
+            "delta_pp": 25.0,
+            "losses": 0,
+            "n": 16,
+            "neither": 4,
+            "p_swap": 0.5,
+            "wins": 4
+          }
+        },
+        "v29": {
+          "all_four": {
+            "both": 46,
+            "ci95_pp": [
+              -3.125,
+              21.875
+            ],
+            "delta_pp": 9.375,
+            "losses": 2,
+            "n": 64,
+            "neither": 8,
+            "p_swap": 0.25,
+            "wins": 8
+          },
+          "before": "v26",
+          "changed_pairs": [
+            "math-06",
+            "math-08",
+            "math-11",
+            "math-17",
+            "math-20",
+            "math-28"
+          ],
+          "episodes": {
+            "both": 186,
+            "ci95_pp": [
+              -3.125,
+              21.0938
+            ],
+            "delta_pp": 8.5938,
+            "losses": 8,
+            "n": 256,
+            "neither": 32,
+            "p_swap": 0.25,
+            "wins": 30
+          },
+          "gained": [
+            [
+              "math-06",
+              1
+            ],
+            [
+              "math-06",
+              2
+            ],
+            [
+              "math-08",
+              1
+            ],
+            [
+              "math-11",
+              1
+            ],
+            [
+              "math-20",
+              1
+            ],
+            [
+              "math-20",
+              2
+            ],
+            [
+              "math-28",
+              1
+            ],
+            [
+              "math-28",
+              2
+            ]
+          ],
+          "lost": [
+            [
+              "math-17",
+              1
+            ],
+            [
+              "math-17",
+              2
+            ]
+          ],
+          "supported_episodes": {
+            "both": 154,
+            "ci95_pp": [
+              -6.25,
+              21.875
+            ],
+            "delta_pp": 7.2917,
+            "losses": 8,
+            "n": 192,
+            "neither": 8,
+            "p_swap": 0.4375,
+            "wins": 22
+          },
+          "supported_four": {
+            "both": 38,
+            "ci95_pp": [
+              -6.25,
+              22.9167
+            ],
+            "delta_pp": 8.3333,
+            "losses": 2,
+            "n": 48,
+            "neither": 2,
+            "p_swap": 0.4375,
+            "wins": 6
+          },
+          "unsupported_episodes": {
+            "both": 32,
+            "ci95_pp": [
+              0.0,
+              37.5
+            ],
+            "delta_pp": 12.5,
+            "losses": 0,
+            "n": 64,
+            "neither": 24,
+            "p_swap": 1.0,
+            "wins": 8
+          },
+          "unsupported_four": {
+            "both": 8,
+            "ci95_pp": [
+              0.0,
+              37.5
+            ],
+            "delta_pp": 12.5,
+            "losses": 0,
+            "n": 16,
+            "neither": 6,
+            "p_swap": 1.0,
+            "wins": 2
+          }
+        },
+        "v30": {
+          "all_four": {
+            "both": 40,
+            "ci95_pp": [
+              -9.375,
+              21.875
+            ],
+            "delta_pp": 6.25,
+            "losses": 8,
+            "n": 64,
+            "neither": 4,
+            "p_swap": 0.630859375,
+            "wins": 12
+          },
+          "before": "v26",
+          "changed_pairs": [
+            "math-01",
+            "math-06",
+            "math-08",
+            "math-10",
+            "math-11",
+            "math-17",
+            "math-24",
+            "math-28",
+            "math-29",
+            "math-30",
+            "math-32"
+          ],
+          "episodes": {
+            "both": 162,
+            "ci95_pp": [
+              -9.375,
+              23.4375
+            ],
+            "delta_pp": 7.0312,
+            "losses": 32,
+            "n": 256,
+            "neither": 12,
+            "p_swap": 0.5283203125,
+            "wins": 50
+          },
+          "gained": [
+            [
+              "math-06",
+              1
+            ],
+            [
+              "math-06",
+              2
+            ],
+            [
+              "math-08",
+              1
+            ],
+            [
+              "math-11",
+              1
+            ],
+            [
+              "math-28",
+              1
+            ],
+            [
+              "math-28",
+              2
+            ],
+            [
+              "math-29",
+              1
+            ],
+            [
+              "math-29",
+              2
+            ],
+            [
+              "math-30",
+              1
+            ],
+            [
+              "math-30",
+              2
+            ],
+            [
+              "math-32",
+              1
+            ],
+            [
+              "math-32",
+              2
+            ]
+          ],
+          "lost": [
+            [
+              "math-01",
+              1
+            ],
+            [
+              "math-01",
+              2
+            ],
+            [
+              "math-10",
+              1
+            ],
+            [
+              "math-10",
+              2
+            ],
+            [
+              "math-17",
+              1
+            ],
+            [
+              "math-17",
+              2
+            ],
+            [
+              "math-24",
+              1
+            ],
+            [
+              "math-24",
+              2
+            ]
+          ],
+          "supported_episodes": {
+            "both": 130,
+            "ci95_pp": [
+              -26.0417,
+              10.4427
+            ],
+            "delta_pp": -7.2917,
+            "losses": 32,
+            "n": 192,
+            "neither": 12,
+            "p_swap": 0.53125,
+            "wins": 18
+          },
+          "supported_four": {
+            "both": 32,
+            "ci95_pp": [
+              -27.0833,
+              8.3333
+            ],
+            "delta_pp": -8.3333,
+            "losses": 8,
+            "n": 48,
+            "neither": 4,
+            "p_swap": 0.53125,
+            "wins": 4
+          },
+          "unsupported_episodes": {
+            "both": 32,
+            "ci95_pp": [
+              12.5,
+              87.5
+            ],
+            "delta_pp": 50.0,
+            "losses": 0,
+            "n": 64,
+            "neither": 0,
+            "p_swap": 0.125,
+            "wins": 32
+          },
+          "unsupported_four": {
+            "both": 8,
+            "ci95_pp": [
+              12.5,
+              87.5
+            ],
+            "delta_pp": 50.0,
+            "losses": 0,
+            "n": 16,
+            "neither": 0,
+            "p_swap": 0.125,
+            "wins": 8
+          }
+        },
+        "v31": {
+          "all_four": {
+            "both": 40,
+            "ci95_pp": [
+              -9.375,
+              28.125
+            ],
+            "delta_pp": 9.375,
+            "losses": 8,
+            "n": 64,
+            "neither": 2,
+            "p_swap": 0.4462890625,
+            "wins": 14
+          },
+          "before": "v26",
+          "changed_pairs": [
+            "math-01",
+            "math-06",
+            "math-08",
+            "math-10",
+            "math-11",
+            "math-20",
+            "math-24",
+            "math-25",
+            "math-28",
+            "math-29",
+            "math-30",
+            "math-32"
+          ],
+          "episodes": {
+            "both": 162,
+            "ci95_pp": [
+              -10.1562,
+              26.5625
+            ],
+            "delta_pp": 8.5938,
+            "losses": 32,
+            "n": 256,
+            "neither": 8,
+            "p_swap": 0.4462890625,
+            "wins": 54
+          },
+          "gained": [
+            [
+              "math-06",
+              1
+            ],
+            [
+              "math-06",
+              2
+            ],
+            [
+              "math-08",
+              1
+            ],
+            [
+              "math-11",
+              1
+            ],
+            [
+              "math-20",
+              1
+            ],
+            [
+              "math-20",
+              2
+            ],
+            [
+              "math-28",
+              1
+            ],
+            [
+              "math-28",
+              2
+            ],
+            [
+              "math-29",
+              1
+            ],
+            [
+              "math-29",
+              2
+            ],
+            [
+              "math-30",
+              1
+            ],
+            [
+              "math-30",
+              2
+            ],
+            [
+              "math-32",
+              1
+            ],
+            [
+              "math-32",
+              2
+            ]
+          ],
+          "lost": [
+            [
+              "math-01",
+              1
+            ],
+            [
+              "math-01",
+              2
+            ],
+            [
+              "math-10",
+              1
+            ],
+            [
+              "math-10",
+              2
+            ],
+            [
+              "math-24",
+              1
+            ],
+            [
+              "math-24",
+              2
+            ],
+            [
+              "math-25",
+              1
+            ],
+            [
+              "math-25",
+              2
+            ]
+          ],
+          "supported_episodes": {
+            "both": 138,
+            "ci95_pp": [
+              -19.7917,
+              17.7083
+            ],
+            "delta_pp": -1.0417,
+            "losses": 24,
+            "n": 192,
+            "neither": 8,
+            "p_swap": 1.0,
+            "wins": 22
+          },
+          "supported_four": {
+            "both": 34,
+            "ci95_pp": [
+              -18.75,
+              18.75
+            ],
+            "delta_pp": 0.0,
+            "losses": 6,
+            "n": 48,
+            "neither": 2,
+            "p_swap": 1.0,
+            "wins": 6
+          },
+          "unsupported_episodes": {
+            "both": 24,
+            "ci95_pp": [
+              -12.5,
+              87.5
+            ],
+            "delta_pp": 37.5,
+            "losses": 8,
+            "n": 64,
+            "neither": 0,
+            "p_swap": 0.375,
+            "wins": 32
+          },
+          "unsupported_four": {
+            "both": 6,
+            "ci95_pp": [
+              -12.5,
+              87.5
+            ],
+            "delta_pp": 37.5,
+            "losses": 2,
+            "n": 16,
+            "neither": 0,
+            "p_swap": 0.375,
+            "wins": 8
+          }
+        },
+        "v32": {
+          "all_four": {
+            "both": 42,
+            "ci95_pp": [
+              -15.625,
+              15.625
+            ],
+            "delta_pp": 0.0,
+            "losses": 6,
+            "n": 64,
+            "neither": 10,
+            "p_swap": 1.0,
+            "wins": 6
+          },
+          "before": "v26",
+          "changed_pairs": [
+            "math-01",
+            "math-06",
+            "math-17",
+            "math-20",
+            "math-25",
+            "math-28"
+          ],
+          "episodes": {
+            "both": 174,
+            "ci95_pp": [
+              -12.5,
+              15.625
+            ],
+            "delta_pp": 1.5625,
+            "losses": 20,
+            "n": 256,
+            "neither": 38,
+            "p_swap": 1.0,
+            "wins": 24
+          },
+          "gained": [
+            [
+              "math-06",
+              1
+            ],
+            [
+              "math-06",
+              2
+            ],
+            [
+              "math-20",
+              1
+            ],
+            [
+              "math-20",
+              2
+            ],
+            [
+              "math-28",
+              1
+            ],
+            [
+              "math-28",
+              2
+            ]
+          ],
+          "lost": [
+            [
+              "math-01",
+              1
+            ],
+            [
+              "math-01",
+              2
+            ],
+            [
+              "math-17",
+              1
+            ],
+            [
+              "math-17",
+              2
+            ],
+            [
+              "math-25",
+              1
+            ],
+            [
+              "math-25",
+              2
+            ]
+          ],
+          "supported_episodes": {
+            "both": 150,
+            "ci95_pp": [
+              -12.5,
+              16.6667
+            ],
+            "delta_pp": 2.0833,
+            "losses": 12,
+            "n": 192,
+            "neither": 14,
+            "p_swap": 1.0,
+            "wins": 16
+          },
+          "supported_four": {
+            "both": 36,
+            "ci95_pp": [
+              -16.6667,
+              16.6667
+            ],
+            "delta_pp": 0.0,
+            "losses": 4,
+            "n": 48,
+            "neither": 4,
+            "p_swap": 1.0,
+            "wins": 4
+          },
+          "unsupported_episodes": {
+            "both": 24,
+            "ci95_pp": [
+              -37.5,
+              37.5
+            ],
+            "delta_pp": 0.0,
+            "losses": 8,
+            "n": 64,
+            "neither": 24,
+            "p_swap": 1.0,
+            "wins": 8
+          },
+          "unsupported_four": {
+            "both": 6,
+            "ci95_pp": [
+              -37.5,
+              37.5
+            ],
+            "delta_pp": 0.0,
+            "losses": 2,
+            "n": 16,
+            "neither": 6,
+            "p_swap": 1.0,
+            "wins": 2
+          }
+        },
+        "v33": {
+          "all_four": {
+            "both": 41,
+            "ci95_pp": [
+              -12.5,
+              21.875
+            ],
+            "delta_pp": 4.6875,
+            "losses": 7,
+            "n": 64,
+            "neither": 6,
+            "p_swap": 0.7265625,
+            "wins": 10
+          },
+          "before": "v26",
+          "changed_pairs": [
+            "math-06",
+            "math-08",
+            "math-11",
+            "math-17",
+            "math-20",
+            "math-22",
+            "math-26",
+            "math-28",
+            "math-31",
+            "math-32"
+          ],
+          "episodes": {
+            "both": 166,
+            "ci95_pp": [
+              -12.5,
+              21.0938
+            ],
+            "delta_pp": 3.9062,
+            "losses": 28,
+            "n": 256,
+            "neither": 24,
+            "p_swap": 0.7265625,
+            "wins": 38
+          },
+          "gained": [
+            [
+              "math-06",
+              1
+            ],
+            [
+              "math-06",
+              2
+            ],
+            [
+              "math-08",
+              1
+            ],
+            [
+              "math-11",
+              1
+            ],
+            [
+              "math-20",
+              1
+            ],
+            [
+              "math-20",
+              2
+            ],
+            [
+              "math-28",
+              1
+            ],
+            [
+              "math-28",
+              2
+            ],
+            [
+              "math-32",
+              1
+            ],
+            [
+              "math-32",
+              2
+            ]
+          ],
+          "lost": [
+            [
+              "math-17",
+              1
+            ],
+            [
+              "math-17",
+              2
+            ],
+            [
+              "math-22",
+              1
+            ],
+            [
+              "math-26",
+              1
+            ],
+            [
+              "math-26",
+              2
+            ],
+            [
+              "math-31",
+              1
+            ],
+            [
+              "math-31",
+              2
+            ]
+          ],
+          "supported_episodes": {
+            "both": 150,
+            "ci95_pp": [
+              -9.375,
+              20.8333
+            ],
+            "delta_pp": 5.2083,
+            "losses": 12,
+            "n": 192,
+            "neither": 8,
+            "p_swap": 0.625,
+            "wins": 22
+          },
+          "supported_four": {
+            "both": 37,
+            "ci95_pp": [
+              -8.3333,
+              22.9167
+            ],
+            "delta_pp": 6.25,
+            "losses": 3,
+            "n": 48,
+            "neither": 2,
+            "p_swap": 0.625,
+            "wins": 6
+          },
+          "unsupported_episodes": {
+            "both": 16,
+            "ci95_pp": [
+              -50.0,
+              50.0
+            ],
+            "delta_pp": 0.0,
+            "losses": 16,
+            "n": 64,
+            "neither": 16,
+            "p_swap": 1.0,
+            "wins": 16
+          },
+          "unsupported_four": {
+            "both": 4,
+            "ci95_pp": [
+              -50.0,
+              50.0
+            ],
+            "delta_pp": 0.0,
+            "losses": 4,
+            "n": 16,
+            "neither": 4,
+            "p_swap": 1.0,
+            "wins": 4
+          }
+        }
+      }
+    }
+  },
+  "supplemental_sessions": 3072
+}

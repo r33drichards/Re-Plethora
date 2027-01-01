@@ -1,0 +1,19 @@
+{
+  "source": "Lua controller, seed 42, one episode",
+  "examples": 486,
+  "first_pair_same_sensor_rows_as_primitive": true,
+  "no_action_between_either_read_and_target": 14,
+  "histogram": {
+    "forward": 116,
+    "dig": 134,
+    "digUp": 30,
+    "up": 46,
+    "turnLeft": 22,
+    "digDown": 38,
+    "turnRight": 42,
+    "down": 46,
+    "suckDown": 1,
+    "select": 6,
+    "dropDown": 5
+  }
+}

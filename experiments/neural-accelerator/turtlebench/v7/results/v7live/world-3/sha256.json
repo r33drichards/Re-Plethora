@@ -1,0 +1,13 @@
+{
+  "api.jar": "1cb46442dda6d3be9979a2619610eb1c1f6641cd7ed7cb3eec058589ce9eed46",
+  "bench-fast.jar": "fadb46515adcf2c4795556a66e97c8c649bd4817cac2a11829c1f711fdb4e5f7",
+  "cc.jar": "2a8e789b9ea6950d51bbeba88553ddf2de47f9e7c1a783b8d489334975f490f3",
+  "gametest.jar": "8d7efad10a5ed4c5eec43f134f9e441f0d09ca6c442ee67f16ee18b054a5f6b4",
+  "generalization/case.py": "73e68bc7fc9388ab8ab4c0f62cfdee94b645fc4f8af51d0e5f30e8813c84a2dc",
+  "generalization/grade.py": "626ae60b425a451b9ce733b63c4fb51f93cd3695ae594a4d5273e65ce06607ff",
+  "generalization/targets.json": "d03b048e1c8666fca79f4ee4b4dc8f5ab8bc620fe4f03cc8964f122b50fbdbe8",
+  "generalization/test.sh": "bdc60e83b10a0697444200d98a9975a5e307d7a1adf527e0fdfa88a9a53e9a2c",
+  "generalization/world.py": "6629181d5c8cfd36d1e39137ee3d328b6ac5283d6b6dc9fe65b6fe9116496578",
+  "neural.jar": "2916b9b4e3c606bd0137b8cf2f7c48ce4b6997a30fae3fae9bb335b612cb5319",
+  "startup.lua": "c27357ad545488e60c9d0dab1cee854d93dfb58f7388840a33f755b4e8ab8e01"
+}

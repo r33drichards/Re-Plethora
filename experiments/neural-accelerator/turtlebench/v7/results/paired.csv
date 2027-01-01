@@ -1,0 +1,5 @@
+suite,pair,n,sites,clusters,ci95_low_pp,ci95_high_pp,wins,losses,both,neither,delta_pp,p_swap,sites_better,sites_worse,clusters_better,clusters_worse,p_holm
+original,v7-v6,319,198,198,-3.9216,-0.6536,0,7,300,12,-2.1944,0.015625,0,7,0,7,0.0625
+contrast,v7-v6,480,120,120,-3.5417,1.25,19,24,42,395,-1.0417,0.5005708234384656,14,18,14,18,1.0
+sealed,v7-v6,120,30,30,-9.1667,0.8333,3,8,8,101,-4.1667,0.234375,2,6,2,6,0.703125
+rules,v7-v6,160,40,20,-3.125,0.625,1,3,0,156,-1.25,0.625,1,3,1,3,1.0

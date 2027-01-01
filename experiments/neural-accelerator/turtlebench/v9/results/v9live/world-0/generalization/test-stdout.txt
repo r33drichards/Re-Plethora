@@ -1,0 +1,10 @@
+v9 beacon-build-00 True []
+v9 routes-beacon-gold-1 True []
+v9 routes-beacon-gold-2 False ['incomplete', 'invalid action list or missing stop', 'failed command at 19', 'pos', 'slot', 'fuel', 'blocks', 'inventory gold_block']
+v9 routes-beacon-gold-3 False ['facing']
+v9 routes-beacon-gold-4 False ['facing', 'slot']
+v9 routes-beacon-emerald-1 False ['expected exactly ten placements', 'inventory', 'wrong base, beacon or surrounding terrain', 'missing center beacon']
+v9 routes-beacon-emerald-2 False ['unauthorized edit at 3', 'pos', 'fuel', 'blocks']
+v9 routes-beacon-emerald-3 False ['facing']
+v9 routes-beacon-emerald-4 False ['pos', 'facing', 'slot', 'fuel']
+{'v9': 0.2222222222222222}

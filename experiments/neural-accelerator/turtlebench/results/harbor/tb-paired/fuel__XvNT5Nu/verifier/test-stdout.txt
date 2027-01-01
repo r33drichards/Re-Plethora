@@ -1,0 +1,1 @@
+{"adapter": 0.5, "base": 0.0, "decoder": 0.5, "gain": 0.0, "no_goal": 0.0}

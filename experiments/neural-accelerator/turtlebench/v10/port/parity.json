@@ -1,0 +1,40 @@
+{
+  "actions_matched": 841,
+  "arithmetic": 112,
+  "checkpoint_sha256": "15521ee19ccffe73ed98a9f36ad4f90fe040263f4a4893fd6af7261f9c0136cb",
+  "comparisons": {
+    "eq": 76,
+    "ge": 24,
+    "gt": 58,
+    "lt": 64
+  },
+  "compound": 2,
+  "decisions": {
+    "conditional": 538,
+    "direct": 86,
+    "general": 217
+  },
+  "episodes": {
+    "archived": 24,
+    "development": 24,
+    "onboard_opening": 4,
+    "spatial_opening": 256,
+    "v10_development": 32,
+    "v8live": 48
+  },
+  "max_branch_error": 2.2214930988639914e-06,
+  "max_confidence_error": 6.971946859835043e-07,
+  "max_logit_error": 2.2123342191093798e-05,
+  "max_slot_error": 1.0927136280258765e-06,
+  "method": "Cobalt and PyTorch use identical observations and pooled Python TACT vectors. Routes, methods, both slots, predicate arguments, jobs, branches, spatial operators, signed terms, counts and actions must agree. Probabilities, action and slot logits use absolute tolerance 0.001. Separate GameTests exercise the onboard encoder.",
+  "methods": {
+    "slots": 16,
+    "spatial": 222,
+    "v8": 603
+  },
+  "spatial_decisions": {
+    "onboard_opening": 2,
+    "spatial_opening": 180,
+    "v10_development": 40
+  }
+}

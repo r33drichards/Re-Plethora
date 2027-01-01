@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TurtleBench · V6 Minecraft evaluation</title>
+<style>
+:root{--ink:#172e2b;--dim:#536960;--line:#d5ded5;--mint:#dff2de;--leaf:#146b55;--red:#ae413c;--lime:#c2f474;--paper:#f5f6ef;--mono:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.17;text-wrap:balance}
+h1{font-size:clamp(32px,4vw,52px);letter-spacing:-.05em;font-weight:670}
+h2{font-size:clamp(22px,2.8vw,28px);letter-spacing:-.035em;font-weight:670}
+h3{font-size:17px;font-weight:670;letter-spacing:-.012em}
+button,select,input{font:inherit;color:inherit;border:1px solid var(--line);background:white;padding:8px 12px;border-radius:7px;min-width:0}
+button,select,summary{cursor:pointer}
+button{font-size:13px;font-weight:620;line-height:1.4}
+button:hover:not(:disabled),select:hover{border-color:#348f79}
+button:disabled{cursor:default;opacity:.45}
+button[aria-pressed=true]{color:white;background:var(--ink);border-color:var(--ink)}
+button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #de971a;outline-offset:1px}
+a{color:inherit}
+main,header>div,footer{width:min(calc(100% - 80px),1250px);margin:auto}
+header{background:var(--ink);color:#fff;padding:24px 0 30px}
+header p{color:#c4d7cc;font-size:15px;max-width:805px;margin-top:10px}
+nav,.flex,.bar,.lab,.filter,.scoreline,.mhead{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+nav,.bar{justify-content:space-between}
+nav{border-bottom:1px solid #ffffff25;padding-bottom:20px;margin-bottom:26px}
+nav a{color:#ecf2ec;text-underline-offset:4px;text-decoration-color:var(--lime);font-size:13px}
+.brand{font-size:18px;font-weight:740;letter-spacing:-.03em}.brand svg{width:31px;height:22px;color:var(--lime)}
+.label,.micro,.num,code,pre,.cmd,.mark,.result-tag{font-family:var(--mono)}
+.label,.micro{font-size:11px;letter-spacing:.085em;text-transform:uppercase;font-weight:600}
+.label{color:var(--lime);font-size:12px}
+.micro{color:var(--dim)}
+small,.small{color:var(--dim);font-size:13px}
+.num{font-size:12px;white-space:nowrap}
+#cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
+.card{background:#20423a;padding:18px 20px 16px;border:1px solid #3e5d4d;border-radius:12px}
+.card .bar{gap:6px}
+.card h3{font-size:18px}
+.card .num{color:#cce1d5}
+.card .result{min-width:61px;font-weight:650;text-align:right}
+.card .num.count{min-width:69px;text-align:right}
+.card .role{min-width:25px;font-weight:700}
+.card .scoreline:last-child,.card .scoreline:last-child .num{color:var(--lime)}
+.card .go{border:0;background:none;color:#eff6f0;padding:0;text-align:left}
+.card .go:hover{text-decoration:underline;text-underline-offset:4px}
+.scoreline{gap:8px;flex-wrap:nowrap;margin-top:12px;font-size:14px}
+.track{height:8px;background:#17332f;flex:1;display:block;border-radius:2px;overflow:hidden}
+.track i{height:100%;display:block;background:var(--color)}
+section{padding:28px 0;border-bottom:1px solid var(--line)}
+.section-title{margin-bottom:15px}
+.sheet{background:white;border:1px solid var(--line);border-radius:11px;overflow:hidden;min-width:0}
+.roll{overflow:auto}
+table{width:100%;border-collapse:collapse}
+th:last-child{text-align:center}#groups th:last-child,#training th:last-child{text-align:right}
+th,td{font-size:14px;text-align:right;padding:11px 18px;white-space:nowrap}
+th{background:#edf0e8;color:var(--dim);font-size:12px;font-weight:620}
+td{border-top:1px solid #e6ebe4}
+td:first-child,th:first-child{text-align:left}
+.wins,.good{color:var(--leaf)}.losses,.bad{color:var(--red)}
+.tlink{border:0;background:transparent;text-decoration:underline;text-decoration-color:#9fac9f;text-underline-offset:3px;padding:0;font-size:inherit}
+.tlink:disabled{opacity:.82;text-decoration:none}
+.axis{position:relative;min-width:118px;height:24px;background:linear-gradient(to right,#fff 49.6%,#88968d 49.6% 50.4%,#fff 50.4%)}
+.axis i{position:absolute;height:4px;border-radius:2px;top:10px;background:currentColor}
+.axis b{position:absolute;width:11px;height:11px;top:6px;margin-left:-5.5px;border-radius:50%;background:currentColor;box-shadow:0 0 0 2px white}
+.toggle{gap:3px;background:#e4e9df;padding:3px;border-radius:9px}
+.toggle button{padding:6px 12px;border-color:transparent;background:transparent}
+.toggle button[aria-pressed=true]{background:white;color:var(--ink);box-shadow:0 1px 4px #14302d22}
+.note{margin:10px 0 0;font-size:13px;line-height:1.55;color:var(--dim)}
+summary{font-weight:620;font-size:14px}
+details summary{padding:12px 0}
+details summary:hover{color:var(--leaf)}
+details p{font-size:14px;margin:8px 0}
+#breakout .sheet{margin:12px 0}
+#inspect{scroll-margin-top:14px}
+#inspect h2{margin-bottom:4px}
+.filter{margin:14px 0;font-size:14px}
+.filter select,.filter input{height:40px;max-width:100%}
+.filter input{flex:1;min-width:175px}
+#filters button{height:40px}
+.layout{display:grid;grid-template-columns:285px minmax(0,1fr);gap:17px;align-items:start}
+.pager{padding:12px 14px;border-bottom:1px solid var(--line);background:#edf0e8}
+.pager button{padding:3px 10px;font-size:15px}
+.listitem{display:block;text-align:left;width:100%;border:0;border-bottom:1px solid #e4e9e1;border-radius:0;padding:13px 14px;font-size:13px;font-weight:500}
+.listitem:last-child{border-bottom:0}
+.listitem:hover{background:#f7f9f4}
+.listitem[aria-pressed=true]{color:var(--ink);background:var(--mint);border-color:var(--line);box-shadow:inset 4px 0 var(--leaf)}
+.listitem .flex{gap:4px}
+.listitem .short{margin-top:5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.mark,.result-tag{white-space:nowrap;display:inline-block;border-radius:4px;text-transform:uppercase;font-size:11px;letter-spacing:0;font-weight:650;padding:2px 5px}
+.good.mark,.good.result-tag{background:#e0f5e5}.bad.mark,.bad.result-tag{background:#fde8df}
+.mark{padding:1px 4px}
+#scene{min-width:0}
+#scene .sheet{padding:20px}
+#goal{font-size:clamp(18px,2vw,23px);line-height:1.35;letter-spacing:-.025em;margin:13px 0;font-weight:630}
+#siblings{margin:8px 0 18px;gap:6px}
+#siblings button{padding:4px 11px}
+#siblings .micro{margin-right:4px}
+.edithead{gap:4px;overflow-wrap:anywhere}
+#paths{margin:14px 0;border-block:1px solid var(--line)}
+.path{padding:12px 0;position:relative}
+.path+.path{border-top:1px solid #e4e9e1}
+.mhead{gap:8px}
+.model{border:0;font-size:14px;background:transparent;padding:3px 9px}
+.path small{font-size:12px}
+.route{display:flex;align-items:center;overflow-x:auto;gap:4px;padding:7px 2px 5px}
+.cmd{flex:none;font-weight:500;font-size:12px;white-space:nowrap;padding:6px 8px;border-radius:5px}
+.cmd sup{font-size:10px;opacity:.74;margin-right:6px;vertical-align:baseline}
+.cmd:not([aria-pressed=true]).bad{background:#fff3ee;border-color:#edc3b9}
+.cmd.peer:not([aria-pressed=true]){border-color:#51967e;background:#edf8ed}
+.reason{color:var(--red);font-size:12px}
+#details{min-width:0}
+.focus{background:var(--ink);color:#fff;padding:16px;margin:15px 0;border-radius:9px}
+.focus .label{font-size:11px}
+.focus h3{font:640 22px/1.2 var(--mono);margin-top:5px}
+.focus h3 span{font-size:14px;color:var(--lime)}
+.focus small{color:#cedcd1;font-size:12px}
+.focus button{padding:5px 10px;color:white;background:#ffffff1a;border-color:#ffffff35}
+.walk{gap:5px}
+#range{width:120px;padding:0;accent-color:var(--lime)}
+.facts{display:flex;flex-wrap:wrap;gap:12px 25px;margin:12px 0 18px}
+.fact div:last-child{font-family:var(--mono);font-size:13px;font-weight:580;margin-top:4px}
+.view{display:grid;grid-template-columns:minmax(210px,1fr) minmax(210px,1.1fr);gap:18px;align-items:start}
+.map{background:#edf2e7;border-radius:8px;display:block;width:100%;height:222px;margin:10px 0}
+.leg{gap:6px 13px;font-size:12px;color:var(--dim)}
+.dot{width:9px;height:9px;background:var(--color);display:inline-block;border-radius:2px;margin-right:4px}
+#scene h3.sub{font-size:15px}
+.sensors{min-width:0}
+.sensors .roll{max-height:150px;margin:5px 0 12px;border:1px solid #e2e8e1;border-radius:6px}
+.sensors .micro{margin:0 0 3px}
+.sensors td,.sensors th{padding:4px 8px;font:12px/1.5 var(--mono)}
+.sensors td:last-child{text-align:left;width:100%}
+.sensors tr:first-child td{border:0}
+.empty{padding:8px 0 15px;font-size:13px;color:var(--dim)}
+.terminal{margin:14px 0 0;border-top:1px solid var(--line)}
+pre{margin:8px 0 16px;border-radius:8px;overflow:auto;max-height:450px;font-size:12px;line-height:1.55;background:#152f2b;color:#e0efdb;padding:15px;tab-size:2}
+.rawbar{justify-content:flex-start;gap:6px}
+.rawbar select{font-size:13px}
+#manifest code{font-size:12px;word-break:break-all}
+footer{padding-block:20px 48px;color:var(--dim);font-size:13px}
+.devgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:start}
+.devgrid>div{min-width:0}
+.chart{padding:18px}.chart svg{margin:14px 0 8px}.devtable{margin-top:10px}
+.devtable td,.devtable th{padding:7px 10px;font-size:13px}
+@media(max-width:1040px){
+ main,header>div,footer{width:calc(100% - 40px)}
+ .layout{grid-template-columns:245px minmax(0,1fr);gap:12px}
+ .card{padding:16px}.card .scoreline{gap:4px}
+ .view{grid-template-columns:1fr}.map{height:225px}
+ th,td{padding:11px 12px}
+}
+@media(max-width:820px){
+ .devgrid{grid-template-columns:minmax(0,1fr)}
+ #cards{grid-template-columns:1fr;gap:8px}
+ .card{padding:13px 16px}.card .scoreline{margin-top:5px;gap:10px}
+ .layout{grid-template-columns:minmax(0,1fr)}
+ #list{max-height:240px;overflow-y:auto}.listitem{padding:9px 14px}
+ .view{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .filter{gap:7px}.filter select{flex:1}.filter input{flex:1 0 100%}
+ #scene .sheet{padding:15px}
+}
+@media(max-width:600px){
+ main,header>div,footer{width:calc(100% - 26px)}
+ header{padding:16px 0 19px}nav{padding-bottom:12px;margin-bottom:16px}
+ #cards{margin-top:18px}section{padding-block:20px}
+ .filter select{flex:1 0 45%}.filter button{flex:1 0 45%}
+ .view{grid-template-columns:1fr}.focus{padding:12px}
+ .mhead{gap:6px}.card h3{font-size:16px}.card .num{font-size:11px}
+ .filter input{min-width:0}.rawbar select{max-width:100%}
+ #scene .sheet{padding:13px}
+}
+</style>
+</head>
+<body>
+<header id="top"><div>
+<nav>
+<div class="flex brand"><svg aria-hidden="true" viewBox="0 0 40 28"><path fill="currentColor" d="M6 5h4V1h12v4h4v4h3V5h9v11h-9v4H5v-5H1v-4h5zM6 22h7v5H6zm16 0h7v5h-7z"/><path fill="#16352d" d="M33 8h3v3h-3zM12 6h8v3h-8zm-4 5h16v3H8z"/></svg>TurtleBench <span class="label">V6</span></div>
+<div class="flex"><a href="#paired">Paired results</a><a href="#inspect">Trace explorer</a><a href="#training">Training</a><a href="#method">Method</a></div>
+</nav>
+<h1>Does the turtle follow the goal?</h1>
+<p>Three frozen models ran the same 919 tasks in Minecraft with CC:Tweaked. The Contrast and Sealed suites give each starting scene four different instructions. A pass requires the requested outcome and valid turtle commands.</p>
+<div id="cards"></div>
+</div></header>
+<main>
+<section id="paired">
+<div class="bar section-title"><h2>Where V6 gained and lost</h2><div class="flex"><span class="small">Compare V6 with</span><div class="flex toggle" id="baseline"><button data-base="v4" aria-pressed="true">V4</button><button data-base="v5" aria-pressed="false">V5</button></div></div></div>
+<div class="sheet roll"><table><thead><tr><th>Suite</th><th>New passes</th><th>Lost passes</th><th>Both passed</th><th>Both failed</th><th>Change</th><th>95% interval</th><th>← Loss &nbsp; 0 &nbsp; Gain →</th></tr></thead><tbody id="pairs"></tbody></table></div>
+<p class="note" id="interval"></p>
+<div id="siteTests" class="note"></div>
+<details id="breakout"><summary>Compare groups and all four goals per scene</summary><div id="groups"></div></details>
+</section>
+<section id="inspect">
+<div class="bar"><div><h2>Trace explorer</h2><p class="small">Choose a task and click any command to inspect its input.</p></div><button id="csv">Download filtered CSV ↓</button></div>
+<div class="filter" id="filters">
+<select id="suite" aria-label="Suite"></select>
+<select id="outcome" aria-label="Outcome"></select>
+<select id="group" aria-label="Group"></select>
+<input id="find" aria-label="Search tasks" type="search" placeholder="Search goals, blocks or IDs">
+<button id="clear">Reset</button>
+</div>
+<div class="layout">
+<aside class="sheet"><div class="bar pager"><span id="total" class="num" role="status"></span><div class="flex"><button id="prev" aria-label="Previous page">‹</button><button id="next" aria-label="Next page">›</button></div></div><div id="list"></div></aside>
+<article id="scene" aria-live="polite"><div class="sheet">Loading archived sessions…</div></article>
+</div>
+</section>
+<section id="training">
+<div class="bar section-title"><h2>How V6 was selected</h2><button id="trainSave">Download training JSON ↓</button></div>
+<div id="dev"></div>
+</section>
+<section id="method">
+<h2>How to read these results</h2>
+<p class="note">Each model made its own decisions from the goal and current readings. A host ran inference and sent one primitive command at a time to a CC:Tweaked turtle. Harbor verified the Java server records and the final state. A stop is a decision with no turtle call. The confidence shown is a softmax action probability. It does not estimate task success.</p>
+<p class="note">Action times reflect observed wall time and exclude setup and settling. Beacon scenes ran at standard speed. Other scenes targeted 5 ms ticks, so their durations cannot be compared directly with normal gameplay.</p>
+<p class="note" id="proof"></p><p class="note" id="criteria"></p>
+<p class="note">The original tasks include familiar layouts and wording. Read them as a retention check. The 480 contrast tasks were held out from training, but their previous aggregate scores were known. The sealed tasks were fixed separately for this comparison. Once reviewed, they should not serve as a fresh test of the next model.</p>
+<details><summary>Model storage and turtle disk space</summary><div id="hardware"></div></details>
+<details><summary>Checkpoint and benchmark fingerprints</summary><div id="manifest"></div></details>
+</section>
+<noscript>Enable JavaScript to display results and explore the embedded Minecraft sensor records.</noscript>
+</main>
+<footer class="bar"><span>TurtleBench &nbsp;·&nbsp; Harbor / Minecraft &nbsp;·&nbsp; Offline archive</span><a href="#top">Back to top ↑</a></footer>
+<script>
+'use strict'
+const D=/*DATA*/;
+
+const $=id=>document.getElementById(id);
+const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const M=['v4','v5','v6'], names={original:'Original',contrast:'Contrast',sealed:'Sealed'};
+const colors={v4:'#96bfc6',v5:'#ffca83',v6:'#c2f474'}, S=Object.keys(names);
+const job=D.summary, cases=D.cases, percent=x=>(100*x).toFixed(1)+'%', signed=x=>(x>0?'+':'')+x.toFixed(1);
+const label=m=>m==='reference'?'Reference':m.toUpperCase(), modelList=c=>Object.keys(c.models);
+const button=(key,value,text,classes='',extra='')=>`<button data-${key}="${esc(value)}" class="${classes}" ${extra}>${text}</button>`;
+function save(name,content,type){
+ const a=document.createElement('a');
+ a.href=URL.createObjectURL(new Blob([content],{type}));
+ a.download=name;
+ a.click();
+ setTimeout(()=>URL.revokeObjectURL(a.href),10000);
+}
+let baseline='v4', page=0, active=null, evidence=null, model='v6', pos=0, picked=[], ticket=0;
+const size=10;
+function training(){
+ const t=D.training, meta=t.training, num=x=>x.toLocaleString('en-US');
+ const full=t.screen.find(r=>r.arm==='full'&&r.seed===t.selected_seed);
+ const selected=full.closed_loop.find(r=>r.midpoint===t.midpoint);
+ const arms={plain:'Imitation',pairs:'Paired examples',aux:'Auxiliary labels',both:'Pairs + labels',sensors:'Both + sensors',words:'Both + words',full:'Both + sensors + words'};
+ const axes=[['dev_path','Development','#186a55'],['novel_path','Unseen wording','#956121'],['retention_path','Retention','#4168b2']];
+ const h=full.history;
+ const x=i=>52+520*i/(h.length-1), y=v=>168-148*v;
+ const graph=`<svg viewBox="0 0 600 205" width="100%" role="img" aria-label="Percentage of demonstration paths exactly reproduced at each epoch for the selected seed">
+  ${[0,.25,.5,.75,1].map(v=>`<path stroke="#d7dfd6" d="M52 ${y(v)}H575"/><text x="44" y="${y(v)+4}" text-anchor="end" font-size="12" fill="#52665d">${v*100}%</text>`).join('')}
+  ${axes.map(([k,l,color])=>`<polyline points="${h.map((r,i)=>x(i)+','+y(r[k])).join(' ')}" stroke="${color}" stroke-width="2.5" fill="none"/>`+
+   h.map((r,i)=>`<circle cx="${x(i)}" cy="${y(r[k])}" r="3" fill="${color}"><title>${l} · Epoch ${r.epoch} · ${percent(r[k])}</title></circle>`).join('')).join('')}
+  ${h.map((r,i)=>i===0||r.epoch%3===0?`<text x="${x(i)}" y="190" font-size="12" text-anchor="middle" fill="#52665d">${r.epoch}</text>`:'').join('')}
+ </svg>`;
+ const stats=[['Training episodes',meta.training_episodes],['Teacher decisions',meta.teacher_rows],['Recovery examples',meta.recoveries],['New phrasings',meta.new_wordings],['Trainable parameters',t.trainable]];
+ const closed=['development','unseen','retained'], sizes=['n','n_unseen','n_old'];
+ const meanRows=Object.entries(arms).map(([id,name])=>{
+  const rows=D.controls.screen.filter(r=>r.arm===id).map(r=>r.closed_loop.find(c=>c.midpoint===3.5));
+  const avg=(k,i)=>rows.reduce((acc,r)=>acc+r[k]/r[sizes[i]],0)/rows.length;
+  return `<tr><td>${name}</td>${closed.map((k,i)=>'<td>'+percent(avg(k,i))+'</td>').join('')}</tr>`;
+ }).join('');
+ $('dev').innerHTML=`<div class="facts">${stats.map(([k,n])=>`<div class="fact"><div class="micro">${k}</div><div>${num(n)}</div></div>`).join('')}</div>
+ <div class="devgrid"><div class="sheet chart"><h3>Exact path match by epoch</h3>
+ <p class="note">The learned branch alone predicted actions from teacher states. This curve excludes the frozen V4 branch. A path counts only if every decision matched.</p>
+ ${graph}<div class="flex leg">${axes.map(([k,l,color])=>`<span><i class="dot" style="--color:${color}"></i>${l} · ${percent(h.at(-1)[k])}</span>`).join('')}</div></div>
+ <div><h3>Development rollouts</h3><p class="note">Each policy acted on its own decisions in the simulator. The table averages ${t.seeds.length} seeds per variant at a fixed mixing midpoint of 3.5 bits. Only the full variant entered selection. Its checkpoint was frozen before its Minecraft runs. The other variants ran separately as controls.</p>
+ <div class="roll sheet devtable"><table><thead><tr><th>Variant</th><th>All</th><th>Unseen text</th><th>Retention</th></tr></thead><tbody>${meanRows}</tbody></table></div></div></div>
+ <p class="note">The full variant used seed ${t.selected_seed} and a mixing midpoint of ${t.midpoint} bits. It solved ${selected.development} of ${selected.n} development tasks, including ${selected.unseen} of ${selected.n_unseen} with unseen wording. It ${t.passed_retention_gate?'met':'missed'} the development retention requirement with ${selected.retained} of ${selected.n_old} paraphrased V4 lessons.</p>`;
+ $('trainSave').onclick=()=>save('training.json',JSON.stringify(t,null,2),'application/json');
+ const storage=D.storage, mb=n=>(n/1000000).toFixed(3)+' MB';
+ $('hardware').innerHTML=`<p>All three models ran on the host. The turtle supplied sensor readings and executed commands. The compressed policy checkpoints alone occupy ${M.map(m=>label(m)+' '+mb(D.checkpoint_bytes[m])).join(' · ')}.</p>
+ <p>The standard turtle disk holds ${mb(storage.quotas_bytes.computer_space_limit)}. V6 needs at least ${mb(storage.layouts.dynamic_goal_minimum_before_code.bytes)} for its inference arrays, encoder and tokenizer with the current tensor formats, before Lua code. This is a storage estimate. The runs do not demonstrate native inference.</p>`;
+}
+function overview(){
+ $('cards').innerHTML=S.map(s=>{
+   const a=job[s];
+   return `<div class="card"><div class="bar"><h3>${names[s]}</h3>${button('suite',s,`${a.n} tasks ↓`,'go')}</div>`+
+     M.map(m=>{
+       const n=a.models[m].passed;
+       return `<div class="scoreline"><span class="role">${label(m)}</span><span class="track"><i style="width:${percent(n/a.n)};--color:${colors[m]}"></i></span><span class="num count">${n} / ${a.n}</span><span class="result">${percent(n/a.n)}</span></div>`;
+     }).join('')+'</div>';
+ }).join('');
+ const cols=M.map(m=>`<th>${label(m)}</th>`).join('');
+ $('groups').innerHTML=`<p>Count each scene once per column. A scene solved under three different instructions appears in the 1+, 2+ and 3+ columns. Different first actions alone do not establish correct goal understanding.</p>
+ <div class="roll sheet"><table><thead><tr><th>Suite</th><th>Model</th><th>Sites</th><th>Changed first action</th><th>1+ goal</th><th>2+ goals</th><th>3+ goals</th><th>All 4</th></tr></thead><tbody>`+
+ S.slice(1).map(s=>{
+   const a=job[s];
+   return M.map(m=>{
+     const result=a.models[m];
+     const cumulative=[1,2,3,4].map(k=>result.site_pass_histogram.slice(k).reduce((x,y)=>x+y,0));
+     return `<tr><td>${names[s]}</td><td>${label(m)}</td><td>${a.sites}</td><td>${result.distinct_first}</td>${cumulative.map(n=>'<td>'+n+'</td>').join('')}</tr>`;
+   }).join('');
+ }).join('')+'</tbody></table></div>'+
+ `<p>Matching initial readings across requests and models, allowing for item order &nbsp; · &nbsp; ${S.slice(1).map(s=>names[s]+' '+job[s].matched_sites+'/'+job[s].sites).join(' &nbsp; · &nbsp; ')} sites</p>`+
+ `<div class="roll sheet"><table><thead><tr><th>Group</th>${cols}</tr></thead><tbody>`+
+ S.map(s=>Object.keys(job[s].models.v4.by_group).map(g=>`<tr><td>${button('suite',s,names[s]+' · '+esc(g),'tlink',`data-group="${esc(g)}"`)}</td>`+
+ M.map(m=>{const r=job[s].models[m].by_group[g];return `<td>${r.passed} / ${r.n} &nbsp; ${percent(r.passed/r.n)}</td>`}).join('')+'</tr>').join('')).join('')+'</tbody></table></div>';
+ const ref=job.sealed.reference;
+ const above=job.sealed.models.v6.passed>Math.max(job.sealed.models.v4.passed,job.sealed.models.v5.passed);
+ const meets=job.original.models.v6.passed>=302&&job.contrast.models.v6.passed>53&&above;
+ $('criteria').textContent='V6 '+(meets?'met':'missed')+' the stated minimum for considering replacement. It needed at least 302 original passes, at least 54 contrast passes and more sealed passes than both baselines. This check alone cannot establish general superiority.';
+ $('proof').textContent=`The sealed suite includes a separate reference run with scripted actions. It passed ${ref.passed} of ${job.sealed.n} tasks. These sessions check feasibility and are excluded from model scores.`;
+ $('manifest').innerHTML=`<p>Archive <code>${esc(D.run)}</code> · ${D.sessions.toLocaleString('en-US')} Minecraft sessions · SHA-256</p>`+
+  Object.entries({...D.models,...D.benchmarks}).map(([key,digest])=>`<p><b>${esc(names[key]||label(key))}</b> &nbsp; <code>${esc(digest)}</code></p>`).join('');
+ paired();
+}
+function paired(){
+ document.querySelectorAll('[data-base]').forEach(el=>el.setAttribute('aria-pressed',el.dataset.base===baseline));
+ const pair=s=>job[s].paired['v6-'+baseline], max=Math.max(1,Math.ceil(Math.max(...S.flatMap(s=>pair(s).ci95_pp.map(Math.abs)))));
+ const shift=x=>50+47*x/max;
+ $('siteTests').textContent='Two-sided site label-swap tests, Holm adjusted across nine comparisons. '+S.map(s=>names[s]+' p '+(pair(s).p_holm<.001?'< 0.001':'= '+pair(s).p_holm.toFixed(3))).join(' · ')+'.';
+ $('pairs').innerHTML=S.map(s=>{
+   const a=pair(s), [lo,hi]=a.ci95_pp, d=a.delta_pp, cls=d>0?'wins':d<0?'losses':'';
+   const pick=(k)=>button('suite',s,a[k],'tlink '+k,`data-outcome="${k}" ${a[k]?'':'disabled'}`);
+   return `<tr><td><b>${names[s]}</b></td><td>${pick('wins')}</td><td>${pick('losses')}</td><td>${pick('both')}</td><td>${pick('neither')}</td><td class="${cls}"><b>${signed(d)} pp</b></td><td class="num">${signed(lo)} to ${signed(hi)}</td><td><div class="axis ${cls}" aria-hidden="true"><i style="left:${shift(lo)}%;width:${shift(hi)-shift(lo)}%"></i><b style="left:${shift(d)}%"></b></div></td></tr>`;
+ }).join('');
+ $('interval').textContent=`Changes are percentage points against ${label(baseline)}. Select a count to inspect those tasks. Intervals use ${D.method.draws.toLocaleString('en-US')} paired resamples of whole sites, grouped by domain for Contrast and Sealed. They describe uncertainty across scenes. Each model ran once per task.`;
+}
+function options(id,entries,selected=''){
+ $(id).innerHTML=entries.map(([k,v])=>`<option value="${esc(k)}">${esc(v)}</option>`).join('');
+ $(id).value=entries.some(([k,v])=>k===selected)?selected:'';
+}
+function outcomes(){
+ const b=label(baseline);
+ options('outcome',[['','All outcomes'],['wins','V6 gains vs '+b],['losses','V6 losses vs '+b],
+  ['both','V6 and '+b+' pass'],['neither','V6 and '+b+' fail'],['only','Only V6 passes'],
+  ['all','All models pass'],['none','All models fail'],['fail','Turtle command failed'],
+  ['different','Different first actions'],['ref','Failed reference runs']],$('outcome').value);
+}
+function groups(){
+ const suite=$('suite').value;
+ const keys=new Set(cases.filter(c=>!suite||c.suite===suite).map(c=>c.group));
+ options('group',[['','All groups'],...[...keys].sort().map(k=>[k,k])]);
+}
+function include(c){
+ const v=c.models.v6.passed, b=c.models[baseline].passed;
+ return {'':true,wins:v&&!b,losses:!v&&b,both:v&&b,neither:!v&&!b,
+  only:v&&!c.models.v4.passed&&!c.models.v5.passed,all:M.every(m=>c.models[m].passed),none:M.every(m=>!c.models[m].passed),
+  different:new Set(M.map(m=>c.models[m].first)).size>1,fail:M.some(m=>c.models[m].failed),
+  ref:c.models.reference?.passed===false}[$('outcome').value];
+}
+function filter(target){
+ const suite=$('suite').value, group=$('group').value, words=$('find').value.toLowerCase().trim().split(/\s+/);
+ picked=cases.filter(c=>(!suite||c.suite===suite)&&(!group||c.group===group)&&include(c)&&
+  words.every(w=>[c.id,c.site,c.goal,c.family,c.group,...c.materials].join(' ').toLowerCase().includes(w)));
+ const index=picked.findIndex(c=>c.id===target);
+ page=Math.floor(Math.max(0,index)/size);
+ select(picked[Math.max(0,index)]);
+}
+function choose(s='',out='',group='',target=null){
+ $('suite').value=s; $('outcome').value=out; $('find').value='';
+ groups(); $('group').value=group; filter(target);
+}
+function renderList(){
+ const low=page*size, high=Math.min(low+size,picked.length);
+ $('total').textContent=picked.length?`${low+1}–${high} of ${picked.length}`:'No matches';
+ $('prev').disabled=low===0; $('next').disabled=high===picked.length;
+ $('list').innerHTML=picked.slice(low,high).map(c=>{
+   const marks=M.map(m=>`<span class="mark ${c.models[m].passed?'good':'bad'}">${label(m)} ${c.models[m].passed?'✓':'×'}</span>`).join('');
+   return button('id',c.id,`<span class="bar"><span class="micro">${names[c.suite]}</span><span class="flex">${marks}</span></span><span class="short">${esc(c.goal)}</span>`,'listitem',`aria-pressed="${active===c}"`);
+ }).join('');
+ $('csv').disabled=!picked.length;
+}
+function csv(){
+ const fields=['suite','id','site','family','group','goal'];
+ const rows=[fields.concat(M.flatMap(m=>[m+'_passed',m+'_calls',m+'_first'])),...picked.map(c=>fields.map(k=>c[k]||'').concat(M.flatMap(m=>[c.models[m].passed,c.models[m].calls,c.models[m].first])))];
+ save('turtlebench-v6.csv',rows.map(row=>row.map(x=>'"'+String(x).replaceAll('"','""')+'"').join(',')).join('\r\n'),'text/csv');
+}
+async function unpack(data){
+ const bytes=Uint8Array.from(atob(data),s=>s.charCodeAt(0));
+ const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+ return new Response(stream).json();
+}
+async function select(c){
+ const serial=++ticket;
+ active=c; evidence=null; pos=0;
+ renderList();
+ if(!c){$('scene').innerHTML='<div class="sheet">No matching tasks. Try another filter.</div>';return}
+ if(!c.models[model])model='v6';
+ $('scene').innerHTML='<div class="sheet">Opening the three model traces…</div>';
+ try{
+  const trials=await unpack(c.data);
+  if(serial!==ticket)return;
+  evidence=trials;
+  const sibs=c.site?cases.filter(t=>t.site===c.site&&t.suite===c.suite):[];
+  $('scene').innerHTML=`<div class="sheet">
+    <div class="bar edithead"><span class="micro">${names[c.suite]} · ${esc(c.family)}</span><span class="small"><code>${esc(c.id)}</code></span></div>
+    <h3 id="goal">${esc(c.goal)}</h3>
+    ${sibs.length?'<div id="siblings" class="flex"><span class="micro">Same start</span>'+sibs.map((q,i)=>button('sibling',q.id,'Goal '+(i+1),'',`aria-pressed="${q===c}" title="${esc(q.goal)}"`)).join('')+'</div>':''}
+    <div class="bar"><span class="micro">Decisions · ${trials.v6.archive==='world-0'?'Normal ticks':'5 ms tick target'}</span><button id="json">Save case JSON ↓</button></div>
+    <div id="paths"></div>
+    <div id="details"></div>
+    <details class="terminal" id="raw"><summary>Raw sensors, inputs and receipts</summary>
+     <div class="flex rawbar"><select id="rawType" aria-label="Raw data source"></select><button id="rawSave">Save JSON ↓</button></div>
+     <pre id="rawData"></pre>
+    </details></div>`;
+  $('json').onclick=()=>save(c.id+'.json',JSON.stringify(evidence,null,2),'application/json');
+  $('rawType').onchange=raw;
+  $('rawSave').onclick=()=>save(`${c.id}-${model}-${pos+1}-${$('rawType').value}.json`,$('rawData').textContent,'application/json');
+  draw();
+ }catch(e){
+  if(serial===ticket)$('scene').innerHTML=`<div class="sheet bad">This browser could not open the embedded archive. Use a recent browser with gzip decompression support.<p>${esc(e.message)}</p></div>`;
+ }
+}
+function paths(){
+ const order=[...M,...(evidence.reference?['reference']:[])];
+ $('paths').innerHTML=order.map(m=>{
+  const r=evidence[m], status=r.success?'good':'bad';
+  const decisions=r.trace.map((event,i)=>{
+    const title=`Step ${i+1} · ${event.action}${event.confidence===null?'':' · '+percent(event.confidence)}`;
+    return button('step',i,`<sup>${i+1}</sup>${esc(event.action)}`,'cmd '+(event.ok?'':'bad ')+(i===pos?'peer':''),`data-owner="${m}" aria-pressed="${m===model&&i===pos}" title="${esc(title)}"`);
+  }).join('');
+  const ev=r.trace[pos];
+  return `<div class="path"><div class="mhead">${button('model',m,label(m),'model',`aria-pressed="${m===model}"`)}
+   <span class="result-tag ${status}">${r.success?'Pass':'Fail'}</span>
+   <small>${r.calls} calls · ${r.elapsed_ms} ms</small>
+   <small>${ev?`Step ${pos+1} · <b>${esc(ev.action)}</b> ${ev.confidence==null?'':percent(ev.confidence)}`:'Ended earlier'}</small></div>
+   <div class="route">${decisions}</div>
+   ${r.success?'':`<div class="reason">${esc(r.errors.join(' · '))}</div>`}</div>`;
+ }).join('');
+ document.querySelectorAll('.route .peer').forEach(b=>{const strip=b.parentElement; strip.scrollLeft=b.offsetLeft-strip.clientWidth/2+b.clientWidth/2});
+}
+
+function overhead(r,obs){
+ const path=r.trace.slice(0,pos+1).map(e=>[e.obs.pos[0]-obs.pos[0],e.obs.pos[2]-obs.pos[2]]);
+ const all=obs.blocks.concat(obs.entities).map(([x,y,z])=>[x,z]).concat(path);
+ const xs=all.map(p=>p[0]), zs=all.map(p=>p[1]);
+ const x=Math.min(-2,...xs)-1, z=Math.min(-2,...zs)-1;
+ const w=Math.max(2,...xs)-x+2, h=Math.max(2,...zs)-z+2;
+ let tiles='', items='';
+ for(const [a,b,c,name] of [...obs.blocks].sort((u,v)=>Math.abs(v[1])-Math.abs(u[1]))){
+  const hue=name==='chest'?'#ce8533':b===0?'#557360':'#a2b7a3';
+  tiles+=`<rect x="${a+.065}" y="${c+.065}" width=".87" height=".87" rx=".08" fill="${hue}"><title>${esc(name)} (${a}, ${b}, ${c})</title></rect>`;
+ }
+ for(const [a,b,c,name,count] of obs.entities){
+  items+=`<circle cx="${a+.5}" cy="${c+.5}" r=".23" fill="#be5bb9" stroke="#fff" stroke-width=".06"><title>${esc(name)} ×${count} (${a}, ${b}, ${c})</title></circle>`;
+ }
+ const rot={north:0,east:90,south:180,west:270}[obs.facing];
+ return `<svg class="map" viewBox="${x} ${z} ${w} ${h}" role="img" aria-label="Top view of sensed blocks, loose items, traveled path and turtle. North is up.">
+  <defs><pattern id="grid" width="1" height="1" patternUnits="userSpaceOnUse"><path d="M0 1V0H1" stroke="#ccd9c8" stroke-width=".035" fill="none"/></pattern></defs>
+  <rect x="${x}" y="${z}" width="${w}" height="${h}" fill="url(#grid)"/>
+  <text x="${x+.24}" y="${z+.57}" font-size=".43" font-weight="650" fill="#496252">N ↑</text>
+  ${tiles}${items}
+  <polyline points="${path.map(([a,b])=>(a+.5)+','+(b+.5)).join(' ')}" stroke="#16729f" stroke-width=".105" stroke-linejoin="round" fill="none"/>
+  <path transform="rotate(${rot} .5 .5)" d="M.5 .05L.93 .92 .5 .72 .07 .92Z" fill="#12352d" stroke="#d6ff86" stroke-width=".075"><title>Turtle</title></path>
+ </svg>`;
+}
+function sensorTable(title,rows,empty){
+ const body=rows.map(([coords,name])=>`<tr><td>${esc(coords)}</td><td>${esc(name)}</td></tr>`).join('');
+ return `<div class="micro">${title} · ${rows.length}</div>`+(rows.length?
+    `<div class="roll"><table aria-label="${title}"><tbody>${body}</tbody></table></div>`:
+    `<div class="empty">${empty}</div>`);
+}
+function raw(){
+ const r=evidence[model], e=r.trace[pos], field=$('rawType').value||'obs';
+ const sources={
+  obs:{request:e.request,observation:e.obs},
+  sensor:r.cc[pos],receipt:e.action==='stop'?null:r.cc[pos+1],
+  policy:{action:e.action,confidence:e.confidence,logits:e.scores&&Object.fromEntries(D.actions.map((a,i)=>[a,e.scores[i]])),features:e.features},
+  verdict:{success:r.success,errors:r.errors,after:r.after},
+  fixture:r.fixture
+ };
+ $('rawData').textContent=JSON.stringify(sources[field],null,2);
+ $('rawData').scrollTop=0;
+}
+function draw(){
+ if(!evidence)return;
+ const r=evidence[model];
+ pos=Math.min(Math.max(pos,0),r.trace.length-1);
+ const t=r.trace[pos], obs=t.obs;
+ paths();
+ const facts=[['Position',obs.pos.join(', ')],['Facing',obs.facing],['Fuel',obs.fuel],['Slot',obs.slot],['Floor',obs.floor],['Previous',obs.previous]];
+ if(obs.fuel_chest)facts.push(['Fuel chest offset',obs.fuel_chest.join(', ')]);
+ const rows=arr=>arr.map(([x,y,z,n,count])=>[[x,y,z].join(', '),n+(count?' ×'+count:'')]);
+ const legend=[['#12352d','Turtle'],['#16729f','Path'],['#557360','Level'],['#a2b7a3','Other height'],['#ce8533','Chest'],['#be5bb9','Item']];
+ const time=t.action==='stop'?'No turtle call':(t.ok?'Command accepted':'Command failed')+' · '+t.duration_ms+' ms';
+ $('details').innerHTML=`<div class="focus bar"><div><div class="label">${label(model)} · Decision ${pos+1} / ${r.trace.length}</div>
+ <h3>${esc(t.action)} <span>${t.confidence==null?'scripted':percent(t.confidence)}</span></h3><small>${esc(time)}${t.reason?' · '+esc(t.reason):''}</small></div>
+ <div class="flex walk"><button data-move="-1" aria-label="Previous decision" ${pos?'':'disabled'}>‹</button>
+ <input type="range" min="1" max="${r.trace.length}" value="${pos+1}" id="range" aria-label="Decision number">
+ <button data-move="1" aria-label="Next decision" ${pos+1<r.trace.length?'':'disabled'}>›</button></div></div>
+ <h3 class="sub">Before the action</h3>
+ <div class="facts">${facts.map(([k,v])=>`<div class="fact"><div class="micro">${k}</div><div>${esc(v)}</div></div>`).join('')}</div>
+ <div class="view">
+ <div><div class="micro">Top view · North up</div>${overhead(r,obs)}
+ <div class="flex leg">${legend.map(([color,type])=>`<span><i class="dot" style="--color:${color}"></i>${type}</span>`).join('')}</div>
+ <p class="note">Path through this decision, projected onto the horizontal plane. The nearest height is shown for stacked blocks.</p></div>
+ <div class="sensors">${sensorTable('Block offsets · x, y, z',rows(obs.blocks),'No blocks reported')}
+ ${sensorTable('Item entities · x, y, z',rows(obs.entities),'No loose items detected')}
+ ${sensorTable('Inventory',obs.items.map(([slot,n,count])=>['Slot '+slot,n+' ×'+count]),'Empty inventory')}</div>
+ </div>
+ <p class="note">Coordinates are relative to the turtle. X increases east, Y up and Z south. The raw view includes the full CC sensor reply and the observation used for this decision.</p>`;
+ $('range').onchange=()=>{pos=+$('range').value-1;draw();$('range').focus({preventScroll:true})};
+ const fields=[['obs','Policy observation'],['sensor','CC sensor reply']];
+ if(t.action!=='stop')fields.push(['receipt','CC command receipt']);
+ if(t.scores)fields.push(['policy',`Logits and ${t.features.length} input bits`]);
+ fields.push(['verdict','Verdict and final state'],['fixture','Starting fixture']);
+ options('rawType',fields,$('rawType').value||'obs');
+ if(!$('rawType').value)$('rawType').value='obs';
+ raw();
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');
+ if(!b||b.disabled)return;
+ const d=b.dataset;
+ if(d.base){baseline=d.base;paired();outcomes();filter(active?.id)}
+ else if(d.suite){choose(d.suite,d.outcome,d.group);$('inspect').scrollIntoView()}
+ else if(d.id||d.sibling){
+   const id=d.id||d.sibling;
+   if(picked.some(c=>c.id===id))filter(id);else choose(active.suite,'','',id);
+   if(window.innerWidth<=820)$('scene').scrollIntoView();
+ }
+ else if(d.model||d.step!==undefined||d.move){
+   model=d.model||d.owner||model;
+   if(d.step!==undefined)pos=+d.step;
+   if(d.move)pos+=+d.move;
+   draw();
+   const key=d.move?`[data-move="${d.move}"]`:d.model?`[data-model="${model}"]`:`[data-owner="${model}"][data-step="${pos}"]`;
+   document.querySelector(key)?.focus({preventScroll:true});
+ }
+});
+$('suite').onchange=()=>{groups();filter()};
+$('group').onchange=$('outcome').onchange=$('find').oninput=()=>filter();
+$('clear').onclick=()=>choose();
+$('csv').onclick=csv;
+for(const [key,move] of [['prev',-1],['next',1]]){
+ $(key).onclick=()=>{page+=move;select(picked[page*size]);$('list').scrollTop=0};
+}
+overview();
+training();
+options('suite',[['','All suites'],...S.map(s=>[s,names[s]+' · '+job[s].n])]);
+outcomes();
+choose('sealed');
+</script>
+</body>
+</html>

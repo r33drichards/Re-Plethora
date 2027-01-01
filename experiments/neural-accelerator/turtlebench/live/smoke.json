@@ -1,0 +1,211 @@
+{
+  "initial": {
+    "inventory": [
+      {
+        "name": "minecraft:wheat_seeds",
+        "count": 1,
+        "slot": 1
+      }
+    ],
+    "fuel": 4000,
+    "utc_ms": 1798606749165,
+    "slot": 1,
+    "entities": [],
+    "blocks": [
+      {
+        "y": -1,
+        "x": 0,
+        "name": "minecraft:farmland",
+        "z": 1
+      },
+      {
+        "y": 0,
+        "x": 0,
+        "name": "minecraft:wheat",
+        "z": 1
+      }
+    ]
+  },
+  "steps": [
+    {
+      "inventory": [
+        {
+          "name": "minecraft:wheat_seeds",
+          "count": 4,
+          "slot": 1
+        },
+        {
+          "name": "minecraft:wheat",
+          "count": 1,
+          "slot": 2
+        }
+      ],
+      "fuel": 4000,
+      "slot": 1,
+      "end_ms": 1798606749252,
+      "start_ms": 1798606749167,
+      "blocks": [
+        {
+          "y": -1,
+          "x": 0,
+          "name": "minecraft:farmland",
+          "z": 1
+        }
+      ],
+      "utc_ms": 1798606750401,
+      "args": [],
+      "command": "dig",
+      "entities": [],
+      "duration_ms": 85,
+      "ok": true
+    },
+    {
+      "inventory": [
+        {
+          "name": "minecraft:wheat_seeds",
+          "count": 3,
+          "slot": 1
+        },
+        {
+          "name": "minecraft:wheat",
+          "count": 1,
+          "slot": 2
+        }
+      ],
+      "fuel": 4000,
+      "slot": 1,
+      "end_ms": 1798606750458,
+      "start_ms": 1798606750401,
+      "blocks": [
+        {
+          "y": -1,
+          "x": 0,
+          "name": "minecraft:farmland",
+          "z": 1
+        },
+        {
+          "y": 0,
+          "x": 0,
+          "name": "minecraft:wheat",
+          "z": 1
+        }
+      ],
+      "utc_ms": 1798606752055,
+      "args": [],
+      "command": "place",
+      "entities": [],
+      "duration_ms": 57,
+      "ok": true
+    }
+  ],
+  "before": {
+    "pos": [
+      0,
+      0,
+      0
+    ],
+    "facing": "south",
+    "fuel": 4000,
+    "slot": 1,
+    "inventory": [
+      {
+        "name": "minecraft:wheat_seeds",
+        "slot": 1,
+        "count": 1
+      }
+    ],
+    "nbt": "{ComputerId:103,Fuel:4000,Items:[{Slot:0b,count:1,id:\"minecraft:wheat_seeds\"}],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+    "blocks": [
+      {
+        "x": 0,
+        "y": -1,
+        "z": 1,
+        "name": "minecraft:farmland",
+        "state": "Block{minecraft:farmland}[moisture=7]"
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "name": "minecraft:wheat",
+        "state": "Block{minecraft:wheat}[age=7]"
+      }
+    ],
+    "entities": [],
+    "utc_ms": 1798606743727
+  },
+  "after": {
+    "pos": [
+      0,
+      0,
+      0
+    ],
+    "facing": "south",
+    "fuel": 4000,
+    "slot": 1,
+    "inventory": [
+      {
+        "name": "minecraft:wheat_seeds",
+        "slot": 1,
+        "count": 3
+      },
+      {
+        "name": "minecraft:wheat",
+        "slot": 2,
+        "count": 1
+      }
+    ],
+    "nbt": "{ComputerId:103,Fuel:4000,Items:[{Slot:0b,count:3,id:\"minecraft:wheat_seeds\"},{Slot:1b,count:1,id:\"minecraft:wheat\"}],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0}",
+    "blocks": [
+      {
+        "x": 0,
+        "y": -1,
+        "z": 1,
+        "name": "minecraft:farmland",
+        "state": "Block{minecraft:farmland}[moisture=7]"
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "name": "minecraft:wheat",
+        "state": "Block{minecraft:wheat}[age=0]"
+      }
+    ],
+    "entities": [],
+    "utc_ms": 1798606752149
+  },
+  "id": "farm",
+  "nonce": "645587bb543e4884a58397ddf3866acf",
+  "session": 103,
+  "elapsed_ms": 8736,
+  "fixture": {
+    "id": "farm",
+    "blocks": [
+      [
+        0,
+        -1,
+        1,
+        "farmland[moisture=7]"
+      ],
+      [
+        0,
+        0,
+        1,
+        "wheat[age=7]"
+      ]
+    ],
+    "items": [
+      [
+        1,
+        "wheat_seeds",
+        1
+      ]
+    ],
+    "commands": [
+      "dig",
+      "place"
+    ]
+  },
+  "verified": true
+}

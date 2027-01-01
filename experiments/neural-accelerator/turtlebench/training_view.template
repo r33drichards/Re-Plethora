@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TurtleBench • Training data</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f6f1;color:#183734;margin:0;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1200px;margin:auto;padding:30px 24px 80px}a{color:#076551}header,.tool,.title{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header,b,kbd,.eyebrow{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:.04em}header{border-bottom:1px solid #c8d7d0;padding-bottom:14px}
+h1{font-size:clamp(34px,5vw,52px);line-height:1;letter-spacing:-.045em;margin:32px 0 14px}h2{font-size:20px;margin:0;letter-spacing:-.02em}
+p{margin:0 0 18px;max-width:78ch;color:#47625e}label{font-size:13px;display:grid;gap:4px;font-weight:600}.filters{display:grid;grid-template-columns:1fr 1fr 1.6fr;gap:14px;margin-bottom:16px}
+button,input,select{min-width:0;max-width:100%;padding:10px 12px;font:inherit;color:#123c35;border:1px solid #b4cac0;border-radius:7px;background:white}
+button{cursor:pointer;font-size:14px}button:hover:not(:disabled){background:#e2f8eb}button:disabled{opacity:.45;cursor:auto}
+#stats{border-radius:9px;background:#143c38;color:#e0fff0;margin-bottom:24px;padding:16px 20px;display:flex;gap:12px 36px;flex-wrap:wrap;font-variant-numeric:tabular-nums}
+.title{margin:18px 0 12px}.tools{display:flex;gap:7px;align-items:center;flex-wrap:wrap}.eyebrow{color:#076551;margin-bottom:3px}
+.layout{display:grid;grid-template-columns:1.1fr 1fr;gap:16px;align-items:start}article{background:white;padding:20px;border:1px solid #d1dbd6;border-radius:10px;min-width:0}
+#prompts{padding-left:22px;margin:8px 0 24px}li{margin-bottom:8px}#plan{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+kbd{display:inline-block;background:#edf3ef;padding:6px 9px;border-radius:5px;color:#304744}kbd i{color:#5d7470;font-style:normal;margin-right:7px}kbd.active{background:#ffebba;color:#573800}kbd.end{color:#07513d;background:#caf3dc}
+pre{font:13px/1.55 ui-monospace,monospace;background:#f5f7f4;padding:12px;overflow:auto;max-height:540px;border-radius:6px;margin-bottom:0;white-space:pre-wrap;overflow-wrap:anywhere}
+small{display:block;margin-top:22px;color:#47625e}#position{min-width:76px;text-align:center}#example{max-width:190px}
+@media(max-width:730px){main{padding:18px 15px}.filters,.layout{grid-template-columns:1fr}.filters{gap:10px}article{padding:16px}#stats{gap:5px 20px}#example{max-width:150px}}
+</style>
+<main>
+<header><a href="../index.html">← REVIEW NOTEBOOK</a><span>TURTLEBENCH &nbsp; / &nbsp; TRAINING DATA</span></header>
+<h1>Inside the demonstrations</h1>
+<p id="intro"></p>
+<div class="filters">
+<label>Training stage<select id="stage"><option value="v4">V4 · General model with beacon</option><option value="v3">V3 · Fuel calibration</option><option value="v2">V2 · More goals</option><option value="v1">V1 · First action head</option><option value="beacon">Historical specialist</option></select></label>
+<label>Family<select id="family"></select></label>
+<label>Search examples<input id="query" type="search" placeholder="Try coal, chest, stairs or digUp"></label>
+</div>
+<div id="stats" aria-live="polite"></div>
+<div id="item">
+<div class="title"><div><div class="eyebrow" id="exampleId"></div><h2 id="heading"></h2></div>
+<div class="tools"><button id="prev" aria-label="Previous example">←</button><b id="position"></b><button id="next" aria-label="Next example">→</button><select id="example" aria-label="Jump to example"></select></div></div>
+<div class="layout">
+<article><h2 id="goalHead">Instruction variants</h2><ol id="prompts"></ol><h2>Teacher commands</h2><div id="plan"></div></article>
+<article><div class="tool"><h2>Starting world</h2><button id="save">Save example ↓</button></div><pre id="fixture"></pre></article>
+</div>
+<small>The initial world feeds the training simulator. Each teacher action advances it by one step. At inference, the model sees sensor features and the previous action. It never receives the teacher plan. <a href="report/index.html">Inspect live inputs and outcomes →</a></small>
+</div></main>
+<script>
+const data=/*CORPUS*/;
+const el=id=>document.getElementById(id);
+const fmt=n=>n.toLocaleString('en-US');
+let choices=[],index=0;
+function option(value,label){return new Option(label,value)}
+function stageChanged(){
+  const stage=el('stage').value,rows=data[stage];
+  el('family').replaceChildren(option('','All families'),...[...new Set(rows.map(r=>r.family))].sort().map(f=>option(f,f)));
+  el('intro').textContent=stage==='v4'?'One action model learns every task, including beacon construction. It combines the frozen instruction encoder with 197 observation features. Compare beacon-build and turn-only for different goals on identical starting worlds.':
+  stage==='beacon'?'A separate network learned a fixed construction routine from local sensor features. All 31 feature vectors from the iron test appear in training. The trainer reduced 3,156 decisions to 156 unique feature and action pairs. This is a narrow imitation test.':
+  'The frozen TACT encoder maps each instruction to 512 numbers. The trainable head combines them with 146 sensor features to choose one of 20 actions. These are synthetic training examples. Stages share data.';
+  el('query').value='';filter();
+}
+function filter(){
+  const rows=data[el('stage').value],q=el('query').value.toLowerCase().trim(),f=el('family').value;
+  choices=rows.filter(r=>(!f||r.family===f)&&(!q||JSON.stringify(r).toLowerCase().includes(q)));
+  const steps=choices.reduce((n,r)=>n+r.plan.length,0),labels=choices.reduce((n,r)=>n+r.plan.length*Math.max(1,r.goals.length),0);
+  el('stats').replaceChildren(...[fmt(choices.length)+' of '+fmt(rows.length)+' trajectories',fmt(steps)+' teacher steps',el('stage').value==='beacon'?'Repeated pairs merged before fitting':fmt(labels)+' labeled examples'].map(s=>{const span=document.createElement('span');span.textContent=s;return span}));
+  el('item').hidden=!choices.length;
+  el('example').replaceChildren(...choices.map((r,i)=>option(i,r.id)));
+  if(choices.length)show(0);
+}
+function show(i){
+  const r=choices[index=i];
+  el('heading').textContent=r.family;
+  el('exampleId').textContent=r.id;
+  el('example').value=String(i);
+  el('position').textContent=(i+1)+' / '+choices.length;
+  el('prev').disabled=i===0;el('next').disabled=i===choices.length-1;
+  el('goalHead').textContent=r.goals.length?'Instruction variants':'Sensor-only policy';
+  el('prompts').replaceChildren(...r.goals.map(g=>{const k=document.createElement('li');k.textContent=g;return k}));
+  el('plan').replaceChildren(...r.plan.map((s,j)=>{const k=document.createElement('kbd'),n=document.createElement('i');n.textContent=j+1;k.append(n,s);k.className=s==='stop'?'end':/refuel|suck|place/.test(s)?'active':'';return k}));
+  el('fixture').textContent=Object.entries(r.fixture).map(([k,v])=>k+' = '+(Array.isArray(v)&&v.length&&Array.isArray(v[0])?'[\n  '+v.map(a=>JSON.stringify(a)).join(',\n  ')+'\n]':JSON.stringify(v))).join('\n');
+}
+el('stage').onchange=stageChanged;el('family').onchange=filter;el('query').oninput=filter;
+el('example').onchange=e=>show(Number(e.target.value));el('prev').onclick=()=>show(index-1);el('next').onclick=()=>show(index+1);
+el('save').onclick=()=>{const r=choices[index],a=document.createElement('a');a.download=r.id+'.json';a.href=URL.createObjectURL(new Blob([JSON.stringify(r,null,2)],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+stageChanged();
+</script></html>

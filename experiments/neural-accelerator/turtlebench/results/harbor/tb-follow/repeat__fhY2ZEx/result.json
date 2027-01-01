@@ -1,0 +1,129 @@
+{
+    "schema_version": 1,
+    "id": "187cd993-a312-4768-85a6-f251e65a12c9",
+    "task_name": "repeat",
+    "trial_name": "repeat__fhY2ZEx",
+    "trial_uri": "file:///workspace/neural-accelerator/deps/harbor-jobs/tb-follow/repeat__fhY2ZEx",
+    "task_id": {
+        "path": "turtlebench/follow_tasks/repeat"
+    },
+    "source": "follow_tasks",
+    "task_checksum": "2614f328b76c2c648dd109aa94a0d7acc2ddc369af350473df51e2124ac1736f",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "turtlebench/follow_tasks/repeat",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "follow_tasks"
+        },
+        "trial_name": "repeat__fhY2ZEx",
+        "trials_dir": "deps/harbor-jobs/tb-follow",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "turtlebench.followup:FollowAgent",
+            "import_path": null,
+            "model_name": null,
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "5cc34929-21ff-4c42-b234-5c2218d3c637",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "tact-followup",
+        "version": "2.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "blank": 0.7941176470588235,
+            "original": 0.7450980392156863,
+            "robust": 0.9607843137254902
+        }
+    },
+    "verifier_environment_mode": "shared",
+    "exception_info": null,
+    "started_at": "2026-12-30T05:07:30.086837Z",
+    "finished_at": "2026-12-30T05:08:40.029434Z",
+    "environment_setup": {
+        "started_at": "2026-12-30T05:07:30.114736Z",
+        "finished_at": "2026-12-30T05:08:04.771632Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-30T05:08:04.771818Z",
+        "finished_at": "2026-12-30T05:08:04.772835Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-30T05:08:04.773037Z",
+        "finished_at": "2026-12-30T05:08:16.714938Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-30T05:08:18.274976Z",
+        "finished_at": "2026-12-30T05:08:24.089526Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

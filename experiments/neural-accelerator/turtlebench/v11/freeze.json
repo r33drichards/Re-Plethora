@@ -1,0 +1,1239 @@
+{
+  "candidates": [
+    {
+      "bytes": 4534102,
+      "dev": {
+        "by_category": {
+          "compare": 29,
+          "compound": 25,
+          "difference": 28,
+          "elision": 25,
+          "mixed": 28,
+          "near": 25,
+          "repeated": 29,
+          "sum": 9
+        },
+        "complete": 198,
+        "cues": {
+          "mixed": 97,
+          "prefix": 50,
+          "suffix": 51
+        },
+        "job_correct": 882,
+        "passed": 882,
+        "routes": {
+          "bound": 896,
+          "slots": 58,
+          "spatial": 70
+        }
+      },
+      "earlier": {
+        "by_category": {
+          "difference": 46,
+          "row": 49,
+          "sides": 44,
+          "sum": 28
+        },
+        "complete": 167,
+        "job_correct": 805,
+        "passed": 805,
+        "routes": {
+          "bound": 756,
+          "v8": 204
+        }
+      },
+      "eligible": true,
+      "legacy": 2822,
+      "retained": 2822,
+      "training": {
+        "classes": 58,
+        "curve": [
+          [
+            "token",
+            250,
+            0.036784011870622635,
+            0.98828125
+          ],
+          [
+            "token",
+            500,
+            0.037452224642038345,
+            0.9817708134651184
+          ],
+          [
+            "token",
+            750,
+            0.019960641860961914,
+            0.9947916865348816
+          ],
+          [
+            "token",
+            1000,
+            0.011763603426516056,
+            0.9947916865348816
+          ],
+          [
+            "token",
+            1250,
+            0.019616829231381416,
+            0.9908854365348816
+          ],
+          [
+            "token",
+            1500,
+            0.020975502207875252,
+            0.9921875
+          ],
+          [
+            "token",
+            1750,
+            0.011555877514183521,
+            0.9921875
+          ],
+          [
+            "token",
+            2000,
+            0.01691121608018875,
+            0.9895833134651184
+          ],
+          [
+            "token",
+            2250,
+            0.014148195274174213,
+            0.99609375
+          ],
+          [
+            "token",
+            2300,
+            0.01989610679447651,
+            0.9895833134651184
+          ],
+          [
+            "slot",
+            150,
+            0.07004064321517944,
+            1.0
+          ],
+          [
+            "slot",
+            300,
+            0.007512319833040237,
+            1.0
+          ],
+          [
+            "slot",
+            450,
+            0.009071862325072289,
+            1.0
+          ],
+          [
+            "slot",
+            600,
+            0.009582986123859882,
+            1.0
+          ],
+          [
+            "slot",
+            750,
+            0.010181457735598087,
+            1.0
+          ],
+          [
+            "slot",
+            900,
+            0.00944176223129034,
+            1.0
+          ]
+        ],
+        "examples": 24000,
+        "head": "gold",
+        "mask_probability": 0.12,
+        "parameters": 48684,
+        "sha256": "d98789999fd86c454c4c274008edcea92710fe2dac24980132808de0b0ffeb46",
+        "slot_examples": 45232,
+        "steps": 2300,
+        "tokens": 1173690,
+        "training": {
+          "training-1.jsonl.gz": "fcdafd9f33a9ce5c75eb312790a96f1df97f8cad86c3db71b389e0097c2c8182"
+        },
+        "version": 11,
+        "vocabulary": 302,
+        "width": 96
+      },
+      "version": 11,
+      "weights": "d98789999fd86c454c4c274008edcea92710fe2dac24980132808de0b0ffeb46"
+    },
+    {
+      "bytes": 4543232,
+      "dev": {
+        "by_category": {
+          "compare": 32,
+          "compound": 32,
+          "difference": 32,
+          "elision": 32,
+          "mixed": 32,
+          "near": 32,
+          "repeated": 32,
+          "sum": 9
+        },
+        "complete": 233,
+        "cues": {
+          "mixed": 116,
+          "prefix": 61,
+          "suffix": 56
+        },
+        "job_correct": 952,
+        "passed": 952,
+        "routes": {
+          "bound": 896,
+          "slots": 58,
+          "spatial": 70
+        }
+      },
+      "earlier": {
+        "by_category": {
+          "difference": 46,
+          "row": 49,
+          "sides": 44,
+          "sum": 50
+        },
+        "complete": 189,
+        "job_correct": 849,
+        "passed": 849,
+        "routes": {
+          "bound": 756,
+          "v8": 204
+        }
+      },
+      "eligible": true,
+      "legacy": 2822,
+      "retained": 2822,
+      "training": {
+        "classes": 58,
+        "curve": [
+          [
+            "token",
+            250,
+            0.06131996214389801,
+            0.984375
+          ],
+          [
+            "token",
+            500,
+            0.017125451937317848,
+            0.9947916865348816
+          ],
+          [
+            "token",
+            750,
+            0.020730864256620407,
+            0.9921875
+          ],
+          [
+            "token",
+            1000,
+            0.016902929171919823,
+            0.9895833134651184
+          ],
+          [
+            "token",
+            1250,
+            0.015590409748256207,
+            0.9934895634651184
+          ],
+          [
+            "token",
+            1500,
+            0.01991664059460163,
+            0.98828125
+          ],
+          [
+            "token",
+            1750,
+            0.02573523484170437,
+            0.9869791865348816
+          ],
+          [
+            "token",
+            2000,
+            0.021991746500134468,
+            0.9895833134651184
+          ],
+          [
+            "token",
+            2250,
+            0.01919218711555004,
+            0.9895833134651184
+          ],
+          [
+            "token",
+            2500,
+            0.019722219556570053,
+            0.98828125
+          ],
+          [
+            "token",
+            2700,
+            0.013009908609092236,
+            0.9934895634651184
+          ],
+          [
+            "slot",
+            150,
+            0.05701998248696327,
+            1.0
+          ],
+          [
+            "slot",
+            300,
+            0.03285510838031769,
+            0.99609375
+          ],
+          [
+            "slot",
+            450,
+            0.0036511984653770924,
+            1.0
+          ],
+          [
+            "slot",
+            600,
+            0.0015309915179386735,
+            1.0
+          ],
+          [
+            "slot",
+            750,
+            0.0007959797512739897,
+            1.0
+          ],
+          [
+            "slot",
+            900,
+            0.010413727723062038,
+            1.0
+          ]
+        ],
+        "examples": 36000,
+        "head": "gold",
+        "mask_probability": 0.12,
+        "parameters": 50796,
+        "sha256": "ff25c8c2bde751d8a2b54853e0784adfb9a16496cd67d0d66430935a13b65f04",
+        "slot_examples": 67936,
+        "steps": 2700,
+        "tokens": 1806420,
+        "training": {
+          "training-1.jsonl.gz": "fcdafd9f33a9ce5c75eb312790a96f1df97f8cad86c3db71b389e0097c2c8182",
+          "training-2.jsonl.gz": "efefec3a51695da200b958b4b3f9c046ffaac8c4f3a6ac4268172b095b94ebe5"
+        },
+        "version": 12,
+        "vocabulary": 346,
+        "width": 96
+      },
+      "version": 12,
+      "weights": "ff25c8c2bde751d8a2b54853e0784adfb9a16496cd67d0d66430935a13b65f04"
+    },
+    {
+      "bytes": 4543232,
+      "dev": {
+        "by_category": {
+          "compare": 32,
+          "compound": 32,
+          "difference": 32,
+          "elision": 32,
+          "mixed": 32,
+          "near": 32,
+          "repeated": 32,
+          "sum": 9
+        },
+        "complete": 233,
+        "cues": {
+          "mixed": 116,
+          "prefix": 61,
+          "suffix": 56
+        },
+        "job_correct": 952,
+        "passed": 952,
+        "routes": {
+          "bound": 896,
+          "slots": 58,
+          "spatial": 70
+        }
+      },
+      "earlier": {
+        "by_category": {
+          "difference": 46,
+          "row": 49,
+          "sides": 44,
+          "sum": 50
+        },
+        "complete": 189,
+        "job_correct": 849,
+        "passed": 849,
+        "routes": {
+          "bound": 756,
+          "v8": 204
+        }
+      },
+      "eligible": true,
+      "legacy": 2822,
+      "retained": 2822,
+      "training": {
+        "classes": 58,
+        "curve": [
+          [
+            "token",
+            250,
+            0.047842781990766525,
+            0.9830729365348816
+          ],
+          [
+            "token",
+            500,
+            0.02448364906013012,
+            0.9921875
+          ],
+          [
+            "token",
+            750,
+            0.015623877756297588,
+            0.9947916865348816
+          ],
+          [
+            "token",
+            1000,
+            0.012996245175600052,
+            0.99609375
+          ],
+          [
+            "token",
+            1250,
+            0.010085043497383595,
+            0.9973958134651184
+          ],
+          [
+            "token",
+            1500,
+            0.006136974785476923,
+            0.9986979365348816
+          ],
+          [
+            "token",
+            1750,
+            0.010878663510084152,
+            0.9973958134651184
+          ],
+          [
+            "token",
+            2000,
+            0.02286665141582489,
+            0.98828125
+          ],
+          [
+            "token",
+            2250,
+            0.020544253289699554,
+            0.9921875
+          ],
+          [
+            "token",
+            2500,
+            0.013192437589168549,
+            0.9947916865348816
+          ],
+          [
+            "token",
+            2750,
+            0.013836429454386234,
+            0.9947916865348816
+          ],
+          [
+            "token",
+            3000,
+            0.014147508889436722,
+            0.9934895634651184
+          ],
+          [
+            "token",
+            3200,
+            0.011778430081903934,
+            0.9947916865348816
+          ],
+          [
+            "slot",
+            150,
+            0.1292726993560791,
+            0.99609375
+          ],
+          [
+            "slot",
+            300,
+            0.03869962319731712,
+            0.9921875
+          ],
+          [
+            "slot",
+            450,
+            0.022112462669610977,
+            0.99609375
+          ],
+          [
+            "slot",
+            600,
+            0.01784478686749935,
+            1.0
+          ],
+          [
+            "slot",
+            750,
+            0.013975628651678562,
+            1.0
+          ],
+          [
+            "slot",
+            900,
+            0.03322897478938103,
+            0.99609375
+          ]
+        ],
+        "examples": 48000,
+        "head": "corrupt",
+        "mask_probability": 0.14,
+        "parameters": 50796,
+        "sha256": "f1b43649bed01392ac9f694a95c9d14135d2976570a399a5f07c99895026913b",
+        "slot_examples": 135858,
+        "steps": 3200,
+        "tokens": 2455292,
+        "training": {
+          "training-1.jsonl.gz": "fcdafd9f33a9ce5c75eb312790a96f1df97f8cad86c3db71b389e0097c2c8182",
+          "training-2.jsonl.gz": "efefec3a51695da200b958b4b3f9c046ffaac8c4f3a6ac4268172b095b94ebe5",
+          "training-3.jsonl.gz": "604bfde948f12b6e6b4681fd4688a5a0e3af123795677fda21c01a188ad55f49"
+        },
+        "version": 13,
+        "vocabulary": 346,
+        "width": 96
+      },
+      "version": 13,
+      "weights": "f1b43649bed01392ac9f694a95c9d14135d2976570a399a5f07c99895026913b"
+    },
+    {
+      "bytes": 4543232,
+      "dev": {
+        "by_category": {
+          "compare": 32,
+          "compound": 32,
+          "difference": 32,
+          "elision": 32,
+          "mixed": 32,
+          "near": 32,
+          "repeated": 32,
+          "sum": 32
+        },
+        "complete": 256,
+        "cues": {
+          "mixed": 128,
+          "prefix": 64,
+          "suffix": 64
+        },
+        "job_correct": 1024,
+        "passed": 1024,
+        "routes": {
+          "bound": 1024
+        }
+      },
+      "earlier": {
+        "by_category": {
+          "difference": 46,
+          "row": 49,
+          "sides": 44,
+          "sum": 50
+        },
+        "complete": 189,
+        "job_correct": 849,
+        "passed": 849,
+        "routes": {
+          "bound": 756,
+          "v8": 204
+        }
+      },
+      "eligible": true,
+      "legacy": 2822,
+      "retained": 2822,
+      "training": {
+        "classes": 58,
+        "curve": [
+          [
+            "token",
+            250,
+            0.025499427691102028,
+            0.9895833134651184
+          ],
+          [
+            "token",
+            500,
+            0.021030837669968605,
+            0.98828125
+          ],
+          [
+            "token",
+            750,
+            0.023797979578375816,
+            0.98828125
+          ],
+          [
+            "token",
+            1000,
+            0.01765413209795952,
+            0.9908854365348816
+          ],
+          [
+            "token",
+            1250,
+            0.016387315467000008,
+            0.9947916865348816
+          ],
+          [
+            "token",
+            1500,
+            0.02350790612399578,
+            0.98828125
+          ],
+          [
+            "token",
+            1750,
+            0.013221417553722858,
+            0.9973958134651184
+          ],
+          [
+            "token",
+            2000,
+            0.011390800587832928,
+            0.9947916865348816
+          ],
+          [
+            "token",
+            2250,
+            0.008921395055949688,
+            0.99609375
+          ],
+          [
+            "token",
+            2500,
+            0.016847746446728706,
+            0.9895833134651184
+          ],
+          [
+            "token",
+            2750,
+            0.013010700233280659,
+            0.9947916865348816
+          ],
+          [
+            "token",
+            3000,
+            0.015830891206860542,
+            0.9921875
+          ],
+          [
+            "token",
+            3250,
+            0.01359771192073822,
+            0.9908854365348816
+          ],
+          [
+            "token",
+            3500,
+            0.01655661128461361,
+            0.9921875
+          ],
+          [
+            "token",
+            3600,
+            0.010419934056699276,
+            0.9947916865348816
+          ],
+          [
+            "slot",
+            150,
+            0.0493997186422348,
+            1.0
+          ],
+          [
+            "slot",
+            300,
+            0.013986906036734581,
+            1.0
+          ],
+          [
+            "slot",
+            450,
+            0.0035264233592897654,
+            1.0
+          ],
+          [
+            "slot",
+            600,
+            0.009869380854070187,
+            1.0
+          ],
+          [
+            "slot",
+            750,
+            0.027474097907543182,
+            0.99609375
+          ],
+          [
+            "slot",
+            900,
+            0.0036830732133239508,
+            1.0
+          ]
+        ],
+        "examples": 58000,
+        "head": "gold",
+        "mask_probability": 0.12,
+        "parameters": 50796,
+        "sha256": "c7d4955236b4a8c8e500940648b7d0257fbfaa79bb4383b95ac6191d107cd04e",
+        "slot_examples": 110572,
+        "steps": 3600,
+        "tokens": 2998891,
+        "training": {
+          "training-1.jsonl.gz": "fcdafd9f33a9ce5c75eb312790a96f1df97f8cad86c3db71b389e0097c2c8182",
+          "training-2.jsonl.gz": "efefec3a51695da200b958b4b3f9c046ffaac8c4f3a6ac4268172b095b94ebe5",
+          "training-3.jsonl.gz": "604bfde948f12b6e6b4681fd4688a5a0e3af123795677fda21c01a188ad55f49",
+          "training-4.jsonl.gz": "9b899ea88cb3081b4d7edef256f460384b8058a60a4e448ac10f7ec0cd464a50"
+        },
+        "version": 14,
+        "vocabulary": 346,
+        "width": 96
+      },
+      "version": 14,
+      "weights": "c7d4955236b4a8c8e500940648b7d0257fbfaa79bb4383b95ac6191d107cd04e"
+    },
+    {
+      "bytes": 4644738,
+      "dev": {
+        "by_category": {
+          "compare": 32,
+          "compound": 15,
+          "difference": 32,
+          "elision": 32,
+          "mixed": 32,
+          "near": 32,
+          "repeated": 32,
+          "sum": 32
+        },
+        "complete": 239,
+        "cues": {
+          "mixed": 118,
+          "prefix": 62,
+          "suffix": 59
+        },
+        "job_correct": 980,
+        "passed": 980,
+        "routes": {
+          "bound": 932,
+          "spatial": 68,
+          "v8": 24
+        }
+      },
+      "earlier": {
+        "by_category": {
+          "difference": 46,
+          "row": 49,
+          "sides": 44,
+          "sum": 50
+        },
+        "complete": 189,
+        "job_correct": 849,
+        "passed": 849,
+        "routes": {
+          "bound": 756,
+          "v8": 204
+        }
+      },
+      "eligible": true,
+      "legacy": 2822,
+      "retained": 2822,
+      "training": {
+        "classes": 58,
+        "curve": [
+          [
+            "token",
+            250,
+            0.017331555485725403,
+            0.9908854365348816
+          ],
+          [
+            "token",
+            500,
+            0.02191721647977829,
+            0.9895833134651184
+          ],
+          [
+            "token",
+            750,
+            0.03185874968767166,
+            0.98828125
+          ],
+          [
+            "token",
+            1000,
+            0.017402423545718193,
+            0.9934895634651184
+          ],
+          [
+            "token",
+            1250,
+            0.022796064615249634,
+            0.9921875
+          ],
+          [
+            "token",
+            1500,
+            0.024004347622394562,
+            0.98828125
+          ],
+          [
+            "token",
+            1750,
+            0.012410123832523823,
+            0.9947916865348816
+          ],
+          [
+            "token",
+            2000,
+            0.012687847018241882,
+            0.9934895634651184
+          ],
+          [
+            "token",
+            2250,
+            0.01378678996115923,
+            0.9934895634651184
+          ],
+          [
+            "token",
+            2500,
+            0.013244726695120335,
+            0.9934895634651184
+          ],
+          [
+            "token",
+            2750,
+            0.020119650289416313,
+            0.9908854365348816
+          ],
+          [
+            "token",
+            3000,
+            0.016717201098799706,
+            0.9908854365348816
+          ],
+          [
+            "token",
+            3250,
+            0.011030144989490509,
+            0.9934895634651184
+          ],
+          [
+            "token",
+            3500,
+            0.01782350055873394,
+            0.9895833134651184
+          ],
+          [
+            "token",
+            3750,
+            0.01091830525547266,
+            0.99609375
+          ],
+          [
+            "token",
+            3800,
+            0.006429565604776144,
+            0.99609375
+          ],
+          [
+            "slot",
+            150,
+            0.14043477177619934,
+            0.9921875
+          ],
+          [
+            "slot",
+            300,
+            0.03535088896751404,
+            0.9921875
+          ],
+          [
+            "slot",
+            450,
+            0.02735409326851368,
+            0.99609375
+          ],
+          [
+            "slot",
+            600,
+            0.018527142703533173,
+            0.99609375
+          ],
+          [
+            "slot",
+            750,
+            0.02862013690173626,
+            1.0
+          ],
+          [
+            "slot",
+            900,
+            0.017235690727829933,
+            1.0
+          ]
+        ],
+        "examples": 58000,
+        "head": "predicted",
+        "mask_probability": 0.12,
+        "parameters": 76172,
+        "sha256": "113492b004a713f9fd3dd9bb189e88906411dcdef7d51b1aaa562f885797bd4d",
+        "slot_examples": 221142,
+        "steps": 3800,
+        "tokens": 2998891,
+        "training": {
+          "training-1.jsonl.gz": "fcdafd9f33a9ce5c75eb312790a96f1df97f8cad86c3db71b389e0097c2c8182",
+          "training-2.jsonl.gz": "efefec3a51695da200b958b4b3f9c046ffaac8c4f3a6ac4268172b095b94ebe5",
+          "training-3.jsonl.gz": "604bfde948f12b6e6b4681fd4688a5a0e3af123795677fda21c01a188ad55f49",
+          "training-4.jsonl.gz": "9b899ea88cb3081b4d7edef256f460384b8058a60a4e448ac10f7ec0cd464a50"
+        },
+        "version": 15,
+        "vocabulary": 346,
+        "width": 128
+      },
+      "version": 15,
+      "weights": "113492b004a713f9fd3dd9bb189e88906411dcdef7d51b1aaa562f885797bd4d"
+    },
+    {
+      "bytes": 4644738,
+      "dev": {
+        "by_category": {
+          "compare": 32,
+          "compound": 27,
+          "difference": 32,
+          "elision": 32,
+          "mixed": 32,
+          "near": 32,
+          "repeated": 32,
+          "sum": 32
+        },
+        "complete": 251,
+        "cues": {
+          "mixed": 127,
+          "prefix": 63,
+          "suffix": 61
+        },
+        "job_correct": 1007,
+        "passed": 1007,
+        "routes": {
+          "bound": 988,
+          "spatial": 20,
+          "v8": 16
+        }
+      },
+      "earlier": {
+        "by_category": {
+          "difference": 46,
+          "row": 49,
+          "sides": 44,
+          "sum": 12
+        },
+        "complete": 151,
+        "job_correct": 773,
+        "passed": 773,
+        "routes": {
+          "bound": 756,
+          "v8": 204
+        }
+      },
+      "eligible": true,
+      "legacy": 2822,
+      "retained": 2822,
+      "training": {
+        "classes": 58,
+        "curve": [
+          [
+            "token",
+            250,
+            0.0450432263314724,
+            0.98828125
+          ],
+          [
+            "token",
+            500,
+            0.03614401817321777,
+            0.984375
+          ],
+          [
+            "token",
+            750,
+            0.032270271331071854,
+            0.9830729365348816
+          ],
+          [
+            "token",
+            1000,
+            0.049482423812150955,
+            0.9856770634651184
+          ],
+          [
+            "token",
+            1250,
+            0.03152398392558098,
+            0.9908854365348816
+          ],
+          [
+            "token",
+            1500,
+            0.04157445579767227,
+            0.9830729365348816
+          ],
+          [
+            "token",
+            1750,
+            0.03557523712515831,
+            0.9869791865348816
+          ],
+          [
+            "token",
+            2000,
+            0.02162156067788601,
+            0.98828125
+          ],
+          [
+            "token",
+            2250,
+            0.02781987003982067,
+            0.9869791865348816
+          ],
+          [
+            "token",
+            2500,
+            0.02524554915726185,
+            0.9869791865348816
+          ],
+          [
+            "token",
+            2750,
+            0.02424435131251812,
+            0.9934895634651184
+          ],
+          [
+            "token",
+            3000,
+            0.02842003107070923,
+            0.984375
+          ],
+          [
+            "token",
+            3250,
+            0.022543219849467278,
+            0.98828125
+          ],
+          [
+            "token",
+            3500,
+            0.022174352779984474,
+            0.9934895634651184
+          ],
+          [
+            "token",
+            3750,
+            0.022611523047089577,
+            0.9869791865348816
+          ],
+          [
+            "token",
+            4000,
+            0.031646084040403366,
+            0.9895833134651184
+          ],
+          [
+            "token",
+            4200,
+            0.014128890819847584,
+            0.9947916865348816
+          ],
+          [
+            "slot",
+            150,
+            0.15525788068771362,
+            0.98828125
+          ],
+          [
+            "slot",
+            300,
+            0.03995227441191673,
+            0.99609375
+          ],
+          [
+            "slot",
+            450,
+            0.013578425161540508,
+            1.0
+          ],
+          [
+            "slot",
+            600,
+            0.012420815415680408,
+            1.0
+          ],
+          [
+            "slot",
+            750,
+            0.05348687246441841,
+            0.99609375
+          ],
+          [
+            "slot",
+            900,
+            0.026569407433271408,
+            0.99609375
+          ]
+        ],
+        "examples": 58000,
+        "head": "balanced",
+        "mask_probability": 0.16,
+        "parameters": 76172,
+        "sha256": "641f3e185fab963b111fe982ad141956050d15dac3ddfc14f48be9eda6e53f69",
+        "slot_examples": 221144,
+        "steps": 4200,
+        "tokens": 2998891,
+        "training": {
+          "training-1.jsonl.gz": "fcdafd9f33a9ce5c75eb312790a96f1df97f8cad86c3db71b389e0097c2c8182",
+          "training-2.jsonl.gz": "efefec3a51695da200b958b4b3f9c046ffaac8c4f3a6ac4268172b095b94ebe5",
+          "training-3.jsonl.gz": "604bfde948f12b6e6b4681fd4688a5a0e3af123795677fda21c01a188ad55f49",
+          "training-4.jsonl.gz": "9b899ea88cb3081b4d7edef256f460384b8058a60a4e448ac10f7ec0cd464a50"
+        },
+        "version": 16,
+        "vocabulary": 346,
+        "width": 128
+      },
+      "version": 16,
+      "weights": "641f3e185fab963b111fe982ad141956050d15dac3ddfc14f48be9eda6e53f69"
+    }
+  ],
+  "challenger": "v14",
+  "challenger_sha256": "c7d4955236b4a8c8e500940648b7d0257fbfaa79bb4383b95ac6191d107cd04e",
+  "checkpoint_sha256": "d98789999fd86c454c4c274008edcea92710fe2dac24980132808de0b0ffeb46",
+  "exclusion": {
+    "dev": 512,
+    "overlaps": 0,
+    "training": 58000
+  },
+  "progress": [
+    {
+      "gain": 35,
+      "leader": 12,
+      "streak": 0,
+      "version": 12
+    },
+    {
+      "gain": 0,
+      "leader": 12,
+      "streak": 1,
+      "version": 13
+    },
+    {
+      "gain": 23,
+      "leader": 14,
+      "streak": 0,
+      "version": 14
+    },
+    {
+      "gain": 0,
+      "leader": 14,
+      "streak": 1,
+      "version": 15
+    },
+    {
+      "gain": 0,
+      "leader": 14,
+      "streak": 2,
+      "version": 16
+    }
+  ],
+  "sha256": {
+    "../lab/champion.npz": "b45582a035961370ed125f3f323f29340c4a19c33e95a00f1284fe76660cec81",
+    "../v10/freeze.json": "b11b7f001e71e0599dc9957e8e005373ad1a8f31853412944cc19ac6a42fd8af",
+    "../v10/policy.npz": "15521ee19ccffe73ed98a9f36ad4f90fe040263f4a4893fd6af7261f9c0136cb",
+    "../v10/policy.py": "338f7f01c8b0552fd6636f9dbc53599ea872fd07f09ba4edb938d20e00d21f49",
+    "../v10/spatial.py": "3956a03db873c32e3074df2a350b2d925013c0b1f967a07ca1132b4b13d85570",
+    "../v6/policy.npz": "edf983a90e07084f49c907d1ee63954b934970f69cb9f4b54c307822cd0d5a47",
+    "../v8/policy.npz": "f8e13febf308bf703f54303fdf7de9c2a2e4f7d2ea08a773d96b65a6c7513de0",
+    "../v9/policy.npz": "23e7a60b8a04dd19bcb48b5953c2e8f759c40870b97845da8e7f3143703dc53b",
+    "../v9/slots.py": "9e516183bf452a220e4341cd90705b9f53837eb6caa9230dd3c6c32c50015ff0",
+    "PROTOCOL.md": "4f1282c7fb0d8360b302e2536681c9330889c2a1a92b78d8a79085e786bae985",
+    "binding.py": "721a9c7a475700fdc182deb8bfc37a2df20585754db71caf845f454515345e47",
+    "curriculum.py": "c457a74be21a5aad74de53be3faaf960c52222c4cdc8cf55881b6ee45bc2947f",
+    "decisions.json.gz": "ef9018866a8db40dab887a2a951d9b4180af3558cba675dd91c3f02aa10f4167",
+    "development.jsonl.gz": "4301f7f48a81a641e0cca5e62338319c4ffbd0dd8688a2c094360f7715e267a1",
+    "development.py": "f58e8fb660efbe690900eef0e6855a8ae45cb4d8c35eb06b333d0752ff34848d",
+    "fit.py": "0753cf62b7f8310b290433e9f773a2a17a4aa3c4bed39631862d9853ea0637c5",
+    "language.py": "5410596922677d8ddc35567e143099b6d47cbc9c3542a572e3853232bf551b0b",
+    "measure.py": "0f72a902f44e153524ce9636e42f81441567d46114b90844d4b9f6ad53925053",
+    "policy.py": "a0be91eef440578d31aa6f086e8352889d3b57b8806e2ce9c56613dcb2671025",
+    "port/binding.lua": "35d763582ba2e529997c3217f4a422c63b0169fd5e7d174bbdaf2b6fd2ca657f",
+    "port/spatial-goal.txt": "3332fa6087044d4f63070b04a035f8fbd5e3b59f8c4746eae87fb78200a8a160",
+    "sealed/manifest.json": "1eac242d6f3d7e59ce3c9b2f4aaeb3312f9d7600b0cc8169858aa517b0f13c5b",
+    "select.py": "574ac5f27e0b54a4a4ce3e6857e61daf6cd988854a9d7816ca5f3aa11162f305",
+    "train.sh": "7b5d4f0e33c7bfa5a7d1b8246d8c1c2c093c0a773f274f6c20bfe1dcdd37b857",
+    "training-1.jsonl.gz": "fcdafd9f33a9ce5c75eb312790a96f1df97f8cad86c3db71b389e0097c2c8182",
+    "training-2.jsonl.gz": "efefec3a51695da200b958b4b3f9c046ffaac8c4f3a6ac4268172b095b94ebe5",
+    "training-3.jsonl.gz": "604bfde948f12b6e6b4681fd4688a5a0e3af123795677fda21c01a188ad55f49",
+    "training-4.jsonl.gz": "9b899ea88cb3081b4d7edef256f460384b8058a60a4e448ac10f7ec0cd464a50"
+  },
+  "v10": {
+    "dev": {
+      "by_category": {
+        "compare": 12,
+        "compound": 10,
+        "difference": 23,
+        "mixed": 19,
+        "near": 8,
+        "repeated": 24,
+        "sum": 9
+      },
+      "complete": 105,
+      "cues": {
+        "mixed": 50,
+        "prefix": 39,
+        "suffix": 16
+      },
+      "job_correct": 644,
+      "passed": 648,
+      "routes": {
+        "slots": 220,
+        "spatial": 502,
+        "v8": 302
+      }
+    },
+    "earlier": {
+      "by_category": {
+        "difference": 34,
+        "row": 39,
+        "sides": 1,
+        "sum": 28
+      },
+      "complete": 102,
+      "job_correct": 660,
+      "passed": 660,
+      "routes": {
+        "slots": 48,
+        "spatial": 484,
+        "v8": 428
+      }
+    },
+    "version": 10,
+    "weights": "15521ee19ccffe73ed98a9f36ad4f90fe040263f4a4893fd6af7261f9c0136cb"
+  },
+  "winner": "v14"
+}

@@ -1,0 +1,152 @@
+[
+  {
+    "title": "Dars: Dynamic action re-sampling to enhance coding agent performance by adaptive tree traversal",
+    "authors": "Aggarwal et al.",
+    "year": "2025",
+    "link": "https://arxiv.org/html/2612.44936v1#bib.bib1"
+  },
+  {
+    "title": "OpenCode: The open source ai coding agent",
+    "authors": "Anomaly",
+    "year": "2026",
+    "link": "https://arxiv.org/html/2612.44936v1#bib.bib2"
+  },
+  {
+    "title": "Claude Code",
+    "authors": "Anthropic",
+    "year": "2026",
+    "link": "https://arxiv.org/html/2612.44936v1#bib.bib3"
+  },
+  {
+    "title": "Swe-search: Enhancing software agents with monte carlo tree search and iterative refinement",
+    "authors": "Antoniades et al.",
+    "year": "2025",
+    "link": "https://arxiv.org/html/2612.44936v1#bib.bib4"
+  },
+  {
+    "title": "Web-shepherd: Advancing prms for reinforcing web agents",
+    "authors": "Chae et al.",
+    "year": "2026",
+    "link": "https://arxiv.org/html/2612.44936v1#bib.bib5"
+  },
+  {
+    "title": "Weboperator: Action-aware tree search for autonomous agents in web environment",
+    "authors": "Dihan et al.",
+    "year": "2025",
+    "link": "https://arxiv.org/html/2612.44936v1#bib.bib6"
+  },
+  {
+    "title": "Swe-replay: Efficient test-time scaling for software engineering agents",
+    "authors": "Ding & Zhang",
+    "year": "2026",
+    "link": "https://arxiv.org/html/2612.44936v1#bib.bib7"
+  },
+  {
+    "title": "Codemonkeys: Scaling test-time compute for software engineering",
+    "authors": "Ehrlich et al.",
+    "year": "2025",
+    "link": "https://arxiv.org/html/2612.44936v1#bib.bib8"
+  },
+  {
+    "title": "Swe-bench: Can language models resolve real-world github issues?",
+    "authors": "Jimenez et al.",
+    "year": "2024",
+    "link": "https://arxiv.org/html/2612.44936v1#bib.bib9"
+  },
+  {
+    "title": "Scaling test-time compute for agentic coding",
+    "authors": "Kim et al.",
+    "year": "2026",
+    "link": "https://arxiv.org/html/2612.44936v1#bib.bib10"
+  },
+  {
+    "title": "Tree search for language model agents",
+    "authors": "Koh et al.",
+    "year": "2025",
+    "link": "https://arxiv.org/html/2612.44936v1#bib.bib11"
+  },
+  {
+    "title": "LLM-as-a-verifier: A general-purpose verification framework",
+    "authors": "Kwok et al.",
+    "year": "2026",
+    "link": "https://arxiv.org/html/2612.44936v1#bib.bib12"
+  },
+  {
+    "title": "The probabilistic relevance framework: Bm25 and beyond",
+    "authors": "Robertson & Zaragoza",
+    "year": "2009",
+    "link": "https://arxiv.org/html/2612.44936v1#bib.bib13"
+  },
+  {
+    "title": "Scaling llm test-time compute optimally can be more effective than scaling parameters for reasoning",
+    "authors": "Snell et al.",
+    "year": "2025",
+    "link": "https://arxiv.org/html/2612.44936v1#bib.bib14"
+  },
+  {
+    "title": "Qwen2.5: A party of foundation models, September 2024",
+    "authors": "Team",
+    "year": "2024",
+    "link": "https://arxiv.org/html/2612.44936v1#bib.bib15"
+  },
+  {
+    "title": "Openhands: An open platform for ai software developers as generalist agents",
+    "authors": "Wang et al.",
+    "year": "2025",
+    "link": "https://arxiv.org/html/2612.44936v1#bib.bib16"
+  },
+  {
+    "title": "Agentless: Demystifying llm-based software engineering agents",
+    "authors": "Xia et al.",
+    "year": "2024",
+    "link": "https://arxiv.org/html/2612.44936v1#bib.bib17"
+  },
+  {
+    "title": "Deepseek-v4: Towards highly efficient million-token context intelligence",
+    "authors": "Xu et al.",
+    "year": "2026a",
+    "link": "https://arxiv.org/html/2612.44936v1#bib.bib18"
+  },
+  {
+    "title": "Self-improving language models with bidirectional evolutionary search",
+    "authors": "Xu et al.",
+    "year": "2026b",
+    "link": "https://arxiv.org/html/2612.44936v1#bib.bib19"
+  },
+  {
+    "title": "Swe-agent: Agent-computer interfaces enable automated software engineering",
+    "authors": "Yang et al.",
+    "year": "2024",
+    "link": "https://arxiv.org/html/2612.44936v1#bib.bib20"
+  },
+  {
+    "title": "Swe-smith: Scaling data for software engineering agents",
+    "authors": "Yang et al.",
+    "year": "2026",
+    "link": "https://arxiv.org/html/2612.44936v1#bib.bib21"
+  },
+  {
+    "title": "Tree of thoughts: Deliberate problem solving with large language models",
+    "authors": "Yao et al.",
+    "year": "2023a",
+    "link": "https://arxiv.org/html/2612.44936v1#bib.bib22"
+  },
+  {
+    "title": "React: Synergizing reasoning and acting in language models",
+    "authors": "Yao et al.",
+    "year": "2023b",
+    "link": "https://arxiv.org/html/2612.44936v1#bib.bib23"
+  },
+  {
+    "title": "Judging llm-as-a-judge with mt-bench and chatbot arena",
+    "authors": "Zheng et al.",
+    "year": "2023",
+    "link": "https://arxiv.org/html/2612.44936v1#bib.bib24"
+  },
+  {
+    "title": "Language agent tree search unifies reasoning, acting, and planning in language models",
+    "authors": "Zhou et al.",
+    "year": "2024",
+    "link": "https://arxiv.org/html/2612.44936v1#bib.bib25"
+  }
+]

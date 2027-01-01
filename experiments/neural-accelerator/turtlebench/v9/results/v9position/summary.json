@@ -1,0 +1,26 @@
+{
+  "cases": 256,
+  "changed_jobs": 50,
+  "checkpoint_sha256": "23e7a60b8a04dd19bcb48b5953c2e8f759c40870b97845da8e7f3143703dc53b",
+  "compiled": 100,
+  "note": "Post-freeze diagnostic only. Assign the first job to true on compiled prompts. V8 fallback is unchanged. Complete requires both readings and both orders.",
+  "position": {
+    "complete": 0,
+    "passed": 87,
+    "passed_by_order": {
+      "negative-first": 28,
+      "positive-first": 59
+    }
+  },
+  "primary_sha256": "31cd21a4234dff7046501c372c5d3986fde3f15bcf22ca54947a8e64cd3e617b",
+  "quartets": 64,
+  "same_opening": 256,
+  "v9": {
+    "complete": 19,
+    "passed": 123,
+    "passed_by_order": {
+      "negative-first": 64,
+      "positive-first": 59
+    }
+  }
+}

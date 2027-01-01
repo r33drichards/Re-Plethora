@@ -1,0 +1,123 @@
+{
+  "note": "Compare the same V6 checkpoint in v6live and this run. Times include inference and turtle calls. Setup and settling are reported separately. Server targets are 50 ms for normal and 5 ms for accelerated runs. Timing depends on concurrency, host load, caching, stopping and failures. These are not matched speed tests.",
+  "repeats": {
+    "contrast": {
+      "after": 66,
+      "before": 66,
+      "changed": {
+        "commands": 1,
+        "first_bits": 0,
+        "first_observation": 0,
+        "gained": 0,
+        "lost": 0,
+        "verdict": 0
+      },
+      "ids": {
+        "commands": [
+          "routes-two-piles-2"
+        ],
+        "first_bits": [],
+        "first_observation": [],
+        "gained": [],
+        "lost": [],
+        "verdict": []
+      },
+      "n": 480,
+      "previous_archive": "f0a3f23cd233e80cd951ad23b205170207b2bf73e4d23afbe16cc833a4218206"
+    },
+    "original": {
+      "after": 307,
+      "before": 307,
+      "changed": {
+        "commands": 0,
+        "first_bits": 0,
+        "first_observation": 0,
+        "gained": 0,
+        "lost": 0,
+        "verdict": 0
+      },
+      "ids": {
+        "commands": [],
+        "first_bits": [],
+        "first_observation": [],
+        "gained": [],
+        "lost": [],
+        "verdict": []
+      },
+      "n": 319,
+      "previous_archive": "0cdc0c5ff57afe4e0c1996e9b325cc265bef2587b89df7b3560bf8da05054c5d"
+    },
+    "sealed": {
+      "after": 16,
+      "before": 16,
+      "changed": {
+        "commands": 0,
+        "first_bits": 0,
+        "first_observation": 0,
+        "gained": 0,
+        "lost": 0,
+        "verdict": 0
+      },
+      "ids": {
+        "commands": [],
+        "first_bits": [],
+        "first_observation": [],
+        "gained": [],
+        "lost": [],
+        "verdict": []
+      },
+      "n": 120,
+      "previous_archive": "52ba058c52d7719572d52de5bb4dae136211f1d8c163793a44a55286d3474541"
+    }
+  },
+  "timing": {
+    "v6": {
+      "accelerated": {
+        "active_ms": 414017,
+        "calls": 7241,
+        "decisions": 8203,
+        "mean_decision_ms": 11.209,
+        "median_decision_ms": 2.148,
+        "median_episode_ms": 197.0,
+        "n": 1070,
+        "settle_ms": 9982,
+        "setup_ms": 166308
+      },
+      "normal": {
+        "active_ms": 45460,
+        "calls": 100,
+        "decisions": 108,
+        "mean_decision_ms": 15.025,
+        "median_decision_ms": 4.4295,
+        "median_episode_ms": 1035,
+        "n": 9,
+        "settle_ms": 25786,
+        "setup_ms": 6462
+      }
+    },
+    "v7": {
+      "accelerated": {
+        "active_ms": 489682,
+        "calls": 7525,
+        "decisions": 8467,
+        "mean_decision_ms": 13.609,
+        "median_decision_ms": 3.708,
+        "median_episode_ms": 238.5,
+        "n": 1070,
+        "settle_ms": 10531,
+        "setup_ms": 208597
+      },
+      "normal": {
+        "active_ms": 37439,
+        "calls": 89,
+        "decisions": 97,
+        "mean_decision_ms": 24.55,
+        "median_decision_ms": 6.849,
+        "median_episode_ms": 1136,
+        "n": 9,
+        "settle_ms": 26532,
+        "setup_ms": 5163
+      }
+    }
+  }
+}

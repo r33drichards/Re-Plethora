@@ -1,0 +1,76 @@
+{
+    "schema_version": 1,
+    "id": "a70dabba-5ccb-4cb8-9ce8-1285779047ce",
+    "started_at": "2026-12-31T12:25:51.192766",
+    "updated_at": "2026-12-31T12:39:37.764302",
+    "finished_at": "2026-12-31T12:39:37.764302",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "turtlebench-frozen-iterations__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "v18": 0.8046875,
+                        "v19": 0.7421875,
+                        "v20": 0.7890625,
+                        "v21": 0.7890625,
+                        "v22": 0.7421875,
+                        "v24": 0.7578125,
+                        "v25": 0.71875
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "v18": {
+                        "0.8046875": [
+                            "generalization__stBGnu6"
+                        ]
+                    },
+                    "v19": {
+                        "0.7421875": [
+                            "generalization__stBGnu6"
+                        ]
+                    },
+                    "v20": {
+                        "0.7890625": [
+                            "generalization__stBGnu6"
+                        ]
+                    },
+                    "v21": {
+                        "0.7890625": [
+                            "generalization__stBGnu6"
+                        ]
+                    },
+                    "v22": {
+                        "0.7421875": [
+                            "generalization__stBGnu6"
+                        ]
+                    },
+                    "v24": {
+                        "0.7578125": [
+                            "generalization__stBGnu6"
+                        ]
+                    },
+                    "v25": {
+                        "0.71875": [
+                            "generalization__stBGnu6"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

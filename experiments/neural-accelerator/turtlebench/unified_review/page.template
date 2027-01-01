@@ -1,0 +1,763 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>TurtleBench · Decision and JSON models in Minecraft</title>
+<style>
+:root{--ink:#183537;--green:#00664e;--green2:#92e3be;--muted:#496464;--line:#d1ded8;--paper:#f3f6f1;--light:#e2f4eb;--rust:#9b3c22;--warm:#ffebe2;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{font:15px/1.5 system-ui,sans-serif;margin:0;background:var(--paper);color:var(--ink);font-variant-numeric:tabular-nums}
+main{width:min(1180px,94%);margin:auto}
+nav,.row,.line,.tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+nav,.row{justify-content:space-between}
+nav{padding:19px 0;border-bottom:1px solid var(--line)}
+a{color:var(--green);text-underline-offset:4px}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav,.micro,.label{font:600 12px/1.45 var(--mono);text-transform:uppercase;letter-spacing:.05em}
+.micro{color:var(--green)}
+h1,h2,h3,p,pre{margin:0}
+h1,h2,h3{letter-spacing:-.035em;line-height:1.14}
+h1{font-size:clamp(34px,4.8vw,55px);max-width:690px;letter-spacing:-.052em}
+h2{font-size:25px}
+h3{font-size:19px}
+p{color:var(--muted);max-width:90ch}
+small,.small{color:var(--muted);font-size:13px}
+button,select,input{font:inherit;color:inherit;min-height:39px}
+button,select,input[type=search]{cursor:pointer;font-size:14px;border:1px solid #b9cec4;background:white;border-radius:8px;padding:8px 12px}
+button{font-weight:600}
+button:hover:not(:disabled){background:#e1f3ea;border-color:var(--green)}
+button[aria-pressed=true],button[aria-pressed=true]:hover,.primary{background:var(--ink);color:#fff;border-color:var(--ink)}
+.primary:hover:not(:disabled){background:var(--green)}
+button:disabled{cursor:default;opacity:.45}
+:focus-visible{outline:3px solid #cb791b;outline-offset:2px}
+header{display:grid;grid-template-columns:1.5fr 1fr;align-items:center;gap:30px;padding:28px 0}
+header p{margin-top:12px;font-size:16px}
+#stats{background:#153a3b;border-radius:14px;padding:20px 22px;color:white}
+#stats .label{color:#adeace}
+#stats b{font:600 34px/1.3 var(--mono);letter-spacing:-.06em}
+#stats small{color:#c2d8d2}
+.meter{background:#e18a67;height:9px;margin:6px 0 12px;border-radius:5px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--green2)}
+#overview{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+#overview strong{display:block;font-size:18px}
+.panel{border-radius:14px;border:1px solid var(--line);padding:20px;background:white;margin-bottom:16px}
+#groups{display:grid;grid-template-columns:repeat(6,1fr);gap:7px;margin-top:12px}
+#groups button{text-align:left;padding:10px 12px;display:grid;gap:3px}
+#groups span{font:13px var(--mono)}
+#groups b{overflow-wrap:anywhere}
+#groups .meter{height:5px;margin:4px 0}
+#groups .meter i{background:#379e78}
+#groups button[aria-pressed=true] i{background:var(--green2)}
+#filters{display:grid;grid-template-columns:1fr .85fr 1.4fr 1.8fr;gap:9px;margin:14px 0 10px}
+#filters input,#filters select{display:block;width:100%;margin-top:3px}
+#filters input{cursor:text}
+#filters label{color:var(--muted);font-size:13px;font-weight:600}
+#filters input,#filters select{font-weight:400;color:var(--ink)}
+#goBuild{background:var(--light);color:var(--green);border-color:#aedbc4}
+#goFailures{color:var(--rust)}
+#failedFamilies{margin-top:12px}
+#failedFamilies button{font-size:13px;padding:6px 10px;min-height:34px}
+#matched{background:#fff;padding-top:16px;padding-bottom:16px}
+#matched p{max-width:none;margin-top:6px}
+#matched span{font:600 14px var(--mono)}
+#matched details{margin-top:10px;padding:9px 0 0;font-size:14px}
+#supplement{border-left:5px solid #427189;padding-top:14px;padding-bottom:14px}
+#supplement p{margin:6px 0 10px;max-width:none}
+#supplement .label{color:#37627a}
+#tunedRates{font:600 17px var(--mono)}
+#tunedPairs button{font-size:13px}
+#tunedPairs span{margin-left:6px;font-family:var(--mono)}
+#tunedPairs small{display:inline-block;max-width:none}
+#reasons{margin-top:8px}
+#reasons button{font-size:13px;min-height:34px;padding:5px 10px}
+#reasons button span{margin-left:6px}
+#pairedRates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:12px 0 8px}
+#pairedRates .rateLine{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between}
+#pairedRates .meter{margin:5px 0;height:7px;background:#e3ece8}
+#pairedRates .meter i{background:#298765}
+#pairedRates>div:nth-child(2) .meter i{background:#416b9c}
+#pairedRates>div:nth-child(3) .meter i{background:#b44d2e}
+#pairs button{display:flex;align-items:center;gap:7px;font-size:13px;min-height:34px;padding:5px 10px}
+#mode{padding-top:13px;gap:8px}
+#jump{margin-top:12px;color:var(--green);display:inline-flex;gap:7px;font-weight:600;font-size:14px}
+#api{margin-top:16px}
+#api h3,#api .line{margin:10px 0}
+#api pre{margin-top:6px;min-height:44px}
+#api details{padding-bottom:4px}
+#apiSeq{max-height:130px;overflow:auto;padding:4px;margin:0 -4px;display:flex;flex-wrap:wrap;gap:5px}
+#apiSeq button{min-height:32px;padding:6px 8px;font:13px/1.25 var(--mono);border-radius:6px}
+#apiSeq button.failed{border-color:#cf572e}
+#apiReply{background:#153a3b;color:#d6f8e6}
+#apiOutcome{font:600 16px/1.5 var(--mono);overflow-wrap:anywhere}
+#apiHint{margin:8px 0}
+.pairCols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,355px),1fr));gap:14px}
+.pairCols>*{display:flex;flex-direction:column}
+#caseTitle{overflow-wrap:anywhere}
+.tag{font:600 13px var(--mono);border-radius:6px;padding:5px 9px;color:var(--green);background:var(--light)}
+.fail{color:var(--rust);background:var(--warm)}
+#issue{margin-top:9px;color:var(--rust);overflow-wrap:anywhere}
+#goal{background:#f1f6f1;color:var(--ink);padding:12px 15px;border-radius:7px;font-size:16px;border-left:4px solid #288161;max-width:none;margin-top:14px}
+#comparison,#control{padding:10px 0 0;gap:7px}
+#model{overflow-wrap:anywhere}
+#goControl{color:var(--rust)}
+#old{font-size:13px}
+#historical{border-top:0;padding:0;margin:0}
+#historical summary{padding:6px 0}
+#replay{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);gap:18px;margin-top:16px}
+#stage{min-height:308px;background:#123536;color:white;border-radius:12px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between}
+#stage .row{padding:13px 16px;gap:6px;color:#d6f8e6}
+#stage svg{display:block;width:100%;height:clamp(220px,22vw,300px)}
+#stage .foot{font-size:13px;color:#d2e8df;padding:8px 16px 14px;line-height:1.4}
+#stage .foot b{color:#fff}
+#sceneInfo{display:grid;grid-template-columns:repeat(3,1fr);padding:10px 18px;gap:9px}
+#sceneInfo div{border-radius:8px;background:#204849;padding:9px}
+#sceneInfo small{color:#afd2c9;display:block}
+#sceneInfo b{font:600 15px var(--mono);overflow-wrap:anywhere}
+#detail{display:flex;flex-direction:column;gap:12px;padding:5px 0}
+#call{font:600 clamp(18px,2.2vw,25px)/1.35 var(--mono);letter-spacing:-.05em;overflow-wrap:anywhere}
+#detail table{font-size:14px;border-collapse:collapse;width:100%;text-align:left}
+th,td{padding:5px 8px;border-bottom:1px solid #e3ebe6}
+th{font-size:12px;color:var(--muted);font-weight:550}
+td{font:13px/1.35 var(--mono);overflow-wrap:anywhere}
+#rank{display:grid;gap:4px;font:13px var(--mono)}
+.rank{display:grid;grid-template-columns:91px 1fr 68px;align-items:center;gap:8px}
+.rank .meter{background:#eef1ee;margin:0}
+.rank i{background:#83aba0}
+.rank b{text-align:right}
+.rank:first-child i{background:var(--green)}
+#track{display:grid;grid-template-columns:auto auto 1fr auto;gap:10px;align-items:center;margin:14px 0 8px}
+input[type=range]{width:100%;margin:0;cursor:pointer;accent-color:#087357}
+.tools{gap:6px}
+#seq{max-height:153px;overflow:auto;padding:4px;margin:0 -4px;display:flex;flex-wrap:wrap;gap:5px;align-items:start}
+#seq button{min-height:32px;padding:6px 8px;font:13px/1.25 var(--mono);border-radius:6px}
+#seq span{margin-right:6px;font-size:11px;opacity:.82}
+#seq button.failed{border-color:#cf572e}
+#raw{border-top:1px solid var(--line);margin-top:15px;padding-top:15px}
+#panes{margin:12px 0 8px}
+#panes button{font-size:13px}
+#columns{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,355px),1fr));gap:12px;margin-top:10px}
+#columns>div{display:flex;flex-direction:column;gap:6px}
+pre{font:13px/1.55 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto;border-radius:8px;background:#f0f4f1;padding:13px;max-height:425px;flex:1}
+details{margin-top:13px;border-top:1px solid var(--line);padding:12px 0}
+summary{cursor:pointer;font-weight:600}
+details p{margin-top:9px}
+footer{font-size:13px;display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between;margin:14px 0 35px}
+@media(max-width:940px){
+ #filters{grid-template-columns:1fr 1fr}
+ #groups{grid-template-columns:repeat(3,1fr)}
+ #replay{grid-template-columns:1fr}
+ #stage svg{height:280px}
+ header{grid-template-columns:1fr;gap:15px}
+}
+@media(max-width:570px){
+ nav{padding:14px 0}
+ header{padding:20px 0}
+ header p,#goal{font-size:15px}
+ .panel{padding:13px}
+ #groups{grid-template-columns:1fr 1fr}
+ #pairedRates{grid-template-columns:1fr;gap:6px}
+ #pairs button{padding:5px 7px}
+ #groups button{display:grid;grid-template-columns:1fr auto;align-items:center;gap:3px;font-size:13px;padding:9px}
+ #groups span{font-size:12px}
+ #groups .meter{grid-column:1/-1}
+ #filters label:nth-child(n+3){grid-column:1/-1}
+ #stats{padding:14px 16px}
+ #stats b{font-size:28px}
+ #overview{grid-template-columns:1fr .8fr 1fr}
+ #overview strong{font-size:16px}
+ #overview small{font-size:12px}
+ #caseTitle{font-size:21px}
+ #stage{min-height:230px}
+ #stage svg{height:214px}
+ #sceneInfo{grid-template-columns:1fr 1fr;padding:5px 10px}
+ #stage .row{font-size:11px}
+ #stage .foot{font-size:12px}
+ #track{gap:5px}
+ #seq{max-height:153px}
+ button{padding:7px 9px;font-size:13px}
+ th,td{padding:5px;font-size:12px}
+}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="../../index.html">← Review notebook</a><span>TurtleBench &nbsp; / &nbsp; Minecraft 1.21.1 · CC:Tweaked 1.123.0</span></nav>
+<header>
+ <div><div class="micro">TACT V4 · Verified Minecraft sessions</div>
+ <h1>319 cases, three controllers</h1>
+ <p>V4 uses the same decision model for every task, including the beacon. Two more controllers emit JSON. Each sees fresh observations and gets its own CC:Tweaked turtle in Minecraft. The host runs inference one step at a time.</p>
+ <a href="#episode" id="jump">Replay the beacon build ↓</a></div>
+ <div id="stats">
+  <div class="label">V4 · Verified pass rate</div>
+  <div class="row"><b id="rate"></b><small id="passed"></small></div>
+  <div id="progress" class="meter"></div>
+  <div id="overview"></div>
+ </div>
+</header>
+<section id="matched" class="panel" hidden>
+ <div class="row"><h2>Task completion in Minecraft</h2><button id="showJson">Inspect raw JSON ↓</button></div>
+ <p>Each controller gets the same goal and starting setup in a fresh session. V4 chooses one of 20 actions. The JSON models must emit a single valid call before the turtle can act.</p>
+ <div id="pairedRates"></div>
+ <h3>V4 vs. frozen JSON</h3>
+ <div id="pairs" class="tools" aria-label="Filter matched results"></div>
+ <p class="small" id="jsonTotals"></p>
+ <details><summary>How did the direct JSON runs end?</summary>
+  <div id="reasons" class="tools" aria-label="Filter by how the JSON run ended"></div>
+  <p class="small" id="rejectionStats"></p>
+ </details>
+</section>
+<section id="supplement" class="panel" hidden>
+ <div class="row"><div class="line"><span class="label">Same learned state</span><h3>Tuned JSON</h3><b id="tunedRates"></b></div><button id="showSft">Inspect tuned JSON ↓</button></div>
+ <p>A second trained head reads V4’s 80 hidden values, derived from the goal and 197 sensor features. It predicts JSON tokens in parallel without access to V4’s action scores. These are separate runs on the same 319 cases.</p>
+ <p id="divergenceSummary"></p>
+ <div id="tunedPairs" class="tools" aria-label="Filter tuned JSON outcomes"></div>
+</section>
+<section class="panel">
+ <div class="row"><h2>Explore the V4 results</h2>
+  <div class="tools"><button id="goBuild">Beacon replay</button><button id="goFailures">Show V4 failures</button><button id="reset">All cases</button></div>
+ </div>
+ <div id="groups"></div>
+ <div id="failedFamilies" class="tools" hidden></div>
+ <div id="filters">
+  <label>Task family<select id="family"></select></label>
+  <label>V4 result<select id="status"><option value="">All results</option><option value="pass">Passed</option><option value="fail">Failed</option></select></label>
+  <label>Search instructions<input id="search" type="search" placeholder="Try fuel, stairs, carrots…"></label>
+  <label id="caseLabel">Case<select id="pick"></select></label>
+ </div>
+ <div class="row"><small id="matches" aria-live="polite"></small><div class="tools"><button id="earlier">← Previous case</button><button id="later">Next case →</button></div></div>
+</section>
+<section class="panel" id="episode">
+ <div class="row">
+  <div><div id="meta" class="micro"></div><h2 id="caseTitle"></h2></div>
+  <div class="line"><span class="tag" id="grade"></span><button id="save">Save trial JSON ↓</button></div>
+ </div>
+ <div id="mode" class="line" hidden><button id="viewV4"></button><button id="viewJSON" hidden></button><button id="viewSft" hidden></button><small>Independent runs of this case</small></div>
+ <p id="issue" hidden></p>
+ <p id="goal"></p>
+ <div id="comparison" class="line"><span class="tag fail">V3 · Fail</span><span id="old"></span>
+  <details id="historical"><summary>View V3 decision</summary><pre id="v3"></pre></details></div>
+ <div id="control" class="line"><button id="goControl">Turn-only control</button><span id="note" class="small"></span></div>
+ <div id="api" hidden>
+  <div class="row"><b id="apiInfo"></b><button id="apiSave">Save response JSON ↓</button></div>
+  <p id="apiHint" class="small"></p>
+  <div id="apiSeq"></div>
+  <div class="line"><span class="micro" id="apiIndex"></span><span class="tag" id="apiOk"></span><span id="apiOutcome"></span></div>
+  <p id="apiTime" class="small"></p>
+  <div class="pairCols">
+   <div><h3 id="apiPrompt"></h3><small id="apiTruncated"></small><pre id="apiRequest"></pre></div>
+   <div><h3>Raw model output</h3><small id="apiTokens"></small><pre id="apiReply"></pre></div>
+  </div>
+  <details id="sftInputs" hidden><summary>Live observation features and verifier request</summary>
+   <p>The encoder takes the wrapped goal. The controller uses the same feature extraction and hidden layers as V4. The text request below was recorded to verify the observation. The tuned model only encoded the goal as text.</p>
+   <div class="pairCols"><div><h3>Recorded features</h3><pre id="sftFeatures"></pre></div><div><h3>Verifier request</h3><pre id="sftVerifier"></pre></div></div>
+  </details>
+  <details><summary>Tool schema and exact token IDs</summary>
+   <p id="tokenInfo"></p>
+   <div class="pairCols"><div><h3>Available tools</h3><pre id="schema"></pre></div><div><h3>Recorded tokens</h3><pre id="ids"></pre></div></div>
+   <h3 id="provenance"></h3><pre id="upstream"></pre>
+  </details>
+  <details><summary>Observation and CC sensors</summary>
+   <div class="pairCols"><div><h3>Observation before formatting</h3><pre id="apiObs"></pre></div><div><h3>CC readings before the decision</h3><pre id="apiSense"></pre></div></div>
+  </details>
+  <details><summary>Command receipt and final world state</summary>
+   <div class="pairCols"><div><h3>CC receipt</h3><pre id="apiReceipt"></pre></div><div><h3>Final state and verdict</h3><pre id="apiAfter"></pre></div></div>
+  </details>
+ </div>
+ <div id="v4">
+ <div id="replay">
+  <div id="stage">
+   <div class="row label"><span id="sceneLabel"></span><span id="sceneState"></span></div>
+   <svg viewBox="0 0 452 298" id="scene" role="img" aria-label="Isometric reconstruction of server blocks and turtle"></svg>
+   <div id="sceneInfo"></div><div class="foot" id="sceneFoot"></div>
+  </div>
+  <div id="detail">
+   <div class="row"><span class="micro" id="decision"></span><span class="tag" id="ok"></span></div>
+   <div id="call" aria-live="polite"></div>
+   <p id="timing" class="small"></p>
+   <table aria-label="Before and after the decision" id="change"></table>
+   <div class="row"><b>Top action scores</b><small>Raw logits</small></div>
+   <div id="rank"></div>
+  </div>
+ </div>
+ <div id="track"><button id="play" class="primary">▶ Replay</button><button id="prev" aria-label="Previous decision">←</button>
+ <input id="seek" aria-label="Decision" type="range" min="1" step="1"><button id="next" aria-label="Next decision">→</button></div>
+ <div id="seq"></div>
+ <div id="raw" class="row"><h2>Recorded data</h2><button id="saveStep">Save decision JSON ↓</button></div>
+ <div id="panes" class="tools"></div>
+ <p id="explanation" class="small"></p><div id="columns"></div>
+ </div>
+ <details><summary>How the V4 model and verifier work</summary>
+ <p>TACT maps the goal to 512 numbers. The action head combines these with 197 sensor features and returns 20 scores. The largest score selects one action. The same weights serve every task, including construction. Training included beacon demonstrations on practice sites.</p>
+ <p>Joint training used 1,238 trajectories with 9,303 teacher actions and 55,818 supervised examples. The training set paired 111 beacon sites with separate turn-only instructions. The live control changes the goal on the same starting site and is excluded from the 319 cases.</p>
+ <p>The input includes relative block and item readings, slot contents, fuel, previous action and pose. GameTest supplies position, heading and some terrain information, including crop age. A verifier checks the CC command receipts and the final Minecraft state.</p>
+ <p>Activation requires a complete 3 × 3 iron base, a beacon at the center above it, level 1 or higher, visible sky and at least one beam segment. The server checks after a passive wait. Each run also has inventory, placement and final pose checks.</p>
+ <p>The 318 other benchmark cases used accelerated Minecraft ticks for coverage. The build and its separate control used the standard tick setting. Wall times between the two settings are not directly comparable.</p>
+ <p id="model" class="small"></p>
+ </details>
+</section>
+<footer><a href="../training.html">Browse training examples →</a><a href="../report/index.html">Earlier live V3 results →</a><span>Offline replay · No connection required</span></footer>
+</main>
+<script type="application/json" id="results">/*RECORDS*/</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), set=(id,text)=>$(id).textContent=text;
+const data=JSON.parse($('results').textContent), rows=data.cases, build=rows.find(r=>r.family==='beacon-build');
+const wins=rs=>rs.filter(r=>r.success).length, total=wins(rows);
+const sec=ms=>(ms/1000).toFixed(3)+' s', pct=n=>(100*n).toFixed(1)+'%';
+const node=(tag,text,css)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(css)e.className=css;return e};
+const mark=(b,p)=>b.setAttribute('aria-pressed',String(p));
+const button=(label,fn)=>{const b=node('button',label);b.onclick=fn;return b};
+function meter(portion){const i=node('i');i.style.width=100*portion+'%';return i}
+const groupNames={regular:'Regular',construction:'Construction',blind:'Blind wording',intent:'Intent',reserve:'Reserve',stress:'Stress',control:'Separate control · outside 319'};
+const groups=[...new Set(rows.map(r=>r.group))];
+let group='',selected=build,matches=[],index=0,timer=null,tab=0,revision=0;
+let pair=null,jsonMode='';
+const cursors={json:0,sft:0};
+const verdict=won=>won?'Pass':'Fail';
+const joinNum=n=>n.toLocaleString('en-US');
+const endings={rejected:'Response rejected',loop:'Repeated state',execution:'CC call failed',budget:'Budget exhausted',stop:'Model stopped',
+ invalid_json:'Malformed JSON',duplicate_key:'Duplicate key',not_one_call:'Expected an array of one call',bad_call_shape:'Incorrect call fields',unknown_tool:'Unknown tool',invalid_arguments:'Invalid arguments'};
+const reason=m=>m.error||m.termination;
+function makePair(name,test,arm,target='pairs'){
+ const count=rows.filter(test).length;
+ const b=button(name,()=>{
+   const next=pair?.name===name?null:{test,name};
+   clearFilters();group='';pair=next;jsonMode=arm;filter();
+ });
+ b.append(node('span',count));b.disabled=!count;b.dataset.pair=name;
+ $(target).append(b);
+}
+if(data.json){
+ $('matched').hidden=$('mode').hidden=$('viewJSON').hidden=false;
+ const compared=rows.map(r=>r.json_stats), won=wins(compared);
+ const sum=k=>compared.reduce((s,m)=>s+m[k],0);
+ for(const [name,count] of [['V4 decisions',total],['Tuned JSON',wins(rows.map(r=>r.sft_stats))],['Frozen JSON',won]]){
+   const row=node('div'), info=node('div',undefined,'rateLine'), track=node('div',undefined,'meter');
+   info.append(node('b',name),node('span',count+' / '+rows.length+' · '+pct(count/rows.length)));
+   track.append(meter(count/rows.length));row.append(info,track);$('pairedRates').append(row);
+ }
+ for(const [name,test,arm] of [
+   ['V4 only',r=>r.success&&!r.json_stats.success,''],
+   ['JSON only',r=>!r.success&&r.json_stats.success,'json'],
+   ['Both passed',r=>r.success&&r.json_stats.success,''],
+   ['Both failed',r=>!r.success&&!r.json_stats.success,''],
+   ['Invalid call',r=>r.json_stats.rejected>0,'json'],
+   ['Prompt truncated',r=>r.json_stats.truncated>0,'json']
+ ])makePair(name,test,arm);
+ for(const key of new Set(compared.map(reason))){
+   makePair(endings[key]||key,r=>reason(r.json_stats)===key,'json','reasons');
+ }
+ const full=compared.filter(m=>!m.truncated), clipped=compared.filter(m=>m.truncated);
+ set('rejectionStats','Each case has one ending. The parser rejected a response in '+full.filter(m=>m.rejected).length+' of '+full.length+' cases with complete prompts and '+clipped.filter(m=>m.rejected).length+' of '+clipped.length+' cases with a truncated prompt.');
+ set('jsonTotals',joinNum(sum('rejected'))+' of '+joinNum(sum('responses'))+' outputs were rejected. The JSON controller sent '+joinNum(sum('calls'))+' calls to CC. Initial observations matched in '+sum('same_initial')+' cases. The last two filters overlap the outcome groups.');
+}
+if(data.sft){
+ $('supplement').hidden=$('mode').hidden=$('viewSft').hidden=false;
+ const tuned=rows.map(r=>r.sft_stats), passed=wins(tuned);
+ set('tunedRates',passed+' / '+rows.length+' · '+pct(passed/rows.length));
+ const gap=rows.filter(r=>r.success&&!r.sft_stats.success);
+ const blocked=gap.filter(r=>r.sft_stats.divergence==='rejection').length;
+ const different=gap.filter(r=>r.sft_stats.divergence==='choice').length;
+ set('divergenceSummary','V4 passed '+gap.length+' cases that tuned JSON failed. On matching inputs, their first difference was a rejected response in '+blocked+' cases and a different valid action in '+different+'.');
+ makePair('Rejected first',r=>r.success&&!r.sft_stats.success&&r.sft_stats.divergence==='rejection','sft','tunedPairs');
+ makePair('Different action first',r=>r.success&&!r.sft_stats.success&&r.sft_stats.divergence==='choice','sft','tunedPairs');
+ makePair('Tuned failures',r=>!r.sft_stats.success,'sft','tunedPairs');
+ makePair('Invalid tuned calls',r=>r.sft_stats.rejected>0,'sft','tunedPairs');
+ makePair('Verdict differs from V4',r=>r.success!==r.sft_stats.success,'sft','tunedPairs');
+ $('tunedPairs').append(node('small',joinNum(tuned.reduce((s,m)=>s+m.responses,0))+' outputs · '+joinNum(tuned.reduce((s,m)=>s+m.rejected,0))+' rejected · '+joinNum(tuned.reduce((s,m)=>s+m.calls,0))+' CC calls'));
+}
+set('rate',pct(total/rows.length));set('passed',total+' / '+rows.length+' passed');
+$('progress').append(meter(total/rows.length));
+for(const [k,v] of [['Failures',rows.length-total],['Action heads',1],['CC calls',rows.reduce((sum,r)=>sum+r.calls,0).toLocaleString('en-US')]]){
+ const b=node('div');b.append(node('strong',v),node('small',k));$('overview').append(b);
+}
+set('model','unified.npz · SHA-256 '+data.model);
+for(const name of groups){
+ const subset=rows.filter(r=>r.group===name);
+ const b=button(undefined,()=>{group=group===name?'':name;clearFilters();filter()});
+ const track=node('div',undefined,'meter');track.append(meter(wins(subset)/subset.length));
+ b.append(node('b',groupNames[name]||name),node('span',wins(subset)+' / '+subset.length),track);
+ b.dataset.group=name;$('groups').append(b);
+}
+function clearFilters(){
+ $('search').value='';$('status').value='';$('family').value='';pair=null;
+}
+function filter(prefer){
+ pause();
+ const query=$('search').value.trim().toLowerCase();
+ const grouped=rows.filter(r=>!group||r.group===group);
+ const family=$('family').value;
+ $('family').replaceChildren(new Option('All families',''),...[...new Set(grouped.map(r=>r.family))].sort().map(n=>new Option(n,n)));
+ if(grouped.some(r=>r.family===family))$('family').value=family;
+ for(const b of $('groups').children)mark(b,b.dataset.group===group);
+ for(const b of document.querySelectorAll('[data-pair]'))mark(b,b.dataset.pair===pair?.name);
+ $('failedFamilies').hidden=$('status').value!=='fail';
+ if(!$('failedFamilies').hidden){
+   const counts=new Map();
+   for(const r of grouped)if(!r.success&&(!pair||pair.test(r)))counts.set(r.family,(counts.get(r.family)||0)+1);
+   const buttons=[...counts].sort((a,b)=>b[1]-a[1]).map(([name,count])=>{
+     const b=button(name+' · '+count,()=>{$('family').value=family===name?'':name;$('search').value='';filter()});
+     mark(b,name===family);return b;
+   });
+   $('failedFamilies').replaceChildren(node('small','V4 failures by family'),...buttons);
+ }
+ matches=grouped.filter(r=>(!pair||pair.test(r))&&(!$('family').value||r.family===$('family').value)&&
+   (!$('status').value||r.success===($('status').value==='pass'))&&
+   (r.id+' '+r.family+' '+r.fixture.goal+' '+r.errors.join(' ')).toLowerCase().includes(query));
+ $('pick').replaceChildren(...matches.map((r,i)=>new Option('V4 '+verdict(r.success)+' · '+r.id,i)));
+ $('episode').hidden=$('pick').disabled=!matches.length;
+ let counts=matches.length+' matching '+(matches.length===1?'case':'cases')+' · V4 passed '+wins(matches);
+ if(data.json)counts+=' · Direct JSON passed '+wins(matches.map(r=>r.json_stats));
+ if(data.sft)counts+=' · Tuned JSON passed '+wins(matches.map(r=>r.sft_stats));
+ set('matches',matches.length?counts:'No matches. Clear the filters or change your search.');
+ const pick=matches.includes(prefer)?prefer:matches[0];
+ openCase(matches.indexOf(pick));
+}
+async function expand(record){
+ if(!record.zip)return;
+ const binary=Uint8Array.from(atob(record.zip),c=>c.charCodeAt(0));
+ const stream=new Blob([binary]).stream().pipeThrough(new DecompressionStream('gzip'));
+ Object.assign(record,JSON.parse(await new Response(stream).text()));
+ delete record.zip;
+}
+async function openCase(i,control=false){
+ pause();
+ const version=++revision;
+ $('earlier').disabled=control||i<=0;$('later').disabled=control||i<0||i>=matches.length-1;
+ if(i<0)return;
+ $('pick').value=control?'':String(i);
+ selected=control?data.control:matches[i];
+ if(selected.zip){
+   $('episode').hidden=true;
+   try{await expand(selected)}catch(e){set('matches','This compressed case needs a current browser with gzip decompression.');return}
+   if(version!==revision)return;
+ }
+ $('episode').hidden=false;
+ const r=selected,n=r.trace.length;
+ set('caseTitle',r.id);
+ set('goal',r.fixture.goal);
+ $('historical').open=false;
+ $('control').hidden=r!==build&&!control;
+ set('goControl',control?'Return to beacon':'Inspect turn-only control');
+ set('note',control?'Separate control, excluded from the 319 cases. V4 moved and dropped all nine iron blocks after turning.':
+      'Same site, different goal · V4 failed with '+data.control.trace.map(t=>t.action).join(' → ')+' · excluded from the 319 cases.');
+ if(r===build){
+   const old=data.previous;
+   set('old','On this same fixture, the previous general model stopped immediately with no turtle calls. V4 issued '+(r.cc.length-1)+'.');
+   set('v3',pretty({model:'V3',session:old.session,decisions:old.trace,errors:old.errors}));
+ }
+ $('seek').max=n;$('seek').disabled=$('play').disabled=n<2;
+ const failures=new Set([...r.errors.join(' ').matchAll(/(?:failed command|unauthorized edit) at (\d+)/g)].map(m=>+m[1]));
+ $('seq').replaceChildren(...r.trace.map((t,j)=>{
+   const b=button(t.action,()=>scrub(j));b.prepend(node('span',j+1));
+   if(!t.ok||failures.has(j+1))b.className='failed';
+   return b;
+ }));
+ tab=0;index=r===build?n-1:0;
+ set('viewV4','V4 actions · '+verdict(r.success));
+ for(const [profile,id,label] of [['json','viewJSON','Direct JSON'],['sft','viewSft','Tuned JSON']]){
+   if(!r[profile])continue;
+   const want=pair?.name==='Prompt truncated'&&profile==='json'?t=>t.truncated:t=>t.error;
+   const difference=profile==='sft'&&['Rejected first','Different action first'].includes(pair?.name);
+   cursors[profile]=difference?r.sft_stats.step:Math.max(0,r[profile].trace.findIndex(want));
+   if(difference)index=r.sft_stats.step;
+   set(id,label+' · '+verdict(r[profile].success));
+ }
+ mode(jsonMode);
+}
+function mode(api){
+ pause();jsonMode=api;
+ const r=selected,m=api?r[api]:r,tuned=api==='sft';
+ $('v4').hidden=!!api;$('api').hidden=!api;
+ $('comparison').hidden=!!api||r!==build;
+ mark($('viewV4'),!api);mark($('viewJSON'),api==='json');mark($('viewSft'),tuned);
+ set('meta',(tuned?'Tuned JSON':api?'Frozen TACT · JSON':'V4')+' · '+(groupNames[r.group]||r.group)+' · '+m.archive+' / session '+m.session);
+ set('grade',verdict(m.success));$('grade').className=m.success?'tag':'tag fail';
+ $('issue').hidden=!m.errors.length;set('issue',m.errors.join(' · '));
+ if(!api){seek(index);return}
+ $('sftInputs').hidden=!tuned;
+ set('apiPrompt',tuned?'Encoded goal':'Full request');
+ set('schema',data[api].schema);
+ set('upstream',pretty(data[api].upstream));
+ set('provenance',tuned?'Model hashes and verifier metadata':'Frozen model and schema IDs');
+ set('tokenInfo',tuned?
+   'The tool list below is used for validation. The tuned model predicts 15 token positions in parallel from V4’s hidden state. It uses the TACT token IDs seen in the training outputs plus the end token. There are no position-specific masks. The recorded output excludes the end token.':
+   'The schema is encoded separately. The request above includes the <q> wrapper and trailing newline. The token IDs record the actual input after the 256-token limit. Generation stops at the end token or 96 tokens. The output IDs exclude the end token.');
+ $('apiSeq').replaceChildren(...m.trace.map((t,j)=>{
+   const b=button((j+1)+' '+(t.action||'Rejected'),()=>showJson(j));
+   if(!t.ok)b.className='failed';
+   return b;
+ }));
+ showJson(cursors[api]);
+}
+function showJson(i){
+ cursors[jsonMode]=i;
+ const p=selected[jsonMode],t=p.trace[i],receipt=t.dispatched?p.cc[i+1]:null,tuned=jsonMode==='sft';
+ set('apiInfo',p.trace.length+(p.trace.length===1?' response':' responses')+' · '+p.calls+(p.calls===1?' CC call':' CC calls')+' · '+sec(p.elapsed_ms)+' loop · '+endings[p.termination]);
+ set('apiHint','Each output must name one declared tool with valid arguments. Rejection ends the run immediately. '+(selected[jsonMode+'_stats'].same_initial?'Initial observations matched V4.':'Initial observations differed from V4.'));
+ if(tuned&&i===selected.sft_stats.step){
+   $('apiHint').append(' First difference on identical features. V4 chose '+selected.sft_stats.direct+' here.');
+ }
+ set('apiIndex','Response '+(i+1)+' of '+p.trace.length);
+ set('apiOk',t.error?'Rejected':t.dispatched?(t.ok?'Call OK':'Call failed'):'Stop');
+ $('apiOk').className=t.ok?'tag':'tag fail';
+ set('apiOutcome',t.error?(endings[t.error]||t.error)+' ('+t.error+') · no CC call':receipt?'turtle.'+receipt.command+'('+receipt.args.join(', ')+')':'stop · no CC call');
+ set('apiTime',t.inference_ms+' ms inference'+(t.dispatched?' · '+t.duration_ms+' ms CC call':'')+' · '+sec(t.elapsed_ms)+' elapsed at decision');
+ set('apiTruncated',t.input_ids.length+' input tokens · '+(t.truncated?'Truncated to the first 256 tokens. Full text below.':tuned?'Goal plus separate sensor features':'Entire request encoded'));
+ $('apiTruncated').style.color=t.truncated?'var(--rust)':'';
+ set('apiTokens',t.output_ids.length+' generated tokens · '+(t.eos?'End token reached':'Output limit reached')+(t.raw?'':' · Empty output'));
+ set('apiRequest','<q>\n'+(tuned?p.fixture.goal:t.request)+'\n');set('apiReply',t.raw);
+ if(tuned){set('sftFeatures',pretty(t.features));set('sftVerifier',t.request)}
+ set('ids',pretty({input_ids:t.input_ids,output_ids:t.output_ids,truncated:t.truncated,eos:t.eos}));
+ set('apiObs',pretty(t.obs));set('apiSense',pretty(p.cc[i]));
+ set('apiReceipt',receipt?pretty(receipt):'No CC command was sent.');
+ set('apiAfter',pretty({success:p.success,errors:p.errors,termination:p.termination,after:p.after}));
+ const list=$('apiSeq');
+ [...list.children].forEach((b,j)=>mark(b,i===j));
+ const b=list.children[i],dy=b.getBoundingClientRect().top-list.getBoundingClientRect().top;
+ if(dy<0||dy+b.offsetHeight>list.clientHeight)list.scrollTop+=dy-38;
+}
+const pretty=x=>JSON.stringify(x,null,2).replace(/\[\s+([^\[\]{}]+?)\s+\]/g,(_,v)=>'['+v.replace(/,\s+/g,', ')+']');
+const bare=s=>s?.replace('minecraft:','');
+const inventory=obs=>obs.items.length?obs.items.map(([i,name,n])=>i+' · '+bare(name)+' × '+n).join(', '):'Empty';
+const endObs=state=>({...state,items:state.inventory.map(({slot,name,count})=>[slot,bare(name),count])});
+function drawWorld(state) {
+ // Draw only the 3 by 3 construction footprint, using the Java snapshot after the selected call.
+ const root=$('scene');
+ root.replaceChildren();
+ const element=(tag,attrs,parent=root)=>{
+   const n=document.createElementNS('http://www.w3.org/2000/svg',tag);
+   for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);
+   parent.append(n);return n;
+ };
+ const project=([x,y,z])=>[226+51*(x-z-2),191+24*(x+z)-48*y];
+ const poly=(vertices,fill,stroke='none',extra={})=>{
+   element('polygon',{points:vertices.map(v=>project(v).join(',')).join(' '),fill,stroke,'stroke-width':1,...extra});
+ };
+ const tile=(x,y,z,h)=>[[x-h,y,z-h],[x+h,y,z-h],[x+h,y,z+h],[x-h,y,z+h]];
+ function cube(x,y,z,h,height,colors){
+   const [a,b,c,d]=tile(x,y,z,h),top=tile(x,y+height,z,h);
+   poly([b,c,top[2],top[1]],colors[2],'#143536');
+   poly([d,c,top[2],top[3]],colors[1],'#143536');
+   poly(top,colors[0],'#143536');
+ }
+ const order=(a,b)=>a.x+a.z-b.x-b.z;
+ const base=[];
+ for(let x=0;x<3;x++)for(let z=-2;z<=0;z++)base.push({x,z});
+ const grass=['#386760','#224d49','#1e4646'];
+ for(const {x,z} of base.sort(order)){
+   cube(x,-.18,z,.5,.18,grass);
+   poly(tile(x,.01,z,.44),'none','#588982',{'stroke-dasharray':'4 4'});
+ }
+ const blocks=state.blocks.filter(b=>b.name==='minecraft:iron_block').sort(order);
+ for(const {x,y,z} of blocks){
+    cube(x,y,z,.496,1,['#e6f0ef','#a9c5c5','#75989e']);
+    poly(tile(x,y+1.01,z,.402),'#d4e6e4','#fff');
+    poly([[x-.32,y+.06,z+.5],[x+.48,y+.06,z+.5],[x+.48,y+.115,z+.5],[x-.32,y+.115,z+.5]],'#8db0b3');
+ }
+ const beacon=state.blocks.find(b=>b.name==='minecraft:beacon');
+ if(beacon){
+   const {x,y,z}=beacon;
+   cube(x,y,z,.49,.18,['#344650','#25313d','#162431']);
+   cube(x,y+.18,z,.32,.64,['#d0fffd','#57e2d9','#26aab2']);
+   for(const v of tile(x,y+.19,z,.45)){
+     const [x1,y1]=project(v);
+     element('line',{x1,y1,x2:x1,y2:y1-39,stroke:'#9de8eb','stroke-width':2});
+   }
+   poly(tile(x,y+1,z,.45),'#cdfcfa','#9cf6f5',{'fill-opacity':.26});
+   if(beacon.beacon_levels>0&&beacon.beam_segments>0){
+     const [px,py]=project([x,y+.87,z]);
+     for(const [width,color,opacity] of [[46,'#66feef',.09],[32,'#79fff1',.22],[19,'#b7fff7',.8],[10,'#f6ffff',1]]){
+       element('rect',{x:px-width/2,y:0,width,height:py,fill:color,opacity});
+     }
+   }
+ }
+ const [x,y,z]=state.pos;
+ cube(x,y+.03,z,.39,.68,['#ffcc79','#e9a652','#c47a30']);
+ cube(x,y+.705,z,.28,.045,['#ffdf97','#daa057','#d99646']);
+ const vector={south:[0,1],north:[0,-1],east:[1,0],west:[-1,0]}[state.facing];
+ function vertex(a,b){return [x+vector[0]*a-vector[1]*b,y+.77,z+vector[1]*a+vector[0]*b]}
+ poly([vertex(.24,0),vertex(-.16,.18),vertex(-.08,0),vertex(-.16,-.18)],'#183537');
+ if(state.facing==='south'||state.facing==='east'){
+   const screen=(a,b)=>[[a,.19],[b,.19],[b,.56],[a,.56]].map(([s,h])=>[x+.397*vector[0]-s*vector[1],y+h,z+.397*vector[1]+s*vector[0]]);
+   poly(screen(-.29,.29),'#193334');
+   for(const offset of [-.15,.07])poly(screen(offset,offset+.08).map(v=>[v[0],y+.38+(v[1]-y-.36)*.39,v[2]]),'#90ffe0');
+ }
+ root.setAttribute('aria-label',blocks.length+' iron blocks. Turtle at '+state.pos.join(', ')+', facing '+state.facing+'. '+(beacon?'Beacon level '+beacon.beacon_levels+'.':'Beacon absent.'));
+ return {beacon,count:blocks.length};
+}
+function scene(t,after){
+ const r=selected,hasScene=r===build;
+ $('scene').style.display=hasScene?'block':'none';$('sceneInfo').hidden=hasScene;
+ if(hasScene){
+   const result=r.ledger[index+1].response.after;
+   const {beacon,count}=drawWorld(result);
+   const final=t.action==='stop';
+   set('sceneLabel',final?'After server check':'After call '+(index+1));
+   set('sceneState',count+' / 9 iron · '+(beacon?'level '+beacon.beacon_levels:'no beacon'));
+   set('sceneFoot',(beacon?'Beam segments '+beacon.beam_segments+' · sky '+(beacon.sky_visible?'clear':'blocked')+' · ':'')+
+     'Server reconstruction · turtle in amber');
+ }else{
+   set('sceneLabel','Before decision '+(index+1));
+   set('sceneState',r.family);
+   const o=t.obs, cells=[['Heading',o.facing],['Floor',bare(o.floor)],['Last action',o.previous],['Blocks',o.blocks.length],['Loose items',o.entities.length],['Slot',o.slot]];
+   if(o.fuel_chest){
+     const d=Math.abs(o.fuel_chest[0])+Math.abs(o.fuel_chest[2]);
+     cells.push(['Chest offset',o.fuel_chest.join(', ')],['Distance',d],['Fuel margin',o.fuel-d]);
+   }
+   $('sceneInfo').replaceChildren(...cells.map(([k,v])=>{const n=node('div');n.append(node('small',k),node('b',v));return n}));
+   set('sceneFoot',r===data.control?'Control · Site and materials match the beacon setup. See the final state for the dropped iron.':
+     r.tick_ms+' ms target tick interval. Faster game ticks were used for coverage.');
+ }
+}
+function seek(i){
+ const r=selected,n=r.trace.length;
+ index=Math.max(0,Math.min(n-1,i));
+ const t=r.trace[index],stop=t.action==='stop',receipt=stop?null:r.cc[index+1];
+ const after=r.trace[index+1]?.obs||endObs(r.after),o=t.obs;
+ $('seek').value=index+1;
+ $('prev').disabled=index===0;$('next').disabled=index===n-1;
+ set('play',timer?'Ⅱ Pause':index===n-1?'▶︎ Replay':'▶︎ Play');
+ set('decision','Decision '+(index+1)+' of '+n+' · '+pct(t.confidence));
+ const accepted=stop?r.success:t.ok;
+ set('ok',stop?(r.success?'Verified':'Failed'):(t.ok?'Call OK':'Call failed'));
+ $('ok').className=accepted?'tag':'tag fail';
+ set('call',stop?'stop · no turtle call':'turtle.'+receipt.command+'('+receipt.args.join(', ')+')');
+ set('timing',stop?sec(r.elapsed_ms)+' decision loop + '+sec(r.settling_ms)+' passive wait ('+r.settle_ticks+' ticks). Setup '+sec(r.setup_ms)+'.':
+    t.inference_ms+' ms inference · '+t.duration_ms+' ms CC call · '+sec(t.elapsed_ms)+' elapsed at decision');
+ scene(t,after);
+ const table=$('change');table.replaceChildren();
+ const headings=table.createTHead().insertRow();
+ for(const name of ['Reading','Before','After'])headings.append(node('th',name));
+ const body=table.createTBody();
+ for(const [title,f] of [['XYZ',s=>s.pos.join(', ')],['Facing',s=>s.facing],['Fuel',s=>s.fuel],['Slot',s=>s.slot],['Held',inventory]]){
+   const tr=body.insertRow();tr.append(node('th',title));tr.insertCell().textContent=f(o);tr.insertCell().textContent=f(after);
+ }
+ const scores=data.actions.map((action,i)=>({action,value:t.scores[i]})).sort((a,b)=>b.value-a.value);
+ const span=Math.max(scores[0].value-scores.at(-1).value,.00001);
+ $('rank').replaceChildren(...scores.slice(0,3).map(({action,value})=>{
+   const row=node('div',undefined,'rank'), bar=node('div',undefined,'meter');
+   bar.append(meter((value-scores.at(-1).value)/span));row.append(node('span',action),bar,node('b',value.toFixed(3)));
+   row.title='Relative to the minimum and maximum of the 20 logits';
+   return row;
+ }));
+ const list=$('seq');
+ [...list.children].forEach((b,i)=>mark(b,i===index));
+ const b=list.children[index],dy=b.getBoundingClientRect().top-list.getBoundingClientRect().top;
+ if(dy<0||dy+b.offsetHeight>list.clientHeight)list.scrollTop+=dy-38;
+ raw();
+}
+function pause(){
+ clearInterval(timer);timer=null;
+ set('play',index===selected?.trace?.length-1?'▶︎ Replay':'▶︎ Play');
+}
+function scrub(i){pause();seek(i)}
+function activeFeatures(values){
+ // Column order in adapter.features followed by unified.features. Values come
+ // directly from the trace. Labels explain the flags without redoing inference.
+ const names=[];
+ const categories=['air','ore','rock','log','leaves','chest','barrier','plant','seed','fuel','marker','other'];
+ const fields=(prefix,options)=>names.push(...options.map(o=>prefix+' · '+o));
+ for(const place of ['Ahead','Above','Below','Ahead and above','Ahead and below']){
+   fields(place,[...categories,'age 7','exactly air']);
+ }
+ for(const slot of [1,2])fields('Slot '+slot,[...categories,'occupied','one item','multiple items']);
+ names.push('Selected slot 1','Selected slot 2','Empty inventory','At starting height','Above starting height',
+   'No fuel','Fuel below 80','Fuel at least 80');
+ for(const ray of ['Ahead','Right','Left','Behind'])fields(ray,['gold marker visible','adjacent gold marker']);
+ names.push('Loose item ahead','Loose item below','No loose items',
+   'Fuel chest present','At chest X and Z','Fuel margin ≤ 1','Fuel margin > 1',
+   'Fuel below remaining tunnel length','Fuel covers remaining tunnel length');
+ fields('Previous',['start',...data.actions]);
+ for(const axis of ['right','forward'])fields('Origin offset '+axis,[-3,-2,-1,0,1,2,3]);
+ fields('Height',[0,1,2,3]);
+ for(const slot of [1,2])fields('Slot '+slot,['selected','mineral block','beacon']);
+ for(const side of ['left','center','right'])for(const depth of ['back','middle','front']){
+   fields('Below '+side+' '+depth,['mineral block','beacon','air']);
+ }
+ return names.flatMap((name,i)=>values[i]?[(i+1)+'  '+name]:[]);
+}
+function raw(){
+ const r=selected,t=r.trace[index],before=r.cc[index],result=t.action==='stop'?null:r.cc[index+1];
+ const panel=$('columns');panel.replaceChildren();
+ [...$('panes').children].forEach((b,i)=>mark(b,i===tab));
+ function show(title,value){const n=node('div');n.append(node('b',title),node('pre',pretty(value)));panel.append(n)}
+ const note=s=>set('explanation',s);
+ if(tab===0){
+   note('The model uses the goal and features derived from this observation. Position is relative to the start. Block and entity offsets are relative to the turtle. East, up and south are positive X, Y and Z. Active features show the one-based positions of all set bits.');
+   show('Goal and observation',{request:t.request,obs:t.obs});
+   show('197 sensor features',t.features);
+   const group=node('div');
+   group.append(node('b','Active features'),node('pre',activeFeatures(t.features).join('\n')));
+   panel.append(group);
+ }else if(tab===1){
+   note('Original CC readings before the selected decision. These include inventory and both block and entity sensors. The model observation also uses GameTest data.');
+   show('Blocks',before.blocks);show('Entities and inventory',{entities:before.entities,inventory:before.inventory,fuel:before.fuel,slot:before.slot,floor:before.floor,utc_ms:before.utc_ms,stats:before.stats});
+ }else if(tab===2){
+   note('The highest raw logit selects the action. Confidence is its softmax probability. Model order is preserved in the original record.');
+   show('Scores by action',data.actions.map((action,i)=>({action,logit:t.scores[i]})).sort((a,b)=>b.logit-a.logit));
+   show('Recorded prediction',t);
+ }else if(tab===3){
+   note(result?'The command name, arguments, outcome and post-call readings come from the CC receipt.':'Stop issued no CC call. The server recorded the final state after waiting for the world to settle.');
+   if(r.ledger){show('Actual request',r.ledger[index+1].request);show('Server response',r.ledger[index+1].response)}
+   else show(result?'CC receipt':'Final state',result||r.after);
+ }else{
+   note('The initial fixture is the requested setup. The final state comes from Minecraft, including container contents and loose items.');
+   show('Starting fixture',r.fixture);show('Final state and verdict',{success:r.success,errors:r.errors,after:r.after});
+ }
+}
+function save(value,name){
+ const a=node('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(value,null,2)],{type:'application/json'}));
+ a.download=name+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000);
+}
+$('save').onclick=()=>{
+ if(jsonMode)save({...selected[jsonMode],schema:data[jsonMode].schema,upstream:data[jsonMode].upstream},selected.id+'-'+jsonMode);
+ else{
+   const {json,json_stats,sft,sft_stats,...trial}=selected;
+   save({...trial,actions:data.actions,model:data.model},selected.id+'-v4');
+ }
+};
+$('apiSave').onclick=()=>{
+ const p=selected[jsonMode],i=cursors[jsonMode],t=p.trace[i],cc=p.cc;
+ save({id:p.id,step:i+1,decision:t,goal:p.fixture.goal,schema:data[jsonMode].schema,upstream:data[jsonMode].upstream,
+   cc_before:cc[i],cc_after:t.dispatched?cc[i+1]:null},p.id+'-'+jsonMode+'-'+(i+1));
+};
+$('saveStep').onclick=()=>save({id:selected.id,step:index+1,actions:data.actions,decision:selected.trace[index],cc_before:selected.cc[index],
+   cc_after:selected.trace[index].action==='stop'?null:selected.cc[index+1],server_record:selected.ledger?.[index+1]},selected.id+'-'+(index+1));
+for(const [i,label] of ['Model inputs','CC sensors','All scores','Receipt','World checks'].entries()){
+ $('panes').append(button(label,()=>{pause();tab=i;raw()}));
+}
+$('seek').oninput=e=>scrub(+e.target.value-1);
+$('prev').onclick=()=>scrub(index-1);$('next').onclick=()=>scrub(index+1);
+$('play').onclick=()=>{
+ if(timer){pause();return}
+ if(index===selected.trace.length-1)seek(0);
+ set('play','Ⅱ Pause');
+ timer=setInterval(()=>{seek(index+1);if(index===selected.trace.length-1)pause()},750);
+};
+$('family').onchange=$('status').onchange=$('search').oninput=()=>filter();
+$('earlier').onclick=()=>openCase(+($('pick').value)-1);
+$('later').onclick=()=>openCase(+($('pick').value)+1);
+$('pick').onchange=e=>openCase(+e.target.value);
+function openBuild(){clearFilters();group='';jsonMode='';filter(build)}
+$('jump').onclick=$('reset').onclick=openBuild;
+$('goBuild').onclick=()=>{openBuild();$('episode').scrollIntoView({block:'start'})};
+$('goControl').onclick=()=>openCase(matches.indexOf(build),selected===build);
+$('goFailures').onclick=()=>{clearFilters();group='';jsonMode='';$('status').value='fail';filter()};
+$('viewV4').onclick=()=>mode('');
+$('viewJSON').onclick=()=>mode('json');
+$('viewSft').onclick=()=>mode('sft');
+function inspectApi(profile){
+ if($('episode').hidden){openBuild()}
+ mode(profile);$('mode').scrollIntoView({block:'start'});
+}
+$('showJson').onclick=()=>inspectApi('json');
+$('showSft').onclick=()=>inspectApi('sft');
+openBuild();
+</script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+group,n,original,robust,calibrated,blank
+repeat,102,76,98,98,81
+blind,102,53,96,99,81
+intent,36,11,30,33,12
+reserve,36,36,18,36,22
+stress,60,45,45,60,30
+both intents,18,5,12,15,0

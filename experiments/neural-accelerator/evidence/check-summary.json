@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "invalid_rejected": 5,
+  "blocked_reason": "Movement obstructed",
+  "first_state": "0, 66, 0 Block{computercraft:turtle_advanced}[facing=south,waterlogged=false] {ComputerId:42,Fuel:4000,Items:[{Slot:0b,count:1,id:\"minecraft:coal\"}],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0} chest={Items:[]} east=Block{minecraft:dirt}",
+  "final_state": "0, 66, 1 Block{computercraft:turtle_advanced}[facing=south,waterlogged=false] {ComputerId:42,Fuel:4079,Items:[],LeftUpgrade:{id:\"minecraft:diamond_pickaxe\",item:{count:1,id:\"minecraft:diamond_pickaxe\"}},On:1b,RightUpgrade:{id:\"neuralaccelerator:tree_sensor\",item:{count:1,id:\"minecraft:spyglass\"}},Slot:0} chest={Items:[]} east=Block{minecraft:dirt}"
+}

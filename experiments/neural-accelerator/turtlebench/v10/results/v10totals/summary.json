@@ -1,0 +1,28 @@
+{
+  "cases": 256,
+  "changed_jobs": 94,
+  "changed_operands": 180,
+  "changed_values": 176,
+  "checkpoint_sha256": "15521ee19ccffe73ed98a9f36ad4f90fe040263f4a4893fd6af7261f9c0136cb",
+  "compiled": 180,
+  "note": "Post-freeze diagnostic only. Replace spatial filters with material totals on the same display. V9 fallback is unchanged. Complete requires both readings and both orders.",
+  "primary_sha256": "4a3eedec7beaa4908491d4e3643c6e887023b77a19b1acd700d3529a45b5f1d7",
+  "quartets": 64,
+  "same_opening": 256,
+  "totals": {
+    "complete": 1,
+    "passed": 126,
+    "passed_by_order": {
+      "negative-first": 63,
+      "positive-first": 63
+    }
+  },
+  "v10": {
+    "complete": 33,
+    "passed": 180,
+    "passed_by_order": {
+      "negative-first": 88,
+      "positive-first": 92
+    }
+  }
+}

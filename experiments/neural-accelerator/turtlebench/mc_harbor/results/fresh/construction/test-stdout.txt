@@ -1,0 +1,4 @@
+reference beacon-build-00 True []
+v3 beacon-build-00 False ['expected exactly ten placements', 'pos', 'facing', 'inventory', 'wrong base, beacon or surrounding terrain', 'missing center beacon']
+specialist beacon-build-00 True []
+{'reference': 1.0, 'v3': 0.0, 'specialist': 1.0}

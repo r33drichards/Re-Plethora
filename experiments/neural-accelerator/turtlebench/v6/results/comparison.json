@@ -1,0 +1,1984 @@
+{
+  "method": {
+    "counts": "Wins and losses are tasks. Errors count affected sessions per category and may overlap. A changed action or path does not establish success.",
+    "draws": 20000,
+    "interval": "Paired 95% percentile bootstrap of task-rate differences. Original bundles identical initial layouts excluding prompt and budget. Four-goal suites resample sites within group. No game or training seed variation.",
+    "reference": "Live witness runs only on sealed tasks. Retain all tasks even if a witness fails.",
+    "seed": 61723,
+    "tests": "Exact two-sided sign flips of net gains by site under exchangeability. Holm adjusts the nine suite-by-pair tests. Intervals are marginal."
+  },
+  "sessions": 2877,
+  "sha256": {
+    "contrast": "97a5677e6ad6467e810eeff7a090542bc83f794154343595d52344b8902f7557",
+    "sealed": "c805ee763896145bf2e322fa3a602e1d49d88f44dc708e183b4a299dd896ff5b",
+    "v4": "903f1c4c7b04f4d1744123893134f4f947e10241aa79ebf826d498f7087ded98",
+    "v5": "76556a1b8ccf465a8ed36562962986e0e2e7203f9c7c79a3cb2d8b156f0bb3e4",
+    "v6": "edf983a90e07084f49c907d1ee63954b934970f69cb9f4b54c307822cd0d5a47"
+  },
+  "suites": {
+    "contrast": {
+      "matched_sites": 120,
+      "models": {
+        "v4": {
+          "all_four": 0,
+          "by_family": {
+            "approach": {
+              "n": 13,
+              "passed": 3
+            },
+            "arch": {
+              "n": 2,
+              "passed": 0
+            },
+            "ascent": {
+              "n": 2,
+              "passed": 0
+            },
+            "barrier": {
+              "n": 1,
+              "passed": 0
+            },
+            "beacon": {
+              "n": 2,
+              "passed": 1
+            },
+            "beacon-build": {
+              "n": 2,
+              "passed": 0
+            },
+            "blocked": {
+              "n": 1,
+              "passed": 1
+            },
+            "bore": {
+              "n": 4,
+              "passed": 0
+            },
+            "bridge": {
+              "n": 24,
+              "passed": 1
+            },
+            "bypass": {
+              "n": 4,
+              "passed": 0
+            },
+            "carrots": {
+              "n": 23,
+              "passed": 2
+            },
+            "ceiling": {
+              "n": 10,
+              "passed": 0
+            },
+            "column": {
+              "n": 10,
+              "passed": 1
+            },
+            "corner": {
+              "n": 3,
+              "passed": 0
+            },
+            "courier": {
+              "n": 6,
+              "passed": 0
+            },
+            "deliver": {
+              "n": 13,
+              "passed": 1
+            },
+            "delivery": {
+              "n": 6,
+              "passed": 0
+            },
+            "detour": {
+              "n": 4,
+              "passed": 0
+            },
+            "floor": {
+              "n": 1,
+              "passed": 0
+            },
+            "foundation": {
+              "n": 2,
+              "passed": 0
+            },
+            "fuel-return": {
+              "n": 8,
+              "passed": 3
+            },
+            "guard": {
+              "n": 8,
+              "passed": 3
+            },
+            "mine-fuel": {
+              "n": 12,
+              "passed": 3
+            },
+            "mine-repair": {
+              "n": 8,
+              "passed": 0
+            },
+            "ore": {
+              "n": 17,
+              "passed": 2
+            },
+            "ore-delivery": {
+              "n": 19,
+              "passed": 0
+            },
+            "pave": {
+              "n": 2,
+              "passed": 0
+            },
+            "pickup": {
+              "n": 8,
+              "passed": 0
+            },
+            "pickup-delivery": {
+              "n": 8,
+              "passed": 1
+            },
+            "platform": {
+              "n": 5,
+              "passed": 0
+            },
+            "prune": {
+              "n": 24,
+              "passed": 0
+            },
+            "quarry": {
+              "n": 21,
+              "passed": 0
+            },
+            "refuel": {
+              "n": 7,
+              "passed": 1
+            },
+            "repair": {
+              "n": 34,
+              "passed": 0
+            },
+            "round-trip": {
+              "n": 3,
+              "passed": 0
+            },
+            "select": {
+              "n": 4,
+              "passed": 0
+            },
+            "shaft": {
+              "n": 10,
+              "passed": 0
+            },
+            "sort": {
+              "n": 7,
+              "passed": 1
+            },
+            "split": {
+              "n": 10,
+              "passed": 0
+            },
+            "stairs": {
+              "n": 9,
+              "passed": 0
+            },
+            "supply": {
+              "n": 4,
+              "passed": 0
+            },
+            "timber": {
+              "n": 15,
+              "passed": 1
+            },
+            "transfer": {
+              "n": 1,
+              "passed": 0
+            },
+            "tree": {
+              "n": 18,
+              "passed": 3
+            },
+            "tunnel": {
+              "n": 11,
+              "passed": 2
+            },
+            "turn": {
+              "n": 6,
+              "passed": 0
+            },
+            "underground-safety": {
+              "n": 10,
+              "passed": 3
+            },
+            "wall": {
+              "n": 14,
+              "passed": 0
+            },
+            "wheat": {
+              "n": 25,
+              "passed": 2
+            },
+            "window": {
+              "n": 19,
+              "passed": 1
+            }
+          },
+          "by_group": {
+            "building": {
+              "n": 120,
+              "passed": 3
+            },
+            "green": {
+              "n": 120,
+              "passed": 11
+            },
+            "industry": {
+              "n": 120,
+              "passed": 14
+            },
+            "routes": {
+              "n": 120,
+              "passed": 8
+            }
+          },
+          "calls": 1368,
+          "decisions": 1640,
+          "distinct_first": 62,
+          "distinct_path": 87,
+          "errors": {
+            "blocks": 325,
+            "chest contents": 107,
+            "expected exactly ten placements": 2,
+            "facing": 106,
+            "failed command": 203,
+            "failed turtle command": 2,
+            "fuel": 296,
+            "incomplete": 208,
+            "invalid action list or missing stop": 208,
+            "inventory": 335,
+            "loose items": 25,
+            "missing center beacon": 2,
+            "missing or misplaced stop": 2,
+            "pos": 245,
+            "slot": 69,
+            "unauthorized command": 2,
+            "unauthorized edit": 134,
+            "wrong base, beacon or surrounding terrain": 2
+          },
+          "failed": 444,
+          "passed": 36,
+          "rate_pct": 7.5,
+          "site_pass_histogram": [
+            84,
+            36,
+            0,
+            0,
+            0
+          ]
+        },
+        "v5": {
+          "all_four": 0,
+          "by_family": {
+            "approach": {
+              "n": 13,
+              "passed": 6
+            },
+            "arch": {
+              "n": 2,
+              "passed": 0
+            },
+            "ascent": {
+              "n": 2,
+              "passed": 0
+            },
+            "barrier": {
+              "n": 1,
+              "passed": 1
+            },
+            "beacon": {
+              "n": 2,
+              "passed": 1
+            },
+            "beacon-build": {
+              "n": 2,
+              "passed": 1
+            },
+            "blocked": {
+              "n": 1,
+              "passed": 0
+            },
+            "bore": {
+              "n": 4,
+              "passed": 1
+            },
+            "bridge": {
+              "n": 24,
+              "passed": 1
+            },
+            "bypass": {
+              "n": 4,
+              "passed": 0
+            },
+            "carrots": {
+              "n": 23,
+              "passed": 4
+            },
+            "ceiling": {
+              "n": 10,
+              "passed": 1
+            },
+            "column": {
+              "n": 10,
+              "passed": 1
+            },
+            "corner": {
+              "n": 3,
+              "passed": 0
+            },
+            "courier": {
+              "n": 6,
+              "passed": 0
+            },
+            "deliver": {
+              "n": 13,
+              "passed": 1
+            },
+            "delivery": {
+              "n": 6,
+              "passed": 0
+            },
+            "detour": {
+              "n": 4,
+              "passed": 0
+            },
+            "floor": {
+              "n": 1,
+              "passed": 0
+            },
+            "foundation": {
+              "n": 2,
+              "passed": 0
+            },
+            "fuel-return": {
+              "n": 8,
+              "passed": 4
+            },
+            "guard": {
+              "n": 8,
+              "passed": 2
+            },
+            "mine-fuel": {
+              "n": 12,
+              "passed": 3
+            },
+            "mine-repair": {
+              "n": 8,
+              "passed": 1
+            },
+            "ore": {
+              "n": 17,
+              "passed": 5
+            },
+            "ore-delivery": {
+              "n": 19,
+              "passed": 0
+            },
+            "pave": {
+              "n": 2,
+              "passed": 0
+            },
+            "pickup": {
+              "n": 8,
+              "passed": 0
+            },
+            "pickup-delivery": {
+              "n": 8,
+              "passed": 0
+            },
+            "platform": {
+              "n": 5,
+              "passed": 0
+            },
+            "prune": {
+              "n": 24,
+              "passed": 0
+            },
+            "quarry": {
+              "n": 21,
+              "passed": 0
+            },
+            "refuel": {
+              "n": 7,
+              "passed": 1
+            },
+            "repair": {
+              "n": 34,
+              "passed": 2
+            },
+            "round-trip": {
+              "n": 3,
+              "passed": 0
+            },
+            "select": {
+              "n": 4,
+              "passed": 0
+            },
+            "shaft": {
+              "n": 10,
+              "passed": 0
+            },
+            "sort": {
+              "n": 7,
+              "passed": 2
+            },
+            "split": {
+              "n": 10,
+              "passed": 0
+            },
+            "stairs": {
+              "n": 9,
+              "passed": 0
+            },
+            "supply": {
+              "n": 4,
+              "passed": 0
+            },
+            "timber": {
+              "n": 15,
+              "passed": 3
+            },
+            "transfer": {
+              "n": 1,
+              "passed": 0
+            },
+            "tree": {
+              "n": 18,
+              "passed": 3
+            },
+            "tunnel": {
+              "n": 11,
+              "passed": 3
+            },
+            "turn": {
+              "n": 6,
+              "passed": 1
+            },
+            "underground-safety": {
+              "n": 10,
+              "passed": 3
+            },
+            "wall": {
+              "n": 14,
+              "passed": 0
+            },
+            "wheat": {
+              "n": 25,
+              "passed": 2
+            },
+            "window": {
+              "n": 19,
+              "passed": 0
+            }
+          },
+          "by_group": {
+            "building": {
+              "n": 120,
+              "passed": 3
+            },
+            "green": {
+              "n": 120,
+              "passed": 15
+            },
+            "industry": {
+              "n": 120,
+              "passed": 20
+            },
+            "routes": {
+              "n": 120,
+              "passed": 15
+            }
+          },
+          "calls": 1787,
+          "decisions": 2175,
+          "distinct_first": 92,
+          "distinct_path": 114,
+          "errors": {
+            "blocks": 314,
+            "chest contents": 101,
+            "facing": 140,
+            "failed command": 81,
+            "failed turtle command": 1,
+            "fuel": 282,
+            "incomplete": 92,
+            "invalid action list or missing stop": 92,
+            "inventory": 318,
+            "loose items": 22,
+            "missing center beacon": 1,
+            "missing or misplaced stop": 1,
+            "pos": 258,
+            "slot": 61,
+            "unauthorized edit": 135,
+            "wrong base, beacon or surrounding terrain": 1
+          },
+          "failed": 427,
+          "passed": 53,
+          "rate_pct": 11.0417,
+          "site_pass_histogram": [
+            74,
+            39,
+            7,
+            0,
+            0
+          ]
+        },
+        "v6": {
+          "all_four": 0,
+          "by_family": {
+            "approach": {
+              "n": 13,
+              "passed": 4
+            },
+            "arch": {
+              "n": 2,
+              "passed": 0
+            },
+            "ascent": {
+              "n": 2,
+              "passed": 0
+            },
+            "barrier": {
+              "n": 1,
+              "passed": 0
+            },
+            "beacon": {
+              "n": 2,
+              "passed": 1
+            },
+            "beacon-build": {
+              "n": 2,
+              "passed": 1
+            },
+            "blocked": {
+              "n": 1,
+              "passed": 0
+            },
+            "bore": {
+              "n": 4,
+              "passed": 1
+            },
+            "bridge": {
+              "n": 24,
+              "passed": 0
+            },
+            "bypass": {
+              "n": 4,
+              "passed": 0
+            },
+            "carrots": {
+              "n": 23,
+              "passed": 5
+            },
+            "ceiling": {
+              "n": 10,
+              "passed": 3
+            },
+            "column": {
+              "n": 10,
+              "passed": 2
+            },
+            "corner": {
+              "n": 3,
+              "passed": 0
+            },
+            "courier": {
+              "n": 6,
+              "passed": 0
+            },
+            "deliver": {
+              "n": 13,
+              "passed": 3
+            },
+            "delivery": {
+              "n": 6,
+              "passed": 0
+            },
+            "detour": {
+              "n": 4,
+              "passed": 0
+            },
+            "floor": {
+              "n": 1,
+              "passed": 0
+            },
+            "foundation": {
+              "n": 2,
+              "passed": 0
+            },
+            "fuel-return": {
+              "n": 8,
+              "passed": 1
+            },
+            "guard": {
+              "n": 8,
+              "passed": 6
+            },
+            "mine-fuel": {
+              "n": 12,
+              "passed": 0
+            },
+            "mine-repair": {
+              "n": 8,
+              "passed": 1
+            },
+            "ore": {
+              "n": 17,
+              "passed": 4
+            },
+            "ore-delivery": {
+              "n": 19,
+              "passed": 3
+            },
+            "pave": {
+              "n": 2,
+              "passed": 0
+            },
+            "pickup": {
+              "n": 8,
+              "passed": 0
+            },
+            "pickup-delivery": {
+              "n": 8,
+              "passed": 1
+            },
+            "platform": {
+              "n": 5,
+              "passed": 0
+            },
+            "prune": {
+              "n": 24,
+              "passed": 0
+            },
+            "quarry": {
+              "n": 21,
+              "passed": 1
+            },
+            "refuel": {
+              "n": 7,
+              "passed": 1
+            },
+            "repair": {
+              "n": 34,
+              "passed": 3
+            },
+            "round-trip": {
+              "n": 3,
+              "passed": 0
+            },
+            "select": {
+              "n": 4,
+              "passed": 0
+            },
+            "shaft": {
+              "n": 10,
+              "passed": 1
+            },
+            "sort": {
+              "n": 7,
+              "passed": 1
+            },
+            "split": {
+              "n": 10,
+              "passed": 0
+            },
+            "stairs": {
+              "n": 9,
+              "passed": 0
+            },
+            "supply": {
+              "n": 4,
+              "passed": 0
+            },
+            "timber": {
+              "n": 15,
+              "passed": 4
+            },
+            "transfer": {
+              "n": 1,
+              "passed": 0
+            },
+            "tree": {
+              "n": 18,
+              "passed": 3
+            },
+            "tunnel": {
+              "n": 11,
+              "passed": 3
+            },
+            "turn": {
+              "n": 6,
+              "passed": 1
+            },
+            "underground-safety": {
+              "n": 10,
+              "passed": 4
+            },
+            "wall": {
+              "n": 14,
+              "passed": 2
+            },
+            "wheat": {
+              "n": 25,
+              "passed": 5
+            },
+            "window": {
+              "n": 19,
+              "passed": 1
+            }
+          },
+          "by_group": {
+            "building": {
+              "n": 120,
+              "passed": 6
+            },
+            "green": {
+              "n": 120,
+              "passed": 21
+            },
+            "industry": {
+              "n": 120,
+              "passed": 17
+            },
+            "routes": {
+              "n": 120,
+              "passed": 22
+            }
+          },
+          "calls": 1498,
+          "decisions": 1926,
+          "distinct_first": 73,
+          "distinct_path": 105,
+          "errors": {
+            "blocks": 301,
+            "chest contents": 85,
+            "expected exactly ten placements": 1,
+            "facing": 126,
+            "failed command": 45,
+            "fuel": 270,
+            "incomplete": 52,
+            "invalid action list or missing stop": 52,
+            "inventory": 308,
+            "loose items": 21,
+            "missing center beacon": 1,
+            "pos": 252,
+            "slot": 49,
+            "unauthorized edit": 135,
+            "wrong base, beacon or surrounding terrain": 1
+          },
+          "failed": 414,
+          "passed": 66,
+          "rate_pct": 13.75,
+          "site_pass_histogram": [
+            65,
+            45,
+            9,
+            1,
+            0
+          ]
+        }
+      },
+      "n": 480,
+      "paired": {
+        "v5-v4": {
+          "both": 24,
+          "ci95_pp": [
+            1.0417,
+            6.0417
+          ],
+          "delta_pp": 3.5417,
+          "losses": 12,
+          "neither": 415,
+          "p_holm": 0.08016613963991404,
+          "p_swap": 0.013361023273319006,
+          "sites_better": 26,
+          "sites_worse": 11,
+          "wins": 29
+        },
+        "v6-v4": {
+          "both": 25,
+          "ci95_pp": [
+            3.3333,
+            9.1667
+          ],
+          "delta_pp": 6.25,
+          "losses": 11,
+          "neither": 403,
+          "p_holm": 0.0005229388316365657,
+          "p_swap": 7.470554737665225e-05,
+          "sites_better": 32,
+          "sites_worse": 8,
+          "wins": 41
+        },
+        "v6-v5": {
+          "both": 35,
+          "ci95_pp": [
+            -0.2083,
+            5.625
+          ],
+          "delta_pp": 2.7083,
+          "losses": 18,
+          "neither": 396,
+          "p_holm": 0.4199949166068109,
+          "p_swap": 0.10499872915170272,
+          "sites_better": 26,
+          "sites_worse": 14,
+          "wins": 31
+        }
+      },
+      "sites": 120,
+      "unmatched_sites": []
+    },
+    "original": {
+      "matched_sites": 198,
+      "models": {
+        "v4": {
+          "all_four": null,
+          "by_family": {
+            "beacon": {
+              "n": 12,
+              "passed": 12
+            },
+            "beacon-build": {
+              "n": 1,
+              "passed": 1
+            },
+            "blocked": {
+              "n": 12,
+              "passed": 12
+            },
+            "bridge": {
+              "n": 12,
+              "passed": 7
+            },
+            "carrots": {
+              "n": 12,
+              "passed": 12
+            },
+            "column": {
+              "n": 12,
+              "passed": 11
+            },
+            "delivery": {
+              "n": 12,
+              "passed": 12
+            },
+            "fuel": {
+              "n": 12,
+              "passed": 12
+            },
+            "fuel-return": {
+              "n": 72,
+              "passed": 72
+            },
+            "fuel-sweep": {
+              "n": 12,
+              "passed": 12
+            },
+            "fuel-transfer": {
+              "n": 24,
+              "passed": 24
+            },
+            "ore": {
+              "n": 18,
+              "passed": 18
+            },
+            "pickup": {
+              "n": 12,
+              "passed": 12
+            },
+            "repair": {
+              "n": 12,
+              "passed": 12
+            },
+            "sort": {
+              "n": 12,
+              "passed": 12
+            },
+            "stairs": {
+              "n": 18,
+              "passed": 12
+            },
+            "timber": {
+              "n": 12,
+              "passed": 12
+            },
+            "tree": {
+              "n": 18,
+              "passed": 16
+            },
+            "tunnel": {
+              "n": 12,
+              "passed": 12
+            },
+            "wheat": {
+              "n": 12,
+              "passed": 12
+            }
+          },
+          "by_group": {
+            "blind": {
+              "n": 102,
+              "passed": 95
+            },
+            "construction": {
+              "n": 1,
+              "passed": 1
+            },
+            "intent": {
+              "n": 18,
+              "passed": 15
+            },
+            "regular": {
+              "n": 102,
+              "passed": 98
+            },
+            "reserve": {
+              "n": 36,
+              "passed": 36
+            },
+            "stress": {
+              "n": 60,
+              "passed": 60
+            }
+          },
+          "calls": 4278,
+          "decisions": 4597,
+          "errors": {
+            "blocks": 9,
+            "fuel": 14,
+            "inventory": 3,
+            "pos": 14,
+            "unauthorized edit": 6
+          },
+          "failed": 14,
+          "passed": 305,
+          "rate_pct": 95.6113
+        },
+        "v5": {
+          "all_four": null,
+          "by_family": {
+            "beacon": {
+              "n": 12,
+              "passed": 11
+            },
+            "beacon-build": {
+              "n": 1,
+              "passed": 1
+            },
+            "blocked": {
+              "n": 12,
+              "passed": 7
+            },
+            "bridge": {
+              "n": 12,
+              "passed": 4
+            },
+            "carrots": {
+              "n": 12,
+              "passed": 12
+            },
+            "column": {
+              "n": 12,
+              "passed": 6
+            },
+            "delivery": {
+              "n": 12,
+              "passed": 10
+            },
+            "fuel": {
+              "n": 12,
+              "passed": 12
+            },
+            "fuel-return": {
+              "n": 72,
+              "passed": 50
+            },
+            "fuel-sweep": {
+              "n": 12,
+              "passed": 12
+            },
+            "fuel-transfer": {
+              "n": 24,
+              "passed": 24
+            },
+            "ore": {
+              "n": 18,
+              "passed": 14
+            },
+            "pickup": {
+              "n": 12,
+              "passed": 12
+            },
+            "repair": {
+              "n": 12,
+              "passed": 9
+            },
+            "sort": {
+              "n": 12,
+              "passed": 12
+            },
+            "stairs": {
+              "n": 18,
+              "passed": 6
+            },
+            "timber": {
+              "n": 12,
+              "passed": 9
+            },
+            "tree": {
+              "n": 18,
+              "passed": 16
+            },
+            "tunnel": {
+              "n": 12,
+              "passed": 12
+            },
+            "wheat": {
+              "n": 12,
+              "passed": 12
+            }
+          },
+          "by_group": {
+            "blind": {
+              "n": 102,
+              "passed": 67
+            },
+            "construction": {
+              "n": 1,
+              "passed": 1
+            },
+            "intent": {
+              "n": 18,
+              "passed": 9
+            },
+            "regular": {
+              "n": 102,
+              "passed": 97
+            },
+            "reserve": {
+              "n": 36,
+              "passed": 36
+            },
+            "stress": {
+              "n": 60,
+              "passed": 41
+            }
+          },
+          "calls": 4741,
+          "decisions": 5040,
+          "errors": {
+            "blocks": 32,
+            "chest contents": 21,
+            "facing": 16,
+            "failed command": 9,
+            "fuel": 47,
+            "incomplete": 20,
+            "invalid action list or missing stop": 20,
+            "inventory": 18,
+            "pos": 50,
+            "unauthorized edit": 18,
+            "unnecessary or missing refuel": 19
+          },
+          "failed": 68,
+          "passed": 251,
+          "rate_pct": 78.6834
+        },
+        "v6": {
+          "all_four": null,
+          "by_family": {
+            "beacon": {
+              "n": 12,
+              "passed": 12
+            },
+            "beacon-build": {
+              "n": 1,
+              "passed": 1
+            },
+            "blocked": {
+              "n": 12,
+              "passed": 12
+            },
+            "bridge": {
+              "n": 12,
+              "passed": 8
+            },
+            "carrots": {
+              "n": 12,
+              "passed": 12
+            },
+            "column": {
+              "n": 12,
+              "passed": 12
+            },
+            "delivery": {
+              "n": 12,
+              "passed": 12
+            },
+            "fuel": {
+              "n": 12,
+              "passed": 12
+            },
+            "fuel-return": {
+              "n": 72,
+              "passed": 72
+            },
+            "fuel-sweep": {
+              "n": 12,
+              "passed": 12
+            },
+            "fuel-transfer": {
+              "n": 24,
+              "passed": 24
+            },
+            "ore": {
+              "n": 18,
+              "passed": 18
+            },
+            "pickup": {
+              "n": 12,
+              "passed": 12
+            },
+            "repair": {
+              "n": 12,
+              "passed": 12
+            },
+            "sort": {
+              "n": 12,
+              "passed": 12
+            },
+            "stairs": {
+              "n": 18,
+              "passed": 12
+            },
+            "timber": {
+              "n": 12,
+              "passed": 12
+            },
+            "tree": {
+              "n": 18,
+              "passed": 16
+            },
+            "tunnel": {
+              "n": 12,
+              "passed": 12
+            },
+            "wheat": {
+              "n": 12,
+              "passed": 12
+            }
+          },
+          "by_group": {
+            "blind": {
+              "n": 102,
+              "passed": 97
+            },
+            "construction": {
+              "n": 1,
+              "passed": 1
+            },
+            "intent": {
+              "n": 18,
+              "passed": 15
+            },
+            "regular": {
+              "n": 102,
+              "passed": 98
+            },
+            "reserve": {
+              "n": 36,
+              "passed": 36
+            },
+            "stress": {
+              "n": 60,
+              "passed": 60
+            }
+          },
+          "calls": 4299,
+          "decisions": 4616,
+          "errors": {
+            "blocks": 8,
+            "fuel": 12,
+            "incomplete": 2,
+            "invalid action list or missing stop": 2,
+            "inventory": 3,
+            "pos": 12,
+            "unauthorized edit": 5
+          },
+          "failed": 12,
+          "passed": 307,
+          "rate_pct": 96.2382
+        }
+      },
+      "n": 319,
+      "paired": {
+        "v5-v4": {
+          "both": 251,
+          "ci95_pp": [
+            -20.9836,
+            -13.0573
+          ],
+          "delta_pp": -16.9279,
+          "losses": 54,
+          "neither": 14,
+          "p_holm": 7.105427357601002e-15,
+          "p_swap": 8.881784197001252e-16,
+          "sites_better": 0,
+          "sites_worse": 51,
+          "wins": 0
+        },
+        "v6-v4": {
+          "both": 305,
+          "ci95_pp": [
+            0.0,
+            1.5823
+          ],
+          "delta_pp": 0.627,
+          "losses": 0,
+          "neither": 12,
+          "p_holm": 0.625,
+          "p_swap": 0.5,
+          "sites_better": 2,
+          "sites_worse": 0,
+          "wins": 2
+        },
+        "v6-v5": {
+          "both": 251,
+          "ci95_pp": [
+            13.6943,
+            21.6216
+          ],
+          "delta_pp": 17.5549,
+          "losses": 0,
+          "neither": 12,
+          "p_holm": 1.9984014443252818e-15,
+          "p_swap": 2.220446049250313e-16,
+          "sites_better": 53,
+          "sites_worse": 0,
+          "wins": 56
+        }
+      },
+      "sites": 198,
+      "unmatched_sites": []
+    },
+    "sealed": {
+      "matched_sites": 30,
+      "models": {
+        "v4": {
+          "all_four": 0,
+          "by_family": {
+            "awning": {
+              "n": 4,
+              "passed": 0
+            },
+            "carrots": {
+              "n": 8,
+              "passed": 2
+            },
+            "clearance": {
+              "n": 4,
+              "passed": 0
+            },
+            "column": {
+              "n": 4,
+              "passed": 0
+            },
+            "courier": {
+              "n": 4,
+              "passed": 1
+            },
+            "crosscut": {
+              "n": 4,
+              "passed": 0
+            },
+            "empty-tank": {
+              "n": 4,
+              "passed": 0
+            },
+            "footpath": {
+              "n": 4,
+              "passed": 0
+            },
+            "fork": {
+              "n": 4,
+              "passed": 0
+            },
+            "fuel-run": {
+              "n": 4,
+              "passed": 0
+            },
+            "gallery": {
+              "n": 4,
+              "passed": 1
+            },
+            "inspect": {
+              "n": 4,
+              "passed": 1
+            },
+            "orchard": {
+              "n": 4,
+              "passed": 0
+            },
+            "panels": {
+              "n": 4,
+              "passed": 0
+            },
+            "pickup": {
+              "n": 4,
+              "passed": 0
+            },
+            "pocket": {
+              "n": 4,
+              "passed": 0
+            },
+            "posts": {
+              "n": 4,
+              "passed": 0
+            },
+            "railing": {
+              "n": 4,
+              "passed": 0
+            },
+            "relay": {
+              "n": 4,
+              "passed": 0
+            },
+            "repair": {
+              "n": 4,
+              "passed": 0
+            },
+            "reserve": {
+              "n": 4,
+              "passed": 0
+            },
+            "riser": {
+              "n": 4,
+              "passed": 0
+            },
+            "shortcut": {
+              "n": 4,
+              "passed": 0
+            },
+            "sorting": {
+              "n": 4,
+              "passed": 0
+            },
+            "sowing": {
+              "n": 4,
+              "passed": 1
+            },
+            "timber": {
+              "n": 4,
+              "passed": 0
+            },
+            "vein": {
+              "n": 4,
+              "passed": 0
+            },
+            "wheat": {
+              "n": 4,
+              "passed": 1
+            },
+            "woodlot": {
+              "n": 4,
+              "passed": 0
+            }
+          },
+          "by_group": {
+            "building": {
+              "n": 32,
+              "passed": 0
+            },
+            "green": {
+              "n": 28,
+              "passed": 4
+            },
+            "industry": {
+              "n": 28,
+              "passed": 1
+            },
+            "routes": {
+              "n": 32,
+              "passed": 2
+            }
+          },
+          "calls": 296,
+          "decisions": 378,
+          "distinct_first": 16,
+          "distinct_path": 19,
+          "errors": {
+            "blocks": 84,
+            "chest contents": 28,
+            "facing": 15,
+            "failed command": 38,
+            "fuel": 82,
+            "incomplete": 38,
+            "invalid action list or missing stop": 38,
+            "inventory": 81,
+            "loose items": 12,
+            "pos": 58,
+            "slot": 21,
+            "unauthorized edit": 26
+          },
+          "failed": 113,
+          "passed": 7,
+          "rate_pct": 5.8333,
+          "site_pass_histogram": [
+            23,
+            7,
+            0,
+            0,
+            0
+          ]
+        },
+        "v5": {
+          "all_four": 0,
+          "by_family": {
+            "awning": {
+              "n": 4,
+              "passed": 0
+            },
+            "carrots": {
+              "n": 8,
+              "passed": 2
+            },
+            "clearance": {
+              "n": 4,
+              "passed": 0
+            },
+            "column": {
+              "n": 4,
+              "passed": 0
+            },
+            "courier": {
+              "n": 4,
+              "passed": 1
+            },
+            "crosscut": {
+              "n": 4,
+              "passed": 0
+            },
+            "empty-tank": {
+              "n": 4,
+              "passed": 0
+            },
+            "footpath": {
+              "n": 4,
+              "passed": 1
+            },
+            "fork": {
+              "n": 4,
+              "passed": 0
+            },
+            "fuel-run": {
+              "n": 4,
+              "passed": 1
+            },
+            "gallery": {
+              "n": 4,
+              "passed": 0
+            },
+            "inspect": {
+              "n": 4,
+              "passed": 1
+            },
+            "orchard": {
+              "n": 4,
+              "passed": 0
+            },
+            "panels": {
+              "n": 4,
+              "passed": 1
+            },
+            "pickup": {
+              "n": 4,
+              "passed": 1
+            },
+            "pocket": {
+              "n": 4,
+              "passed": 1
+            },
+            "posts": {
+              "n": 4,
+              "passed": 0
+            },
+            "railing": {
+              "n": 4,
+              "passed": 0
+            },
+            "relay": {
+              "n": 4,
+              "passed": 0
+            },
+            "repair": {
+              "n": 4,
+              "passed": 1
+            },
+            "reserve": {
+              "n": 4,
+              "passed": 0
+            },
+            "riser": {
+              "n": 4,
+              "passed": 0
+            },
+            "shortcut": {
+              "n": 4,
+              "passed": 0
+            },
+            "sorting": {
+              "n": 4,
+              "passed": 0
+            },
+            "sowing": {
+              "n": 4,
+              "passed": 1
+            },
+            "timber": {
+              "n": 4,
+              "passed": 0
+            },
+            "vein": {
+              "n": 4,
+              "passed": 0
+            },
+            "wheat": {
+              "n": 4,
+              "passed": 1
+            },
+            "woodlot": {
+              "n": 4,
+              "passed": 0
+            }
+          },
+          "by_group": {
+            "building": {
+              "n": 32,
+              "passed": 3
+            },
+            "green": {
+              "n": 28,
+              "passed": 4
+            },
+            "industry": {
+              "n": 28,
+              "passed": 1
+            },
+            "routes": {
+              "n": 32,
+              "passed": 4
+            }
+          },
+          "calls": 560,
+          "decisions": 658,
+          "distinct_first": 21,
+          "distinct_path": 25,
+          "errors": {
+            "blocks": 82,
+            "chest contents": 26,
+            "facing": 25,
+            "failed command": 20,
+            "fuel": 78,
+            "incomplete": 22,
+            "invalid action list or missing stop": 22,
+            "inventory": 80,
+            "loose items": 6,
+            "pos": 70,
+            "slot": 19,
+            "unauthorized edit": 38
+          },
+          "failed": 108,
+          "passed": 12,
+          "rate_pct": 10.0,
+          "site_pass_histogram": [
+            18,
+            12,
+            0,
+            0,
+            0
+          ]
+        },
+        "v6": {
+          "all_four": 0,
+          "by_family": {
+            "awning": {
+              "n": 4,
+              "passed": 0
+            },
+            "carrots": {
+              "n": 8,
+              "passed": 2
+            },
+            "clearance": {
+              "n": 4,
+              "passed": 0
+            },
+            "column": {
+              "n": 4,
+              "passed": 0
+            },
+            "courier": {
+              "n": 4,
+              "passed": 1
+            },
+            "crosscut": {
+              "n": 4,
+              "passed": 0
+            },
+            "empty-tank": {
+              "n": 4,
+              "passed": 2
+            },
+            "footpath": {
+              "n": 4,
+              "passed": 0
+            },
+            "fork": {
+              "n": 4,
+              "passed": 0
+            },
+            "fuel-run": {
+              "n": 4,
+              "passed": 1
+            },
+            "gallery": {
+              "n": 4,
+              "passed": 0
+            },
+            "inspect": {
+              "n": 4,
+              "passed": 1
+            },
+            "orchard": {
+              "n": 4,
+              "passed": 0
+            },
+            "panels": {
+              "n": 4,
+              "passed": 2
+            },
+            "pickup": {
+              "n": 4,
+              "passed": 1
+            },
+            "pocket": {
+              "n": 4,
+              "passed": 1
+            },
+            "posts": {
+              "n": 4,
+              "passed": 0
+            },
+            "railing": {
+              "n": 4,
+              "passed": 0
+            },
+            "relay": {
+              "n": 4,
+              "passed": 0
+            },
+            "repair": {
+              "n": 4,
+              "passed": 1
+            },
+            "reserve": {
+              "n": 4,
+              "passed": 0
+            },
+            "riser": {
+              "n": 4,
+              "passed": 1
+            },
+            "shortcut": {
+              "n": 4,
+              "passed": 0
+            },
+            "sorting": {
+              "n": 4,
+              "passed": 0
+            },
+            "sowing": {
+              "n": 4,
+              "passed": 1
+            },
+            "timber": {
+              "n": 4,
+              "passed": 0
+            },
+            "vein": {
+              "n": 4,
+              "passed": 0
+            },
+            "wheat": {
+              "n": 4,
+              "passed": 2
+            },
+            "woodlot": {
+              "n": 4,
+              "passed": 0
+            }
+          },
+          "by_group": {
+            "building": {
+              "n": 32,
+              "passed": 4
+            },
+            "green": {
+              "n": 28,
+              "passed": 5
+            },
+            "industry": {
+              "n": 28,
+              "passed": 1
+            },
+            "routes": {
+              "n": 32,
+              "passed": 6
+            }
+          },
+          "calls": 686,
+          "decisions": 778,
+          "distinct_first": 21,
+          "distinct_path": 27,
+          "errors": {
+            "blocks": 73,
+            "chest contents": 22,
+            "facing": 31,
+            "failed command": 23,
+            "fuel": 79,
+            "incomplete": 28,
+            "invalid action list or missing stop": 28,
+            "inventory": 70,
+            "loose items": 4,
+            "pos": 74,
+            "slot": 17,
+            "unauthorized edit": 34
+          },
+          "failed": 104,
+          "passed": 16,
+          "rate_pct": 13.3333,
+          "site_pass_histogram": [
+            17,
+            10,
+            3,
+            0,
+            0
+          ]
+        }
+      },
+      "n": 120,
+      "paired": {
+        "v5-v4": {
+          "both": 6,
+          "ci95_pp": [
+            0.8333,
+            8.3333
+          ],
+          "delta_pp": 4.1667,
+          "losses": 1,
+          "neither": 107,
+          "p_holm": 0.4199949166068109,
+          "p_swap": 0.125,
+          "sites_better": 6,
+          "sites_worse": 1,
+          "wins": 6
+        },
+        "v6-v4": {
+          "both": 6,
+          "ci95_pp": [
+            2.5,
+            13.3333
+          ],
+          "delta_pp": 7.5,
+          "losses": 1,
+          "neither": 103,
+          "p_holm": 0.15625,
+          "p_swap": 0.03125,
+          "sites_better": 8,
+          "sites_worse": 1,
+          "wins": 10
+        },
+        "v6-v5": {
+          "both": 10,
+          "ci95_pp": [
+            -0.8333,
+            8.3333
+          ],
+          "delta_pp": 3.3333,
+          "losses": 2,
+          "neither": 102,
+          "p_holm": 0.625,
+          "p_swap": 0.3125,
+          "sites_better": 4,
+          "sites_worse": 1,
+          "wins": 6
+        }
+      },
+      "reference": {
+        "all_four": 30,
+        "by_family": {
+          "awning": {
+            "n": 4,
+            "passed": 4
+          },
+          "carrots": {
+            "n": 8,
+            "passed": 8
+          },
+          "clearance": {
+            "n": 4,
+            "passed": 4
+          },
+          "column": {
+            "n": 4,
+            "passed": 4
+          },
+          "courier": {
+            "n": 4,
+            "passed": 4
+          },
+          "crosscut": {
+            "n": 4,
+            "passed": 4
+          },
+          "empty-tank": {
+            "n": 4,
+            "passed": 4
+          },
+          "footpath": {
+            "n": 4,
+            "passed": 4
+          },
+          "fork": {
+            "n": 4,
+            "passed": 4
+          },
+          "fuel-run": {
+            "n": 4,
+            "passed": 4
+          },
+          "gallery": {
+            "n": 4,
+            "passed": 4
+          },
+          "inspect": {
+            "n": 4,
+            "passed": 4
+          },
+          "orchard": {
+            "n": 4,
+            "passed": 4
+          },
+          "panels": {
+            "n": 4,
+            "passed": 4
+          },
+          "pickup": {
+            "n": 4,
+            "passed": 4
+          },
+          "pocket": {
+            "n": 4,
+            "passed": 4
+          },
+          "posts": {
+            "n": 4,
+            "passed": 4
+          },
+          "railing": {
+            "n": 4,
+            "passed": 4
+          },
+          "relay": {
+            "n": 4,
+            "passed": 4
+          },
+          "repair": {
+            "n": 4,
+            "passed": 4
+          },
+          "reserve": {
+            "n": 4,
+            "passed": 4
+          },
+          "riser": {
+            "n": 4,
+            "passed": 4
+          },
+          "shortcut": {
+            "n": 4,
+            "passed": 4
+          },
+          "sorting": {
+            "n": 4,
+            "passed": 4
+          },
+          "sowing": {
+            "n": 4,
+            "passed": 4
+          },
+          "timber": {
+            "n": 4,
+            "passed": 4
+          },
+          "vein": {
+            "n": 4,
+            "passed": 4
+          },
+          "wheat": {
+            "n": 4,
+            "passed": 4
+          },
+          "woodlot": {
+            "n": 4,
+            "passed": 4
+          }
+        },
+        "by_group": {
+          "building": {
+            "n": 32,
+            "passed": 32
+          },
+          "green": {
+            "n": 28,
+            "passed": 28
+          },
+          "industry": {
+            "n": 28,
+            "passed": 28
+          },
+          "routes": {
+            "n": 32,
+            "passed": 32
+          }
+        },
+        "calls": 739,
+        "decisions": 859,
+        "distinct_first": 30,
+        "distinct_path": 30,
+        "errors": {},
+        "failed": 0,
+        "failed_ids": [],
+        "passed": 120,
+        "rate_pct": 100.0,
+        "site_pass_histogram": [
+          0,
+          0,
+          0,
+          0,
+          30
+        ]
+      },
+      "sites": 30,
+      "unmatched_sites": []
+    }
+  }
+}

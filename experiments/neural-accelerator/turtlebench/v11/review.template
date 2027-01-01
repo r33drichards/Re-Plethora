@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TurtleBench V11–V16 · Learning to follow clauses</title>
+<style>
+:root{--ink:#172f38;--muted:#475f66;--grey:#637980;--green:#087460;--red:#ae412b;--base:#f4f5ef;--paper:#fffefa;--edge:#c9d5cf;--blue:#3b48b8;--soft:#e5ede6;--gold:#f7de8c}
+*{box-sizing:border-box}html{scroll-padding:16px}body{margin:0;background:var(--base);color:var(--ink);font:16px/1.55 system-ui,sans-serif}main,nav,footer{width:min(1150px,92%);margin:auto}
+nav,footer,.row,.tools,.title{display:flex;align-items:center;flex-wrap:wrap;gap:12px;justify-content:space-between}nav,footer{padding:20px 0}.title{font-weight:750;font-size:21px;letter-spacing:-1px;gap:9px}nav a{font-size:14px;text-decoration:none;color:var(--blue);font-weight:600}nav a:hover{text-decoration:underline}
+.grid,.two,.hero,.scores,.lines{display:grid;gap:18px;grid-template-columns:repeat(2,minmax(0,1fr))}.hero{grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}.scores,.lines{grid-template-columns:repeat(3,minmax(0,1fr))}section{border-top:1px solid var(--edge);padding:38px 0}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.08;letter-spacing:-.05em}h1{font-size:clamp(41px,5.1vw,70px);margin:18px 0}h2{font-size:clamp(30px,3.6vw,45px);margin:10px 0 16px}h3{font-size:21px}p{color:var(--muted);max-width:78ch}p+p{margin-top:10px}strong{color:var(--ink)}.lede{font-size:18px;max-width:48ch}.small,small,footer{font-size:14px;color:var(--muted)}.mono,.k,th,code,pre{font:13px/1.5 ui-monospace,"DejaVu Sans Mono",monospace}.k,th{color:var(--blue);text-transform:uppercase;font-weight:700;letter-spacing:1.1px;font-size:12px}
+.card,.board{padding:21px;background:var(--paper);border:1px solid var(--edge);border-radius:11px;min-width:0}.board{color:white;background:#11353c;padding:27px;border:0}.board .k{color:#a7f7c6}.board .small{color:#d0e2e3}.scoreboard{display:grid;grid-template-columns:64px 1fr 75px;gap:12px;align-items:center;margin:18px 0 8px}.scoreboard b{text-align:right;font-size:21px;letter-spacing:-1px}.bar{height:16px;background:#466369;border-radius:3px;overflow:hidden}.bar i{height:100%;background:#9cbec3;display:block}.bar .lab{background:var(--gold)}.bar .v9{background:#82e4b3}.pad{margin-top:20px}.summary{background:#e1ebe2;padding:18px 22px;max-width:none;border-left:4px solid var(--green);border-radius:3px}.fig{font-size:29px;letter-spacing:-1.4px;line-height:1.4;font-weight:760}.mini{padding:10px;border:1px solid var(--edge);border-radius:5px;background:#edf3ec}.mini b{display:block;font-size:16px;overflow-wrap:anywhere}.mini.on{background:#d4eedf;border-color:var(--green)}.mini.off{background:#f2f2ec}.delta{background:#fbf1c9;border-radius:5px;padding:8px 12px;font:14px/1.4 ui-monospace,monospace;overflow-wrap:anywhere}.good{color:var(--green);font-weight:700}.bad{color:var(--red);font-weight:700}
+button,select{cursor:pointer;background:var(--paper);border:1px solid #96a8a4;max-width:100%;padding:9px 13px;font:inherit;color:var(--ink);border-radius:6px}button:hover,select:hover{border-color:var(--blue);color:var(--blue)}button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #c37307}button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:white}button:disabled{opacity:.4;cursor:default}
+.prompt{font:clamp(19px,2vw,24px)/1.5 Georgia,serif;margin:18px 0;border-left:4px solid var(--blue);padding:4px 0 4px 20px;max-width:1000px}.tools{justify-content:start}.hint{border-top:1px solid var(--edge);padding:14px 0 0;margin-top:16px}
+.scroller{max-width:100%;overflow:auto;background:var(--paper);border:1px solid var(--edge);border-radius:9px;margin-top:18px}table{border-collapse:collapse;width:100%;font-size:15px;white-space:nowrap;font-variant-numeric:tabular-nums}td,th{padding:12px 15px;text-align:right;border-bottom:1px solid var(--edge)}th{background:#e3ece6;color:var(--muted);font-size:11px}td:first-child,th:first-child{text-align:left}tr:last-child td{border-bottom:0}td.pick{font-weight:730;color:var(--blue)}.case-row{padding:14px 0;border-top:1px solid var(--edge);overflow-wrap:anywhere}code{display:block;color:var(--muted);margin-top:4px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:380px;overflow:auto;padding:14px;border-radius:6px;background:#102d35;color:#e2fff1}details{margin-top:10px}summary{cursor:pointer;font-weight:650;color:var(--blue);font-size:14px}
+.chips{display:grid;grid-template-columns:repeat(16,1fr);gap:6px;margin:15px 0}.chips button{aspect-ratio:1;line-height:1;padding:0;border:1px solid #b3c4c2;border-radius:5px;font-size:13px;background:#dfe7e1}.chips button.good{background:#166657;color:white;border-color:#166657}.chips button.chosen{outline:3px solid #234de3;outline-offset:1px}
+@media(max-width:790px){.hero,.two,.scores,.lines{grid-template-columns:1fr;gap:16px}.hero{gap:23px}section{padding:27px 0}.board,.card{padding:16px}.chips{grid-template-columns:repeat(8,1fr)}.grid{gap:9px}.tools,nav,.row{gap:8px}nav a{font-size:13px}.k{font-size:11px}select,button{padding:8px;font-size:14px}th,td{padding:10px;font-size:13px}.fig{font-size:26px}.mini b{font-size:14px}}
+
+#hero{display:grid;grid-template-columns:1.16fr 1fr;gap:40px;align-items:center}
+#hero h1{font-size:clamp(44px,5vw,68px)}
+.focus{background:#12363e;color:#f4faf8;border-radius:12px;padding:26px}.focus .k{color:#adf8ca}.focus p{color:#c5dedd}.scoreline{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:16px}.scoreline .big{font-size:clamp(42px,6vw,66px);line-height:1.3;letter-spacing:-.065em;font-weight:760}.tiny{font-size:17px;color:inherit;letter-spacing:-.02em}.focus .bar{height:10px}.bar .v10{background:#80e5b3}.bar .v9{background:#c3d5d9}
+.keys{display:flex;gap:13px;flex-wrap:wrap;align-items:center;font-size:14px;color:var(--muted)}.keys i{width:12px;height:12px;display:inline-block;border:1px solid #56716b66;border-radius:3px;margin-right:5px;vertical-align:baseline}
+.gold_block{background:#f1c249;color:#593400}.diamond_block{background:#4bccdf;color:#0e3749}.iron_block{background:#d8e2e6;color:#283b4e}.emerald_block{background:#53c99a;color:#0b4423}.stone{background:#898999;color:white}.cobblestone{background:#555865;color:white}
+.map{display:grid;grid-template-columns:44px repeat(5,minmax(0,1fr));align-items:center;gap:6px;margin:14px 0 10px}.map small{font-size:12px;text-align:center}
+.tile{position:relative;border-radius:4px;display:grid;place-items:center;min-height:46px;font:bold 15px/1 ui-monospace,monospace;box-shadow:inset 0 -5px #172f381f,inset 0 4px #fff3;border:1px solid #233d491f}
+.tile.blank{background:#f6f6f0;box-shadow:none;color:#829290}.tile.changed:after{content:"";position:absolute;top:3px;right:3px;border:4px solid #192b40;border-radius:50%}.tile.hit{outline:2px solid #183dd6}.tile.dim{opacity:.51}.tile.dim.changed{opacity:1}
+.equation{font:600 14px/1.75 ui-monospace,monospace;overflow-wrap:anywhere}.formula{padding:12px 0;border-top:1px solid var(--edge);margin-top:12px}.formula small{display:block;color:var(--muted);font-size:13px}.equation b{color:var(--blue)}.tag{background:#e1eae3;border-radius:4px;font-size:13px;padding:4px 9px;font-weight:600}.subhead{font-size:22px;line-height:1.2;font-weight:760;margin:24px 0 10px;letter-spacing:-.04em}
+.met{font-size:39px;font-weight:700;letter-spacing:-.05em;line-height:1.4}.dimtext{color:var(--muted)}.chips button.lost{background:#f4d9ca;color:#953415;border-color:#cea48b}.chips button.win{background:#14725e;color:white}.chips button.both{background:#d0eee0;color:#0a5c47}
+#prompt{font-size:clamp(18px,1.8vw,23px)}#hero a{display:inline-block;text-decoration:none;border-radius:6px;font-weight:650;background:var(--ink);color:white;padding:11px 18px;margin-top:22px}#hero a:hover{background:var(--blue)}#detail .row{align-items:baseline}#detail .card{overflow-wrap:anywhere}.controls{padding:13px;background:#e5ece6;border-radius:9px}
+@media(max-width:790px){#hero{grid-template-columns:1fr;gap:22px}.tile{min-height:39px;font-size:13px}.focus{padding:19px}.keys{gap:7px}.map{gap:5px;grid-template-columns:35px repeat(5,minmax(0,1fr))}.met{font-size:32px}}
+
+.chart{display:grid;grid-template-columns:2.3fr 1fr;align-items:stretch;gap:16px;margin:24px 0 0}
+#plot{display:block;width:100%;height:auto}#plot text{font:14px system-ui,sans-serif;fill:#52606f}#plot text.focusLabel{font-weight:bold;fill:var(--blue)}#plot line{stroke:#dde2e3;stroke-width:1}#plot path{fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+#versionNav{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+#versionNav button{font-weight:680;font-size:14px;padding:6px 0}
+#method{background:#e7ebfc;border-color:#c6d0ed}
+#method h3{font-weight:700;line-height:1.16;font-size:25px;margin:12px 0}
+#method p{font-size:15px;color:#344567}
+.tag{overflow-wrap:anywhere}.versionStats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:20px}
+.versionStats small{line-height:1.3;display:block}.versionStats b{font-size:27px;display:block;letter-spacing:-.055em}
+.focus .scoreline{grid-template-columns:repeat(3,1fr);gap:18px}.scoreline .big{font-size:clamp(40px,5.2vw,60px)}
+.focus .tiny{font-size:15px}.bar .v10{background:#aec8cc}.bar .v11{background:#88ebbb}.bar .v14{background:#fed06c}
+#hero{grid-template-columns:1fr 1.1fr;gap:30px}#hero h1{font-size:clamp(44px,5.0vw,66px)}
+button.miniAction{display:block;width:100%;padding:8px 12px;font-weight:650;margin-top:18px;color:var(--blue)}
+#meter{font-size:14px}td strong{font-variant-numeric:tabular-nums}.intro{font-size:17px}
+.card .ex{border-top:1px solid var(--edge);margin-top:15px;padding-top:11px}
+tfoot tr{background:var(--soft);font-weight:bold}
+.flow{margin-top:20px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.flow span{border:1px solid var(--edge);border-radius:5px;padding:6px 10px;background:white;font-size:14px}
+.transcript{font-size:13px;margin-top:3px;color:#52606e;overflow-wrap:anywhere}
+#reportCue{font:14px/1.5 ui-monospace,monospace}
+@media(max-width:850px){#hero,.chart{grid-template-columns:1fr}.chart{gap:10px}#versionNav{gap:3px}#versionNav button{font-size:12px}.chart .card{padding:12px}.focus .scoreline{gap:10px}#plot text{font-size:18px}.keys{font-size:12px}.versionStats{grid-template-columns:repeat(4,1fr)}.versionStats b{font-size:20px}.versionStats small{font-size:12px}.card{padding:14px}.scoreline .big{font-size:40px}.focus .tiny{font-size:13px}}
+</style></head><body>
+<nav><div class="title"><svg width="43" height="30" viewBox="0 0 43 30" aria-hidden="true" shape-rendering="crispEdges"><path fill="#11504a" d="M2 9h5V4h5V1h15v4h5v13h-4v7h-7v-5H12v6H5v-7H2Z"/><path fill="#49b589" d="M7 9h5V5h13v4h4v6H7Z"/><path fill="#0e63d6" d="M30 10h12v11H30Z"/><path fill="#fff" d="M37 12h3v3h-3Z"/></svg>TurtleBench <span style="color:var(--blue)">V11–16</span></div>
+<div class="tools"><a href="#versions">Iterations</a><a href="#suites">Nine suites</a><a href="#inspect">Inspect trials</a><a href="#audit">Diagnosis</a><a href="#disk">Onboard</a></div></nav>
+<main>
+<section id="hero"><div><div class="k">Harbor · Minecraft Java · CC:Tweaked</div>
+<h1>Which blocks?<br>Which action?</h1>
+<p class="lede">“Count the blocks on the right” and “move right if false” use the same word for different jobs. Follow seven versions of a turtle policy through a new test of spatial language.</p>
+<a href="#inspect">Compare the scans ↓</a></div>
+<div class="focus"><div class="k">New Grammar suite · complete assignments</div>
+<div class="scoreline pad" id="primary"></div><p id="contrast" class="small pad"></p>
+<p class="small">A complete assignment requires four passes. Each turtle faces two layouts and both orders of the action clauses. V14 was selected on development tasks before the Minecraft runs.</p></div></section>
+<section id="versions"><div class="k">01 / Model selection</div><h2>Where did the gains level off?</h2>
+<p class="intro">V14 solved every assignment on the development screen. V15 and V16 tried larger readers. Both fell short of V14, triggering the stopping rule. In Minecraft, V11 gained 24 complete assignments across Spatial and Grammar. V12 added ten. V13 through V16 added four more combined.</p>
+<div class="chart"><div class="card"><div class="row"><b>Complete assignments (%)</b><div class="keys"><span><i style="background:#3b48b8"></i>Grammar</span><span><i style="background:#087460"></i>Spatial</span><span><i style="background:#b26727"></i>Development</span></div></div>
+<svg id="plot" role="img" aria-label="Percentage complete by model, exact counts below" viewBox="0 0 650 265"></svg><div id="versionNav"></div><p id="meter" class="small pad"></p></div>
+<aside class="card" id="method" aria-live="polite"></aside></div>
+<div class="scroller"><table><thead><tr><th>Version</th><th>New dev / 256</th><th>Earlier dev / 240</th><th>Spatial / 64</th><th>Grammar / 64</th><th>Grammar episodes / 256</th></tr></thead><tbody id="byVersion"></tbody></table></div>
+<p class="small pad">Only the first development column selected the model. Two successive gains below one percentage point over the best result stopped the run. The two development screens use a simulator. Every Spatial and Grammar score is from a fresh Minecraft run. V12, V13, V15 and V16 ran on those two suites only, as a separate check after selection.</p></section>
+<section id="suites"><div class="k">02 / Fresh head-to-head runs</div><h2>Nine Minecraft suites</h2>
+<p>Every row counts individual episodes passed. The last two columns count which outcomes switched compared with V10, with gains first and losses second. All three policies started from matching scans.</p>
+<div class="scroller"><table><thead><tr><th>Suite</th><th>Cases</th><th>V10</th><th>V11</th><th>V14</th><th>V11 + / −</th><th>V14 + / −</th></tr></thead><tbody id="allRows"></tbody><tfoot id="summaryRow"></tfoot></table></div>
+<p id="gates" class="summary pad"></p>
+<div class="scroller"><table><thead><tr><th>All four passes required</th><th>Assignments</th><th>V10</th><th>V11</th><th>V14</th></tr></thead><tbody id="completeRows"></tbody></table></div>
+<p class="small pad">Both successors missed the Order check, dropping from 23 to 22 complete assignments. V14 also reversed the jobs on three Lab instructions, losing both layouts each time. Two said “except when.” The third put an action before “if.” The existing default stays unchanged.</p><p class="small pad">Only Grammar was new and blind. The eight older suites were excluded from fitting and selection. The main run used 6,213 model sessions and 256 independent reference plans. The second run added 2,048 model sessions. Harbor batched the jobs by Minecraft world. Inference ran on the host, and each primitive command executed on a CC:Tweaked turtle.</p></section>
+<section id="inspect"><div class="k">03 / Scene inspector</div><h2>Swap the blocks and the clauses</h2>
+<p>Every assignment has two possible jobs. Two blocks trade places, keeping material totals fixed. The correct job reverses. Reordering the two clauses should preserve it.</p>
+<div class="tools pad"><label>Suite &nbsp;<select id="suite"><option value="grammar">Grammar</option><option value="spatial">Spatial</option></select></label><label>Baseline &nbsp;<select id="before"></select></label><label>Compare &nbsp;<select id="after"></select></label></div>
+<div class="row pad"><div class="tools"><select aria-label="Show assignments" id="filter"></select>
+<button id="prev" aria-label="Previous assignment">←</button><button id="next" aria-label="Next assignment">→</button></div>
+<div class="keys" id="legendScore"></div></div>
+<div id="chips" class="chips"></div>
+<div class="row controls"><b id="label"></b><div class="tools"><button id="pos">True clause first</button><button id="neg">False clause first</button></div></div>
+<div class="prompt" id="prompt"></div><div class="tools" id="jobmap"></div>
+<div class="row pad"><label class="small">Highlight region &nbsp;<select id="term"></select></label><div id="legend" class="keys"></div></div>
+<p class="small pad">The turtle faces up the diagram. Dots mark the two exchanged blocks. Blue outlines show the chosen region. Numbers beside each material show the count seen by that program.</p>
+<div class="two pad" id="detail" aria-live="polite"></div>
+<div class="row pad"><button id="download">Save all seven models for this assignment ↓</button><span class="small">Includes scans, programs, primitive commands and grader outcomes.</span></div>
+</section>
+<section id="audit"><div class="k">04 / Diagnosing the decisions</div><h2>From the instruction to a job</h2>
+<p>Each inspectable program records signed operands with separate spatial masks, two totals, the comparison and both jobs. One exact prompt runs on two layouts. The audit checks the meaning of each program against an independent formula.</p>
+<div class="flow"><span>Instruction</span> → <span>Neural word labels</span> → <span>Operand masks + action slots</span> → <span>Test the scan</span> → <span>One job</span></div>
+<div class="tools pad"><button id="ag">Grammar</button><button id="as">Spatial</button></div>
+<div class="scroller"><table><thead><tr><th>Metric</th><th>V10</th><th>V11</th><th>V14</th></tr></thead><tbody id="auditBody"></tbody></table></div>
+<p class="small pad">Coverage and exact programs use all 128 prompts. Action binding uses compiled prompts only. The denominator for each side counts required signed material terms with the correct region. An unparsed prompt contributes no recovered terms.</p>
+<div class="two pad"><div class="card"><h3>Complete assignments by group</h3>
+<div class="scroller"><table><thead><tr><th>Group / 16</th><th>V10</th><th>V11</th><th>V14</th></tr></thead><tbody id="groups"></tbody></table></div></div>
+<div class="card"><h3>How much did the new parts help?</h3>
+<div class="scroller"><table><thead><tr><th>Jobs / 256</th><th>V11</th><th>V14</th></tr></thead><tbody id="component"></tbody></table></div>
+<p class="small pad">Offline checks reuse each opening scan with one part changed. They score the first job choice, without executing any more commands.</p></div></div>
+<div class="two pad">
+<article class="card"><div class="k">Where V11 improved</div><h3>The condition was right. The jobs were reversed.</h3><p>V10 correctly compared the far and near diamonds, then assigned glass to the wrong answer. V11 and V14 both fixed it. On the 62 prompts all three models compiled, they corrected every one of V10’s 13 job reversals.</p><button id="reversal" class="miniAction">Inspect the job reversal ↑</button></article>
+<article class="card"><div class="k">Where V14 regressed</div><h3>“Read the distant panel once.”</h3><p>V14 treated “distant” as a filter on emeralds. It ignored two rows. Masking introductory labels with a known condition boundary increased correct V14 programs from 60 to 84 out of 128 without fallback. On Spatial this took V14 from 96 to 128 out of 128. These offline checks used extra information the turtle never received.</p><button id="distant" class="miniAction">Inspect the extra filter ↑</button></article>
+</div>
+<p class="small pad">The same eight sentence templates appear across multiple layouts. Grouping the V11 gains by template gives a two-sided swap p of 0.0625. There is more uncertainty about fresh wording than about new layouts with these forms.</p>
+</section>
+<section id="disk"><div class="k">05 / On the turtle</div><h2>Fits on the 7 MB drive</h2>
+<p>These additional GameTests ran the encoder, policy and action loop on a turtle with an attached accelerator and a custom disk. The disk is needed for startup. Times include loading and competing servers.</p>
+<div class="scores pad"><div class="card"><div class="k">V11 installed</div><div class="met">4.53 MB</div><p>4,534,102 bytes</p></div><div class="card"><div class="k">V14 installed</div><div class="met">4.54 MB</div><p>4,543,232 bytes</p></div><div class="card"><div class="k">Free with V14</div><div class="met">2.46 MB</div><p>2,456,768 bytes</p></div></div>
+<div class="scroller"><table><thead><tr><th>Model</th><th>Test</th><th>Chosen job</th><th>Commands</th><th>Time</th><th>Result</th></tr></thead><tbody id="diskRows"></tbody></table></div>
+<p class="small pad">The primary estimate compares V11 with V10 on 64 Grammar assignments. It uses 20,000 paired bootstrap resamples and a two-sided swap test across 32 independent layout pairs. The same eight grammatical forms recur across pairs. All later comparisons are descriptive.</p>
+</section>
+</main><footer><strong>TurtleBench / V11–16</strong>Offline evidence viewer · No network required<a href="#hero">Back to top ↑</a></footer>
+<script>
+const D=__EVIDENCE__;
+
+const $=id=>document.getElementById(id), esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+let M=['v10','v11'], E=D.examples.grammar;
+const completed=(rows,m)=>rows.every(x=>x.models[m].ok), outcome=rows=>completed(rows,M[1])?(completed(rows,M[0])?'both':'win'):(completed(rows,M[0])?'lost':'neither');
+const pct=x=>(x>0?'+':'')+x.toFixed(1), title=s=>s[0].toUpperCase()+s.slice(1);
+const materials={gold_block:'Gold',diamond_block:'Diamond',iron_block:'Iron',emerald_block:'Emerald',stone:'Stone',cobblestone:'Cobble'};
+const initials={gold_block:'Au',diamond_block:'Di',iron_block:'Fe',emerald_block:'Em',stone:'St',cobblestone:'Cb'};
+const region={total:'all',center:'middle column',left:'left',right:'right',near:'nearest',far:'farthest',midrow:'middle row',west_edge:'leftmost',east_edge:'rightmost'};
+const termName=t=>t.includes('.')?materials[t.split('.')[0]]+' · '+t.split('.').slice(1).map(x=>region[x]).join(' + '):({first:'Slot 1',second:'Slot 2'}[t]||t);
+let outcomeNames;
+
+const models=['v10','v11',D.challenger],all=D.models, check=D.suites.grammar.full;
+const upper=s=>s.toUpperCase(), cells=arr=>arr.map(x=>'<td>'+x+'</td>').join('');
+const rec=(s,m)=>D.curve[s][m];
+const names={shared:'Shared noun',fronted:'Region first',compound:'Compound filters',signed:'Signed arithmetic',region:'Single region',compare:'Compare regions',arithmetic:'Arithmetic',mixed:'Mixed conditions'};
+$('primary').innerHTML=models.map(m=>'<div><b>'+upper(m)+'</b><div class="big">'+rec('grammar',m).complete+'<span class="tiny"> / 64</span></div><div class="bar"><i class="'+m+'" style="width:'+rec('grammar',m).complete/64*100+'%"></i></div></div>').join('');
+$('contrast').textContent='V11 vs V10 · '+check.wins+' gained, '+check.losses+' lost · '+pct(check.delta_pp)+' points (95% interval '+check.ci95_pp.map(pct).join(' to ')+', p '+(check.p_swap<.001?'< 0.001':'= '+check.p_swap.toFixed(3))+').';
+const changes=[
+ ['Starting point','V10 uses a five-token neural reader and a frozen action head. It sometimes drops the region on the right-hand side of a comparison.'],
+ ['Separate roles','V11 distinguishes an action direction from an operand region. It retrains the network that binds each job to true or false, with cues both before and after the action.'],
+ ['Wider phrasing','V12 adds 12,000 examples with alternate cue placement, more complex operands and new ways to state a comparison.'],
+ ['Noisy action cues','V13 adds 12,000 instructions and teaches the slot head to handle noisy tags. This first plateau prompted a closer look at missed comparisons.'],
+ ['Equality curriculum','V14 adds 10,000 contrast examples. They target the word “is” when it expresses equality or introduces a different comparison. This was the development winner.'],
+ ['Wider reader','V15 grows the hidden width from 96 to 128 and trains the slot head on predicted tags as well as annotated ones. Compound regions caused the largest development loss.'],
+ ['Rebalance rare labels','V16 gives semantic tokens more weight during sampling, hides more neighboring words, and trains longer. Neither larger reader improved the best development score.']
+];
+function iteration(m){
+ const i=all.indexOf(m), x=j=>46+94*j, y=p=>228-p*2, v=D.selection[m];
+ let svg='<rect x="'+(x(i)-23)+'" width="46" y="15" height="221" rx="6" fill="#e3e8fa"/>';
+ for(let p=0;p<=100;p+=25)svg+='<line x1="37" x2="631" y1="'+y(p)+'" y2="'+y(p)+'"/><text x="29" y="'+(y(p)+5)+'" text-anchor="end">'+p+'</text>';
+ const curves=[['#b26727',m=>100*D.selection[m].dev/256],['#087460',m=>100*rec('spatial',m).complete/64],['#3b48b8',m=>100*rec('grammar',m).complete/64]];
+ curves.forEach(([color,read],j)=>{
+  svg+='<path stroke="'+color+'" '+(!j?'stroke-dasharray="7 5"':'')+' d="'+all.map((v,k)=>(k?'L':'M')+x(k)+' '+y(read(v))).join(' ')+'"/>';
+  all.forEach((v,k)=>{svg+='<circle data-point="'+k+'" cx="'+x(k)+'" cy="'+y(read(v))+'" r="'+(k===i?7:5)+'" stroke="#fff" stroke-width="2" fill="'+color+'"><title>'+upper(v)+' · '+['Development','Spatial','Grammar'][j]+' '+read(v).toFixed(1)+'%</title></circle>'});
+ });
+ all.forEach((v,k)=>svg+='<text class="'+(k===i?'focusLabel':'')+'" x="'+x(k)+'" y="255" text-anchor="middle">'+upper(v)+'</text>');
+ $('plot').innerHTML=svg;
+ $('versionNav').innerHTML=all.map(v=>'<button aria-pressed="'+(v===m)+'" data-model="'+v+'">'+upper(v)+'</button>').join('');
+ $('meter').textContent=upper(m)+'  ·  Grammar '+rec('grammar',m).complete+'/64  ·  Spatial '+rec('spatial',m).complete+'/64  ·  Development '+v.dev+'/256';
+ $('method').innerHTML='<div class="k">'+upper(m)+' / '+(i===4?'Selected':'Iteration '+i)+'</div><h3>'+changes[i][0]+'</h3><p>'+changes[i][1]+'</p><div class="versionStats">'+[
+ [rec('grammar',m).complete+'/64','Grammar'],[rec('spatial',m).complete+'/64','Spatial'],[(v.training||32000)/1000+'k','Instructions'],[((v.size||4331068)/1e6).toFixed(2)+' MB','Disk']].map(([v,k])=>'<div><b>'+v+'</b><small>'+k+'</small></div>').join('')+'</div><button class="miniAction" id="chooseVersion">Inspect '+upper(m)+' vs '+(i?'V10':'V11')+' ↓</button>';
+ $('chooseVersion').onclick=()=>{setPair('grammar',i?'v10':'v11',m);$('inspect').scrollIntoView()};
+}
+$('versionNav').onclick=e=>{if(e.target.dataset.model)iteration(e.target.dataset.model)};
+$('plot').onclick=e=>{if(e.target.dataset.point!=null)iteration(all[+e.target.dataset.point])};
+$('byVersion').innerHTML=all.map(m=>'<tr>'+cells([upper(m)+(m===D.challenger?' · selected':''),D.selection[m].dev,D.selection[m].old,rec('spatial',m).complete,rec('grammar',m).complete,rec('grammar',m).passed])+'</tr>').join('');
+iteration(D.challenger);
+let sums=[0,0,0,0,0,0,0,0];
+function results(name,nums){
+ const [n,a,b,c,w,l,u,v]=nums;
+ return '<tr>'+cells([name,n,a,'<strong>'+b+'</strong>',c,'+'+w+' / −'+l,'+'+u+' / −'+v])+'</tr>';
+}
+$('allRows').innerHTML=Object.entries(D.suites).map(([name,s])=>{
+ const a=s.comparisons,b=s.extra.challenger_vs_v10.episodes, row=[s.n,...models.map(m=>s.models[m].passed),a.wins,a.losses,b.wins,b.losses];
+ sums=sums.map((x,i)=>x+row[i]);
+ return results(({blind:'Lab blind',grammar:'Grammar · new'}[name]||title(name)),row);
+}).join('');
+$('summaryRow').innerHTML=results('All episodes',sums);
+$('completeRows').innerHTML=['order','spatial','grammar'].map(s=>'<tr>'+cells([title(s),64,...models.map(m=>D.suites[s].models[m].complete)])+'</tr>').join('');
+const gate=g=>Object.values(g).filter(Boolean).length+'/5';
+$('gates').textContent='V11 met '+gate(D.gates)+' score checks and V14 met '+gate(D.challenger_gates)+'. The checks cover Original, pooled prior performance, complete Order and Spatial assignments, and an improvement on Grammar. The independent reference passed '+D.reference+'/256 Grammar episodes.';
+$('diskRows').innerHTML=Object.entries(D.onboard).map(([m,bench])=>bench.map(d=>'<tr>'+cells([upper(m),esc(d.case),esc(d.selected||'General controller'),d.commands,(d.timing.elapsed_ms/1000).toFixed(2)+' s',d.passed?'Pass':'Fail'])+'</tr>').join('')).join('');
+function audit(s){
+ const obj=D.summary[s],comp=D.components[s];
+ $('ag').setAttribute('aria-pressed',s==='grammar');$('as').setAttribute('aria-pressed',s==='spatial');
+ $('auditBody').innerHTML=[
+ ['Compiled / 128',o=>o.compiled],['Correct condition / 128',o=>o.predicate_match],
+ ['Left terms recovered',o=>o.operands.lhs.recovered+' / '+o.operands.lhs.requested],['Right terms recovered',o=>o.operands.rhs.recovered+' / '+o.operands.rhs.requested],
+ ['Binding · cue before',o=>o.cue_position.before.binding_match+' / '+o.cue_position.before.compiled],['Binding · cue after',o=>o.cue_position.after.binding_match+' / '+o.cue_position.after.compiled],
+ ['Entire program / 128',o=>o.equivalent],['Correct program in both orders / 64',o=>o.order.equivalent_twice],
+ ['Four passes / 64',o=>o.complete_assignments]
+ ].map(([label,metric])=>'<tr>'+cells([label,...models.map(m=>metric(obj[m]))])+'</tr>').join('');
+ $('groups').innerHTML=Object.keys(rec(s,'v10').by_group).map(k=>'<tr>'+cells([names[k]||title(k),...models.map(m=>rec(s,m).by_group[k])])+'</tr>').join('');
+ $('component').innerHTML=Object.entries({full:'As shipped',without_scope_repair:'No direction repair',without_role_repair:'No role repair',old_slot_head:'V10 slot head'}).map(([k,label])=>'<tr>'+cells([label,...models.slice(1).map(m=>comp[m][k].correct)])+'</tr>').join('');
+}
+$('ag').onclick=()=>audit('grammar');$('as').onclick=()=>audit('spatial');audit('grammar');
+
+$('legend').innerHTML=Object.entries(materials).filter(([m])=>E.some(q=>Object.values(q[0].panel).includes(m))).map(([m,v])=>'<span><i class="'+m+'"></i>'+v+'</span>').join('')+'<span>● Swapped</span>';
+
+let idx=0,ord=0,list=[];
+function options(sel,items){
+ $(sel).innerHTML=Object.entries(items).map(([k,v])=>'<option value="'+esc(k)+'">'+esc(v)+'</option>').join('');
+}
+for(const s of ['before','after'])options(s,Object.fromEntries(all.map(m=>[m,upper(m)])));
+function setPair(s,b,a,keep){
+ if(b===a)a=all[(all.indexOf(b)+1)%all.length];
+ M=[b,a];E=D.examples[s];
+ $('before').value=b;$('after').value=a;$('suite').value=s;
+ outcomeNames={win:upper(a)+' only',lost:upper(b)+' only',both:'Both',neither:'Neither'};
+ const colors={win:'#14725e',both:'#d0eee0',lost:'#f4d9ca',neither:'#dfe7e1'};
+ $('legendScore').innerHTML=Object.entries(colors).map(([k,c])=>'<span><i style="background:'+c+'"></i>'+outcomeNames[k]+' ('+E.filter(q=>outcome(q)===k).length+')</span>').join('');
+ const filters={all:'All assignments'};
+ for(const [k,label] of Object.entries(outcomeNames))if(E.some(q=>outcome(q)===k))filters[k]=label;
+ for(const [k,label] of Object.entries(names))if(E.some(q=>q[0].group===k))filters[k]=label;
+ options('filter',filters);
+ choose('all',keep?idx:E.findIndex(q=>outcome(q)==='win'&&q[0].models[a].audit.exact));
+}
+$('before').onchange=()=>setPair($('suite').value,$('before').value,$('after').value,true);
+$('after').onchange=()=>{const a=$('after').value;setPair($('suite').value,a===M[0]?M[1]:M[0],a,true)};
+$('suite').onchange=()=>setPair($('suite').value,M[0],M[1]);
+function choose(f,pick){
+ list=E.map((q,i)=>i).filter(i=>f==='all'||outcome(E[i])===f||E[i][0].group===f);
+ view(list.includes(pick)?pick:list[0]);
+}
+function view(i){
+ idx=i;
+ $('chips').innerHTML=list.map(n=>'<button data-id="'+n+'" class="'+outcome(E[n])+(n===i?' chosen':'')+'" aria-label="Assignment '+(n+1)+', '+outcomeNames[outcome(E[n])]+'" aria-current="'+(n===i)+'">'+(n+1)+'</button>').join('');
+ const q=E[i], e=q[ord];
+ $('label').textContent='Assignment '+(i+1)+' / 64   ·   '+names[e.group]+'   ·   '+outcomeNames[outcome(q)];
+ $('prompt').textContent=e.goal;
+ $('pos').setAttribute('aria-pressed',ord===0);$('neg').setAttribute('aria-pressed',ord===1);
+ $('jobmap').innerHTML=['True','False'].map((s,j)=>'<span class="tag">'+s+' → '+esc(e.alternatives[j])+'</span>').join('')+'<span class="small">Cue '+e.models.v10.audit.cue+' action · facing '+esc(e.observation.facing)+'</span>';
+ const terms=new Set();
+ for(const expr of [e.models.v10.audit.reference,...M.map(m=>e.models[m].audit.expression)]){
+  if(expr)for(const [t] of expr[0].concat(expr[2]))if(t.includes('.'))terms.add(t);
+ }
+ const select=$('term');
+ select.innerHTML='<option value="">All cells</option>'+[...terms].map(t=>'<option value="'+esc(t)+'">'+esc(termName(t))+'</option>').join('');
+ const changed=[...terms].find(t=>D.masks[t].some(p=>e.panel[p]!==q[ord+2].panel[p] && [e.panel[p],q[ord+2].panel[p]].includes(t.split('.')[0])) && !t.endsWith('.total'));
+ select.value=changed||[...terms][0]||'';
+ display();
+}
+function map(e,other){
+ const t=$('term').value;
+ let html='<div class="map"><small></small>'+['−2','−1','0','+1','+2'].map(c=>'<small>'+c+'</small>').join('');
+ for(const d of [5,4,3]){
+  html+='<small>'+({5:'Far',4:'Mid',3:'Near'}[d])+'<br>'+d+'</small>';
+  for(const c of [-2,-1,0,1,2]){
+   const pos=[d,c].join(','), mat=e.panel[pos],changed=mat!==other.panel[pos],hit=t&&D.masks[t].includes(pos);
+   html+='<div class="tile '+(mat||'blank')+(changed?' changed':'')+(t?(hit?' hit':' dim'):'')+'" title="'+(materials[mat]||'Empty')+' · depth '+d+', column '+c+(changed?' · swapped':'')+'">'+(initials[mat]||'·')+'</div>';
+  }
+ }
+ return html+'</div><p class="small" style="text-align:center">↑ Turtle · '+e.observation.items.map(a=>a[2]+' '+a[1]).join(' · ')+'</p>';
+}
+function formula(expr,counts,values,truth){
+ if(!expr)return '<p class="small">Fallback controller. No symbolic comparison was recorded.</p>';
+ const side=j=>expr[2*j].map(([t,s],i)=>(s<0?' − ':(i?' + ':''))+esc(termName(t))+(/^[0-9]+$/.test(t)?'':' <b>('+counts[j][i]+')</b>')).join('');
+ return '<div class="equation">'+side(0)+' '+esc(expr[1])+' '+side(1)+'</div><small>'+values[0]+' '+esc(expr[1])+' '+values[1]+' → '+truth+'</small>';
+}
+function describe(e,m){
+ const r=e.models[m], a=r.audit, routing=r.routing;
+ const why=a.exact==null?'Fallback':a.exact?'Program matches':!a.predicate?'Different condition':'Different job mapping';
+ return '<div class="formula"><div class="row"><b>'+m.toUpperCase()+' · '+esc(routing.job||'No explicit job')+'</b><span class="'+(r.ok?'good':'bad')+'">'+(r.ok?'Pass':'Fail')+'</span></div><small>'+esc(routing.method)+' · '+why+'</small>'+formula(a.expression,a.counts,a.values,a.computed)+(routing.true_job?'<div class="transcript">True → '+esc(routing.true_job)+' · False → '+esc(routing.false_job)+'</div>':'')+'<code>'+esc(r.path.join(' → '))+'</code></div>';
+}
+function display(){
+ const pair=[E[idx][ord],E[idx][ord+2]];
+ $('detail').innerHTML=pair.map((e,i)=>{
+  const a=e.models.v10.audit;
+  return '<article class="card"><div class="row"><h3>World '+(i?'B':'A')+'</h3><span class="mono">'+esc(e.id)+'</span></div>'+map(e,pair[1-i])+'<div class="formula"><div class="k">Required · '+esc(e.expected)+'</div>'+formula(a.reference,a.reference_counts,a.reference_values,e.truth)+'</div>'+M.map(m=>describe(e,m)).join('')+'<details><summary>Raw scan, programs and verdicts</summary><pre>'+esc(JSON.stringify(e,null,2))+'</pre></details></article>';
+ }).join('');
+}
+$('prev').onclick=()=>view(list[(list.indexOf(idx)+list.length-1)%list.length]);
+$('next').onclick=()=>view(list[(list.indexOf(idx)+1)%list.length]);
+$('chips').onclick=e=>{if(e.target.matches('button'))view(Number(e.target.dataset.id))};
+$('term').onchange=display;
+$('filter').onchange=e=>choose(e.target.value,idx);
+$('neg').onclick=()=>{ord=1;view(idx)};
+$('pos').onclick=()=>{ord=0;view(idx)};
+$('download').onclick=()=>{
+ const a=document.createElement('a');
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(E[idx],null,2)],{type:'application/json'}));
+ a.download='TurtleBench-'+$('suite').value+'-'+(idx+1)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+};
+
+function inspectCase(id,b,a,term){
+ setPair('grammar',b,a);
+ const i=E.findIndex(q=>q.some(x=>x.id===id));
+ ord=E[i].findIndex(x=>x.id===id)%2;
+ view(i);
+ if(term){$('term').value=term;display()}
+ $('label').scrollIntoView({block:'start'});
+}
+$('distant').onclick=()=>inspectCase('grammar-27-a-1','v11','v14','emerald_block.far.right');
+$('reversal').onclick=()=>inspectCase('grammar-06-a-1','v10','v11');
+
+setPair('grammar','v10','v11');
+</script></body></html>

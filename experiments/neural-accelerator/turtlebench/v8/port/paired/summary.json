@@ -1,0 +1,43 @@
+{
+  "cases": [
+    {
+      "actions": [
+        "turnRight",
+        "dig"
+      ],
+      "commit": {
+        "branch": 1,
+        "job": 4,
+        "probability": 0.0022494327668443623,
+        "route": "conditional"
+      },
+      "elapsed_ms": 3771,
+      "gold": 2,
+      "max_logit_error": 2.440656773572414e-06,
+      "passed": false,
+      "reason": "/startup.lua:128: Unapproved dig target",
+      "selected": "dig above",
+      "target": "dig above"
+    },
+    {
+      "actions": [
+        "dig",
+        "stop"
+      ],
+      "commit": {
+        "branch": 0,
+        "job": 0,
+        "probability": 0.9960417815178615,
+        "route": "conditional"
+      },
+      "elapsed_ms": 5994,
+      "gold": 3,
+      "max_logit_error": 2.3905311365979287e-06,
+      "passed": true,
+      "reason": null,
+      "selected": "dig front",
+      "target": "dig front"
+    }
+  ],
+  "goal": "If the count of gold blocks is greater than two, mine the ore directly ahead. Otherwise dig the ore above. Leave all other blocks alone."
+}
