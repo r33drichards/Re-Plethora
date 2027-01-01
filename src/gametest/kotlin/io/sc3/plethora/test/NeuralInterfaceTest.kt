@@ -46,8 +46,11 @@ class NeuralInterfaceTest : FabricGameTest {
         val held = tryGetServer(player.mainHandStack, player)
         context.assertTrue(held === original && original.isOn, "Player's computer stopped before transfer")
         player.interact(horse, MAIN_HAND)
-        context.assertTrue(player.mainHandStack.isEmpty && horse.getEquippedStack(HEAD).isOf(NEURAL_INTERFACE),
+        val equipped = horse.getEquippedStack(HEAD)
+        context.assertTrue(player.mainHandStack.isEmpty && equipped.isOf(NEURAL_INTERFACE),
           "Interface did not transfer to the horse")
+        context.assertTrue(tryGetServer(equipped, horse) !== original,
+          "Horse can access the player's running computer before its first tick")
       }.createAndAdd {
         val installed = tryGetServer(horse.getEquippedStack(HEAD), horse)
         context.assertTrue(installed?.entity?.get() === horse && installed.isOn, "Horse's computer did not boot")

@@ -92,7 +92,6 @@ class NeuralInterfaceItem(settings: Settings?) : TrinketItem(settings), IMedia {
       if (!canAccess(user, target, target.getEquippedStack(HEAD))) return ActionResult.CONSUME
 
       val equipped = stack.copy()
-      NeuralComputerHandler.clearInstance(equipped)
       NbtComponent.set(CUSTOM_DATA, equipped) { PlayerHelpers.writeProfile(it, user.gameProfile) }
       target.equipStack(HEAD, equipped)
       target.setEquipmentDropChance(HEAD, 2f)
