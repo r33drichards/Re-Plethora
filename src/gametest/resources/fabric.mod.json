@@ -5,7 +5,8 @@
   "environment": "server",
   "entrypoints": {
     "fabric-gametest": [
-      "io.sc3.plethora.test.MobMovementTest"
+      "io.sc3.plethora.test.MobMovementTest",
+      "io.sc3.plethora.test.NeuralInterfaceTest"
     ]
   }
 }
